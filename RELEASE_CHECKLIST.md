@@ -39,8 +39,8 @@ State as of 2026-12-08 for release 0.2.0 (maturity `market-ready`). A box is che
 ## Verification
 
 - [x] `python3 -m compileall scripts special_ed_teaching_brain tests`: passes on the unzipped v0.2.0 source package.
-- [ ] `python3 tests/test_pipeline.py`. Not re-run in this pass: it regenerates `examples/sample-vault/` and runs the packaging step, which needs a clean tracked tree. The packaging step it exercises was run for the release (see the record above).
-- [ ] `python3 scripts/build_demo_vault.py`. Not re-run in this pass; the audit's demo determinism category is 100 and the sample-vault zip is in the release.
+- [x] `python3 tests/test_pipeline.py`: passes. Re-run on 2026-12-08 through `brainstein validate . --run-tests --strict-vault` and `brainstein audit-brain . --run-tests --strict` on `main` after the post-release fill work (it now includes `tests/test_banner.py`); the v0.2.0 package itself was built from `4bd75c6`.
+- [x] `python3 scripts/build_demo_vault.py`: re-run on 2026-12-08 on `main` (via `brainstein demo`) after the post-release fill work, and `tests/fixtures/sample-vault.sha256` was updated to the rebuilt tree; the audit's sample-vault hash check (C5.2) passes.
 - [x] `python3 scripts/package_release.py --version 0.2.0`: run for the release, with the checks listed in the record above.
 - [x] No secrets, private client data, or local absolute paths in artifacts: the zip content secret scan and local-path scan passed, and strict validation of the extracted source package reports no local-path warnings. The brain stores no student data and no credentials.
 - [x] Market-ready release is blocked unless audit score is at least 90 with no critical failures: the gate was met (score 100, no critical failures).
