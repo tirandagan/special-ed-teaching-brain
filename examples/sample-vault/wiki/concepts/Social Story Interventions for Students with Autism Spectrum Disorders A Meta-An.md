@@ -1,0 +1,46 @@
+---
+generated_by: "brainstein"
+type: "concept"
+title: "Social Story Interventions for Students with Autism Spectrum Disorders A Meta-An"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/concept"
+  - "confidence/contested"
+confidence: "contested"
+related:
+  - "[[wiki/concepts/_index|Concepts Hub]]"
+  - "[[Claim Verification Flow]]"
+source_urls:
+  - "https://doi.org/10.1007/s10803-009-0931-0"
+---
+
+# Social Story Interventions for Students with Autism Spectrum Disorders A Meta-An
+
+## What It Says
+
+- This is a meta-analysis of single-subject research on Social Stories that also tested intervention and participant characteristics as moderators of outcome (abstract).
+- The authors report that Social Stories had 'low to questionable overall effectiveness' (abstract).
+- Social Stories were more effective for addressing inappropriate behaviors than for teaching social skills (abstract).
+- Outcomes seemed better when Social Stories were used in general education settings and when the target child acted as their own intervention agent (abstract).
+
+## Source
+
+Source: [Social Story Interventions for Students with Autism Spectrum Disorders A Meta-An](https://doi.org/10.1007/s10803-009-0931-0); type primary; retrieved 2026-12-08.
+
+> [!contradiction]
+> Ledger confidence is low/contested. Keep disagreement or weak support visible before using this in a deliverable.
+
+## Canon Backlink
+
+- Canon ledger entry: [[wiki/sources/canon/291-social-story-interventions-for-students-with-autism-spectrum-dis|291. Social Story Interventions for Students with Autism Spectrum Disorders A Meta-An]]
+- Source ledger: `references/source-ledger.json`
+
+## Related
+
+- [[Claim Verification Flow]]
+- [[Source Intake Workflow]]
+- [[Research Refresh Workflow]]

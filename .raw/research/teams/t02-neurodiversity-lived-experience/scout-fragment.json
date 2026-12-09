@@ -1,0 +1,385 @@
+[
+  {
+    "id": "t02-canon-001",
+    "canon_index": 32,
+    "team": "t02",
+    "title": "On the ontological status of autism: the 'double empathy problem', Damian E. M. Milton, Disability & Society 27(6), 883-887, 2012",
+    "url": "https://doi.org/10.1080/09687599.2012.710008",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase (abstract only): Milton explores contested social interactions through the term \"double empathy problem\" and says this re-frames the question of autism and \"theory of mind\" as one of reciprocity and mutuality.",
+      "The abstract says the concept produces \"a critique of autism being defined as a deficit in ‘theory of mind’\" (abstract).",
+      "The paper uses identity-first language: \"In keeping with other autistic self-advocates, this piece will refer to ‘autistic people’\" (abstract). This brain follows the same convention.",
+      "The paper is a five-page \"current issues\" essay (pp. 883-887); the abstract describes no classroom, intervention, or experimental data. Any teacher-facing reading (a teacher-student misunderstanding may be a mutual mismatch between differently disposed people, not only a student skill gap) is an applied interpretation that this source does not test."
+    ],
+    "notes": "Milton DEM (2012), Disability & Society 27(6):883-887, DOI 10.1080/09687599.2012.710008. ABSTRACT ONLY: the publisher page returned 403 and the open-access Kent repository copy (kar.kent.ac.uk/62639) returned 504 when tried, so the abstract text was taken from OpenAlex and the bibliographic data checked against Crossref. Design: theoretical essay, no sample. Population: no sample; the abstract frames a general social-theory argument about autism and social interaction and says nothing about children, K-8, ADHD or co-occurring conditions. Confidence tagged contested: the construct has supporting experiments (t02-canon-002) and a 2025 Psychological Review critique saying it is poorly specified and should not yet be translated into applied settings (t02-canon-003). Lived-experience annotation: framed from the autistic self-advocacy side of the neurodiversity movement. VERIFIER (2026-12-08): checked via Crossref record plus OpenAlex abstract (abstract only). doi.org resolves to the publisher, which returns 403 to scripted access; bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-canon-002",
+    "canon_index": 32,
+    "team": "t02",
+    "title": "Autistic peer-to-peer information transfer is highly effective, Crompton, Ropar, Evans-Williams, Flynn & Fletcher-Watson, Autism 24(7), 1704-1712, 2020",
+    "url": "https://doi.org/10.1177/1362361320919286",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: In a story-passing experiment with nine chains of eight adults (three all-autistic, three all-non-autistic, three mixed), all-autistic chains passed on as much story detail as all-non-autistic chains, while mixed chains lost information faster.",
+      "Participants in the mixed chains also reported lower rapport with their partner than participants in single-neurotype chains (abstract and lay abstract).",
+      "The authors write: \"These results challenge the diagnostic criterion that autistic people lack the skills to interact successfully.\" (abstract).",
+      "Authors' limits: \"It is not known whether similar effects would be found in autistic people with intellectual disability.\" (Discussion). They also note the rapport Bayes factors were not especially high and that replication across tasks and populations is needed."
+    ],
+    "notes": "Crompton CJ, Ropar D, Evans-Williams CV, Flynn EG, Fletcher-Watson S (2020), Autism 24(7):1704-1712, DOI 10.1177/1362361320919286. Full text read via Europe PMC (PMC7545656). Design: controlled lab diffusion-chain experiment, 72 adults (36 autistic: 33 clinically diagnosed and 3 self-identified who passed a screening scale; 36 non-autistic), groups matched on age, gender, years of education and IQ; verbally fluent, many probably diagnosed in adulthood (per the Discussion). Single study, not yet replicated in this ledger. Boundary conditions: adults, strangers, one storytelling task; not children, not classrooms, not ADHD. Supports the 'mismatch' reading of the double empathy idea in a narrow communication task; it does not show that teaching peers or teachers about autism improves classroom outcomes. VERIFIER (2026-12-08): checked via Europe PMC full text (PMC7545656). doi.org resolves to the publisher, which returns 403 to scripted access; bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-canon-003",
+    "canon_index": 32,
+    "team": "t02",
+    "title": "The double empathy problem: A derivation chain analysis and cautionary note, Livingston, Hargitai & Shah, Psychological Review 132(3), 744-757, 2025",
+    "url": "https://doi.org/10.1037/rev0000468",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: The authors argue that double-empathy research is a \"weak derivation chain\": the idea is poorly defined and conflated with other constructs (the \"jingle-jangle\" fallacy), which they say causes \"serious problems with translating theoretical claims into empirical predictions and evidence\" (abstract).",
+      "Quote: \"The DEP is poorly conceptualized\" (abstract).",
+      "Quote: \"we caution against the translation of DEP research into applied settings\" until the conceptual and empirical links are strengthened (abstract).",
+      "They also say research on the idea \"has the potential to improve understanding of both typical and atypical social processes\" (abstract), so the critique targets conceptual clarity and premature application rather than the topic itself."
+    ],
+    "notes": "Livingston LA, Hargitai LD, Shah P (2025), Psychological Review 132(3):744-757, DOI 10.1037/rev0000468 (PMID 38829337). ABSTRACT ONLY (APA paywalled; abstract read via Europe PMC/PubMed). Design: theoretical critique of a literature, no new data per the abstract. Population: autism social-cognition research in general, with a note about use in clinical practice. This is the counter-evidence entry for the double empathy target (t02-canon-001, t02-canon-002); a published reply defending the hypothesis (Bollen & van Grunsven) surfaced in a web search but was not opened and is not ledgered. Confidence contested. VERIFIER (2026-12-08): checked via Europe PMC/PubMed abstract (PMID 38829337). doi.org resolves to the publisher, which returns 403 to scripted access; bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-canon-004",
+    "canon_index": 33,
+    "team": "t02",
+    "title": "\"Putting on My Best Normal\": Social Camouflaging in Adults with Autism Spectrum Conditions, Hull, Petrides, Allison, Smith, Baron-Cohen, Lai & Mandy, Journal of Autism and Developmental Disorders 47(8), 2519-2534, 2017",
+    "url": "https://doi.org/10.1007/s10803-017-3166-5",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: In an online questionnaire study of 92 autistic adults (aged 18-79; 55 women, 30 men, 7 of other gender), 86 said they had camouflaged; the authors describe camouflaging as masking (hiding autistic features) combined with compensation (explicit strategies and \"rules\" for conversation and non-verbal communication).",
+      "Quote: \"motivations for camouflaging included fitting in and increasing connections with others\" (abstract).",
+      "Quote: \"By far the most consistent consequence of camouflaging described by respondents was exhaustion.\" (Results, \"Consequences of Camouflaging\"). Respondents also described anxiety afterward and a sense of being inauthentic (\"threats to self-perception\" in the abstract).",
+      "A minority (15 respondents, 9 of them men) reported feeling satisfied or relieved after camouflaging, so effects were mostly but not uniformly negative (Results).",
+      "Paraphrase: The authors say time alone to recover helped people keep camouflaging and \"could be utilised by employers and schools\" to make those settings more accessible (Discussion)."
+    ],
+    "notes": "Hull L, Petrides KV, Allison C, Smith P, Baron-Cohen S, Lai M-C, Mandy W (2017), JADD 47(8):2519-2534, DOI 10.1007/s10803-017-3166-5. The published title says 'in Adults with Autism Spectrum Conditions' (the canon stub says 'in Autism'). Full text read via Europe PMC (PMC5509825). Design: qualitative thematic analysis of free-text answers in an online questionnaire (23 closed, 20 open questions). Population: 92 adults aged over 16 (actual 18-79) from 15 nationalities (55% British), clinic-diagnosed by self-report (not independently verified), sample skewed to women and late-diagnosed people; recruited through the Cambridge Autism Research Database and social media; the authors say the findings cannot be said to represent autistic people with intellectual disability or who cannot express themselves in written English (Discussion), and the paper does not report participants' intellectual ability. NOT children: applying it to K-8 students is an extrapolation (see t02-canon-006 and t02-x-09/t02-x-10 for school-age data). No ADHD data. Lived-experience annotation: the questionnaire was developed with input from adults on the spectrum; findings are first-person accounts, not observed outcomes. VERIFIER (2026-12-08): checked via Europe PMC full text (PMC5509825). doi.org resolves (200); bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-canon-005",
+    "canon_index": 33,
+    "team": "t02",
+    "title": "Camouflaging in autism: A systematic review, Cook, Hull, Crane & Mandy, Clinical Psychology Review 89, 102080, 2021",
+    "url": "https://doi.org/10.1016/j.cpr.2021.102080",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Paraphrase: A systematic search of eight databases found 29 studies that quantified camouflaging in children and adults with an autism diagnosis or high autistic traits.",
+      "Paraphrase: Studies measured camouflaging in two ways, as an internal-external discrepancy or by self-report, and these appear to capture two distinct but potentially connected things: observable behaviour and self-perceived camouflaging effort.",
+      "Much of the literature supported three preliminary findings: adults with more self-reported autistic traits report more camouflaging, sex and gender differences exist, and higher self-reported camouflaging is associated with worse mental health outcomes (abstract).",
+      "Authors' limit: because participants were poorly characterised and not representative, \"conclusions cannot be applied to the autistic community as a whole\" (abstract)."
+    ],
+    "notes": "Cook J, Hull L, Crane L, Mandy W (2021), Clinical Psychology Review 89:102080, DOI 10.1016/j.cpr.2021.102080 (PMID 34563942). ABSTRACT ONLY (Elsevier paywalled). Design: systematic review of mostly observational studies; the mental-health finding is an association with unknown direction, not evidence that camouflaging causes harm. Tagged evidence-based because it is a systematic review, but the claims are deliberately hedged ('preliminary', 'associated'). Population: mixed children and adults; the first finding is stated for adults; school-age evidence is thin (see t02-x-09, t02-x-10). No ADHD data. Second source for the highest-stakes masking claim (t02-canon-004). VERIFIER (2026-12-08): checked via Europe PMC/PubMed abstract (PMID 34563942). doi.org resolves (200); bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-canon-006",
+    "canon_index": 33,
+    "team": "t02",
+    "title": "\"Camouflaging\" by adolescent autistic girls who attend both mainstream and specialist resource classes: Perspectives of girls, their mothers and their educators, Halsall, Clarke & Crane, Autism 25(7), 2074-2086, 2021",
+    "url": "https://doi.org/10.1177/13623613211012819",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: The study interviewed eight triads (an autistic girl aged 12-15, her mother, and a school educator) from three schools in South-East England; each girl attended a resource base attached to a mainstream secondary school and joined at least one mainstream class per week.",
+      "Lay abstract: \"the girls tried to use camouflaging strategies to hide their autism and learning needs, especially within mainstream classrooms.\"",
+      "Lay abstract: \"Their camouflaging was often unsuccessful, which affected their relationships and sense of belonging.\"",
+      "Lay abstract: \"They also found camouflaging exhausting and distressing, which may (when combined with the demands of the classroom) affect their relationships, learning and mental health.\""
+    ],
+    "notes": "Halsall J, Clarke C, Crane L (2021), Autism 25(7):2074-2086, DOI 10.1177/13623613211012819. Abstract and Methods read via Europe PMC (PMC8419293). Design: qualitative interview study with three informants per case (child, parent, educator) and inductive thematic analysis; the authors take a social-model-of-disability stance. Population: 8 girls aged 12-15 with a clinical autism diagnosis (most with co-occurring diagnoses) in UK resource bases; girls only, tiny sample, UK secondary, not US general-education K-8, not specific to high-ability students. Second source for t02-canon-004 with school-age data and educator perspective; shows camouflaging in class from three vantage points but cannot show prevalence or what interventions help. VERIFIER (2026-12-08): checked via Europe PMC full text (PMC8419293). doi.org resolves to the publisher, which returns 403 to scripted access; bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-canon-007",
+    "canon_index": 33,
+    "team": "t02",
+    "title": "Cassidy, Bradley, Shaw and Baron-Cohen (2018), Molecular Autism 9:42: Risk markers for suicidality in autistic adults",
+    "url": "https://doi.org/10.1186/s13229-018-0226-4",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: In an online survey of 164 autistic adults and 169 general-population adults, 72% of the autistic adults scored above the recommended suicide-risk cut-off on the SBQ-R, compared with 33% of the general-population adults.",
+      "Quote: \"In autistic adults, non-suicidal self-injury, camouflaging, and number of unmet support needs significantly predicted suicidality.\" (abstract).",
+      "Quote: \"Camouflaging and unmet support needs appear to be risk markers for suicidality unique to ASC.\" (abstract).",
+      "Paraphrase: The design is a single online self-report survey, so camouflaging is shown to be associated with suicidality risk markers, not shown to cause them."
+    ],
+    "notes": "Cassidy S, Bradley L, Shaw R, Baron-Cohen S (2018), Molecular Autism 9:42, DOI 10.1186/s13229-018-0226-4 (PMID 30083306). ABSTRACT ONLY (read via Europe PMC). Design: cross-sectional online survey developed with a steering group of autistic adults. Population: adults only (65 male and 99 female autistic adults); no children. Why it is here: the highest-stakes claim in this theme is that masking is linked to serious mental-health risk; this is the main adult data point behind that statement. Sensitive topic: teachers should not screen for suicide risk from this; any concern routes to school counselors, crisis protocols and families, not to classroom inference. No ADHD data. VERIFIER (2026-12-08): checked via Europe PMC full text (PMC6069847). doi.org resolves (200); bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-canon-008",
+    "canon_index": 34,
+    "team": "t02",
+    "title": "\"Having All of Your Internal Resources Exhausted Beyond Measure and Being Left with No Clean-Up Crew\": Defining Autistic Burnout, Raymaker, Teo, Steckler, Lentz, Scharer, Delos Santos, Kapp, Hunter, Joyce & Nicolaidis, Autism in Adulthood 2(2), 132-143, 2020",
+    "url": "https://doi.org/10.1089/aut.2019.0079",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Lay summary definition: \"Autistic burnout is a syndrome conceptualized as resulting from chronic life stress and a mismatch of expectations and abilities without adequate supports. It is characterized by pervasive, long-term (typically 3+ months) exhaustion, loss of function, and reduced tolerance to stimulus.\"",
+      "Paraphrase: Autistic adults described three core characteristics (chronic exhaustion, loss of skills, reduced tolerance to stimulus) arising from cumulative life stressors plus barriers to support that blocked relief.",
+      "Participants associated recovery with \"acceptance and social support, time off/reduced expectations, and doing things in an autistic way/unmasking\" (abstract).",
+      "The authors point to \"the potential dangers of teaching autistic people to mask or camouflage their autistic traits\" (abstract, Conclusions).",
+      "Authors' limit: \"This was a small exploratory study with a convenience sample.\" (lay summary)."
+    ],
+    "notes": "Raymaker DM, Teo AR, Steckler NA, Lentz B, Scharer M, Delos Santos A, Kapp SK, Hunter M, Joyce A, Nicolaidis C (2020), Autism in Adulthood 2(2):132-143, DOI 10.1089/aut.2019.0079. Abstract and lay summary read via Europe PMC (PMC7313636). Design: community-based participatory research (AASPIRE) with autistic community partners; thematic analysis of 19 interviews with professionally diagnosed autistic adults plus 19 public Internet sources; US recruitment. Population: adults only; the authors say future work needs people who are not white, have higher support needs, and span education levels. Not a prevalence, measurement or treatment study, and no school-age data: do not infer that a K-8 student's fatigue is burnout from this paper. Burnout here is a community-derived concept; the authors conclude it \"appears to be a phenomenon distinct from occupational burnout or clinical depression\" and say more research is needed to measure, prevent and treat it; t02-canon-009 calls for further research to show it is separate from depression. Lived-experience annotation: autistic-led or co-produced. VERIFIER (2026-12-08): checked via Europe PMC full text (PMC7313636). doi.org resolves to the publisher, which returns 403 to scripted access; bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-canon-009",
+    "canon_index": 34,
+    "team": "t02",
+    "title": "Defining autistic burnout through experts by lived experience: Grounded Delphi method investigating #AutisticBurnout, Higgins, Arnold, Weise, Pellicano & Trollor, Autism 25(8), 2356-2369, 2021",
+    "url": "https://doi.org/10.1177/13623613211019858",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: The study used a Grounded Delphi method in which autistic adults who had experienced autistic burnout acted as experts who co-produced a definition.",
+      "Lay abstract: the definition describes burnout as \"a condition involving exhaustion, withdrawal, problems with thinking, reduced daily living skills and increases in the manifestation of autistic traits.\"",
+      "Lay abstract: clinicians should know that \"autistic burnout is different from depression\" and that \"Psychological treatments for depression potentially could make autistic burnout worse.\" This is the authors' caution to clinicians; it is not a teacher decision.",
+      "Authors call for \"further research to prove this condition is separate from depression, chronic fatigue and non-autistic burnout\" (lay abstract)."
+    ],
+    "notes": "Higgins JM, Arnold SR, Weise J, Pellicano E, Trollor JN (2021), Autism 25(8):2356-2369, DOI 10.1177/13623613211019858 (PMID 34088219). Lay abstract (Europe PMC) and full abstract (Crossref record) read; SAGE full text not opened (403). The full abstract reports 23 autistic adults as experts by lived experience, an open-ended round 1 survey and high agreement in the round 3 survey, and defines autistic burnout as a highly debilitating condition characterised by exhaustion, withdrawal, executive function problems and generally reduced functioning, with increased manifestation of autistic traits, distinct from depression and non-autistic burnout; it adds that further work is needed to differentiate it from other conditions. Design: Grounded Delphi consensus with autistic adult experts. Population: autistic adults; no children. Second source for t02-canon-008: an independent group reaching an overlapping definition (exhaustion, withdrawal, reduced function) supports the concept's face validity, but both sources are adult accounts and neither is a measurement validation. Confidence practitioner (expert/lived-experience consensus, not controlled evidence). VERIFIER (2026-12-08): checked via Crossref abstract plus Europe PMC lay abstract (PMID 34088219). doi.org resolves to the publisher, which returns 403 to scripted access; bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-canon-010",
+    "canon_index": 35,
+    "team": "t02",
+    "title": "Autistic Self-Advocacy and the Neurodiversity Movement: Implications for Autism Early Intervention Research and Practice, Leadbitter, Buckle, Ellis & Dekker, Frontiers in Psychology 12, 635690, 2021",
+    "url": "https://doi.org/10.3389/fpsyg.2021.635690",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: The perspective article argues that intervention researchers and practitioners need to \"move away from a normative agenda\" and attend to environmental goodness-of-fit, autistic developmental trajectories, internal drivers and experiences, and autistic-prioritised targets (abstract).",
+      "Quote: \"Intervention efforts should leave alone unconventional characteristics that cause no harm to self or other, such as a monotone voice or preference for solitude.\" (section \"Emphasis on Strengths, Pleasure, and Well-Being\").",
+      "Quote: \"While an intervention may be effective at reducing autistic behavior, if it leaves the child without coping mechanisms or at risk of mental health difficulties, it has not been effective in improving their life.\" (section \"Re-Framing Effectiveness\").",
+      "Paraphrase: Passionate interests are described as bringing pleasure and relaxation, and predictable access to preferred activities is said to decrease expressions of negative emotions (sometimes manifest as \"challenging behavior\") while offering chances for expertise and social bonding (section \"Emphasis on Strengths, Pleasure, and Well-Being\"). In \"Promotion of Autonomy\" the authors describe autistic adults' accounts of early-intervention practices such as overbearing physical prompting, ignoring communication attempts or removing the right to communicate \"no\", and write \"These practices must be avoided.\"",
+      "Balance: the authors acknowledge that some parents of children with substantial intellectual, language and behavioural challenges argued their children needed interventions, and write \"This disagreement has yet to be fully resolved.\" They also say a balanced view allows that some differences are disadvantageous and could benefit from targeted intervention."
+    ],
+    "notes": "Leadbitter K, Buckle KL, Ellis C, Dekker M (2021), Front. Psychol. 12:635690, DOI 10.3389/fpsyg.2021.635690. Full text read via Europe PMC (PMC8075160). Design: perspective (position) article, not a trial or systematic review; authors from the University of Manchester, Autscape and the European Council of Autistic People. Population/scope: early intervention for young autistic children (psychosocial programmes), not K-8 general education, not ADHD. IMPORTANT FOR THE ABA DEBATE: applied behavior analysis is not discussed by name in the article body; ABA appears only through cited references (Kirkham 2017; McGill & Robinson 2020), so this source supports neurodiversity-informed principles for intervention targets and methods, not a direct empirical verdict on ABA. The paper also cites reviews describing the early-intervention evidence base as methodologically weak with unreported conflicts of interest (Bottema-Beutel et al. 2020; Sandbank et al. 2020). Confidence contested: it takes a position in a live dispute and says so. Lived-experience annotation: two authors are affiliated with autistic-community organisations (Autscape; European Council of Autistic People). VERIFIER (2026-12-08): checked via Europe PMC full text (PMC8075160). doi.org resolves (200); bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-canon-011",
+    "canon_index": 35,
+    "team": "t02",
+    "title": "Annual Research Review: Shifting from 'normal science' to neurodiversity in autism science, Pellicano & den Houting, Journal of Child Psychology and Psychiatry 63(4), 381-396, 2022",
+    "url": "https://doi.org/10.1111/jcpp.13534",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: The review concentrates on three challenges to the conventional medical paradigm in autism science: an overfocus on deficits, an emphasis on the individual rather than their broader context, and a narrowness of perspective (abstract).",
+      "Quote: \"Neurodiversity, where autism is seen as one form of variation within a diversity of minds, has been proposed as a potential alternative paradigm.\" (abstract).",
+      "The abstract reports \"calls from the autistic community and, more recently, nonautistic researchers, to rethink the way in which autism science is framed and conducted.\""
+    ],
+    "notes": "Pellicano E, den Houting J (2022), JCPP 63(4):381-396, DOI 10.1111/jcpp.13534. Abstract read via Europe PMC (PMC9298391, open access); full text not fully read. Design: narrative conceptual review aimed at researchers. Scope: how autism science is framed, not classroom practice or an intervention comparison. Second source for t02-canon-010 on the paradigm itself. Contested because the neurodiversity paradigm is disputed (Leadbitter et al. report objections that it sanitises autism and sidelines people with high support needs; they argue those objections often rest on a mistaken view of the movement). No ADHD data. VERIFIER (2026-12-08): checked via Europe PMC abstract and full text (PMC9298391). doi.org resolves to the publisher, which returns 403 to scripted access; bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-canon-012",
+    "canon_index": 36,
+    "team": "t02",
+    "title": "Uniquely Human: Updated and Expanded: A Different Way of Seeing Autism, Barry M. Prizant (with Tom Fields-Meyer), Simon & Schuster, 2022 (publisher catalog description)",
+    "url": "https://netgalley.com/catalog/book/249215",
+    "source_type": "market",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase of the publisher description: Prizant treats 'autistic' behaviours as part of a range of strategies to cope with a world that feels chaotic and overwhelming, not as signs of pathology; rather than curbing them, \"enhance abilities, build on strengths, and offer supports that will lead to more desirable behavior and a better quality of life.\"",
+      "The updated and expanded edition (Simon & Schuster, published April 19, 2022; ISBN 9781982193898) adds material on the shift from person-first to identity-first language, diversity of identity in the autism community, and the future of autistic advocacy (publisher description).",
+      "The description says the advice is \"drawn from Dr. Prizant’s four-decade career\" and notes an Autism Society of America award for literary work; an award and a publisher blurb are not evidence that the approach improves outcomes."
+    ],
+    "notes": "Prizant BM with Fields-Meyer T (2022), Uniquely Human: Updated and Expanded, Simon & Schuster, ISBN 9781982193898 (first edition 2015). This entry rests on the publisher's catalog description (NetGalley page, which says the title is archived) because the Simon & Schuster page returned 403 to scripted fetches (re-confirmed); the NetGalley page credits only Prizant, while the Everand listing (t02-canon-013) credits Prizant and Tom Fields-Meyer. source_type changed from primary to market by the verifier: a publisher catalog description is promotional copy (it includes quoted blurbs), not the author's book; the book text itself was not read in full (see t02-canon-013 for verbatim preview text). Design: practitioner book by a clinician-author (PhD, CCC-SLP, four decades of work), a clinical synthesis with case narratives, not a study. Population: autistic children, teens and adults across the spectrum and family members, not specific to high-ability K-8 students in general education. No controlled test of the book's approach is cited here. Confidence practitioner. VERIFIER (2026-12-08): checked via NetGalley page text.",
+    "verified": true
+  },
+  {
+    "id": "t02-canon-013",
+    "canon_index": 36,
+    "team": "t02",
+    "title": "Uniquely Human (updated and expanded edition), Barry M. Prizant: preview of the author's introduction, as displayed on Everand",
+    "url": "https://www.everand.com/book/270243065/Uniquely-Human-A-Different-Way-of-Seeing-Autism",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Prizant, in the updated edition's front matter: \"autism is not an illness, but a different way of being human.\"",
+      "Prizant: \"It’s not helpful to dismiss and pathologize what these individuals do as autistic behavior or aberrant behavior or noncompliant behavior (a phrase used by many therapists). Instead of dismissing it, it’s better to ask: What is motivating it? What purpose does it serve? What is this person feeling? Does it actually help the person, even though it looks different?\"",
+      "Prizant: \"There is no such thing as autistic behavior. These are all human behaviors and human reactions based on a person’s experience.\"",
+      "Prizant: \"the best way to provide support is for non-autistics, and society in general, to collaborate with autistic people, to listen and better understand each person’s experience, and change what we do in providing appropriate support if and when it’s needed.\""
+    ],
+    "notes": "Retail preview text of the introductory pages of the updated and expanded edition (the page text refers to 'this edition' and to identity-first language), retrieved as public page text; the Everand listing metadata still shows the 2015 first-edition ISBN (9781476776255), so treat edition labelling on that page with caution. Quotes were verified against the downloaded page text. Only the preview was read, not the full book. These are the author's own framing claims (practitioner opinion), not research findings. In the preview Prizant objects to dismissing behaviour as 'noncompliant' without asking what motivates it. Scope: whole autism spectrum; not tailored to high-ability students in K-8 general education. Second sources for the behaviour-as-communication idea: t02-canon-015 (his 1981 echolalia study) and t02-canon-016 (functional communication training). VERIFIER (2026-12-08): checked via Everand page text.",
+    "verified": true
+  },
+  {
+    "id": "t02-canon-014",
+    "canon_index": 36,
+    "team": "t02",
+    "title": "Positive, humane and practical — a new paradigm for understanding autism (interview with Barry Prizant about the first edition of Uniquely Human), Brown University news, April 20, 2016",
+    "url": "https://www.brown.edu/news/2016-04-20/prizant",
+    "source_type": "market",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Prizant: \"I argue in my book that autism is a different way of being human.\"",
+      "Prizant: \"To help them, we don't need to change them or fix them. We need to work to understand them and then change what we do.\"",
+      "Prizant on behaviours once targeted for elimination: \"I saw such behavior as unconventional, but it didn't mean that it wasn't purposeful and functional.\"",
+      "Prizant: \"Spinning can help someone with ASD stay alert. Echolalia can help autistic people learn how to talk.\""
+    ],
+    "notes": "Brown University news Q&A dated April 20, 2016 (no named author; media contact Gillian Kiley); Prizant is introduced as a licensed speech-language pathologist and clinical scholar working with autistic people since 1969. It discusses the 2015 first edition, not the 2022 edition, and uses the 2016 term ASD. source_type changed from practitioner to market by the verifier because the brief maps news items to market (this is a university news Q&A). This is the author's own account (expert opinion), useful because its quotations are verbatim and checkable. It does not provide outcome evidence. Quotes verified against the downloaded page text. VERIFIER (2026-12-08): checked via Brown University page text.",
+    "verified": true
+  },
+  {
+    "id": "t02-canon-015",
+    "canon_index": 36,
+    "team": "t02",
+    "title": "The functions of immediate echolalia in autistic children, Prizant & Duchan, Journal of Speech and Hearing Disorders 46(3), 241-249, 1981",
+    "url": "https://doi.org/10.1044/jshd.4603.241",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: Echolalic autistic children were videotaped at school and at home in natural group and dyadic interactions with familial adults; the analysis of \"over 1,000 utterances\" identified seven functional categories of immediate echolalia.",
+      "Quote: \"immediate echolalia is far more than a meaningless behavior, as has been previously reported.\" (abstract).",
+      "The authors argue that \"researchers who propose intervention programs of ech-abatement may be overlooking the important communicative and cognitive functions echolalia may serve for the autistic child.\" (abstract)."
+    ],
+    "notes": "Prizant BM, Duchan JF (1981), J Speech Hear Disord 46(3):241-249, DOI 10.1044/jshd.4603.241 (PMID 7278167). ABSTRACT ONLY. Design: small naturalistic observational study (the abstract's wording 'For echolalic children were videotaped' is garbled, so the number of children is not confirmed here); no intervention trial. Population: autistic children with echolalia, ages and ability levels not stated in the abstract; 1981, school and home. Why it matters: it is original research by the author of Uniquely Human supporting the claim that some behaviours adults want to extinguish serve a communicative function. It says nothing about which teaching methods work for high-ability K-8 students. VERIFIER (2026-12-08): checked via Europe PMC/PubMed abstract (PMID 7278167). doi.org resolves to the publisher, which returns 403 to scripted access; bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-canon-016",
+    "canon_index": 36,
+    "team": "t02",
+    "title": "Reducing behavior problems through functional communication training, Carr & Durand, Journal of Applied Behavior Analysis 18(2), 111-126, 1985",
+    "url": "https://doi.org/10.1901/jaba.1985.18-111",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: Experiment 1 developed an assessment finding that low adult attention and high task difficulty were associated with aggression, tantrums and self-injury; Experiment 2 taught four children to request attention or assistance verbally, which \"produced replicable suppression of behavior problems across four developmentally disabled children.\"",
+      "Quote: the results \"were consistent with an hypothesis stating that some child behavior problems may be viewed as a nonverbal means of communication.\"",
+      "Quote: \"behavior problems and verbal communicative acts, though differing in form, may be equivalent in function. Therefore, strengthening the latter should weaken the former.\""
+    ],
+    "notes": "Carr EG, Durand VM (1985), J Appl Behav Anal 18(2):111-126, DOI 10.1901/jaba.1985.18-111 (PMID 2410400). ABSTRACT ONLY. Design: two behavior-analytic experiments, the second with four children described as developmentally disabled (the abstract does not state the experimental design or the children's ages; full text not opened); autism is not named in the abstract. Population: not high-ability, not general education K-8. Why it is here: it shows the 'behavior as communication' idea has a behavior-analytic origin (functional communication training), so it is common ground between Prizant and behavior analysts, not only a neurodiversity-movement idea. Do NOT use this single 1985 study as the evidence base for functional communication training; the broader practice evidence belongs to the NCAEP report (canon target 002, other team). VERIFIER (2026-12-08): checked via Europe PMC/PubMed abstract (PMID 2410400). doi.org resolves to the publisher, which returns 403 to scripted access; bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-canon-017",
+    "canon_index": 36,
+    "team": "t02",
+    "title": "'People should be allowed to do what they like': Autistic adults' views and experiences of stimming, Kapp, Steward, Crane, Elliott, Elphick, Pellicano & Russell, Autism 23(7), 1782-1792, 2019",
+    "url": "https://doi.org/10.1177/1362361319829628",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: Interviews and focus groups with autistic adults (the abstract says 32 participants, the Methods text says 31, aged 21 to 56) produced two themes: stimming as a self-regulatory mechanism, and stimming as lacking social acceptance but able to become accepted through understanding.",
+      "Quote: \"Autistic adults highlighted the importance of stimming as an adaptive mechanism that helps them to soothe or communicate intense emotions or thoughts and thus objected to treatment that aims to eliminate the behaviour.\" (abstract).",
+      "Paraphrase (Results, first theme): participants gave external triggers for excess emotion that stimming helped regulate, including loud noises and sudden movements from children during lunchtimes at school.",
+      "Paraphrase (Results, \"Harm\"): participants also gave examples of their own stimming that caused physical harm and that they did not find helpful, and the Discussion says \"Participants professed no desire for self-injurious stims\"; the paper's support is for harmless stims, not for all stims."
+    ],
+    "notes": "Kapp SK, Steward R, Crane L, Elliott D, Elphick C, Pellicano E, Russell G (2019), Autism 23(7):1782-1792, DOI 10.1177/1362361319829628. Full text read via Europe PMC (PMC6728747). Design: qualitative interviews and focus groups, thematic analysis, with autistic and non-autistic researchers; recruited in two regions of England including residential homes and a training centre to reach adults with wide-ranging needs. Population: autistic adults (not children), so it reports adults' views, not outcomes of allowing versus suppressing stims in childhood. The abstract does not address stims that risk injury, but the full text does (Harm section; Discussion): participants gave examples of stims that physically harmed themselves and that they did not find helpful, so the paper does not support leaving injurious stims alone; those are an IEP-team and clinician question, not a classroom default. The participant count differs between abstract (32) and Methods text (31). Supports the claim that harmless stims should not be treated as a behavior to eliminate (neurodiversity-affirming rule in the brief). VERIFIER (2026-12-08): checked via Europe PMC full text (PMC6728747). doi.org resolves to the publisher, which returns 403 to scripted access; bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-canon-018",
+    "canon_index": 77,
+    "team": "t02",
+    "title": "What We Believe, Autistic Self Advocacy Network (ASAN), position statements including the School and Behavior Interventions sections (web page)",
+    "url": "https://autisticadvocacy.org/about-asan/what-we-believe/",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "contested",
+    "claims": [
+      "School (\"We All Learn Best Together\"): \"Separate classrooms don’t help disabled people.\" School (\"Working with Teachers\"): \"Inclusion is not just being in the same room as everybody else.\" and \"We also need to train teachers to work with disabled and non-disabled students together, so they are prepared to meet the needs of all their students.\"",
+      "School (\"Working with Teachers\"): \"When teachers show that disabled kids are great just the way they are, non-disabled students are more likely to be their friend.\"",
+      "School (\"No More Abuse at School\"): \"We need to make sure that restraint and seclusion are never seen as okay things to do.\" School (\"No More Aversives\"): \"ASAN thinks aversives are abuse, and should never be used.\"",
+      "Under \"Helpful and Harmful Therapies\", ASAN lists physical, speech and occupational therapy and AAC as helpful, and describes ABA as the most common of the therapies that focus on making autistic people seem normal or appear less autistic: \"ABA uses rewards and punishments to train autistic people to act non-autistic.\" It adds: \"ABA and other therapies with the same goals can hurt autistic people, and they don’t teach us the skills we actually need to navigate the world with our disabilities.\" This is ASAN's characterisation; behavior analysts dispute it (see t02-x-02 and t02-x-05).",
+      "Same section: \"ASAN does not support any one kind of therapy for autistic people.\" and \"any therapy should help autistic people get what we want and need, not what other people think we need.\""
+    ],
+    "notes": "Autistic Self Advocacy Network, 'What We Believe' (https://autisticadvocacy.org/about-asan/what-we-believe/), undated plain-language position page of an autistic-led national advocacy organisation; text downloaded and quotes verified. Source type: advocacy organisation (practitioner), not a study. The page says research shows disabled students learn less in segregated classrooms (it links to research) but that linked research was not opened here, so that outcome claim is unverified in this ledger. Not a K-8 teacher guide; written for the public in plain language; US-centred; says nothing specific about ADHD. The statement on ABA is a position and a characterisation, to be read next to the BACB Ethics Code (t02-x-03) and behavior-analytic responses (t02-x-02, t02-x-05). Other ASAN pages that might hold school-law content (restraint and seclusion legislation statements, the intervention-ethics policy brief) returned 403 to automated fetches and were not read. Refresh because advocacy pages change. Confidence changed from practitioner to contested by the verifier: the ABA characterisation (claim 3) is one side of an active dispute; the school statements on inclusion, restraint and aversives are plain position statements by an autistic-led organisation. VERIFIER (2026-12-08): checked via live page text (200).",
+    "verified": true
+  },
+  {
+    "id": "t02-canon-019",
+    "canon_index": 77,
+    "team": "t02",
+    "title": "First-Hand Perspectives on Behavioral Interventions for Autistic People and People with other Developmental Disabilities, Finn Gardiner for the Autistic Self Advocacy Network of Greater Boston, commissioned by the UCSF Office of Developmental Primary Care, 2017",
+    "url": "https://autisticadvocacy.org/wp-content/uploads/2017/07/First-Hand-Perspectives-on-Behavioral-Interventions-for-Autistic-People-and-People-with-other-Developmental-Disabilities.pdf",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Quote: \"participants thought that therapies designed to make them appear superficially non-autistic did more harm than good.\"",
+      "Quote (the report's summary of participants' views): \"or repetitive movements that many autistic people use to calm down or focus, should not be suppressed if there is no physical harm to others.\" The report says one participant grew up with teachers who forced him to keep his hands still and stop rocking and pacing, and that he started biting the inside of his cheek at school as a replacement stim.",
+      "Quote: \"Multiple participants stated that behavior was communication\" and that \"punishing the meltdown with restraint, seclusion, or other forms of hostile methods do nothing to address the underlying stressor and can lead to additional trauma.\"",
+      "Quote: \"Participants placed a high value on consent and respecting the autonomy of autistic people and other people with disabilities.\" One participant said that if a patient says no, \"the therapist needs to try something else.\"",
+      "A participant on school: \"In school, that could mean explaining things in different ways, allowing more movement, and explaining and accepting things like stimming rather than discouraging it.\""
+    ],
+    "notes": "ASAN of Greater Boston (author Finn Gardiner), 2017, PDF hosted by ASAN (landing page https://autisticadvocacy.org/policy/briefs/interventions); © 2017 Regents of the University of California; supported by California regional centers. Full PDF text read. Design: qualitative, ten volunteers recruited through personal and professional networks and social media, interviews and a questionnaire, no comparison group, self-selected so not representative; people reflecting on past ABA, Floortime and CBT. It is the only source in this ledger that quotes autistic people themselves describing restraint (some participants describe being physically restrained as children in treatment) and being punished for stimming at school; it does not cover clip charts or point systems. Population mixed, mostly adult recollections of childhood treatment; not K-8 gen-ed teaching evidence; no ADHD. It reports experiences that practitioners disagree about (see t02-x-01, t02-x-02, t02-x-04) and cannot say how common they are. Lived-experience annotation: autistic-authored. Confidence changed from practitioner to contested by the verifier: the report is first-person testimony about behavioral interventions (ABA, Floortime, CBT) that practitioners dispute, so it is one side of the ABA debate and is not controlled evidence. VERIFIER (2026-12-08): checked via live PDF text (200).",
+    "verified": true
+  },
+  {
+    "id": "t02-canon-020",
+    "canon_index": 77,
+    "team": "t02",
+    "title": "About Autism, Autistic Self Advocacy Network (ASAN), short definition of autism by autistic people (web page)",
+    "url": "https://autisticadvocacy.org/about-asan/about-autism/",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Quote: \"Autism is a developmental disability that affects how we experience the world around us.\" and \"There is no one way to be autistic.\"",
+      "ASAN describes stimming as repeating the same movement (examples given: rocking, playing with hands, humming) that helps autistic people regulate their senses, and says some autistic people \"may also communicate with behavior or the way we act.\"",
+      "On social interaction the page says eye contact might make some autistic people uncomfortable and that \"We just need people to tell us how they feel so we don’t have to guess.\"",
+      "Quote: \"We might need to take more breaks so we can recover our energy.\" (section on daily living)."
+    ],
+    "notes": "Autistic Self Advocacy Network, 'About Autism' (https://autisticadvocacy.org/about-asan/about-autism/), undated short definition written in first person plural; the live page returned 403 Forbidden to scripted fetches (curl and WebFetch) during verification, so the quoted text was confirmed against a Wayback Machine snapshot of the same URL dated 2026-12-08 (web.archive.org/web/20261208030759/https://autisticadvocacy.org/about-asan/about-autism/). Source type: advocacy organisation self-description, not research; the page itself says not every autistic person will relate to every item. Useful as an autistic-authored statement that stimming, uncomfortable eye contact and communication through behaviour are descriptions of difference rather than targets, and as a teacher-readable anchor for breaks and direct communication. It is general to all autistic people, not specific to high-ability students, children, or ADHD. Refresh because advocacy pages change. VERIFIER (2026-12-08): checked via Wayback Machine snapshot (live page 403).",
+    "verified": true
+  }
+]

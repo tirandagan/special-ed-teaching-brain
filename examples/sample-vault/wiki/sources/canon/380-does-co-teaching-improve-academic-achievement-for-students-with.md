@@ -1,0 +1,39 @@
+---
+generated_by: "brainstein"
+type: "canon"
+title: "380. Does co-teaching improve academic achievement for students with disabilities A m"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/canon"
+  - "confidence/contested"
+confidence: "contested"
+related:
+  - "[[Does co-teaching improve academic achievement for students with disabilities A m]]"
+source_urls:
+  - "https://doi.org/10.1016/j.edurev.2021.100405"
+---
+
+# 380. Does co-teaching improve academic achievement for students with disabilities A m
+
+Ledger: 380 | source: Does co-teaching improve academic achievement for students with disabilities A m | confidence: contested | fold: [[Does co-teaching improve academic achievement for students with disabilities A m]] | status: captured.
+
+## What It Says
+
+- A meta-analysis of 26 eligible studies with 3,714 students with disabilities found a moderate effect (g = 0.47) on academic achievement for students in co-taught classes compared with students with disabilities in special education settings.
+- The comparison was co-taught class versus special education setting, not co-teaching versus a single gen ed teacher, so it speaks to placement and service model rather than to the added value of the second adult.
+- The authors say more information is needed on what distinguishes the students placed in each setting and on the instruction delivered in each setting, because the studies lacked information on instructional practices and on whether the groups were equivalent.
+- The authors caution against widespread placement in either setting without monitoring that effective instructional practices are in place and that students receive the specially designed instruction their IEPs require.
+
+## Source
+
+Source: [Does co-teaching improve academic achievement for students with disabilities A m](https://doi.org/10.1016/j.edurev.2021.100405); type primary; retrieved 2026-12-08.
+
+## Brain Hooks
+
+- Folded concept: [[Does co-teaching improve academic achievement for students with disabilities A m]]
+- Source ledger: `references/source-ledger.json`
+- Verification path: [[Claim Verification Flow]]

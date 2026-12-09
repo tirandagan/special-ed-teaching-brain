@@ -1,0 +1,308 @@
+[
+  {
+    "id": "t04-x-01",
+    "team": "t04",
+    "title": "The effects of classroom interventions on off-task and disruptive classroom behavior in children with symptoms of ADHD: A meta-analytic review, Gaastra, Groen, Tucha & Tucha, PLoS ONE 11(2), 2016",
+    "url": "https://doi.org/10.1371/journal.pone.0148841",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "This meta-analytic review pooled 24 within-subjects and 76 single-subject design studies and found that teacher-applied classroom interventions reduce off-task and disruptive behavior in children with symptoms of ADHD (within-subjects MSMD = 0.92; single-subject MSMD = 3.08) (abstract).",
+      "Consequence-based interventions had the largest effects in within-subjects designs (MSMD = 1.82) and self-regulation interventions had the largest effects in single-subject designs (MSMD = 3.61) (abstract).",
+      "\"Larger effects were obtained in general education classrooms than in other classroom settings\" (abstract).",
+      "No reliable conclusions could be drawn about moderation by type of measure, age, gender, intelligence or medication use, mainly because of power problems, and classroom interventions appeared to also benefit classmates' behavioral and academic outcomes (abstract)."
+    ],
+    "notes": "Gaastra GF, Groen Y, Tucha L, Tucha O. PLoS One 11(2):e0148841, 2016. DOI 10.1371/journal.pone.0148841; PMID 26886218; PMC4757442. POPULATION: children with ADHD symptoms (comorbidity and medication not exclusion criteria); SETTING: classrooms including general education; DESIGN: meta-analysis of non-randomized designs only (within-subjects and single-subject), so effect sizes are large and likely optimistic; compare Veenman et al. 2018 (t04-x-02), which pooled randomized trials and found small effects. I saw the abstract (PubMed) only; the 'larger in general education' finding is a moderator comparison across studies, not a randomized contrast. Not autism. VERIFIER 2026-12-08: PubMed abstract matches. PMC4757442 full text confirms: participants aged 6 to 17, IQ 70 or above, \"No restrictions were made regarding comorbid conditions and medication use\"; studies had to be teacher-implemented and \"required no parental involvement\", so home-reward daily report cards are probably outside this review; the authors suggest the general-education advantage may reflect less severe symptoms and fewer comorbidities in gen ed classrooms.",
+    "verified": true
+  },
+  {
+    "id": "t04-x-02",
+    "team": "t04",
+    "title": "Efficacy of behavioral classroom programs in primary school: A meta-analysis focusing on randomized controlled trials, Veenman, Luman & Oosterlaan, PLoS ONE 13(10), 2018",
+    "url": "https://doi.org/10.1371/journal.pone.0201779",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "This meta-analysis of 19 randomized controlled trials (N = 18,094) compared behavioral classroom programs with no treatment or treatment as usual in primary school children, with outcomes on ADHD or oppositional defiant/conduct disorder symptoms (abstract).",
+      "It found small positive effects on teacher-rated disruptive behavior (d = -0.20; a negative d means less disruption) and classroom-observed on-task behavior (d = 0.39) (abstract).",
+      "Effects on teacher-rated disruptive behavior were unrelated to age, gender, and type and severity of problem behavior but were negatively associated with intervention duration (R2 = 0.43) (abstract).",
+      "The authors conclude the results advocate universal programs for entire classrooms to prevent and reduce disruptive classroom behavior (abstract)."
+    ],
+    "notes": "Veenman B, Luman M, Oosterlaan J. PLoS One 13(10):e0201779, 2018. DOI 10.1371/journal.pone.0201779; PMID 30303966; PMC6179198. POPULATION: primary school children (ADHD, ODD and CD symptom outcomes; many programs were universal rather than ADHD-only); DESIGN: random-effects meta-analysis of RCTs; I saw the abstract (PubMed) only. This is the main counterweight to the large single-case effect sizes in t04-x-01, t04-canon-015 and t04-canon-018: randomized evidence shows small, not large, classroom effects. Not autism. VERIFIER 2026-12-08: PubMed structured abstract matches (19 RCTs, N = 18,094, d values, R2 = 0.43, universal-program conclusion). Added the sign convention to claim 2.",
+    "verified": true
+  },
+  {
+    "id": "t04-x-03",
+    "team": "t04",
+    "title": "Attention deficit hyperactivity disorders and classroom-based interventions: Evidence-based status, effectiveness, and moderators of effects in single-case design research, Harrison, Soares, Rudzinski & Johnson, Review of Educational Research 89(4), 2019",
+    "url": "https://doi.org/10.3102/0034654319857038",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "This systematic review with meta-analysis of 27 single-case design articles published 1971-2018 evaluated four intervention types (behavioral, instructional, self-management, environmental) implemented with students with ADHD in classrooms (ERIC abstract).",
+      "Overall and for each intervention type, classroom-based interventions for students with ADHD were moderately effective (ERIC abstract).",
+      "Instructional and self-management interventions were deemed evidence based by What Works Clearinghouse standards and potentially evidence based by Council for Exceptional Children standards, while behavioral interventions were potentially evidence based by CEC criteria (ERIC abstract).",
+      "Behavioral interventions were most effective when selected through functional behavior analysis and implemented by researchers in secondary settings, and instructional interventions were more effective in special education settings targeting academic outcomes (ERIC abstract)."
+    ],
+    "notes": "Harrison JR, Soares DA, Rudzinski S, Johnson R. Rev Educ Res 89(4):569-611, 2019. DOI 10.3102/0034654319857038 (Crossref verified; ERIC EJ1220832). POPULATION: students with ADHD in classroom settings, elementary and secondary; DESIGN: systematic review and meta-analysis of single-case studies applying WWC and CEC quality standards. I saw the ERIC abstract only. NOTE for token and point systems: the abstract calls behavioral interventions 'potentially' evidence based by CEC criteria and does not say they met WWC standards (it names only instructional and self-management interventions as WWC evidence based), which echoes the contested status in t04-canon-009 (Maggin 2011); the effectiveness finding for behavioral interventions depended on who implemented them (researchers rather than teachers). Not autism. VERIFIER 2026-12-08: ERIC EJ1220832 abstract matches every claim; Crossref confirms. The earlier note overstated the abstract by saying behavioral interventions were \"not WWC-evidence-based\".",
+    "verified": true
+  },
+  {
+    "id": "t04-x-04",
+    "team": "t04",
+    "title": "School-based randomized controlled trials for ADHD and accompanying impairments: A systematic review and meta-analysis, Yegencik, Bell & Deniz, Frontiers in Psychology 16, 2025",
+    "url": "https://doi.org/10.3389/fpsyg.2025.1611145",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "This review pooled 22 school-based randomized trials (n = 1,962) of interventions for school-aged children and young people (4 to 18) with ADHD, from 26 trials meeting inclusion criteria (abstract).",
+      "School-based trials improved combined ADHD (d = -0.28), inattention (d = -0.33), academic performance (d = 0.37), social skills (d = 0.28), and externalising problems (d = -0.32) (abstract).",
+      "There was no significant effect for hyperactivity/impulsivity (d = -0.09, p = 0.22), which the authors say future interventions should address more directly (abstract).",
+      "The authors flag high heterogeneity and potential reporter bias as issues in interpreting the pooled effects (abstract).",
+      "The authors report that interventions appeared more effective in primary than secondary school settings for academic skills (QM = 5.48, p = 0.01) and, in their discussion, for inattention, while school type did not moderate social skills or externalising problems (full text, Results and Discussion)."
+    ],
+    "notes": "Yegencik B, Bell BT, Deniz E. Front Psychol 16:1611145, 2025. DOI 10.3389/fpsyg.2025.1611145; PMID 40761448; PMC12318974. POPULATION: children and adolescents 4-18 with ADHD; SETTING: schools (interventions vary and include more than teacher-run behavior plans); DESIGN: meta-analysis of RCTs published 1980-2024; the abstract says the review is the first to pool school-based RCTs for ADHD. I saw the abstract (PubMed) and read the PMC12318974 full text. Full text: databases searched were ERIC, PsycINFO and PubMed (the abstract says \"three journals\"); pre-2018 trials were taken from Moore et al. 2018; assessors knew group assignment in 20 of the included studies; funnel plots and Egger tests raised publication-bias concerns for ADHD and inattention outcomes. Pooled effects are small to moderate, which is closer to Veenman 2018 (t04-x-02) than to the single-case effect sizes. Heterogeneity and rater bias (teachers and parents who know the condition) limit what a teacher can promise a family. Not autism. VERIFIER 2026-12-08: PubMed abstract matches all four original claims. Added claim 5 on primary versus secondary school (owner question 5), confirmed in full text.",
+    "verified": true
+  },
+  {
+    "id": "t04-x-05",
+    "team": "t04",
+    "title": "The effectiveness of daily behavior report cards for children with ADHD: A meta-analysis, Iznardo, Rogers, Volpe, Labelle & Robaey, Journal of Attention Disorders 24(12), 2020",
+    "url": "https://doi.org/10.1177/1087054717734646",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "This meta-analysis of group-design studies of daily behavior report cards (DBRCs) included seven evaluations with 272 participants (average age 7.9); three of the studies randomly assigned children to DBRC or a control group (abstract).",
+      "DBRCs were associated with reductions in teacher-rated ADHD symptoms with a pooled Hedges' g of 0.36 (95% CI 0.12-0.60), excluding two studies that used observational coding (abstract).",
+      "For systematic direct observation the effect was large (Hedges' g = 1.05, 95% CI 0.66-1.44) but heterogeneity was very high (I2 = 93.53), and the authors suggest direct observation may be more sensitive to treatment effects than teacher ratings (abstract).",
+      "The effect on co-occurring externalizing symptoms (g = 0.34, 95% CI -0.04-0.72) was not statistically significant in the moderator analysis, even though the authors' conclusion describes a significant effect on co-occurring externalizing behaviors (abstract)."
+    ],
+    "notes": "Iznardo M, Rogers MA, Volpe RJ, Labelle PR, Robaey P. J Atten Disord 24(12):1623-1636, 2020 (online 2017). DOI 10.1177/1087054717734646; PMID 29135352. POPULATION: students with ADHD, mean age 7.9, school classrooms; DESIGN: meta-analysis of seven group-design studies (fixed effects), small k; teacher ratings (n=5 studies) and systematic direct observation (n=2). I saw the abstract (PubMed) only. Complements the single-case DRC meta-analysis (t04-canon-004) and the RCT (t04-canon-001). The abstract's own moderator result and its conclusion about externalizing behavior do not line up (CI includes zero), so quote the g values, not the conclusion. Not autism. VERIFIER 2026-12-08: PubMed abstract matches every statistic, including the g = 0.34, CI -0.04 to 0.72, p = .08 externalizing result that sits beside the abstract's \"significant effect\" wording.",
+    "verified": true
+  },
+  {
+    "id": "t04-x-06",
+    "team": "t04",
+    "title": "Teacher ratings of acceptability of a daily report card intervention prior to and during implementation: Relations to implementation integrity and student outcomes, Girio-Herrera, Egan, Owens et al., School Mental Health 13, 2021",
+    "url": "https://doi.org/10.1007/s12310-020-09400-y",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "In a study of 39 elementary school teachers and 39 students with or at risk of ADHD, teachers implemented a daily report card (DRC) for up to 16 weeks with research-team consultation every other week (ERIC abstract).",
+      "Teachers' acceptability ratings before implementation were related to their knowledge of ADHD but not to acceptability during implementation, implementation integrity, or student outcomes (ERIC abstract).",
+      "A student's initial positive response (improvement on DRC target behaviors) was associated with higher teacher acceptability during the intervention, and greater increases in acceptability over time went with greater DRC dose (ERIC abstract).",
+      "Longer implementation and responding appropriately to rule violations were associated with students achieving more of their DRC goals (ERIC abstract)."
+    ],
+    "notes": "Girio-Herrera E, Egan TE, Owens JS, Evans SW, Coles EK, Holdaway AS, Mixon CS, Kassab HD. Sch Ment Health 13:69-83, 2021. DOI 10.1007/s12310-020-09400-y (Crossref verified; ERIC EJ1287448). POPULATION: elementary teachers and students with or at risk for ADHD in regular school settings; DESIGN: correlational and regression analysis within an implementation study with biweekly consultation support, so it speaks to feasibility under support, not to unsupported gen ed teachers. I saw the ERIC abstract only. The finding that teachers' prior attitudes did not predict how well they implemented the DRC is useful for coaching: judge by early student response and duration, not by initial buy-in. Related leads (not entered): Mixon, Owens et al. 2018 School Mental Health 11:115-128 (online PD plus brief consultation; 51.5% of teachers adopted the DRC for at least 8 weeks), seen via ERIC abstract only. VERIFIER 2026-12-08: ERIC EJ1287448 abstract matches. The Mixon et al. 2018 lead is also confirmed (Crossref DOI 10.1007/s12310-018-9284-1; ERIC EJ1229677: 33 elementary teachers, quasi-experimental, 51.5% adopted the DRC for at least 8 weeks, students d = 0.53 overall and 0.83 for hyperactive/inattentive problems, about 32 minutes of consultation).",
+    "verified": true
+  },
+  {
+    "id": "t04-x-07",
+    "team": "t04",
+    "title": "Systematic review and meta-analysis of token economy practices in K-5 educational settings, 2000 to 2019, Kim, Fienup, Oh & Wang, Behavior Modification 46(6), 2022",
+    "url": "https://doi.org/10.1177/01454455211058077",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "This review analyzed 24 token economy studies conducted in general and special education classrooms from kindergarten to fifth grade between 2000 and 2019, coding eight token-economy components for each study (abstract).",
+      "Token economy interventions yielded large effect sizes for both general and special education classroom types (abstract).",
+      "Token components such as backup reinforcer types, token production rate and exchange production rate differed by classroom type, and the authors note previous mixed results depending on classroom type (abstract)."
+    ],
+    "notes": "Kim JY, Fienup DM, Oh AE, Wang Y. Behav Modif 46(6):1460-1487, 2022 (online 2021). DOI 10.1177/01454455211058077; PMID 34784784. POPULATION: K-5 students in general and special education; not ADHD-specific. DESIGN: systematic review and meta-analysis, which I saw as an abstract on PubMed only; the abstract does not report numeric effect sizes or whether any study used response cost. TENSION: Maggin et al. 2011 (t04-canon-009) judged the earlier single-case token-economy base as not meeting WWC best-practice criteria; Kim 2022 reports large effects but includes few details on study quality in the abstract. Both can be true: effects look large while internal-validity standards are not met. Not autism. VERIFIER 2026-12-08: PubMed abstract matches all three claims.",
+    "verified": true
+  },
+  {
+    "id": "t04-x-08",
+    "team": "t04",
+    "title": "Reward versus cost token systems: An analysis of the effects on students and teacher, Iwata & Bailey, Journal of Applied Behavior Analysis 7(4), 1974",
+    "url": "https://doi.org/10.1901/jaba.1974.7-567",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "In two groups of elementary special-education students tested with a reversal design, reward and cost (response-cost) token procedures were about equally effective in reducing rule violations and off-task behavior (abstract).",
+      "Daily arithmetic output doubled in both groups during the token phases while accuracy stayed unchanged (abstract).",
+      "When students were allowed to choose either contingency, no pattern of preference was established (abstract).",
+      "Small differences were found in teacher behavior: the reward procedure led to an increase in teacher approval comments, whereas the cost procedure produced no changes in teacher behavior (abstract)."
+    ],
+    "notes": "Iwata BA, Bailey JS. J Appl Behav Anal 7(4):567-576, 1974. DOI 10.1901/jaba.1974.7-567; PMID 4443323; PMC1311670. POPULATION: elementary special-education students (not identified as ADHD in the abstract); SETTING: classroom; DESIGN: two small groups, reversal design, three target students per group observed; abstract seen on PubMed only. BOUNDARY: 50-year-old, small, special education classroom study, not gen ed and not ADHD-specific. It is the cleanest direct comparison of earning points versus losing points I could confirm. The inference that a reward-based system may nudge teachers toward more praise is not in the abstract and is kept out of the claim; it rests on one small study. Related leads (not entered): McGoey & DuPaul 2000 (ERIC EJ614400; four preschool children with ADHD; token reinforcement and response cost both effective, teachers rated both highly acceptable with a preference for response cost). VERIFIER 2026-12-08: PubMed abstract matches claims 1-3; McGoey & DuPaul 2000 lead confirmed in ERIC EJ614400 (four preschool children with ADHD; token reinforcement and response cost both effective; teachers rated both highly acceptable with a preference for response cost).",
+    "verified": true
+  },
+  {
+    "id": "t04-x-09",
+    "team": "t04",
+    "title": "Meta-analysis of organizational skills interventions for children and adolescents with ADHD, Bikic, Reichow, McCauley, Ibrahim & Sukhodolsky, Clinical Psychology Review 52, 2017",
+    "url": "https://doi.org/10.1016/j.cpr.2016.12.004",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "This PROSPERO-registered meta-analysis of 12 randomized trials (1,054 children; 576 treatment, 478 control) compared organizational skills training (OST) with parent education, treatment as usual or waitlist (abstract).",
+      "Weighted mean effects on organizational skills were g = 0.54 (teacher-rated) and g = 0.83 (parent-rated) (abstract).",
+      "Effects on inattention were g = 0.26 (teacher-rated) and g = 0.56 (parent-rated), and on academic performance g = 0.33 (teacher-rated) and GPA g = 0.29 (abstract).",
+      "The authors conclude OST leads to moderate improvements in teacher-rated and large improvements in parent-rated organizational skills, with more modest improvements in inattention and academic performance (abstract)."
+    ],
+    "notes": "Bikic A, Reichow B, McCauley SA, Ibrahim K, Sukhodolsky DG. Clin Psychol Rev 52:108-123, 2017. DOI 10.1016/j.cpr.2016.12.004; PMID 28088557. POPULATION: children and adolescents with ADHD; SETTING: the abstract does not state where OST was delivered (the HOPS and Abikoff trials in this ledger were school-provider or clinic delivered, not gen ed teacher delivered); DESIGN: meta-analysis of RCTs (random effects, risk of bias assessed). I saw the abstract (PubMed) only. Pairs with the HOPS trials (t04-canon-012, t04-canon-013) and the Abikoff trial (t04-canon-014). The parent-vs-teacher gap (0.83 vs 0.54 for organization; 0.56 vs 0.26 for inattention) is a caution that parents, who are not blind to treatment, may rate larger gains than teachers see in class. Not autism. VERIFIER 2026-12-08: PubMed structured abstract matches every number and the PROSPERO registration (CRD42015019261).",
+    "verified": true
+  },
+  {
+    "id": "t04-x-10",
+    "team": "t04",
+    "title": "Attention-deficit/hyperactivity disorder accommodations, behavior therapy, and stimulant medication: A randomized clinical trial, Fabiano et al., JAMA Pediatrics, 2026 (online November 13, 2026)",
+    "url": "https://doi.org/10.1001/jamapediatrics.2026.5973",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "contested",
+    "claims": [
+      "In a crossover randomized trial in summer treatment program classrooms, children with ADHD in kindergarten through sixth grade (255 started, 235 completed) experienced four academic accommodations changed daily in randomized order: extended time on tasks, frequent breaks during tasks, a low-distraction workspace, and the ability to stand at the desk (abstract).",
+      "The authors report \"no evidence that any of the academic accommodations significantly improved behavior or academic outcomes\", alone or combined with other treatments, and no interactions were significant (abstract).",
+      "An enhanced behavior classroom intervention significantly reduced classroom rule-breaking compared with the general classroom condition (abstract).",
+      "The authors conclude the results \"question whether school-based academic accommodations for children with ADHD should continue to be emphasized\" (abstract, Conclusions)."
+    ],
+    "notes": "Fabiano GA, Merrill BM, Gallo RF, Ramos M, Jusko M, Tower D, Gnagy EM, et al. JAMA Pediatr, online ahead of print 2026 Nov 13; e265973. DOI 10.1001/jamapediatrics.2026.5973 (Crossref confirms JAMA Pediatrics, 2026-11-13); PMID 43023970; PMC13768976 (an embargoed PMC record; the page returns 403 and the ID converter lists a release date of 2027-11-13); ClinicalTrials.gov NCT05469386. I saw the abstract on PubMed and Europe PMC; the full text returned 403 and the PMC XML was withheld, so I did not read the methods. POPULATION: 306 screened, 280 enrolled, 255 started (79% of those 255 male), children with ADHD in grades K-6 (abstract prints mean age as '8.8 [1.6] months', evidently years); SETTING: summer treatment program classrooms with an intensive behavioral system, NOT regular school-year gen ed classrooms; DESIGN: crossover RCT with accommodations randomized daily, stimulant medication versus placebo alternated weekly (the abstract does not describe blinding), behavior intervention alternated every two weeks. The accommodations that touch the owner's movement question are frequent breaks and standing at the desk. DISCREPANCY (verified 2026-12-08): the PubMed abstract says 'Medication and behavioral therapy significantly reduced classroom rule-breaking behavior by 37% (RR, 0.63...) and 61% (RR, 0.39...), respectively', i.e. 37% medication and 61% behavior; PsyPost (Nov 19, 2026) and News-Medical (Nov 13, 2026) both report the reverse (37% behavioral intervention, 61% stimulant medication), and PsyPost gives raw seatwork rule-violation means of 5.74 (unmedicated general classroom), 3.96 (behavior alone), 2.75 (medication alone) and 1.27 (both), which fit the press ordering. The primary full text was not accessible, so no percentage or medication-versus-behavior comparison appears in any claim here; read the full text before quoting any figure. This entry makes no medication recommendation. Medical and treatment decisions belong with clinicians and families, and accommodations written into an IEP or 504 plan remain the team's decision and must be implemented as written. Single, brand-new, unreplicated trial; the first author discloses Guilford Press royalties. Not autism. VERIFIER 2026-12-08: PubMed record opened. Confirmed in the abstract: design, K-6, summer treatment program classrooms, 306 screened / 280 enrolled / 255 started / 235 completed, the four accommodations, the verbatim \"no evidence that any of the academic accommodations significantly improved behavior or academic outcomes\", and the verbatim conclusion phrase. The first-author disclosure of Guilford Press royalties is in the PubMed conflict-of-interest statement. Claims contain no percentage figures.",
+    "verified": true
+  },
+  {
+    "id": "t04-x-11",
+    "team": "t04",
+    "title": "Systematic review: Educational accommodations for children and adolescents with attention-deficit/hyperactivity disorder, Lovett & Nelson, Journal of the American Academy of Child and Adolescent Psychiatry 60(4), 2021",
+    "url": "https://doi.org/10.1016/j.jaac.2020.07.891",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The review identified 497 unique documents plus 13 from additional searches (510 in all), of which 68 met criteria for topical relevance and age range and were synthesized narratively (abstract).",
+      "Accommodations are by far the most common response to ADHD in educational settings, but \"most accommodations fail to show evidence of benefits that are specific to students with ADHD\" (abstract, Results).",
+      "Read-aloud accommodations are an exception, with two randomized experiments finding specific benefits for younger students with ADHD (abstract).",
+      "The authors say accommodations should be provided along with evidence-based interventions, or after interventions have failed, and note students and those who work with them often express ambivalence and dissatisfaction over the accommodations process (abstract)."
+    ],
+    "notes": "Lovett BJ, Nelson JM. J Am Acad Child Adolesc Psychiatry 60(4):448-457, 2021 (online 2020). DOI 10.1016/j.jaac.2020.07.891; PMID 32745597. POPULATION: children and adolescents with ADHD; SETTING: education settings generally, including testing accommodations such as extended time; DESIGN: systematic review with narrative synthesis, last search January 2020. I saw the abstract (PubMed) only. The conclusion about clinicians being hesitant to recommend accommodations right after diagnosis is addressed to health professionals; whether a given student's accommodations stay in an IEP or 504 plan is a team decision, and a teacher must implement what the plan says. Absence of experimental evidence is not evidence of harm. Predates the 2026 trial (t04-x-10), which reached a similar conclusion for four common accommodations. Not autism. VERIFIER 2026-12-08: PubMed structured abstract matches; the quoted sentence is verbatim in Results.",
+    "verified": true
+  },
+  {
+    "id": "t04-x-12",
+    "team": "t04",
+    "title": "A meta-analysis of fidget devices as academic and behavioral interventions, Schoenen, Alsip, Martinez, Grekov, Aspiranti & Hulac, School Psychology Review 54(3), 2025",
+    "url": "https://doi.org/10.1080/2372966X.2024.2411576",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "This systematic review and meta-analysis included 10 studies with 509 participants in group classroom settings; half used stability balls and half used handheld devices such as fidget spinners or stress balls (ERIC abstract).",
+      "The overall effect of fidget devices was essentially zero (Hedges' g = -0.014), with individual study effects ranging widely from -2.98 to 1.15 and no significant moderating variables (ERIC abstract).",
+      "The authors discuss the slightly negative overall effect and the implications for using fidget devices in schools (ERIC abstract)."
+    ],
+    "notes": "Schoenen EC, Alsip BS, Martinez JC, Grekov P, Aspiranti KB, Hulac DM. Sch Psychol Rev 54(3):315-327, 2025 (online Oct 2024). DOI 10.1080/2372966X.2024.2411576 (Crossref verified; ERIC EJ1496244). POPULATION: students in group classroom settings; the abstract does not report an ADHD subgroup, so this is not evidence about ADHD specifically. DESIGN: multilevel meta-analysis with robust variance estimation. I saw the ERIC abstract and a university repository page. TENSIONS (leads, abstract level only): the same group's single-case meta-analysis (ERIC EJ1448649; 10 studies, 59 students) found an overall positive effect (log response ratio 0.32) concentrated in higher-quality studies; a 2018 A-B-A-B classroom study of 60 young children with ADHD (mean age 4.86) found fidget spinners associated with poorer attention (Graziano et al., J Atten Disord, PMID 29676193); and a 2025 single-case study with three middle school autistic students found inconclusive effects of putty, pop-its and foot bands (ERIC EJ1499417). Tagged contested because group-level and single-case syntheses point in different directions. VERIFIER 2026-12-08: ERIC EJ1496244 abstract matches. Leads confirmed: the same group's single-case meta-analysis is ERIC EJ1448649 (Education and Treatment of Children, 2024; 10 studies, 59 students; LRR 0.32, 95% CI 0.08-0.56; larger effects in studies meeting WWC standards and in group settings); Graziano, Garcia & Landis, J Atten Disord 24(1):163-171 (online 2018), PMID 29676193, A-B-A-B with 60 preschool children with ADHD (mean age 4.86), fidget spinners linked to poorer attention; Schoenen, Zahrn & Aspiranti 2025, ERIC EJ1499417, three middle school students with autism, inconclusive effects.",
+    "verified": true
+  },
+  {
+    "id": "t04-v-01",
+    "team": "t04",
+    "title": "School-based interventions for attention-deficit/hyperactivity disorder: A systematic review with multiple synthesis methods, Moore, Russell, Matthews, Ford, Rogers, Ukoumunne, Kneale, Thompson-Coon, Sutcliffe, Nunns, Shaw & Gwernan-Jones, Review of Education 6(3), 2018",
+    "url": "https://doi.org/10.1002/rev3.3149",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "This systematic review of randomised controlled trials of school-setting interventions for children with ADHD included 28 studies (n = 1807) and eight intervention types (abstract).",
+      "Meta-analyses showed beneficial effects for interventions that combine multiple features (median g = 0.37, interquartile range 0.32, range 0.09-1.13) (abstract).",
+      "The authors say the meta-analyses \"suggest some promise for daily report card interventions\" (median g = 0.62, IQR = 0.25, range 0.13-1.62) (abstract).",
+      "Meta-regression gave no consistent message about which intervention types work better, and a qualitative comparative analysis found self-regulation and one-to-one delivery were important for academic outcomes but not sufficient on their own (abstract)."
+    ],
+    "notes": "Moore DA, Russell AE, Matthews J, Ford TJ, Rogers M, Ukoumunne OC, Kneale D, Thompson-Coon J, Sutcliffe K, Nunns M, Shaw L, Gwernan-Jones R. Review of Education 6(3):209-263, October 2018. DOI 10.1002/rev3.3149 (Crossref record opened and matched on title, authors, volume, issue, pages). Added from a t03 board post. I read the publisher abstract returned by Crossref only, not the full text. POPULATION: children with ADHD in school settings; DESIGN: systematic review of RCTs with three synthesis methods; the g values are medians across trials, not pooled effects, and the daily-report-card figure rests on a small subset. BOUNDARY: the abstract does not report setting (gen ed versus special ed) or age band, and does not isolate teacher-delivered programs. Yegencik et al. 2025 (t04-x-04) took its pre-2018 trials from this review, so the two are not independent. Not autism. Cross-check for the single-case DRC meta-analyses (t04-canon-004, t04-x-05): randomized evidence also points to a moderate DRC effect.",
+    "verified": true
+  },
+  {
+    "id": "t04-v-02",
+    "team": "t04",
+    "title": "Effect size for token economy use in contemporary classroom settings: A meta-analysis of single-case research, Soares, Harrison, Vannest & McClelland, School Psychology Review 45(4), 2016",
+    "url": "https://doi.org/10.17105/spr45-4.379-399",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "This meta-analysis of single-case research on token economies pooled 88 AB phase contrasts from 28 studies (1980-2014) representing 90 participants, with a weighted mean effect size of 0.82 (95% CI 0.77-0.88) (ERIC abstract).",
+      "Studies with strong demonstrated quality produced a combined weighted mean effect size of 0.85, and the authors frame the analysis as a response to earlier reviews reporting insufficient research quality or mixed effects (ERIC abstract).",
+      "Token economies were slightly more effective for youth aged 6 to 15 than for children aged 3 to 5, and with behavioral goals than with academic goals (ERIC abstract).",
+      "The authors report \"no difference was found when implemented in general or special education settings or with the inclusion of response cost or verbal cueing\" (ERIC abstract, final sentence)."
+    ],
+    "notes": "Soares DA, Harrison JR, Vannest KJ, McClelland SS. Sch Psychol Rev 45(4):379-399, December 2016. DOI 10.17105/spr45-4.379-399 (Crossref); ERIC EJ1141302. Added from a t05 board post. I saw the ERIC abstract only. POPULATION: students in classroom settings, the abstract does not restrict to ADHD, so this is general token-economy evidence; DESIGN: meta-analysis of single-case AB contrasts using a nonparametric effect size that controls baseline trend, so the effect size is not comparable with the Hedges g or Cohen d values in group meta-analyses and is not an RCT-style estimate. BOUNDARY: the abstract does not say how many studies included response cost, so the no-difference result for response cost is a moderator comparison across studies, not a head-to-head test. Contested because it sits against Maggin 2011 (t04-canon-009, evidence not WWC best practice) and alongside Kim 2022 (t04-x-07, large effects). Not autism.",
+    "verified": true
+  },
+  {
+    "id": "t04-v-03",
+    "team": "t04",
+    "title": "A systematic review of treatment maintenance strategies in token economies: Implications for contingency management, Regnier, Traxler, Devoto & DeFulio, Perspectives on Behavior Science 45(4), 2022",
+    "url": "https://doi.org/10.1007/s40614-022-00358-7",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "This systematic review screened 697 articles and reviewed 37 on how token-economy gains are maintained after the intervention is withdrawn (abstract).",
+      "The authors say the most successful strategy is to combine procedures, most often thinning or fading combined with a programmed transfer of control via social reinforcement or self-management (abstract).",
+      "Social reinforcement and self-monitoring procedures \"appear to be especially important\" and were included in 70% of studies that used combined approaches (abstract).",
+      "The authors say direct comparisons of maintenance procedures are lacking, and call graded removal of the intervention a reasonable candidate for further development and evaluation (abstract)."
+    ],
+    "notes": "Regnier SD, Traxler HK, Devoto A, DeFulio A. Perspect Behav Sci 45(4):819-861, 2022 (online 2022 Sep). DOI 10.1007/s40614-022-00358-7 (Crossref); PMID 36618564. Added from a t05 board post, and it addresses the fading gap the team dossier lists (no source tested fading a DRC or token system). I saw the PubMed abstract only. POPULATION AND SETTING ARE NOT STATED in the abstract: the review frames token economies as a model for contingency management (health-behavior interventions) and does not say how many reviewed studies were in K-8 classrooms or involved ADHD, so it is a general operant-maintenance review, not ADHD or classroom evidence. DESIGN: systematic review, narrative synthesis; no effect sizes in the abstract; the authors themselves call for direct comparisons. Tagged practitioner because the recommendation is the authors' synthesis of a small, heterogeneous literature. The t05 post also says only two studies were true fading studies; that figure is not in the abstract and is not repeated here. Not autism.",
+    "verified": true
+  },
+  {
+    "id": "t04-v-04",
+    "team": "t04",
+    "title": "Is hyperactivity ubiquitous in ADHD or dependent on environmental demands? Evidence from meta-analysis, Kofler, Raiker, Sarver, Wells & Soto, Clinical Psychology Review 46, 2016",
+    "url": "https://doi.org/10.1016/j.cpr.2016.04.004",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "This meta-analysis of 63 studies of mechanically measured activity level found elevated gross motor activity in people with ADHD relative to typically developing groups (d = 0.86) (abstract).",
+      "Activity level was significantly higher during high cognitive load (d = 1.14) and especially high executive functioning demands (d = 1.39) than during low cognitive load (d = 0.36) and in-class schoolwork (d = 0.50) (abstract).",
+      "The authors conclude that the presence and magnitude of hyperactive behavior in ADHD may be influenced considerably by environmental factors, and by cognitive and executive functioning demands in particular (abstract).",
+      "This review measured activity level; it did not test whether movement breaks, standing, or fidget tools improve learning or behavior (a boundary, not a finding of the abstract)."
+    ],
+    "notes": "Kofler MJ, Raiker JS, Sarver DE, Wells EL, Soto EF. Clin Psychol Rev 46:12-24, 2016. PMID 27131918; DOI 10.1016/j.cpr.2016.04.004 (Crossref record matched on title, authors, volume, issue and pages, and the PubMed record lists the same DOI). Added from a t03 board post. I saw the PubMed abstract only. POPULATION: children, adolescents and adults with ADHD versus typically developing comparison groups, mostly laboratory and clinic measurement with an in-class schoolwork subset; the abstract does not give ages or setting counts. DESIGN: random-effects meta-analysis corrected for publication bias, activity measured by actigraph-style devices, and the abstract notes samples with fewer females were associated with larger effects. Claim 4 is a verifier boundary statement, not a quote. Relevance: it supports the idea that movement in ADHD varies with task demands, which is background for the movement-break and fidget questions (t04-x-10, t04-x-12), but it is not an intervention study. Not autism.",
+    "verified": true
+  },
+  {
+    "id": "t04-v-05",
+    "team": "t04",
+    "title": "Attention deficit hyperactivity disorder: diagnosis and management (NG87), 'Terms used in this guideline: environmental modifications', National Institute for Health and Care Excellence, published 2018, last updated 24 November 2026",
+    "url": "https://www.nice.org.uk/guidance/ng87/chapter/Recommendations",
+    "source_type": "standards-body",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "NICE defines environmental modifications as \"changes that are made to the physical environment in order to minimise the impact of a person's ADHD on their day-to-day life\" (Terms used in this guideline, Environmental modifications).",
+      "It says \"Appropriate environmental modifications will be specific to the circumstances of each person with ADHD and should be determined from an assessment of their needs\" (same entry).",
+      "Its examples include changes to seating arrangements, changes to lighting and noise, reducing distractions (for example, using headphones), shorter periods of focus with movement breaks (including 'I need a break' cards), reinforcing verbal requests with written instructions and, for children, the appropriate use of teaching assistants at school (same entry)."
+    ],
+    "notes": "National Institute for Health and Care Excellence. NICE guideline NG87, published 14 March 2018, last updated 24 November 2026 per the overview page. The definition sits in the 'Terms used in this guideline' section at the end of the Recommendations chapter, https://www.nice.org.uk/guidance/ng87/chapter/Recommendations (the separate 'Terms-used' chapter URL returns 404). Added from a t12 board post; I opened the page and read the section. POPULATION: people with ADHD of all ages, UK health-system guidance; SETTING: the examples cover home, school, college and work; DESIGN: national clinical guideline. The terms entry is a definition with examples and gives no effect sizes, so these are practice suggestions, not evidence of benefit, and sit in tension with the null accommodation results in t04-x-10 and t04-x-11. BOUNDARY: 'reasonable adjustments' in NG87 is a UK legal term; this entry makes no claim about US IDEA or Section 504 duties (see t10). No medication or diagnosis content is used here.",
+    "verified": true
+  }
+]

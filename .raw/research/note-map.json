@@ -1,0 +1,338 @@
+{
+ "t01": [
+  {
+   "canon_index": 2,
+   "note": "Evidence-Based Practices for Autistic Students"
+  },
+  {
+   "canon_index": 3,
+   "note": "Autism Terminology Asperger's, Levels, and Identity-First Language"
+  },
+  {
+   "canon_index": 28,
+   "note": "Monotropism and How Autistic Attention Works"
+  },
+  {
+   "canon_index": 47,
+   "note": "The Asperger Profile in Practice"
+  },
+  {
+   "canon_index": 48,
+   "note": "Autistic Lived Experience and Visual Thinking"
+  },
+  {
+   "canon_index": 49,
+   "note": "Autistic Girls and Under-Identified Students"
+  },
+  {
+   "canon_index": 73,
+   "note": "Prevalence and Who Gets Identified"
+  }
+ ],
+ "t02": [
+  {
+   "canon_index": 32,
+   "note": "The Double Empathy Problem and Social Communication"
+  },
+  {
+   "canon_index": 33,
+   "note": "Masking and Camouflaging in Capable Autistic Students"
+  },
+  {
+   "canon_index": 34,
+   "note": "Autistic Burnout, Meltdown, and Shutdown"
+  },
+  {
+   "canon_index": 35,
+   "note": "Neurodiversity-Affirming Practice and the ABA Debate"
+  },
+  {
+   "canon_index": 36,
+   "note": "Behavior as Communication Seeing Autism Differently"
+  },
+  {
+   "canon_index": 77,
+   "note": "Autistic Self-Advocacy Perspectives on School"
+  }
+ ],
+ "t03": [
+  {
+   "canon_index": 4,
+   "note": "ADHD as a Disorder of Executive Function and Self-Regulation"
+  },
+  {
+   "canon_index": 5,
+   "note": "What Works for ADHD in School"
+  },
+  {
+   "canon_index": 11,
+   "note": "Reinforcement Sensitivity and Delay Aversion in ADHD"
+  },
+  {
+   "canon_index": 42,
+   "note": "Movement and Fidgeting as Function in ADHD"
+  },
+  {
+   "canon_index": 61,
+   "note": "ADHD Clinical Guidelines and the Teacher's Part"
+  },
+  {
+   "canon_index": 70,
+   "note": "Medication, Behavioral Treatment, and the MTA Study"
+  },
+  {
+   "canon_index": 76,
+   "note": "ADHD Family and Educator Resources"
+  }
+ ],
+ "t04": [
+  {
+   "canon_index": 6,
+   "note": "Daily Report Cards and Home-School Feedback Loops"
+  },
+  {
+   "canon_index": 7,
+   "note": "Token Economies, Points, and Response Cost for ADHD"
+  },
+  {
+   "canon_index": 64,
+   "note": "Classroom Instructional Strategies for ADHD"
+  },
+  {
+   "canon_index": 67,
+   "note": "Homework, Organization, and Middle School Demands"
+  },
+  {
+   "canon_index": 74,
+   "note": "Behavioral Treatment Effects for ADHD"
+  },
+  {
+   "canon_index": 75,
+   "note": "School-Based ADHD Interventions Academic and Behavioral Effects"
+  }
+ ],
+ "t05": [
+  {
+   "canon_index": 8,
+   "note": "Rewards and Intrinsic Motivation The Overjustification Debate"
+  },
+  {
+   "canon_index": 9,
+   "note": "Autonomy, Competence, and Relatedness in the Classroom"
+  },
+  {
+   "canon_index": 10,
+   "note": "The Critique of Rewards and Its Limits"
+  },
+  {
+   "canon_index": 18,
+   "note": "Behavior-Specific Praise and Praise-to-Correction Ratios"
+  },
+  {
+   "canon_index": 27,
+   "note": "Special Interests as Motivation and Learning Hooks"
+  },
+  {
+   "canon_index": 31,
+   "note": "Choice, Natural Reinforcers, and Pivotal Motivation"
+  },
+  {
+   "canon_index": 69,
+   "note": "Teacher-Student Relationships as the Foundation"
+  }
+ ],
+ "t06": [
+  {
+   "canon_index": 1,
+   "note": "Kids Do Well If They Can Lagging Skills and Collaborative Problem Solving"
+  },
+  {
+   "canon_index": 12,
+   "note": "Why Punishment-Heavy and Exclusionary Discipline Backfires"
+  },
+  {
+   "canon_index": 13,
+   "note": "Restraint, Seclusion, and Crisis Limits"
+  },
+  {
+   "canon_index": 14,
+   "note": "Tiered Behavior Support PBIS and MTSS"
+  },
+  {
+   "canon_index": 15,
+   "note": "The Good Behavior Game and Classwide Group Contingencies"
+  },
+  {
+   "canon_index": 16,
+   "note": "Check-In Check-Out for Targeted Support"
+  },
+  {
+   "canon_index": 17,
+   "note": "Function First FBA and Behavior Intervention Plans"
+  },
+  {
+   "canon_index": 19,
+   "note": "Reducing Behavior Problems in the Elementary Classroom"
+  }
+ ],
+ "t07": [
+  {
+   "canon_index": 20,
+   "note": "Capturing Attention Opportunities to Respond and Active Responding"
+  },
+  {
+   "canon_index": 21,
+   "note": "Explicit Instruction and Principles of Instruction"
+  },
+  {
+   "canon_index": 22,
+   "note": "High-Leverage Practices for Inclusive Classrooms"
+  },
+  {
+   "canon_index": 23,
+   "note": "Supporting Students with SEND in Mainstream Classrooms"
+  },
+  {
+   "canon_index": 24,
+   "note": "Universal Design for Learning and Its Evidence Limits"
+  },
+  {
+   "canon_index": 65,
+   "note": "Writing Instruction with Self-Regulated Strategy Development"
+  },
+  {
+   "canon_index": 66,
+   "note": "Math Support for Struggling Elementary Students"
+  }
+ ],
+ "t08": [
+  {
+   "canon_index": 26,
+   "note": "Visual Supports, Schedules, and First-Then Boards"
+  },
+  {
+   "canon_index": 29,
+   "note": "Cognitive Flexibility Supports for Autistic Students"
+  },
+  {
+   "canon_index": 30,
+   "note": "Executive Skills Coaching for Elementary and Middle School"
+  },
+  {
+   "canon_index": 37,
+   "note": "The Hidden Curriculum and Teaching Unwritten Rules"
+  },
+  {
+   "canon_index": 38,
+   "note": "Social Narratives and Video Modeling"
+  },
+  {
+   "canon_index": 39,
+   "note": "Peer-Mediated Support and Belonging"
+  },
+  {
+   "canon_index": 40,
+   "note": "Self-Monitoring and Self-Management"
+  }
+ ],
+ "t09": [
+  {
+   "canon_index": 41,
+   "note": "Sensory Tools Fidgets, Weighted Vests, and Sensory Diets"
+  },
+  {
+   "canon_index": 43,
+   "note": "Emotional Regulation Curricula and Their Evidence"
+  },
+  {
+   "canon_index": 44,
+   "note": "Anxiety, Rigidity, and Demand Avoidance"
+  },
+  {
+   "canon_index": 45,
+   "note": "When Autism and ADHD Co-occur"
+  },
+  {
+   "canon_index": 46,
+   "note": "Twice-Exceptional Learners"
+  },
+  {
+   "canon_index": 78,
+   "note": "The Elementary-to-Middle-School Transition"
+  }
+ ],
+ "t10": [
+  {
+   "canon_index": 25,
+   "note": "Accommodations Versus Modifications"
+  },
+  {
+   "canon_index": 50,
+   "note": "The General Education Teacher's Role Under IDEA"
+  },
+  {
+   "canon_index": 51,
+   "note": "Section 504 Plans in the General Education Classroom"
+  },
+  {
+   "canon_index": 52,
+   "note": "Appropriately Ambitious Progress Rowley to Endrew F"
+  },
+  {
+   "canon_index": 53,
+   "note": "Least Restrictive Environment and Inclusion"
+  },
+  {
+   "canon_index": 54,
+   "note": "Discipline Protections and Manifestation Determination"
+  },
+  {
+   "canon_index": 55,
+   "note": "Positive Behavioral Supports in the IEP"
+  },
+  {
+   "canon_index": 56,
+   "note": "Student Privacy and Talking About Students"
+  }
+ ],
+ "t11": [
+  {
+   "canon_index": 57,
+   "note": "Progress Monitoring with Curriculum-Based Measurement"
+  },
+  {
+   "canon_index": 58,
+   "note": "Data-Based Individualization"
+  },
+  {
+   "canon_index": 59,
+   "note": "Direct Behavior Rating and Feasible Teacher Data"
+  },
+  {
+   "canon_index": 60,
+   "note": "Writing Measurable Goals and Reporting Progress"
+  },
+  {
+   "canon_index": 68,
+   "note": "Co-Teaching and Collaboration with Special Educators"
+  }
+ ],
+ "t12": [
+  {
+   "canon_index": 62,
+   "note": "International Guidelines on Autism and ADHD Support"
+  },
+  {
+   "canon_index": 63,
+   "note": "Supporting Autistic Learners' Participation and Wellbeing"
+  },
+  {
+   "canon_index": 71,
+   "note": "Neuromyths and Pseudoscience in Special Education"
+  },
+  {
+   "canon_index": 72,
+   "note": "Facilitated Communication and Other Debunked Interventions"
+  }
+ ]
+}

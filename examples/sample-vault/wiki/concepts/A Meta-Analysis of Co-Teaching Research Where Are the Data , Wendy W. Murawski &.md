@@ -1,0 +1,46 @@
+---
+generated_by: "brainstein"
+type: "concept"
+title: "A Meta-Analysis of Co-Teaching Research Where Are the Data , Wendy W. Murawski &"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/concept"
+  - "confidence/contested"
+confidence: "contested"
+related:
+  - "[[wiki/concepts/_index|Concepts Hub]]"
+  - "[[Claim Verification Flow]]"
+source_urls:
+  - "https://doi.org/10.1177/074193250102200501"
+---
+
+# A Meta-Analysis of Co-Teaching Research Where Are the Data , Wendy W. Murawski &
+
+## What It Says
+
+- Of 89 data-based articles on co-teaching between general and special education personnel, only 6 provided enough quantitative information for an effect size to be calculated.
+- Effect sizes and dependent measures varied widely across those studies.
+- The authors concluded that further research is needed to substantiate the effectiveness of co-teaching for students with disabilities.
+- The Crossref abstract adds that effect sizes for the six usable studies ranged from 0.24 to 0.95 with an average total effect size of 0.40, across dependent measures that included grades, achievement scores, and social and attitudinal outcomes.
+
+## Source
+
+Source: [A Meta-Analysis of Co-Teaching Research Where Are the Data , Wendy W. Murawski &](https://doi.org/10.1177/074193250102200501); type primary; retrieved 2026-12-08.
+
+> [!contradiction]
+> Ledger confidence is low/contested. Keep disagreement or weak support visible before using this in a deliverable.
+
+## Canon Backlink
+
+- Canon ledger entry: [[wiki/sources/canon/379-a-meta-analysis-of-co-teaching-research-where-are-the-data-wendy|379. A Meta-Analysis of Co-Teaching Research Where Are the Data , Wendy W. Murawski &]]
+- Source ledger: `references/source-ledger.json`
+
+## Related
+
+- [[Claim Verification Flow]]
+- [[Source Intake Workflow]]
+- [[Research Refresh Workflow]]

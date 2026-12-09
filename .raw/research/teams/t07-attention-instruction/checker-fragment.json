@@ -1,0 +1,681 @@
+[
+  {
+    "id": "t07-x-01",
+    "team": "t07",
+    "title": "Examining the effects of teacher-directed opportunities to respond on student outcomes: A systematic review of the literature, MacSuga-Gage & Simonsen, Education and Treatment of Children 38(2), 2015",
+    "url": "https://doi.org/10.1353/etc.2015.0009",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The review screened 527 unique abstracts and coded 15 empirical studies of class-wide teacher-directed opportunities to respond (TD-OTR); results were consistent with prior reviews in supporting positive behavioral and academic student outcomes when class-wide TD-OTRs are increased.",
+      "The review identified differential outcomes by response modality (how students respond).",
+      "The review also described the TD-OTR rates observed in the literature and the rates described as desired; the abstract does not give the numbers."
+    ],
+    "notes": "MacSuga-Gage & Simonsen, 2015, Education and Treatment of Children 38(2), 211-239, DOI 10.1353/etc.2015.0009 (doi.org HTTP 200 to Project MUSE; Crossref metadata confirmed; ERIC EJ1070193 abstract re-read 2026-12-08). Systematic review of class-wide OTR studies. Abstract only; full text not read, so numeric rates were not captured. Population mix (general vs special education, grade bands, autism or ADHD representation) NOT visible in the abstract and not verified; the NCII practice guide (t07-canon-004) says the review included participants with and without disabilities in elementary, middle and high school. Earlier reviews (Sutherland & Wehby 2001, t07-canon-003) focused on students with EBD; this one is class-wide. Verifier 2026-12-08: ERIC EJ1070193 abstract re-read; NCII guide statement about participants with and without disabilities in elementary, middle and high school confirmed (guide p. 6). Team inference moved out of the claim: because outcomes differ by modality, \"more OTRs\" is not one single intervention.",
+    "verified": true
+  },
+  {
+    "id": "t07-x-02",
+    "team": "t07",
+    "title": "Student-level effects of increased teacher-directed opportunities to respond, MacSuga-Gage & Gage, Journal of Behavioral Education 24(3), 2015",
+    "url": "https://doi.org/10.1007/s10864-015-9223-2",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "In a within-subject interrupted time-series study, increasing teacher-directed opportunities to respond (OTRs) was statistically significantly related to higher student academic engagement and to changes in disruptive behavior.",
+      "The same study did NOT find a significant relationship between increased OTRs and academic achievement measured by a standardized progress-monitoring measure."
+    ],
+    "notes": "MacSuga-Gage & Gage, 2015, J. Behavioral Education 24(3), 273-288, DOI 10.1007/s10864-015-9223-2 (doi.org HTTP 200; Crossref confirmed; ERIC EJ1071771 abstract re-read). The abstract says 'a statistically significant positive relationship between increased TD-OTRs and student academic engagement and disruptive behavior'; the direction of the disruptive-behavior effect is not stated in the abstract (the claim above was corrected to say 'changes in', and the expected direction, lower disruption, is NOT confirmed from the abstract). Single study (interrupted time series), so tagged practitioner. Counter-evidence and nuance for the 'OTRs raise achievement' claim. Population, grade band and sample size not visible in the abstract and NOT verified. Verifier 2026-12-08: ERIC EJ1071771 abstract re-read. Team inference moved out of the claim: engagement gains should not be assumed to translate into measured achievement gains in the short term.",
+    "verified": true
+  },
+  {
+    "id": "t07-x-03",
+    "team": "t07",
+    "title": "A systematic review of precorrection in PK-12 settings, Ennis, Royer, Lane & Griffith, Education and Treatment of Children 40(4), 2017",
+    "url": "https://doi.org/10.1353/etc.2017.0021",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Precorrection is a proactive strategy designed to prevent problem behavior by identifying contexts likely to occasion problem behavior and facilitating the occurrence of appropriate behavior before the student enters them.",
+      "The review found 10 single-case studies in PK-12 school settings; 5 met an 80% weighted criterion on the Council for Exceptional Children's quality indicators, covering over 20 participants with 'positive effects' under CEC standards.",
+      "On that basis the authors concluded precorrection is an evidence-based practice, using a weighted coding criterion they describe."
+    ],
+    "notes": "Ennis, Royer, Lane & Griffith, 2017, Education and Treatment of Children 40(4), 465-495, DOI 10.1353/etc.2017.0021 (doi.org HTTP 200; Crossref confirmed; ERIC EJ1157923 abstract re-read). Systematic review of single-case designs applying CEC EBP standards. Small evidence base (5 qualifying studies, 20+ participants); the abstract does not say how many participants were autistic or had ADHD, NOT verified. The 'weighted' criterion is the authors' own adaptation of CEC standards. Abstract only. Feeds t06 (behavior).",
+    "verified": true
+  },
+  {
+    "id": "t07-x-04",
+    "team": "t07",
+    "title": "Updated meta-analysis of the research on response cards, Marsh, Cumming, Randolph & Michaels, Journal of Behavioral Education 32(3), 2023 (online 2021)",
+    "url": "https://doi.org/10.1007/s10864-021-09463-0",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "This 2023 update re-examines Randolph's 2007 meta-analysis of response cards, which assessed effects on test achievement, quiz achievement, class participation and off-task behavior, and adds newer studies.",
+      "The 2023 update added 15 studies published 2005-2019 to the 14 used in the earlier analysis and reports that both students in special education and students in general education showed increases in test and quiz achievement and participation and decreases in off-task behavior.",
+      "The authors call response cards a simple and cost-effective strategy for improving students' academic and behavioral outcomes."
+    ],
+    "notes": "Marsh, Cumming, Randolph & Michaels, J. Behavioral Education 32(3), 450-473, DOI 10.1007/s10864-021-09463-0 (doi.org HTTP 200; Crossref gives online date 2021-12; ERIC EJ1392149 lists 2023). Update of Randolph 2007 (J. Positive Behavior Interventions 9(2), 113-128, DOI 10.1177/10983007070090020201; ERIC EJ804308 abstract re-read). Discrepancy NOT resolved: the 2007 abstract counts 18 documents but the 2023 abstract says 'the previous 14'; probably different inclusion rules. Study designs and subgroup results for autism or ADHD NOT visible in the abstracts. Abstract only. Single-case meta-analysis for students with disabilities is entered separately as t07-x-31 (Gulboy 2023), and an autism-specific study as t07-x-18 (Bondy & Tincani 2018). Verifier 2026-12-08: ERIC EJ1392149 and EJ804308 abstracts re-read. The 2007 findings (hand raising as the control; large, statistically significant effects on test achievement, quiz achievement, participation and reduction in disruptive behavior; 18 articles, theses or dissertations) are from Randolph's own abstract, not from the 2023 abstract, so they were moved out of the claim. Removed the unverified phrase \"Mostly single-case and small group studies\".",
+    "verified": true
+  },
+  {
+    "id": "t07-x-05",
+    "team": "t07",
+    "title": "The effectiveness of universal design for learning: a meta-analysis of literature between 2013 and 2016, Capp, International Journal of Inclusive Education 21(8), 2017",
+    "url": "https://doi.org/10.1080/13603116.2017.1325074",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "A meta-analysis of 18 peer-reviewed studies with pre- and post-testing (2013-2016) concluded that UDL is an effective teaching methodology for improving the learning process for all students.",
+      "The same abstract states that \"The impact on educational outcomes has not been demonstrated.\""
+    ],
+    "notes": "Capp, 2017, Int. J. Inclusive Education 21(8), 791-807, DOI 10.1080/13603116.2017.1325074 (Crossref confirmed; publisher page HTTP 403 to scripted access; ERIC EJ1147229 abstract re-read). Full text not read. Small, short-window sample (N=18); study populations (including whether autistic or ADHD students were studied) NOT verified. Tagged contested because the author's own conclusion has two halves and a critic (Boysen 2024, t07-x-06) disputes the evidence base behind UDL. Verifier 2026-12-08: ERIC EJ1147229 abstract re-read; quote verbatim (abstract). Team inference moved out of the claim: process benefits are not the same as proven achievement gains.",
+    "verified": true
+  },
+  {
+    "id": "t07-x-06",
+    "team": "t07",
+    "title": "A critical analysis of the research evidence behind CAST's universal design for learning guidelines, Boysen, Policy Futures in Education 22(7), 2024",
+    "url": "https://doi.org/10.1177/14782103241255428",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Boysen sampled the studies CAST cites as support for three UDL guidelines and reports that \"the cited studies provided little evidence for claims about UDL\" (abstract).",
+      "Most of the cited studies did not offer learners a choice or measure learning, and none related to brain function; the studies mostly supported single, effective instructional techniques rather than the value of offering multiple means of learning.",
+      "The author concludes that the cited evidence behind CAST's UDL guidelines is weak and that both basic research and implementation research are needed to establish the framework's validity and effectiveness (abstract)."
+    ],
+    "notes": "Boysen, 2024, Policy Futures in Education 22(7), 1219-1238, DOI 10.1177/14782103241255428 (Crossref confirmed; publisher page HTTP 403 to scripted access; ERIC EJ1444707 abstract re-read; quote verbatim from the abstract). Full text not read. Single-author critical review of a sample of CAST-cited studies (the abstract says three guidelines were sampled); not a student-outcome study and not specific to autism or ADHD. Counter-evidence to CAST (t07-canon-013, t07-canon-014). A companion paper, Boysen 2024, 'Lessons (not) learned: The troubling similarities between learning styles and universal design for learning', Scholarship of Teaching and Learning in Psychology 10(2), 207-221, DOI 10.1037/stl0000280, is confirmed in Crossref but no abstract could be retrieved, so it is NOT entered as a source (relevant to t12 myths). Verifier 2026-12-08: ERIC EJ1444707 abstract re-read; the quote is verbatim. Team caveat moved out of the claims: this is a critique of the evidence base, not proof that UDL practices such as flexible, accessible materials harm learning.",
+    "verified": true
+  },
+  {
+    "id": "t07-x-07",
+    "team": "t07",
+    "title": "Universal Design for Learning (UDL): A content analysis of peer reviewed journals from 2012 to 2015, Al-Azawei, Serenelli & Lundqvist, Journal of the Scholarship of Teaching and Learning 16(3), 2016",
+    "url": "https://doi.org/10.14434/josotl.v16i3.19295",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The authors analysed 12 empirical peer-reviewed UDL papers (2012-2015); 11 reported positive results of implementing UDL.",
+      "Most of the studies were in traditional or blended learning, only two evaluated online learning, and the majority of the experiments were carried out in the USA, so the base is small and geographically narrow.",
+      "The authors say further research is required to confirm UDL's positive impact in other educational settings and cultural backgrounds."
+    ],
+    "notes": "Al-Azawei, Serenelli & Lundqvist, 2016, JoSoTL 16(3), 39-56, DOI 10.14434/josotl.v16i3.19295 (doi.org HTTP 200; Crossref title 'A Content Analysis of Peer Reviewed Journals from 2012 to 2015'; ERIC EJ1104867 abstract re-read). A content analysis (counting reported results by theme), not a meta-analysis with effect sizes. The abstract does not say how many studies were K-12 or involved students with disabilities, and does not report autism or ADHD samples (NOT verified; the previous draft's guess that many were higher-education was removed as unsupported). Contested tag: favorable counts but a very small base and no pooled effect.",
+    "verified": true
+  },
+  {
+    "id": "t07-x-08",
+    "team": "t07",
+    "title": "A meta-analysis of the reading comprehension skills of individuals on the autism spectrum, Brown, Oram-Cardy & Johnson, Journal of Autism and Developmental Disorders 43(4), 2013",
+    "url": "https://doi.org/10.1007/s10803-012-1638-1",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Across 36 studies comparing autistic and control groups, the overall standardized mean difference in reading comprehension was g = -0.7 SD, but the abstract states 'Having ASD alone does not predict reading comprehension deficits' (abstract).",
+      "Semantic knowledge (explaining 57% of variance) and decoding skill (55%) were the strongest individual predictors of reading comprehension in the autistic samples.",
+      "Autistic readers were significantly worse at comprehending highly social texts than less social texts.",
+      "Paraphrase: the authors argue individual skills, especially language ability, must be considered before predicting who will struggle with reading comprehension."
+    ],
+    "notes": "Brown, Oram-Cardy & Johnson, 2013, JADD 43(4), 932-955, DOI 10.1007/s10803-012-1638-1 (doi.org HTTP 200; Crossref confirmed; ERIC EJ999904 abstract re-read; quote verbatim). Meta-analysis of group comparisons (not instruction). Age bands and the proportion of participants with intellectual disability in the 36 primary studies are NOT visible in the abstract and not verified; applicability to high-ability autistic K-8 students in gen ed is therefore inferential. Neurodiversity note: describes a group difference in averages, not a deficit in every autistic reader. Verifier 2026-12-08: ERIC EJ999904 abstract re-read; quote verbatim. Team inference moved out of the claim: text content matters, not only reading level.",
+    "verified": true
+  },
+  {
+    "id": "t07-x-09",
+    "team": "t07",
+    "title": "Using construction-integration theory to interpret reading comprehension instruction for students with autism spectrum disorder: A systematic review and meta-analysis, Zhang, Prykanowski & Koppenhaver, Reading Research Quarterly 58(1), 2023",
+    "url": "https://doi.org/10.1002/rrq.483",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A systematic review and meta-analysis of single-case and group studies found small yet statistically significant effects of reading comprehension instruction for students with ASD.",
+      "In group designs, interventions aimed at the situation-model level (building a mental model of what the text is about, beyond the words and literal text) showed the highest effects, and the authors conclude this level should be prioritized.",
+      "Retelling and curriculum-based question-answering measures showed larger effect sizes than cloze and norm-referenced measures.",
+      "The authors note that few single-case or group studies combined high design quality with large effects and call for future studies that reduce bias."
+    ],
+    "notes": "Zhang, Prykanowski & Koppenhaver, RRQ 58(1), 126-159, DOI 10.1002/rrq.483 (Crossref confirmed; online 2022-11; publisher page HTTP 403 to scripted access; ERIC EJ1361852 lists 2023, abstract re-read). Abstract only; full text not read. Population: students with ASD in school-age studies; the abstract does not give the proportion with intellectual disability or the grade range, NOT verified. Evidence tag 'evidence-based' reflects a meta-analysis, but effects are small and quality uneven, so treat as direction-setting. Verifier 2026-12-08: ERIC EJ1361852 abstract re-read. Team inference moved out of the claim: the choice of outcome measure changes how much progress appears.",
+    "verified": true
+  },
+  {
+    "id": "t07-x-10",
+    "team": "t07",
+    "title": "Multilevel meta-analysis of the effectiveness of self-regulated strategy development in writing for children with ASD, Asaro-Saddler, Moeyaert, Xu & Yerden, Exceptionality 29(2), 2021",
+    "url": "https://doi.org/10.1080/09362835.2020.1850457",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A multilevel meta-analysis of studies of SRSD writing instruction for students with ASD found large, statistically significant effects on the number of words written and on overall quality of writing.",
+      "Effects varied both between cases and between studies, and older students benefited more, but only on number of words written."
+    ],
+    "notes": "Asaro-Saddler, Moeyaert, Xu & Yerden, Exceptionality 29(2), 150-166, DOI 10.1080/09362835.2020.1850457 (Crossref confirmed; online 2020-12; publisher page HTTP 403 to scripted access; ERIC EJ1296263 abstract re-read). Meta-analysis of (mainly) single-case studies, so a small participant pool; number of studies and participants not visible in the abstract, NOT verified. Setting and the share of high-ability students NOT verified. Caution: the participant pool is small and several of the ASD-SRSD studies I saw in ERIC share a lead author (Asaro-Saddler), though others exist from different groups (for example Ozdowska et al. 2021, ERIC EJ1286595; Marble-Flint & Brown 2023, EJ1362339; Pitzel et al. 2024, EJ1450944); I did not count them systematically, so the degree of independent replication is unknown. SRSD is a writing-strategy approach and this is about writing outcomes, not attention. Companion systematic review: t07-x-24.",
+    "verified": true
+  },
+  {
+    "id": "t07-x-11",
+    "team": "t07",
+    "title": "Using self-regulated strategy development for written expression with students with attention deficit hyperactivity disorder, Reid, Hagaman & Graham, Learning Disabilities: A Contemporary Journal 12(1), 2014",
+    "url": "https://eric.ed.gov/?id=EJ1039823",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "A review of SRSD writing studies with students with ADHD located only 27 participants in total, though they were generally representative of the population of students with ADHD.",
+      "After SRSD instruction, compositions were more complete, longer and of higher quality, and planning time and writing time also increased.",
+      "Only a small number of writing strategies were tested with students with ADHD and the great majority of studies focused on essay writing."
+    ],
+    "notes": "Reid, Hagaman & Graham, 2014, Learning Disabilities: A Contemporary Journal 12(1), 21-42 (ERIC EJ1039823, peer reviewed; ISSN 1937-6928; no DOI found). URL is the ERIC record: it did not open by curl, but opened (HTTP 200) through a web-fetch tool, and the ERIC API record matches. Verifier 2026-12-08 read the abstract and the full-text PDF (files.eric.ed.gov/fulltext/EJ1039823.pdf): the review searched PsycINFO and Academic Search Premier and located no true or quasi-experiments, only 11 articles comprising 12 single-subject multiple-baseline studies, with students from grades 2 to 12 (9 in grades 2-5, 6 in grades 6-8, 12 in grades 9-12); all but two studies were in typical public school settings. The 27 participants are the review's own count. Tiny evidence base from single-case designs, and co-author Graham co-developed SRSD, so tagged practitioner. Team inference moved out of claim 3: evidence for other genres is thin. Individual SRSD-ADHD studies (abstracts re-read in ERIC): Reid & Lienemann 2006, Exceptional Children 73(1), 53-68, DOI 10.1177/001440290607300103 (3 children identified as struggling young writers with physician-identified ADHD); Lienemann & Reid 2008, Exceptional Children 74(4), 471-486, DOI 10.1177/001440290807400404 (four 4th and 5th graders; effects 'generally maintained over time'). The ADHD-and-autism co-occurring case is NOT addressed.",
+    "verified": true
+  },
+  {
+    "id": "t07-x-12",
+    "team": "t07",
+    "title": "A meta-analysis of self-regulated strategy development reading interventions to improve the reading comprehension of students with disabilities, Sanders, Losinski, Parks Ennis, White, Teagarden & Lane, Reading & Writing Quarterly 35(4), 2019",
+    "url": "https://doi.org/10.1080/10573569.2018.1545616",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "SRSD reading-comprehension interventions were generally effective for students with disabilities in this meta-analysis.",
+      "Only 2 studies met all of the CEC quality indicators, and the authors state that this small number of studies prevents SRSD reading interventions from presently being considered evidence based under the CEC standard.",
+      "Outcomes were summarized with the between-case standardized mean difference, percentage of non-overlapping data, and visual analysis, with studies evaluated against the CEC standards for evidence-based practices."
+    ],
+    "notes": "Sanders et al., 2019, Reading & Writing Quarterly 35(4), 339-353, DOI 10.1080/10573569.2018.1545616 (Crossref confirmed; publisher page HTTP 403 to scripted access; ERIC EJ1221106 abstract re-read). Counter-evidence and boundary condition for SRSD claims: this is SRSD for reading comprehension, not writing. Population: students with disabilities broadly; autism- or ADHD-specific results NOT verified. For comparison, SRSD writing has WWC (t07-canon-015) and meta-analytic (t07-canon-016, t07-x-10) support, so the reading result should not be assumed to carry over in either direction.",
+    "verified": true
+  },
+  {
+    "id": "t07-x-13",
+    "team": "t07",
+    "title": "The effectiveness of Direct Instruction curricula: A meta-analysis of a half century of research, Stockard, Wood, Coughlin & Rasplica Khoury, Review of Educational Research 88(4), 2018",
+    "url": "https://doi.org/10.3102/0034654317751919",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A meta-analysis of 328 studies (413 study designs, almost 4,000 effects) of Direct Instruction programs published 1966-2016 reported positive effects overall, all statistically significant except metaregressions involving affective outcomes.",
+      "Effects were moderate to large by traditional psychological benchmarks, showed little decline during maintenance, and were greater for academic subjects when students had more exposure to the programs.",
+      "The abstract states that characteristics of the publications, methodology and sample were not systematically related to effect estimates."
+    ],
+    "notes": "Stockard et al., 2018, Review of Educational Research 88(4), 479-507, DOI 10.3102/0034654317751919 (Crossref confirmed; publisher page HTTP 403 to scripted access; ERIC EJ1185486 abstract re-read). Abstract only. BOUNDARY: this is about branded Direct Instruction curricula; Archer & Hughes (2011, t07-canon-006, ch. 1) say Direct Instruction includes most elements of explicit instruction but is distinguished by its emphasis on curriculum design, so this is not a finding about every explicit-instruction lesson. Mixed populations (not specifically autism, ADHD or high-ability students). Older special-education support: White 1988, Education and Treatment of Children, 25 studies, none favored comparison groups and 53% of outcomes significantly favored Direct Instruction (ERIC EJ403959; abstract only, not entered separately).",
+    "verified": true
+  },
+  {
+    "id": "t07-x-14",
+    "team": "t07",
+    "title": "Interventions addressing transition difficulties for individuals with autism, Sterling-Turner & Jordan, Psychology in the Schools 44(7), 2007",
+    "url": "https://doi.org/10.1002/pits.20257",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Moving between activities can be hard for students with autism, who may resist transitions with problem behaviors such as aggression and tantrums; the authors describe the intervention research as 'scant' (abstract) but sufficient to ground recommendations.",
+      "The article summarizes the transition literature with a special emphasis on interventions for students with autism and recommends functional assessment and treatment evaluation of transition difficulties."
+    ],
+    "notes": "Sterling-Turner & Jordan, 2007, Psychology in the Schools 44(7), 681-690, DOI 10.1002/pits.20257 (Crossref confirmed; publisher page HTTP 403 to scripted access; ERIC EJ774057 abstract re-read; 'scant' is verbatim). Narrative review, not a systematic review or controlled test; older and school-psychology oriented. ADHD not addressed in the abstract. Specific transition supports are NOT evaluated in a way the abstract lets me report; see t07-x-25 for a small classroom study. Gap: I did not find a 2018-2026 systematic review specific to classroom transitions between activities. Verifier 2026-12-08: ERIC EJ774057 abstract re-read; \"scant\" is verbatim; added the quote location.",
+    "verified": true
+  },
+  {
+    "id": "t07-x-15",
+    "team": "t07",
+    "title": "The role of wait time in higher cognitive level learning, Tobin, Review of Educational Research 57(1), 1987",
+    "url": "https://doi.org/10.3102/00346543057001069",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "A review of studies across subject areas and grade levels concluded that wait time appears to foster higher cognitive level learning by giving teachers and students more time to think.",
+      "Wait time is defined as the duration of pauses separating utterances during a verbal exchange, for example after a teacher question."
+    ],
+    "notes": "Tobin, 1987, Review of Educational Research 57(1), 69-95, DOI 10.3102/00346543057001069 (Crossref confirmed; publisher page HTTP 403 to scripted access; ERIC EJ371356 abstract re-read, a three-sentence summary). Narrative review from the 1980s; the abstract says only 'a range of subject areas and grade levels', so the earlier note about science-classroom emphasis is NOT confirmed and was removed. No evidence in this source from autistic or ADHD students; no recent systematic review located. Related older work: Rowe 1986, J. Teacher Education, DOI 10.1177/002248718603700110 (Crossref only; not opened). Counterweight: Ingram & Elliott 2016 (t07-x-26). Tagged practitioner because the evidence is old and untested with the target populations.",
+    "verified": true
+  },
+  {
+    "id": "t07-x-16",
+    "team": "t07",
+    "title": "Hyperlexia in children with autism spectrum disorders, Newman, Macomber, Naples, Babitz, Volkmar & Grigorenko, Journal of Autism and Developmental Disorders 37(4), 2007",
+    "url": "https://doi.org/10.1007/s10803-006-0206-y",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Children with ASD and hyperlexia performed better than age-matched children with ASD without hyperlexia on single-word reading and pseudoword decoding.",
+      "Compared with typically developing children matched on single-word reading, children with ASD and hyperlexia performed equivalently well on all reading-related tasks except reading comprehension.",
+      "The authors conclude the general underlying model of single-word reading is the same in principle for typical and hyperlexic reading, with finer-grained dissimilarities that warrant further investigation."
+    ],
+    "notes": "Newman et al., 2007, JADD 37(4), 760-774, DOI 10.1007/s10803-006-0206-y (doi.org HTTP 200; Crossref confirmed; ERIC EJ760895 abstract re-read; full text not read). Single group-comparison study; sample size and ages NOT visible in the abstract, so practitioner tier. Supports the teacher-facing point that strong word reading can coexist with weaker comprehension; does not test any classroom intervention. Pairs with Brown et al. 2013 (t07-x-08) and Randi et al. 2010 (t07-x-29).",
+    "verified": true
+  },
+  {
+    "id": "t07-x-17",
+    "team": "t07",
+    "title": "Increasing opportunities to respond to intensify academic and behavioral interventions: A meta-analysis, Van Camp, Wehby, Martin, Wright & Sutherland, School Psychology Review 49(1), 2020",
+    "url": "https://doi.org/10.1080/2372966x.2020.1717369",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "This meta-analysis examined increasing opportunities to respond (OTRs) as a way to intensify academic and behavioral interventions within multitiered systems of support (MTSS).",
+      "The authors state that prior research finds increased OTRs associated with improved academic outcomes and reduced disruptive behaviors, and that previous reviews focused on specific populations of students.",
+      "The authors report identifying specific interventions associated with increased OTRs that may be feasible to implement to intensify interventions across the school day for students with academic and behavioral deficits."
+    ],
+    "notes": "Van Camp, Wehby, Martin, Wright & Sutherland, School Psychology Review 49(1), 31-46, DOI 10.1080/2372966x.2020.1717369 (Crossref confirmed, online 2020-03; publisher page HTTP 403 to scripted access; ERIC EJ1278746 abstract read). Abstract only: no effect sizes or study counts are visible, so no numbers are reported here. Population: students with academic and behavioral deficits in MTSS settings; not autism- or ADHD-specific. Same research group as Sutherland & Wehby 2001 (t07-canon-003) and the NCII guide (t07-canon-004).",
+    "verified": true
+  },
+  {
+    "id": "t07-x-18",
+    "team": "t07",
+    "title": "Effects of response cards on students with autism spectrum disorder or intellectual disability, Bondy & Tincani, Education and Training in Autism and Developmental Disabilities 53(1), 2018",
+    "url": "https://doi.org/10.1177/215416471805300106",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The study evaluated teacher-implemented, preprinted response cards against traditional hand raising for participation and correct responding by two students with ASD and one student with intellectual disability during group instruction.",
+      "Response cards produced large increases in students' participation and large increases in correct responding compared with hand raising.",
+      "The authors argue response cards are potentially advantageous for students with ASD and ID because they let students with communication difficulties and low levels of active responding participate more fully in group lessons and access the general education curriculum."
+    ],
+    "notes": "Bondy & Tincani, 2018, ETADD 53(1), 59-72, DOI 10.1177/215416471805300106 (Crossref confirmed; publisher page HTTP 403 to scripted access; ERIC EJ1179141 HTTP 200, abstract read). Only three participants, one of whom had ID; ages, grade, setting and language level are NOT visible in the abstract. Single-case study, so practitioner. The study shows the technique can lower the verbal demand of participation for autistic students; it does not show that high-ability autistic students prefer it (preference not reported in the abstract).",
+    "verified": true
+  },
+  {
+    "id": "t07-x-19",
+    "team": "t07",
+    "title": "Classwide peer tutoring: An integration strategy to improve reading skills and promote peer interactions among students with autism and general education peers, Kamps, Barbetta, Leonard & Delquadri, Journal of Applied Behavior Analysis 27(1), 1994",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1297776",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "A multiple-baseline design with a reversal examined classwide peer tutoring (CWPT) versus traditional reading instruction for 3 'high-functioning' students with autism and their typical peers in integrated general education classrooms.",
+      "CWPT consisted of 25 to 30 minutes of well-specified tutor-learner pair instruction on reading fluency and comprehension, and increased reading fluency and correct responses to comprehension questions for students with autism and their peers.",
+      "CWPT also increased the total duration of free-time social interactions between students with autism and typical peers, with individual variation in performance."
+    ],
+    "notes": "Kamps, Barbetta, Leonard & Delquadri, 1994, JABA 27(1), 49-61, DOI 10.1901/jaba.1994.27-49, PMID 8188563, PMC1297776 (PMC page HTTP 200; abstract also read in PubMed). Abstract only (PMC serves page images). Only 3 students with autism; grade, age and language level not visible in the abstract. 1994 label 'high-functioning' reflects the era's language; the participants are the closest match in this ledger to autistic students without intellectual disability in gen ed. Outcomes include time spent in social interaction, which should be read as peer integration, not a target to normalize autistic social style. Cross-posted to t08 (peer-mediated). Contrast with Gersten et al. 2009 (t07-canon-020): peer-assisted learning within class was not significant for math achievement. Verifier 2026-12-08: PubMed 8188563 abstract re-read; all claims confirmed. Caveat: the 1994 label \"high-functioning\" does not by itself confirm the absence of intellectual disability, so \"closest match\" to autistic students without ID is the team's reading, not the abstract's.",
+    "verified": true
+  },
+  {
+    "id": "t07-x-20",
+    "team": "t07",
+    "title": "Peer tutoring for children with attention deficit hyperactivity disorder: Effects on classroom behavior and academic performance, DuPaul, Ervin, Hook & McGoey, Journal of Applied Behavior Analysis 31(4), 1998",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1284149",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Classwide peer tutoring (CWPT) was contrasted with typical instruction for 18 children with ADHD and 10 peer comparison students in first- through fifth-grade general education classes.",
+      "CWPT led to increases in active engagement in academic tasks and reductions in off-task behavior for most participants.",
+      "Of students with ADHD, 50% showed improved academic performance in math or spelling during CWPT, as measured by a treatment success index.",
+      "Participating teachers and students reported a high level of satisfaction with the procedures."
+    ],
+    "notes": "DuPaul, Ervin, Hook & McGoey, 1998, JABA 31(4), 579-592, DOI 10.1901/jaba.1998.31-579, PMID 9891395, PMC1284149 (PMC page HTTP 200; abstract also read in PubMed). Abstract only. ADHD subtype, medication status and exact design details NOT visible in the abstract. Population: ADHD (not autism), grades 1-5, general education. Feeds t04. Tagged practitioner (single study). The abstract's own wording is that peer tutoring 'appears to be an effective strategy' for ADHD in general education settings. Verifier 2026-12-08: PubMed 9891395 abstract re-read. Team inference moved out of the claim: engagement gains were more consistent than academic gains.",
+    "verified": true
+  },
+  {
+    "id": "t07-x-21",
+    "team": "t07",
+    "title": "Addressing Challenging Behaviors (Part 2, Secondary): Behavioral Strategies, Page 6: Opportunities to Respond, IRIS Center, Vanderbilt University",
+    "url": "https://iris.peabody.vanderbilt.edu/module/bi2-sec/cresource/q1/p06/",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "IRIS defines opportunities to respond (OTR) as \"giving students frequent chances to answer questions or prompts in a set amount of time (e.g., 3-5 per minute)\", with all students responding simultaneously by verbal (choral) or non-verbal (for example thumbs up or down) responses.",
+      "The page advises teachers to \"Ask a minimum of three questions per minute\" and to prepare ahead; for a five-minute stretch at three to five per minute that means 15-25 questions.",
+      "Examples of response modes include writing answers on dry-erase boards and holding up cards marked A, B, C and D, with the teacher scanning responses and giving corrective feedback."
+    ],
+    "notes": "IRIS Center (Vanderbilt, OSEP-funded), page 6 of the module 'Addressing Challenging Behaviors (Part 2, Secondary)'; page opened and text read directly (HTTP 200). The module is a secondary-level behavior module and the 3-5 per minute figure is an example benchmark, not a research-established optimum: the NCII practice guide (t07-canon-004) states research has not identified the optimal rate. Other practice sources cite 4-6 or 8-12 per minute, but I did not open those and did not enter them. Population: general classroom; not autism- or ADHD-specific.",
+    "verified": true
+  },
+  {
+    "id": "t07-x-22",
+    "team": "t07",
+    "title": "Universal design for learning in pre-K to grade 12 classrooms: A systematic review of research, Ok, Rao, Bryant & McDougall, Exceptionality 25(2), 2017",
+    "url": "https://doi.org/10.1080/09362835.2016.1196450",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "A systematic review of 13 qualifying studies analyzed how UDL-based instruction affected academic and social outcomes for pre-K to grade 12 students.",
+      "The authors conclude UDL-based instruction has the potential to increase engagement and access to the general education curriculum for students with disabilities and to improve academic and social outcomes, but results were mixed: efficacy varied considerably within and across studies, with effect sizes from small to large.",
+      "The authors note that, although studies described their interventions as UDL-based, there was considerable variance in how they reported connections between specific UDL guidelines and components of their interventions."
+    ],
+    "notes": "Ok, Rao, Bryant & McDougall, Exceptionality 25(2), 116-138, online 2016-09, DOI 10.1080/09362835.2016.1196450 (Crossref confirmed; publisher page HTTP 403 to scripted access; ERIC EJ1135477 HTTP 200, abstract read). Abstract only. Population: pre-K to grade 12 including students with disabilities; autism or ADHD results NOT visible. Pre-dates UDL Guidelines 3.0. Contested tag: modest positive potential with mixed, variably reported results. Verifier 2026-12-08: ERIC EJ1135477 abstract re-read. Team inference moved out of the claim: this makes it hard to tell which UDL element drove any effect.",
+    "verified": true
+  },
+  {
+    "id": "t07-x-23",
+    "team": "t07",
+    "title": "The effectiveness of universal design for learning: A systematic review of the literature and meta-analysis, Almeqdad, Alodat, Alquraan, Mohaidat & Al-Makhzoomy, Cogent Education 10(1), 2023",
+    "url": "https://doi.org/10.1080/2331186x.2023.2218191",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The review included 13 empirical peer-reviewed studies with pre- and post-designs, published 2015 to 2021 in English and Arabic, conducted in six countries and targeting K-12 or higher education.",
+      "Most studies used a one-group quantitative research design.",
+      "The reported total effect size was 3.56 with considerable heterogeneity, and significant effect sizes were reported for one-group studies, student participants, specific domains and quantitative designs."
+    ],
+    "notes": "Almeqdad et al., Cogent Education 10(1), published 2023-05, DOI 10.1080/2331186x.2023.2218191 (Crossref confirmed; publisher page HTTP 403 to scripted access; ERIC EJ1393594 HTTP 200, abstract read). Abstract only. Appraisal (mine, not the authors'): one-group pre/post designs cannot separate a UDL effect from time, practice or expectancy, and an effect size of 3.56 is far above typical educational effects, so this is weak evidence even though it is a meta-analysis. K-12 and higher-education results are not separated in the abstract; disability status not reported there.",
+    "verified": true
+  },
+  {
+    "id": "t07-x-24",
+    "team": "t07",
+    "title": "Writing instruction and self-regulation for students with autism spectrum disorders: A systematic review of the literature, Asaro-Saddler, Topics in Language Disorders 36(3), 2016",
+    "url": "https://doi.org/10.1097/tld.0000000000000093",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The review located 11 studies including 27 participants with ASD that used self-regulated strategy development (SRSD) to teach writing.",
+      "Students with ASD taught with SRSD improved their overall quality of writing, the discourse elements (for example persuasive or story) they used, and the length of their products.",
+      "Self-regulatory abilities such as self-monitoring and planning were also noted to improve."
+    ],
+    "notes": "Asaro-Saddler, Topics in Language Disorders 36(3), 266-283, DOI 10.1097/tld.0000000000000093 (Crossref confirmed; DOI returns HTTP 403 to scripts; ERIC EJ1110902 HTTP 200, abstract read). Abstract only. Tag follows the brief's rule for systematic reviews, but the base is very small (27 participants; the abstract does not give the designs, though the individual studies I saw were single-case) and independence of replication is unknown; read as promising, not settled. Ages, intellectual-ability range and ADHD co-occurrence NOT visible in the abstract. Individual studies seen as abstracts: Asaro-Saddler & Saddler 2010 (Exceptional Children; three children in grades 2 and 4); Asaro-Saddler & Bak 2012 (three 8-9 year olds with 'high-functioning' ASD; delivered by their special education teachers after two professional development sessions; Topics in Language Disorders); Asaro-Saddler 2014 (three second graders, ETADD; special education teachers implemented with fidelity). Complements t07-x-10.",
+    "verified": true
+  },
+  {
+    "id": "t07-x-25",
+    "team": "t07",
+    "title": "Comparing pictorial and video-modeling activity schedules during transitions for students with autism spectrum disorders, Cihak & Ayres, Research in Autism Spectrum Disorders 4(4), 2010",
+    "url": "https://doi.org/10.1016/j.rasd.2010.01.017",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "An alternating-treatments design compared static-picture activity schedules with video-based activity schedules as supports for middle-school-aged students with autism (the abstract says three students, but its results sentence accounts for four participants) who used them to transition between activities in their classroom.",
+      "All participants began transitions more independently after exposure to the visual schedules.",
+      "Two participants reached criterion faster with static-picture schedules, one slightly faster with the video-based schedule, and one at the same rate with either; the authors note that similar interventions may have different outcomes depending on the characteristics and preferences of the learner."
+    ],
+    "notes": "Cihak & Ayres, 2010, Research in Autism Spectrum Disorders 4(4), 763-771, DOI 10.1016/j.rasd.2010.01.017 (doi.org HTTP 200; Crossref confirmed; ERIC EJ886521 abstract read). A second ERIC record (EJ900373, Cihak 2011, same title and near-identical abstract, DOI 10.1016/j.rasd.2010.06.006) appears to be a related paper; I did not resolve how the two relate. Abstract only. Participant count uncertain (the abstract first says three students, then reports results for two plus one plus one participants); intellectual-ability level and exact classroom type NOT visible. Small single-case evidence on a related technique; for broader visual-schedule evidence see Knight, Sartini & Spriggs 2015 (JADD 45(1), DOI 10.1007/s10803-014-2201-z; ERIC EJ1049185: 31 studies, 16 acceptable quality, 'can be considered an EBP' especially with systematic instruction), which belongs to t08 and is not entered here. Also Dettmer et al. 2000, Focus on Autism and Other Developmental Disabilities 15(3), DOI 10.1177/108835760001500307 (two elementary-age boys; shorter latency to begin next activity; abstract only). Verifier 2026-12-08: ERIC EJ886521 abstract re-read; the abstract is internally inconsistent on participant number, full text not read. Dettmer et al. 2000 detail confirmed in ERIC EJ614699 (two elementary-age boys; significant decrease in latency to begin the next activity); Knight et al. 2015 numbers confirmed in ERIC EJ1049185 and Crossref (JADD 45(1), 157-178).",
+    "verified": true
+  },
+  {
+    "id": "t07-x-26",
+    "team": "t07",
+    "title": "A critical analysis of the role of wait time in classroom interactions and the effects on student and teacher interactional behaviours, Ingram & Elliott, Cambridge Journal of Education 46(1), 2016",
+    "url": "https://doi.org/10.1080/0305764x.2015.1009365",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Extending the pauses between teachers' and students' turns (wait time) has been recommended as a way of improving classroom learning; this paper uses the conversation-analysis literature and classroom extracts to examine how pauses relate to the interactional behaviour of teachers and students.",
+      "Extended wait time is built into classroom interaction by the dominant IRF (Initiation-Response-Feedback/Follow-up) framework, and extending it can change the norms of classroom interaction.",
+      "The authors report that different uses of extended wait time lead to different interactional norms and that \"maintaining extended wait times may not be desirable\" (abstract), and argue for a more nuanced understanding of wait time."
+    ],
+    "notes": "Ingram & Elliott, Cambridge J. Education 46(1), 37-53, online 2015-03, DOI 10.1080/0305764x.2015.1009365 (Crossref confirmed; publisher page HTTP 403 to scripted access; ERIC EJ1089516, abstract read; quote verbatim from the abstract). Abstract only. Conceptual and conversation-analytic, not an outcome study; no autistic or ADHD participants reported. Use as nuance on the classic 'wait three seconds' advice (Tobin 1987, t07-x-15), not as proof that wait time does not help. Verifier 2026-12-08: ERIC EJ1089516 abstract re-read; quote verbatim; added the quote location.",
+    "verified": true
+  },
+  {
+    "id": "t07-x-27",
+    "team": "t07",
+    "title": "Expertise reversal effect and its implications for learner-tailored instruction, Kalyuga, Educational Psychology Review 19(4), 2007",
+    "url": "https://doi.org/10.1007/s10648-007-9054-3",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The review covers a line of cognitive load research on the expertise reversal effect: how the effectiveness of instructional techniques depends on the learner's prior knowledge.",
+      "The author says the pattern of findings fits earlier aptitude-treatment-interaction studies that began in the mid-1960s.",
+      "The review discusses implications for learner-tailored (adaptive) instructional systems and some recent attempts to build these findings into adaptive learning environments."
+    ],
+    "notes": "Kalyuga, 2007, Educational Psychology Review 19(4), 509-539, DOI 10.1007/s10648-007-9054-3 (doi.org HTTP 200; Crossref confirmed; ERIC EJ785056, abstract read). Abstract only; the ages and populations in the reviewed studies are NOT visible, and the populations and settings in the reviewed studies are not stated there. Not tested on autistic students. INFERENCE for the owner's question on high-ability autistic learners (mine, not stated in the source): supports that heavy step-by-step scaffolding suited to novices may need to be faded sooner for students who already know the material; this is why Archer & Hughes (t07-canon-006) and the EEF report (t07-canon-012) stress adjusting support to the learner. Verifier 2026-12-08: ERIC EJ785056 abstract re-read; removed an unverified assertion about the reviewed work being laboratory and higher-education based. The inference for high-ability autistic learners remains the team's own, as labeled.",
+    "verified": true
+  },
+  {
+    "id": "t07-x-28",
+    "team": "t07",
+    "title": "Does discovery-based instruction enhance learning?, Alfieri, Brooks, Aldrich & Tenenbaum, Journal of Educational Psychology 103(1), 2011",
+    "url": "https://doi.org/10.1037/a0021017",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Two meta-analyses of 164 studies found that outcomes favored explicit instruction over unassisted discovery learning under most conditions (580 comparisons; d = -0.38, 95% CI [-0.44, -0.31], negative favoring explicit instruction).",
+      "Enhanced or assisted discovery outperformed other forms of instruction, including explicit instruction and unassisted discovery (360 comparisons; d = 0.30, 95% CI [0.23, 0.36]).",
+      "The authors conclude that unassisted discovery does not benefit learners, whereas feedback, worked examples, scaffolding and elicited explanations do."
+    ],
+    "notes": "Alfieri, Brooks, Aldrich & Tenenbaum, J. Educational Psychology 103(1), 1-18, DOI 10.1037/a0021017 (Crossref confirmed; publisher page HTTP 403 to scripted access; ERIC EJ933606 HTTP 200, abstract read). Abstract only. General learner populations across many ages; NOT disability-specific, so it is indirect support for explicit instruction in autism and ADHD classrooms. Nuance: the winning alternative is guided, 'enhanced' discovery, not a pure lecture, which fits the explicit-instruction elements of modeling, guided practice and feedback.",
+    "verified": true
+  },
+  {
+    "id": "t07-x-29",
+    "team": "t07",
+    "title": "Teaching children with autism to read for meaning: Challenges and possibilities, Randi, Newman & Grigorenko, Journal of Autism and Developmental Disorders 40(7), 2010",
+    "url": "https://doi.org/10.1007/s10803-010-0938-6",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "This literature review examines what makes reading for understanding especially challenging for children on the autism spectrum, 'most of whom are skilled at decoding and less skilled at comprehension' (abstract).",
+      "The review concludes that these children can especially benefit from interventions addressing particular cognitive processes, such as \"locating antecedent events, generating and answering questions, locating referents, and rereading to repair understanding\" (abstract)."
+    ],
+    "notes": "Randi, Newman & Grigorenko, 2010, JADD 40(7), 890-902, DOI 10.1007/s10803-010-0938-6 (doi.org HTTP 200; Crossref confirmed; ERIC EJ891275 HTTP 200, abstract read; quotes verbatim from the abstract). Narrative review, abstract only; ages, ID status and quality of intervention studies NOT visible. 'Most of whom' is the authors' generalization about the group, not a statement about every autistic child. Pairs with Brown et al. 2013 (t07-x-08), Newman et al. 2007 (t07-x-16) and Zhang et al. 2023 (t07-x-09).",
+    "verified": true
+  },
+  {
+    "id": "t07-x-30",
+    "team": "t07",
+    "title": "Antecedent strategies to promote appropriate classroom behavior, Kern & Clemens, Psychology in the Schools 44(1), 2007",
+    "url": "https://doi.org/10.1002/pits.20206",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Antecedent interventions focus on structuring the environment to prevent problems and enhance motivation, and the authors offer a rationale and literature-based examples at both class-wide and individual levels.",
+      "The authors say that at the class-wide level these strategies can create \"a structured and orderly environment to which most students are responsive\" (abstract).",
+      "For persistent problems, specific events that precede problem behavior can be removed or modified to create individualized antecedent interventions."
+    ],
+    "notes": "Kern & Clemens, 2007, Psychology in the Schools 44(1), 65-75, DOI 10.1002/pits.20206 (Crossref confirmed; publisher page HTTP 403 to scripted access; ERIC EJ761949, abstract read; quote verbatim). Narrative review, abstract only; the list of specific strategies reviewed is NOT visible in the abstract, so none is attributed to it. Overlaps t06 (behavior) and complements precorrection (t07-x-03). Not specific to autism or ADHD.",
+    "verified": true
+  },
+  {
+    "id": "t07-x-31",
+    "team": "t07",
+    "title": "Evaluating the evidence bases of the response cards strategy: A meta-analysis of single-case experimental design studies, Gulboy, Education and Training in Autism and Developmental Disabilities 58(2), 2023",
+    "url": "https://doi.org/10.1177/215416472305800205",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The meta-analysis included eight single-case experimental studies with 21 participants, published 2003-2020, that met inclusion criteria after rigor was judged against WWC single-case design standards.",
+      "The weighted aggregated treatment effect (Tau-U) of the response cards strategy on student learning outcomes was 0.86.",
+      "The author concludes this provides sufficient evidence to consider response cards an evidence-based strategy for academic and behavioral support for students with disabilities."
+    ],
+    "notes": "Gulboy, ETADD 58(2), 181-197, June 2023, DOI 10.1177/215416472305800205 (Crossref confirmed; ERIC EJ1378639 abstract read). Abstract only. Small base (21 participants); which disability categories (including autism) were included is NOT visible in the abstract. Second source for response cards for students with disabilities alongside Marsh et al. 2023 (t07-x-04) and Bondy & Tincani 2018 (t07-x-18).",
+    "verified": true
+  },
+  {
+    "id": "t07-x-32",
+    "team": "t07",
+    "title": "Examination of the relationship between teacher praise and opportunities for students with EBD to respond to academic requests, Sutherland, Wehby & Yoder, Journal of Emotional and Behavioral Disorders 10(1), 2002",
+    "url": "https://doi.org/10.1177/106342660201000102",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The study examined the relationship between opportunities to respond (OTR) to academic requests and teacher praise in 20 classrooms for students with emotional and/or behavioral disorders, using time-window sequential analysis.",
+      "Results showed a significant positive correlation between OTR and teacher praise at the summary level and a significant sequential association between teacher praise and OTR."
+    ],
+    "notes": "Sutherland, Wehby & Yoder, 2002, JEBD 10(1), 5-13, DOI 10.1177/106342660201000102 (Crossref confirmed; ERIC EJ643073, abstract read via the ERIC API on 2026-12-08; DOI not opened because publishers return HTTP 403 to scripts). Abstract only. Descriptive, correlational and sequential design: it shows that praise and OTR tend to occur together and in sequence, NOT that praise causes more engagement or that OTR causes praise. Population: 20 classrooms for students with EBD (setting type and grade levels are not stated in the abstract); not autism- or ADHD-specific. Relevance to motivation: in this literature the 'reinforcer' is often the teacher feedback built into each OTR; see t05 for praise ratios. Verifier 2026-12-08: ERIC EJ643073 abstract re-read; removed the unverified \"special-class\" label.",
+    "verified": true
+  },
+  {
+    "id": "t07-v-01",
+    "team": "t07",
+    "title": "Systematic Review of Interventions for Twice-Exceptional Autistic Learners, Radhakrishnan, Buckley, O'Reilly, Pagkratidou, Stack & Boran, Education Sciences 16(6), 941, 2026",
+    "url": "https://doi.org/10.3390/educsci16060941",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "A PRISMA-guided systematic review (search 2000-2025) of intervention studies involving twice-exceptional autistic learners aged 4-18 identified 51 eligible studies: 48 were \"2e-Inclusive\" (interventions for autistic learners that happened to include 2e participants) and only three were \"2e-Specific\".",
+      "In the 2e-inclusive studies, 2e participants were rarely distinguished analytically and were typically grouped under broad labels with very wide IQ ranges (often spanning 50 points or more within one sample).",
+      "Outcomes were mostly social (42.94%) and emotional (45.09%); academic outcomes were targeted in 5.88% of studies; 56.86% of interventions were delivered in controlled settings such as clinical or university settings and 35.29% were school-based.",
+      "Paraphrase: the authors report that effective programmes, regardless of domain, were consistently structured, explicit and scaffolded, with visual supports, modelling, guided practice and rehearsed generalisation; the three 2e-Specific interventions were strength-based and interest-aligned and were associated with gains in engagement, motivation, behavioural regulation and targeted skills."
+    ],
+    "notes": "Radhakrishnan, Buckley, O'Reilly, Pagkratidou, Stack & Boran, Education Sciences 16(6), article 941, published 2026-06-14, DOI 10.3390/educsci16060941 (Crossref metadata and deposited abstract; the MDPI page and doi.org returned HTTP 403 to scripted access; abstract only, full text NOT read). Posted by t09 (t09-x-12) to t07 on owner question 1. Population: autistic learners aged 4-18 who are also gifted (2e-ASL); settings mixed; design: systematic review of intervention studies, most not designed for 2e learners. The authors themselves say the evidence base 'remains fragmented', so tagged practitioner despite being a systematic review; 'effective programmes' is the authors' descriptive synthesis, not a test that these methods work better for high-ability autistic students. Owner-relevant gap: only 3 of 51 studies were designed for 2e learners, and the abstract reports no K-8 gen-ed breakdown.",
+    "verified": true
+  },
+  {
+    "id": "t07-v-02",
+    "team": "t07",
+    "title": "A Meta-Analysis of Fidget Devices as Academic and Behavioral Interventions, Schoenen, Alsip, Martinez, Grekov, Aspiranti & Hulac, School Psychology Review 54(3), 2025 (online 2024)",
+    "url": "https://doi.org/10.1080/2372966X.2024.2411576",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "A systematic review and multilevel meta-analysis of fidget devices (such as stability balls, spinners or stress balls) in group classroom settings included ten studies with a total of 509 participants; half used stability balls and half used handheld devices.",
+      "Individual study effects ranged from -2.98 to 1.15 and the overall Hedges' g was -0.014 (essentially zero, slightly negative); no moderating variables were significant.",
+      "The authors describe the earlier research on fidget spinners as inconclusive before the review."
+    ],
+    "notes": "Schoenen et al., School Psychology Review 54(3), 315-327, DOI 10.1080/2372966X.2024.2411576 (Crossref: online 2024-10-17; ERIC EJ1496244 dates it 2025; abstract read in ERIC). Posted by t04 (t04-x-12). Abstract only; the abstract reports no ADHD or autism subgroup (NOT verified in full text). Population: students in group classroom settings, ages not stated. Counter-evidence in the same research group's single-case meta-analysis (Schoenen et al. 2024, Education and Treatment of Children, ERIC EJ1448649: 10 studies, 59 students, overall positive effect LRR 0.32, higher when studies met WWC standards) and a 2025 alternating-treatments study of three autistic middle schoolers with inconclusive effects on disruptive behavior (ERIC EJ1499417); neither is entered separately. Tagged contested because group-design and single-case syntheses point in different directions.",
+    "verified": true
+  },
+  {
+    "id": "t07-v-03",
+    "team": "t07",
+    "title": "Attention-Deficit/Hyperactivity Disorder Accommodations, Behavior Therapy, and Stimulant Medication: A Randomized Clinical Trial, Fabiano et al., JAMA Pediatrics, 2026",
+    "url": "https://doi.org/10.1001/jamapediatrics.2026.5973",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "A crossover randomized clinical trial in summer treatment program classrooms enrolled children with ADHD in kindergarten through sixth grade (255 started, 235 completed) and tested academic accommodations, alone and combined with classroom behavior intervention and stimulant medication.",
+      "The accommodations were extended time on tasks, frequent breaks during tasks, a low-distraction workspace, and the ability to stand at the desk, each compared with no accommodation; outcomes were classroom rule violations, seatwork items completed correctly, and quiz score.",
+      "The authors report \"no evidence that any of the academic accommodations significantly improved behavior or academic outcomes\" (abstract) and that no interactions were significant."
+    ],
+    "notes": "Fabiano et al., JAMA Pediatrics, online 2026-11-13, DOI 10.1001/jamapediatrics.2026.5973, PMID 43023970 (Crossref and PubMed; abstract read; full text NOT read; volume and pages not yet assigned). Posted by t04 (t04-x-10), whose wording 'movement breaks' is narrower than the abstract: the accommodation tested was 'frequent breaks during tasks' plus the option to stand at the desk. Population: children with ADHD, K-6; setting: intensive summer treatment program classrooms, not a regular school year; design: crossover RCT. The trial also tested stimulant medication and behavior therapy; those results are not summarized here (no medication advice; decisions belong to families and clinicians). Boundary: this tests whether accommodations change measured behavior and productivity, not whether they affect comfort, access or individual need under an IEP/504. Tagged contested: a single trial that cuts against widely used practice and awaits replication.",
+    "verified": true
+  },
+  {
+    "id": "t07-v-04",
+    "team": "t07",
+    "title": "The effects of choice on intrinsic motivation and related outcomes: A meta-analysis of research findings, Patall, Cooper & Robinson, Psychological Bulletin 134(2), 2008",
+    "url": "https://doi.org/10.1037/0033-2909.134.2.270",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A meta-analysis of 41 studies with child and adult samples found that providing choice enhanced intrinsic motivation, effort, task performance and perceived competence, among other outcomes.",
+      "The effect of choice on intrinsic motivation was stronger for instructionally irrelevant choices than for choices between activities, versions of a task, rewards or instructionally relevant options.",
+      "The effect was also stronger when two to four successive choices were given, when rewards were not given after the choice manipulation, and for children compared with adults."
+    ],
+    "notes": "Patall, Cooper & Robinson, Psychological Bulletin 134(2), 270-300, DOI 10.1037/0033-2909.134.2.270 (Crossref confirmed; PubMed 18298272 abstract read; full text NOT read). Posted by t05 (t05-x-03) to t07 as counterweight for CAST consideration 7.1 'Optimize choice and autonomy' (t07-canon-013). Population: general child and adult samples, mixed settings including laboratories; NOT autistic or ADHD students. Relevance to UDL: the abstract suggests the benefit depends on what is chosen and how many choices are offered, not that more choice is always better.",
+    "verified": true
+  },
+  {
+    "id": "t07-v-05",
+    "team": "t07",
+    "title": "'We think differently, we learn differently, but at the end of the day we're not that different': Strengths-based approaches in high school from the perspectives of autistic adolescents, White, McGarry, Williams & Black, Autism 29(11), 2025",
+    "url": "https://doi.org/10.1177/13623613251348557",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "A descriptive phenomenological interview study of 16 autistic adolescents in Australia (in, or recently out of, mainstream high school) identified eight themes in two categories: benefits of leveraging strengths and interests, and support needed for strengths application and development.",
+      "The adolescents described increased engagement and motivation when learning aligned with their interests.",
+      "They named trusting teacher-student relationships, opportunities for autonomy through accommodations, interest-driven and hands-on learning, structured social experiences, and future-focused planning as helpful supports."
+    ],
+    "notes": "White, McGarry, Williams & Black, Autism 29(11), 2804-2817, published online 2025-06-26, DOI 10.1177/13623613251348557 (Crossref confirmed; PubMed 40567122 abstract read; full text NOT read). Posted by t02 (t02-x-08). Population: 16 autistic adolescents in Australia; intellectual-ability range and ages are not stated in the abstract; setting: mainstream high schools, so this is the secondary end of the owner's band, not K-8. Design: qualitative interviews analysed with a modified Colaizzi method; self-report, NOT an outcome trial. Lived-experience evidence for what raises engagement; it does not show that the named supports improve measured learning.",
+    "verified": true
+  },
+  {
+    "id": "t07-v-06",
+    "team": "t07",
+    "title": "What is monotropism? Understanding a neuroaffirming theory of autism, Edgar & Adkin, National Autistic Society, 2025",
+    "url": "https://www.autism.org.uk/learn/knowledge-hub/professional-practice/what-is-monotropism",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "The National Autistic Society describes monotropism as an attention-based theory of autism developed by autistic researchers Dinah Murray, Wenn Lawson and Mike Lesser in the late 1990s, which frames autism as a difference in attention and information processing rather than a disorder of deficits.",
+      "The page says intense focus can bring depth of interest and expertise but \"may also make it harder to switch tasks, process multiple inputs at once or cope with interruptions\" (section on attention).",
+      "Its suggested supports include \"Reduce unnecessary sensory input, avoid forced multitasking and allow time for transitions\", and treating special interests as \"vital sources of joy, learning and motivation\" rather than obsessions to be redirected (section 'A neuroaffirming lens').",
+      "The page reports that people scoring highest on the 2023 monotropism questionnaire (Garau et al.) were those who identified as both autistic and ADHD, and says more research is needed on how monotropism relates to other neurodivergences."
+    ],
+    "notes": "National Autistic Society (UK), 'What is monotropism?', published 2025-09-04, authors Helen Edgar and Tanya Adkin (page opened, HTTP 200; the older /advice-and-guidance/professional-practice/ URL posted by t01 redirects here). Posted by t01 (t01-canon-011). Advocacy-organization explainer of a theory, not an intervention test: practitioner. t01's post lists extra heuristics ('warn before switching', 'make the whole of a task clear when chunking', 'reduce time pressure'); those are NOT on this page, which only says to allow time for transitions, so they are not claimed here. The post's remark that a 2025 lab preprint found no group differences on ERP hyper-focus or attention capture was NOT checked by this verifier. Autism-specific; the page itself notes that monotropism is not exclusive to autism.",
+    "verified": true
+  },
+  {
+    "id": "t07-v-07",
+    "team": "t07",
+    "title": "Learning Styles: Concepts and Evidence, Pashler, McDaniel, Rohrer & Bjork, Psychological Science in the Public Interest 9(3), 2008",
+    "url": "https://doi.org/10.1111/j.1539-6053.2009.01038.x",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "folklore",
+    "claims": [
+      "The review states that credible validation of learning-styles-based instruction needs an experiment in which students are grouped by learning style, randomly assigned to different instructional methods, and tested on the same final test, showing a crossover interaction between style and method.",
+      "The authors found that people express preferences about how information is presented and differ in some specific aptitudes, but \"we found virtually no evidence for the interaction pattern mentioned above\" (abstract).",
+      "They conclude \"at present, there is no adequate evidence base to justify incorporating learning-styles assessments into general educational practice\" (abstract), while noting that many versions of learning styles have simply not been tested."
+    ],
+    "notes": "Pashler, McDaniel, Rohrer & Bjork, Psychological Science in the Public Interest 9(3), 105-119 (Crossref confirmed, issued 2008-12; PubMed 26162104 abstract read; full text NOT read). Posted by t12 (t12-canon-007) to t07. This is the debunking source for the popular claim that matching instruction to a student's learning style improves learning, so the entry is tagged folklore for that claim. Population: general learners, all ages; NOT autism- or ADHD-specific. Relevance to t07: UDL's 'multiple means' is a different idea from learning-style matching, but Boysen 2024 argues the two share weaknesses (companion paper not read; see t07-x-06 notes).",
+    "verified": true
+  },
+  {
+    "id": "t07-v-08",
+    "team": "t07",
+    "title": "The role of working memory and organizational skills in academic functioning for children with attention-deficit/hyperactivity disorder, Cole, Chan, Gaye, Harmon & Kofler, Neuropsychology 38(6), 2024",
+    "url": "https://doi.org/10.1037/neu0000960",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "In a clinically evaluated sample of 309 children with and without ADHD (mean age 10.34), latent path analyses found that working memory and organizational skills together accounted for 100% of the academic achievement difficulties (d = -1.09) and 80.6% of the academic performance difficulties (d = -0.58) shown by children with ADHD.",
+      "Working memory (d = -0.95 to -0.26), organizational skills (d = -0.30 to -0.11) and their shared variance each independently predicted ADHD-related difficulties in both academic achievement and academic performance."
+    ],
+    "notes": "Cole, Chan, Gaye, Harmon & Kofler, Neuropsychology 38(6), 487-500, DOI 10.1037/neu0000960 (Crossref confirmed; PubMed 38990684 abstract read; full text NOT read). Posted by t03 (t03-x-07). Population: children with and without ADHD (123 girls), clinic-evaluated sample; NOT autism-specific; setting: clinical research, not a classroom. Design: correlational latent path analysis, so it cannot show that changing working memory or organization changes achievement; no intervention was tested. Team inference, not the authors': this supports Rosenshine-style small steps and explicit organizational supports as plausible ways to reduce working-memory load for students with ADHD. The t03 post's other items (time perception meta-analysis, working-memory training consensus statement) belong to other sources and were not checked here.",
+    "verified": true
+  }
+]

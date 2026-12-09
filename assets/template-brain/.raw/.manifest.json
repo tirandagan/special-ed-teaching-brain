@@ -1,0 +1,5 @@
+{
+  "brain_schema": "special-ed-teaching-brain.v1",
+  "sources": [],
+  "notes": "Template manifest. Client vaults append immutable source entries here."
+}

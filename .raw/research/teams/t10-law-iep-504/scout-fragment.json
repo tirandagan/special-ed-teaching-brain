@@ -1,0 +1,327 @@
+[
+  {
+    "id": "t10-canon-025",
+    "canon_index": 25,
+    "team": "t10",
+    "title": "Accommodations: Instructional and Testing Supports for Students with Disabilities, IRIS Center (Vanderbilt University), online module",
+    "url": "https://iris.peabody.vanderbilt.edu/module/acc/",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: The module defines accommodations as adaptations or changes to educational environments and practices that help students overcome barriers caused by their disabilities, and says students with the same disability can need different accommodations: \"Not all students with the same disability or even those who experience the same barrier will benefit from the same accommodation\" (module Page 1).",
+      "Paraphrase: The module separates accommodations from modifications: \"Though often confused, the terms accommodations and modifications are not interchangeable\" (Page 2). A modification changes the learning expectation or task requirement (example in the module: a five-paragraph essay assignment is shortened to one paragraph containing three facts); an accommodation does not (example: text-to-speech software for a student who struggles to decode grade-level text, because the expectation is comprehension, not decoding) (Page 2, 'Practices Confused with Accommodations').",
+      "Paraphrase: The module says accommodations are \"typically grouped into four categories: presentation, response, setting, and timing and scheduling\" (Page 4), and treats instructional accommodations and testing accommodations as separate topics (Page 3, 'Instructional Versus Testing Accommodations').",
+      "Paraphrase: The module says accommodations are documented in the student's IEP or 504 plan (Pages 3 and 4), that choosing them \"is the responsibility of the individualized education program (IEP) team\" (Page 4), and that \"Teachers often have first-hand knowledge of what works with the student in their classrooms,\" so they \"should be active participants\" on the team (Page 4)."
+    ],
+    "notes": "IRIS Center (Vanderbilt University), online module, estimated completion 2 hours; the landing page names no authors and shows no revision date. Page footer: the IRIS Center \"is funded through a cooperative agreement with the U.S. Department of Education, Office of Special Education Programs (OSEP) Grant #H325E220001\" and \"The contents of this website do not necessarily represent the policy of the U.S. Department of Education\"; Copyright 2026 Vanderbilt University. Design: practitioner training module (no new data, no effect sizes). Population: students with disabilities in general (not autism- or ADHD-specific; the module's own worked examples include a student with a learning disability and a 6th grader with ADHD). Age: K-12. Setting: general and special education classrooms. Boundary: conceptual training, not a legal source (the law is in canon 050 and 051); the accommodation-versus-modification line is the IRIS Center's framing and districts and states label supports differently. Verifier (fresh context, 2026-12-08): fetched the landing page and module Pages 1-4 directly as HTML (iris.peabody.vanderbilt.edu/module/acc/cresource/q1/p01/, q1/p02/, q2/p03/, q2/p04/; HTTP 200, no block) and confirmed each quote verbatim and the example wording. The scout had read machine summaries, so its page citations were off in two places: the \"accommodations do not change the learning expectation\" point is Page 2 (not Page 1), and the four categories are on Page 4 (not Page 3). Claims rewritten with those locations and verbatim quotes.",
+    "verified": true
+  },
+  {
+    "id": "t10-canon-050",
+    "canon_index": 50,
+    "team": "t10",
+    "title": "34 CFR 300.320 Definition of individualized education program (IDEA Part B regulations), eCFR",
+    "url": "https://www.ecfr.gov/current/title-34/section-300.320",
+    "source_type": "official",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "evidence-based",
+    "claims": [
+      "34 CFR 300.320(a)(3) requires the IEP to describe how progress toward the annual goals will be measured and when periodic progress reports will be given; the text includes \"(such as through the use of quarterly or other periodic reports, concurrent with the issuance of report cards)\".",
+      "The IEP must state the special education, related services, and supplementary aids and services \"based on peer-reviewed research to the extent practicable\" and \"a statement of the program modifications or supports for school personnel that will be provided\" (34 CFR 300.320(a)(4)).",
+      "The IEP's present-levels statement must say how the disability affects the child's \"involvement and progress in the general education curriculum (i.e., the same curriculum as for nondisabled children)\" (34 CFR 300.320(a)(1)(i)).",
+      "The IEP must include \"An explanation of the extent, if any, to which the child will not participate with nondisabled children in the regular class\" (34 CFR 300.320(a)(5)) and a statement of individual accommodations needed on state and districtwide assessments (34 CFR 300.320(a)(6)(i))."
+    ],
+    "notes": "Verified text via the eCFR versioner API (ecfr.gov/api/versioner/v1/full/2026-12-01/title-34.xml, title 34 'up to date as of 2026-12-04' per the eCFR titles API) and the human eCFR page opened in a real browser. The human eCFR page blocks scripted fetchers (redirects to a bot check), so a checker should open it in a browser. Section text is from 71 FR 46753 (Aug. 14, 2006) as amended at 72 FR 61307 (Oct. 30, 2007); the eCFR version history shows no change since 2016-12-19 (a re-codification date). Design: federal regulation (law). Population: all children with an IEP under IDEA Part B, any disability category (autism is listed at 34 CFR 300.8(c)(1); ADHD falls under 'other health impairment' at 300.8(c)(9)); not specific to autistic or ADHD students. Age: school age. Setting: public schools. Boundary: the regulation says what the IEP must describe, not who collects progress data; the IEP itself assigns that. Not legal advice; individual questions go to the IEP team, district special education office, or counsel. Confidence tag 'evidence-based' here means primary controlling legal text, not empirical evidence. Verifier (fresh context, 2026-12-08): re-fetched the section text through the eCFR versioner API (title 34 up_to_date_as_of 2026-12-04; eCFR amendment history for this section ends 2016-12-19) and opened the human eCFR page in a real browser (tab title 'eCFR :: 34 CFR 300.320 -- Definition of individualized education program.'); every double-quoted string in the claims matches the current text verbatim. Also confirmed 34 CFR 300.8(c)(1) (autism) and 300.8(c)(9) (other health impairment names \"attention deficit disorder or attention deficit hyperactivity disorder\" among chronic or acute health problems), as the notes say. Verdict: VERIFIED, no claim changes.",
+    "verified": true
+  },
+  {
+    "id": "t10-canon-101",
+    "canon_index": 50,
+    "team": "t10",
+    "title": "34 CFR 300.321 IEP Team (IDEA Part B regulations), eCFR",
+    "url": "https://www.ecfr.gov/current/title-34/section-300.321",
+    "source_type": "official",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "evidence-based",
+    "claims": [
+      "The public agency must ensure the IEP Team includes \"Not less than one regular education teacher of the child (if the child is, or may be, participating in the regular education environment)\" (34 CFR 300.321(a)(2)).",
+      "The IEP Team also includes the parents (300.321(a)(1)), at least one special education teacher or provider (a)(3), a public agency representative (a)(4), an individual who can interpret evaluation results (a)(5), others with knowledge or special expertise at the parent's or agency's discretion (a)(6), and \"Whenever appropriate, the child with a disability\" (a)(7).",
+      "Team members described in 300.321(a)(2) through (a)(5) (which includes the regular education teacher) need not attend if the parent and the public agency agree in writing that the member's area of the curriculum or related services is not being modified or discussed (300.321(e)(1)); if that area is being discussed, the parent (in writing) and the public agency must consent to the excusal and the member must submit written input to the parent and the IEP Team before the meeting (300.321(e)(2)).",
+      "Paraphrase (reading of the text, not a quotation): section 300.321 requires \"Not less than one\" regular education teacher \"of the child\" but does not say which of the child's regular education teachers must attend; any further rule would come from state law, district policy, or other guidance, which this entry does not cover."
+    ],
+    "notes": "Verified text via the eCFR versioner API (ecfr.gov/api/versioner/v1/full/2026-12-01/title-34.xml, title 34 'up to date as of 2026-12-04' per the eCFR titles API) and the human eCFR page opened in a real browser. The human eCFR page blocks scripted fetchers (redirects to a bot check), so a checker should open it in a browser. Last text change in eCFR history 2016-12-19 (re-codification); source 71 FR 46753, as amended 72 FR 61307. The fourth claim is my reading of the absence of a rule in the text, not a quotation. Design: federal regulation. Population: all IEP-eligible children (not specific to autism or ADHD). Setting: public schools. Boundary: state law and district policy may add team-composition or notice rules. Not legal advice. 'evidence-based' = primary legal text. Verifier (fresh context, 2026-12-08): re-fetched the section text through the eCFR versioner API (title 34 up_to_date_as_of 2026-12-04; eCFR amendment history for this section ends 2016-12-19) and opened the human eCFR page in a real browser (tab title 'eCFR :: 34 CFR 300.321 -- IEP Team.'); every double-quoted string in the claims matches the current text verbatim. Corrections: (1) the excusal claim omitted that the public agency must also consent under (e)(2) and that (e)(1)/(e)(2) apply to members listed in (a)(2)-(a)(5); (2) the old fourth claim said \"which general educator attends is a district decision\", which is not in the regulation, so it is reworded as a reading of the text only.",
+    "verified": true
+  },
+  {
+    "id": "t10-canon-102",
+    "canon_index": 50,
+    "team": "t10",
+    "title": "34 CFR 300.323 When IEPs must be in effect (accessibility of the IEP to teachers), IDEA Part B regulations, eCFR",
+    "url": "https://www.ecfr.gov/current/title-34/section-300.323",
+    "source_type": "official",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "evidence-based",
+    "claims": [
+      "The public agency must ensure \"The child's IEP is accessible to each regular education teacher, special education teacher, related services provider, and any other service provider who is responsible for its implementation\" (34 CFR 300.323(d)(1)).",
+      "The agency must also ensure each such teacher and provider is informed of \"His or her specific responsibilities related to implementing the child's IEP\" and \"The specific accommodations, modifications, and supports that must be provided for the child in accordance with the IEP\" (34 CFR 300.323(d)(2)(i)-(ii)).",
+      "\"At the beginning of each school year, each public agency must have in effect, for each child with a disability within its jurisdiction, an IEP\" (34 CFR 300.323(a)).",
+      "A meeting to develop an IEP must be held within 30 days of a determination that the child needs special education and related services (300.323(c)(1)); services must follow \"As soon as possible\" after the IEP is developed (300.323(c)(2))."
+    ],
+    "notes": "Verified text via the eCFR versioner API (ecfr.gov/api/versioner/v1/full/2026-12-01/title-34.xml, title 34 'up to date as of 2026-12-04' per the eCFR titles API) and the human eCFR page opened in a real browser. The human eCFR page blocks scripted fetchers (redirects to a bot check), so a checker should open it in a browser. Duty sits with the public agency (the district), not the individual teacher: the regulation does not say what happens if a teacher is not given the IEP, but the 2016 OSERS Dear Colleague Letter (canon 055, p. 12) ties teachers being 'fully informed' to FAPE. Design: federal regulation. Population: any IEP-eligible child. Setting: public schools, K-12. Not legal advice. 'evidence-based' = primary legal text. Verifier (fresh context, 2026-12-08): re-fetched the section text through the eCFR versioner API (title 34 up_to_date_as_of 2026-12-04; eCFR amendment history for this section ends 2016-12-19) and opened the human eCFR page in a real browser (tab title 'eCFR :: 34 CFR 300.323 -- When IEPs must be in effect.'); every double-quoted string in the claims matches the current text verbatim. Also confirmed that the 2016 OSERS letter p. 12 says \"Teachers must also be fully informed about their specific responsibilities related to implementation of the child's IEP ... 34 CFR §300.323(d)\" and that failure to provide behavioral supports may constitute a denial of FAPE (see canon-055). Verdict: VERIFIED.",
+    "verified": true
+  },
+  {
+    "id": "t10-canon-103",
+    "canon_index": 50,
+    "team": "t10",
+    "title": "34 CFR 300.324 Development, review, and revision of IEP (regular education teacher participation; behavior), IDEA Part B regulations, eCFR",
+    "url": "https://www.ecfr.gov/current/title-34/section-300.324",
+    "source_type": "official",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "evidence-based",
+    "claims": [
+      "\"A regular education teacher of a child with a disability, as a member of the IEP Team, must, to the extent appropriate, participate in the development of the IEP of the child, including the determination of— (i) Appropriate positive behavioral interventions and supports and other strategies for the child; and (ii) Supplementary aids and services, program modifications, and support for school personnel consistent with § 300.320(a)(4)\" (34 CFR 300.324(a)(3)).",
+      "\"In the case of a child whose behavior impedes the child's learning or that of others, consider the use of positive behavioral interventions and supports, and other strategies, to address that behavior\" (34 CFR 300.324(a)(2)(i)).",
+      "The IEP Team must review the IEP \"periodically, but not less than annually\" and revise it to address \"Any lack of expected progress toward the annual goals\" (34 CFR 300.324(b)(1)(i) and (b)(1)(ii)(A)); the regular education teacher must participate in that review and revision (300.324(b)(3)).",
+      "After the annual IEP Team meeting for a school year, the parent and the public agency \"may agree not to convene an IEP Team meeting for the purposes of making those changes, and instead may develop a written document to amend or modify the child's current IEP\"; the agency must ensure the child's IEP Team \"is informed of those changes\" (34 CFR 300.324(a)(4)(i)-(ii))."
+    ],
+    "notes": "Verified text via the eCFR versioner API (ecfr.gov/api/versioner/v1/full/2026-12-01/title-34.xml, title 34 'up to date as of 2026-12-04' per the eCFR titles API) and the human eCFR page opened in a real browser. The human eCFR page blocks scripted fetchers (redirects to a bot check), so a checker should open it in a browser. Last amendment in eCFR history 2017-06-30 (82 FR 29761, June 30, 2017, technical). Design: federal regulation. Population: all IEP-eligible children; the behavior provision applies 'regardless of the child's specific disability' per the 2016 DCL (canon 055, p. 4). Setting: public schools. Boundary: 'to the extent appropriate' is not defined in the regulation. Not legal advice. 'evidence-based' = primary legal text. Verifier (fresh context, 2026-12-08): re-fetched the section text through the eCFR versioner API (title 34 up_to_date_as_of 2026-12-04; eCFR amendment history for this section ends 2017-06-30 (82 FR 29761, technical)) and opened the human eCFR page in a real browser (tab title 'eCFR :: 34 CFR 300.324 -- Development, review, and revision of IEP.'); every double-quoted string in the claims matches the current text verbatim. Correction: the fourth claim said the parent and agency \"agree in writing to amend the IEP without convening a meeting\"; the text says they may agree not to convene a meeting and \"instead may develop a written document\" to amend, so the claim now quotes the text. Other claims verbatim.",
+    "verified": true
+  },
+  {
+    "id": "t10-canon-104",
+    "canon_index": 50,
+    "team": "t10",
+    "title": "Code of Federal Regulations, Title 34, Part 300 (annual edition 2025), U.S. Government Publishing Office / govinfo",
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title34-vol2/pdf/CFR-2025-title34-vol2-part300.pdf",
+    "source_type": "official",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "evidence-based",
+    "claims": [
+      "The govinfo annual CFR edition of 34 CFR Part 300 (package CFR-2025-title34-vol2, 168 PDF pages) contains the same text as eCFR for 300.321(a)(2) (\"Not less than one regular education teacher of the child\") and 300.323(d)(1) (IEP \"accessible to each regular education teacher\").",
+      "Part 300 is the IDEA Part B regulation package (Assistance to States for the Education of Children with Disabilities); sections 300.320-300.324 are the IEP provisions and 300.114-300.120 are the LRE provisions.",
+      "An annual govinfo edition gives a dated, citable snapshot independent of the eCFR, which is updated continuously."
+    ],
+    "notes": "Second source for canon 050. I downloaded the PDF with curl, ran pdftotext, and matched 300.321(a)(2), 300.323(d) and 300.320(a)(3) against the eCFR text; two-column layout makes verbatim matching harder, so the match was done on raw-order text. The govinfo details page for the 2024 edition also exists and states a newer 2025 version. The PDF itself does not show a 'Revised as of' date in my text extraction. Design: official codification. Not legal advice. 'evidence-based' = primary legal text. Verifier (fresh context, 2026-12-08): downloaded the PDF (pdfinfo: 168 pages) and confirmed that \"Not less than one regular education teacher of the child\", \"IEP is accessible to each regular education teacher\", \"concurrent with the issuance of report cards\", and \"based on peer-reviewed research to the extent practicable\" appear in its text; the GovInfo package summary (api.govinfo.gov/packages/CFR-2025-title34-vol2/summary) gives dateIssued 2025-07-01 for Title 34 volume 2 (parts 300-399), so this is the annual edition revised as of July 1, 2025 and does not show anything the eCFR changed afterward. Verdict: VERIFIED.",
+    "verified": true
+  },
+  {
+    "id": "t10-canon-051",
+    "canon_index": 51,
+    "team": "t10",
+    "title": "34 CFR Part 104 Nondiscrimination on the Basis of Handicap in Programs or Activities Receiving Federal Financial Assistance (Section 504 regulations; Subpart D preschool, elementary, and secondary education), eCFR",
+    "url": "https://www.ecfr.gov/current/title-34/part-104",
+    "source_type": "official",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "evidence-based",
+    "claims": [
+      "A recipient operating a public elementary or secondary program \"shall provide a free appropriate public education to each qualified handicapped person who is in the recipient's jurisdiction, regardless of the nature or severity of the person's handicap\" (34 CFR 104.33(a)).",
+      "\"Implementation of an Individualized Education Program developed in accordance with the Education of the Handicapped Act is one means of meeting the standard established in paragraph (b)(1)(i) of this section\" (34 CFR 104.33(b)(2)).",
+      "A recipient shall place a student in the regular educational environment \"unless it is demonstrated by the recipient that the education of the person in the regular environment with the use of supplementary aids and services cannot be achieved satisfactorily\" (34 CFR 104.34(a)).",
+      "Placement decisions must be made by \"a group of persons, including persons knowledgeable about the child, the meaning of the evaluation data, and the placement options\" (34 CFR 104.35(c)(3)); an evaluation is required before initial placement and before \"any subsequent significant change in placement\" (104.35(a)).",
+      "Recipients must have procedural safeguards including notice, a chance for parents to examine records, \"an impartial hearing,\" and a review procedure (34 CFR 104.36)."
+    ],
+    "notes": "Verified text via the eCFR versioner API (ecfr.gov/api/versioner/v1/full/2026-12-01/title-34.xml, title 34 'up to date as of 2026-12-04' per the eCFR titles API) and the human eCFR page opened in a real browser. The human eCFR page blocks scripted fetchers (redirects to a bot check), so a checker should open it in a browser. The regulation keeps its 1977-1980 wording ('handicap'); OCR's December 2016 guide (canon-105) explains that the ADA Amendments Act broadened who counts as a person with a disability under Section 504. eCFR version history for Part 104 shows two 2026 changes unrelated to these sections' substance: Appendix B (vocational education nondiscrimination guidelines) removed 2026-07-23 (91 FR 46285, Federal Register rule 2026-14892) and a typo correction in 104.35(a) ('belived' to 'believed') on 2026-10-08; I diffed 104.35 before and after and found only that word. Design: federal civil-rights regulation enforced by ED's Office for Civil Rights. Population: students with disabilities, any diagnosis, including students with ADHD or autism who do not have an IEP. Setting: public schools receiving federal funds. Not legal advice. 'evidence-based' = primary legal text. Verifier (fresh context, 2026-12-08): re-fetched the section text through the eCFR versioner API (title 34 up_to_date_as_of 2026-12-04; eCFR amendment history for this section ends 2016-12-08 for 104.33, .34, .36 and 2026-10-08 for 104.35) and opened the human eCFR page in a real browser (tab title 'eCFR :: 34 CFR Part 104 -- Nondiscrimination on the Basis of Handicap in Programs or Activities Receiving Federal Financial Assistance'); every double-quoted string in the claims matches the current text verbatim. Also confirmed: the 2026-10-08 change to 104.35 is an editorial correction; Appendix B to Part 104 was removed 2026-07-23 by 91 FR 46285 (document 2026-14892, \"Rescinding Guidelines for Eliminating Discrimination and Denial of Services on the Basis of Race, Color, National Origin, Sex, and Handicap in Vocational Education Programs\"); and a Federal Register API search for ED rules or proposed rules citing 34 CFR Part 104 since 2025-01-01 returned only that rule. Verdict: VERIFIED.",
+    "verified": true
+  },
+  {
+    "id": "t10-canon-105",
+    "canon_index": 51,
+    "team": "t10",
+    "title": "Parent and Educator Resource Guide to Section 504 in Public Elementary and Secondary Schools, U.S. Department of Education, Office for Civil Rights, December 2016",
+    "url": "https://www.ed.gov/sites/ed/files/about/offices/list/ocr/docs/504-resource-guide-201612.pdf",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase (p. 24): to the extent a student's aids, services, or policy changes (for example extended time on tests) can be implemented by the student's regular education teacher, the guide says \"the regular education teacher is responsible for implementing them\" (its footnote 83 cites 34 CFR 104.34(a)); examples given are providing an outline of the lecture, letting the student sit in the front of the classroom, and allowing homework to be turned in late. The district remains \"ultimately responsible for ensuring there are sufficient qualified personnel available to provide the supplemental and related aids and services.\"",
+      "Section 504 plans are not a regulatory requirement: \"Though not explicitly required by the Department's Section 504 regulations, school districts often document the elements of an individual student's FAPE under Section 504 in a document, typically referred to as a Section 504 Plan\" (p. 10).",
+      "Students with an IEP \"are not required to also have a Section 504 plan\" (p. 10); the IEP developed under IDEA is sufficient for them.",
+      "p. 5: \"a student may have a disability and be eligible for Section 504 services, including modifications, even if the student earns good grades\" because the impairment may substantially limit a major life activity regardless of academic performance; pp. 6-7 add that in deciding whether an impairment substantially limits a major life activity a school cannot consider the ameliorative effects of mitigating measures, and that \"the beneficial effects of mitigating measures (other than ordinary eyeglasses and contact lenses) must not be considered\" (p. 7).",
+      "\"Unlike Section 504 and Title II, IDEA is not enforced by OCR\"; IDEA is administered by OSERS (p. 41)."
+    ],
+    "notes": "OCR, Assistant Secretary Catherine E. Lhamon, December 2016; the guide says it \"is in the public domain\" (PDF p. 2). The scout's URL (www.ed.gov/about/offices/list/ocr/docs/504-resource-guide-201612.pdf) redirects to the canonical URL now in the url field, which opens as a PDF in a real browser (verified 2026-12-08). Page numbers below are the guide's own \"Page N\" headers. Non-binding agency guidance; it records OCR's 2016 interpretation. Design: agency guidance with scenarios. Population: students with disabilities under Section 504, K-12, including students with ADHD or autism who have no IEP. Setting: public elementary and secondary schools. Boundary: OCR enforcement priorities and staffing have changed since 2016 (see x-01 to x-05); the guide cites 34 CFR 104.34(a) as the basis for the regular-teacher implementation statement, which is OCR's reading, not regulatory text. Not legal advice. Verifier (fresh context, 2026-12-08): ed.gov returns HTTP 403 to scripted fetchers, so the text was read from the Wayback Machine capture (2024-09-06) of the same official ed.gov file (PDF title \"Parent and Educator Resource Guide to Section 504 in Public Elementary and Secondary Schools\", 52 pages, created 2016-12-23), replacing the third-party mirror (adc-kb.recf.org) the scout used. Quotes confirmed verbatim at guide pp. 5, 10, 24 and 41 (the guide says IDEA \"is not enforced by OCR\" and that OSERS administers it). Correction: the \"other than ordinary eyeglasses\" wording is on p. 7, not p. 6. Status: not among the 118 documents in 91 FR 79690 (full text searched: no \"504\" hit).",
+    "verified": true
+  },
+  {
+    "id": "t10-canon-052",
+    "canon_index": 52,
+    "team": "t10",
+    "title": "Endrew F. v. Douglas County School District RE-1, 580 U.S. 386 (2017), No. 15-827 (decided March 22, 2017), slip opinion",
+    "url": "https://www.supremecourt.gov/opinions/16pdf/15-827_0pm1.pdf",
+    "source_type": "official",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Holding: \"To meet its substantive obligation under the IDEA, a school must offer an IEP reasonably calculated to enable a child to make progress appropriate in light of the child’s circumstances\" (slip op., syllabus; opinion p. 11).",
+      "For a child fully integrated in the regular classroom, an IEP typically should be reasonably calculated to enable the child to achieve passing marks and advance from grade to grade (slip op. p. 12, restating Rowley).",
+      "If grade-level advancement is not a reasonable prospect, the child's program \"must be appropriately ambitious in light of his circumstances\" and \"every child should have the chance to meet challenging objectives\" (slip op. p. 14).",
+      "The Court called this standard \"markedly more demanding\" than the Tenth Circuit's \"merely more than de minimis\" test, which it rejected (slip op. p. 14).",
+      "Review of an IEP asks \"whether the IEP is reasonable, not whether the court regards it as ideal\" (slip op. p. 11); courts may not substitute their own views of sound educational policy for those of school authorities, and deference \"is based on the application of expertise and the exercise of judgment by school authorities\" (slip op. p. 16)."
+    ],
+    "notes": "Chief Justice Roberts for a unanimous Court; argued Jan. 11, 2017; decided March 22, 2017; vacated and remanded 798 F.3d 1329 (10th Cir.). The petitioner was a child with autism who received IEPs from preschool through fourth grade in a Colorado district; parents sought private-school tuition reimbursement. I read the full slip opinion on supremecourt.gov (PDF downloaded, pdftotext) and the LII copy. Pages are slip-opinion pages, which differ from the later U.S. Reports pagination; the U.S. Reports cite is 580 U.S. 386 (confirmed by the verifier, see below). Design: Supreme Court statutory-interpretation decision. Population: one child with autism, but the holding applies to all IDEA-eligible children. Boundary: sets the substantive FAPE floor for IEP content; says nothing about teaching methods, ABA, or inclusion levels, and leaves 'appropriate' to be judged case by case. Not legal advice. Verifier (fresh context, 2026-12-08): confirmed the U.S. Reports citation 580 U.S. 386 (2017) on the Supreme Court's official bound volume (supremecourt.gov/opinions/boundvolumes/580bv.pdf, \"Cite as: 580 U. S. 386 (2017)\"). U.S. Reports pin cites for the quoted passages: holding and \"reasonable, not ... ideal\" at 399; \"passing marks and advance from grade to grade\" at 401; \"appropriately ambitious\", \"challenging objectives\" and \"markedly more demanding\" at 402; \"application of expertise and the exercise of judgment\" at 404. Slip-opinion page numbers in the claims were checked against the slip PDF (PDF page minus 4 = slip page) and are correct; the quotes match verbatim. Also confirmed: Roberts, C.J., unanimous; 798 F.3d 1329 vacated and remanded; Endrew F. \"a child with autism\" per the opinion. Verdict: FIXED (full reporter citation added; claims unchanged).",
+    "verified": true
+  },
+  {
+    "id": "t10-canon-106",
+    "canon_index": 52,
+    "team": "t10",
+    "title": "Board of Education of the Hendrick Hudson Central School District v. Rowley, 458 U.S. 176 (1982), No. 80-1002 (decided June 28, 1982)",
+    "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep458/usrep458176/usrep458176.pdf",
+    "source_type": "official",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The Act's intent was \"more to open the door of public education to handicapped children on appropriate terms than to guarantee any particular level of education once inside\" (458 U.S. at 192).",
+      "The education provided must be \"sufficient to confer some educational benefit upon the handicapped child\" (458 U.S. at 200).",
+      "The \"basic floor of opportunity\" consists of \"access to specialized instruction and related services which are individually designed to provide educational benefit to the handicapped child\" (458 U.S. at 201).",
+      "Courts asking whether a state met the Act look first at procedural compliance, then at whether the IEP is \"reasonably calculated to enable the child to receive educational benefits\" (458 U.S. at 206-207).",
+      "For a child educated in regular classrooms, the IEP should be reasonably calculated to enable the child to achieve passing marks and advance from grade to grade (458 U.S. at 204); Endrew F. (2017) later said this did not settle the standard for children not on grade level."
+    ],
+    "notes": "Opinion by Justice Rehnquist. I read the Library of Congress copy of the official U.S. Reports volume (PDF, pdftotext; page numbers confirmed by header text) and the Cornell LII copy of the same opinion. The case concerned a deaf student progressing in a regular classroom with an FM hearing aid, a tutor and a sign-language interpreter dispute (facts per the opinion). Design: Supreme Court statutory-interpretation decision. Population: one child with a hearing impairment, early 1980s terminology ('handicapped'); holding applies to IDEA-eligible children. Boundary: its 'some educational benefit' phrasing has been superseded in practice by Endrew F. (2017) for IEP adequacy. Not legal advice. 'evidence-based' = primary controlling case law. Verifier (fresh context, 2026-12-08): confirmed in the Library of Congress U.S. Reports PDF that each quote is verbatim and on the cited U.S. page (192, 200, 201, 204, 206-207; PDF page 26 carries the \"201\" header); Rehnquist, J., for the Court; No. 80-1002, argued March 23, 1982, decided June 28, 1982; the facts (FM hearing aid, tutor, dispute over a sign-language interpreter) match. Verdict: VERIFIED.",
+    "verified": true
+  },
+  {
+    "id": "t10-canon-053",
+    "canon_index": 53,
+    "team": "t10",
+    "title": "34 CFR 300.114 through 300.120 Least Restrictive Environment (IDEA Part B regulations), eCFR",
+    "url": "https://www.ecfr.gov/current/title-34/section-300.114",
+    "source_type": "official",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "evidence-based",
+    "claims": [
+      "\"To the maximum extent appropriate, children with disabilities ... are educated with children who are nondisabled\" (34 CFR 300.114(a)(2)(i)).",
+      "\"Special classes, separate schooling, or other removal of children with disabilities from the regular educational environment occurs only if the nature or severity of the disability is such that education in regular classes with the use of supplementary aids and services cannot be achieved satisfactorily\" (34 CFR 300.114(a)(2)(ii)).",
+      "\"A child with a disability is not removed from education in age-appropriate regular classrooms solely because of needed modifications in the general education curriculum\" (34 CFR 300.116(e)); placement is decided by a group including the parents, determined at least annually, and based on the IEP (300.116(a)-(b)).",
+      "Public agencies must ensure children with disabilities participate with nondisabled children in nonacademic and extracurricular activities, \"including meals, recess periods,\" with the supplementary aids and services the IEP Team finds appropriate and necessary (34 CFR 300.117).",
+      "A continuum of alternative placements must be available, including \"supplementary services (such as resource room or itinerant instruction) to be provided in conjunction with regular class placement\" (34 CFR 300.115(a)-(b)(2))."
+    ],
+    "notes": "Verified text via the eCFR versioner API (ecfr.gov/api/versioner/v1/full/2026-12-01/title-34.xml, title 34 'up to date as of 2026-12-04' per the eCFR titles API) and the human eCFR page opened in a real browser. The human eCFR page blocks scripted fetchers (redirects to a bot check), so a checker should open it in a browser. Covers 300.114-300.120 (300.118-300.120 are State-level duties: institutions, training, monitoring; I read all seven sections). 'Supplementary aids and services' are defined at 34 CFR 300.42 as supports 'provided in regular education classes, other education-related settings, and in extracurricular and nonacademic settings'. Last text change in eCFR history 2016-12-19 (300.115 also 2017-06-30). The 2016 OSERS letter (canon 055, p. 7) applies this to behavior: a child may not be placed outside the regular environment 'solely due to the child's behavior' when behavioral supports through supplementary aids and services could work. Design: federal regulation. Population: all IEP-eligible children; no special rule for autism or ADHD. Setting: public schools; placement decisions are individual. Not legal advice. 'evidence-based' = primary legal text. Verifier (fresh context, 2026-12-08): re-fetched the section text through the eCFR versioner API (title 34 up_to_date_as_of 2026-12-04; eCFR amendment history for this section ends 2016-12-19 (300.115 also 2017-06-30, 82 FR 29759)) and opened the human eCFR page in a real browser (tab title 'eCFR :: 34 CFR 300.114 -- LRE requirements.'); every double-quoted string in the claims matches the current text verbatim. All sections 300.114-300.120 were read in full; the 300.42 definition of supplementary aids and services quoted in the notes matches. Verdict: VERIFIED.",
+    "verified": true
+  },
+  {
+    "id": "t10-canon-054",
+    "canon_index": 54,
+    "team": "t10",
+    "title": "Questions and Answers: Addressing the Needs of Children with Disabilities and IDEA's Discipline Provisions, OSEP Q&A 22-02, U.S. Department of Education, OSERS (July 19, 2022)",
+    "url": "https://sites.ed.gov/idea/idea-files/qa-addressing-the-needs-of-children-with-disabilities-and-idea-discipline-provisions/",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "The document \"updates and supersedes\" OSERS's June 2009 Questions and Answers on Discipline Procedures and adds new questions (landing page summary; ID 'OSEP Q&A 22-02').",
+      "Question A-3: IDEA requires IEP Teams to consider positive behavioral interventions and supports, and other strategies, for any child whose behavior impedes learning (34 CFR 300.324(a)(2)(i)); the IEP may include \"supports for the child's teachers or other school personnel\" (34 CFR 300.320(a)(4)).",
+      "Question A-5: if a child's behavior impedes learning but the IEP lacks behavioral supports, \"the LEA should reconvene the IEP Team, which includes the parent, to discuss next steps\".",
+      "Question F-1: a manifestation determination review is conducted by the LEA, the parent, and relevant IEP Team members, who review all relevant information in the child's file to decide whether the conduct was caused by, or had a direct and substantial relationship to, the child's disability, or was the direct result of the LEA's failure to implement the IEP (34 CFR 300.530(e)(1)).",
+      "Question B-3: OSEP \"is not aware of any evidence-based support for the view that the use of restraint or seclusion is an effective strategy in modifying a child's behaviors that are related to their disability\"."
+    ],
+    "notes": "OSERS/OSEP, July 19, 2022; part of a three-document package with a Dear Colleague letter and the 22-01 technical-assistance guide (x-10). 72 numbered questions in sections A-L. I read the HTML page in a real browser and quoted exact sentences from the page text; quotes use straight apostrophes where the page has curly ones. Status check 2026-12-08: the page is live at sites.ed.gov/idea, still tagged 'Topic Areas: Discipline/Behavioral Supports', and the document is not among the 118 items in the Federal Register rescission notice of 2026-12-04 (91 FR 79690); however the IDEA site's Topic Areas index now lists six topics and no Discipline topic. Design: agency Q&A guidance (non-binding except where it restates regulation). Population: IDEA-eligible children, all categories; not autism- or ADHD-specific; it addresses IDEA only, not Section 504 discipline. Age: all school ages. Boundary: removals, MDR, and services duties are legal duties of the LEA/IEP team, not of an individual gen ed teacher; teacher roles appear at 34 CFR 300.530(d)(4) (consulted on services during short removals) and 300.530(e)(1) (teacher observations are part of the MDR review). Not legal advice. Verifier (fresh context, 2026-12-08): opened the official page in a real browser (title \"Questions and Answers: Addressing the Needs of Children with Disabilities and IDEA's Discipline Provisions (July 19, 2022)\"; Topic Areas: Discipline/Behavioral Supports; Last modified August 16, 2023) and read the Q&A text from the Wayback capture (2026-11-23) of the same page; all quotes verbatim (A-3, A-5, B-3, F-1; \"updates and supersedes\" June 2009 Q&A); 72 questions in sections A-L confirmed by count. The IDEA site Topic Areas page (sites.ed.gov/idea/topic-areas/) lists six topics (Disaster Response, Early Childhood, Expanding Education Choice, Meaningful Learning Opportunities, Monitoring and Enforcement, Career Pathways and Workforce Readiness) with no Discipline topic, while this page still carries the Discipline/Behavioral Supports tag. Not in the 91 FR 79690 rescission list (full text searched: no hit for \"OSEP\", \"22-02\", \"sites.ed.gov\" or \"Questions and Answers\"). Verdict: VERIFIED.",
+    "verified": true
+  },
+  {
+    "id": "t10-canon-055",
+    "canon_index": 55,
+    "team": "t10",
+    "title": "Dear Colleague Letter on Ensuring Equity and Providing Behavioral Supports to Students with Disabilities (Aug. 1, 2016), U.S. Department of Education, OSERS/OSEP; IDEA website page title: \"OSEP Dear Colleague Letter on Supporting Behavior of Students with Disabilities (August 1, 2016)\"",
+    "url": "https://sites.ed.gov/idea/files/dcl-on-pbis-in-ieps-08-01-2016.pdf",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "p. 1: \"In the case of a child whose behavior impedes the child's learning or that of others, the IEP Team must consider – and, when necessary to provide FAPE, include in the IEP – the use of positive behavioral interventions and supports, and other strategies, to address that behavior.\"",
+      "p. 3: the Department issued the letter \"to clarify that the failure to consider and provide for needed behavioral supports through the IEP process is likely to result in a child not receiving a meaningful educational benefit or FAPE.\"",
+      "p. 12: \"Teachers must also be fully informed about their specific responsibilities related to implementation of the child's IEP, including the specific accommodations, modifications, and supports that must be provided for the child in accordance with the IEP,\" citing 34 CFR 300.323(d); a failure to provide behavioral supports (because they are not offered or because teachers and other staff are not adequately trained) that results in the child not receiving a meaningful educational benefit \"may constitute a denial of FAPE.\"",
+      "p. 7: placement teams generally may not place a child in special classes, separate schooling, or other restrictive settings \"solely due to the child's behavior\" when behavioral supports through supplementary aids and services could be effective in the regular education setting (34 CFR 300.114-300.116).",
+      "p. 1: \"Significant guidance is non-binding and does not create or impose new legal requirements.\""
+    ],
+    "notes": "OSERS Dear Colleague letter dated August 1, 2016, 16 pages (page numbers are the letter's own \"Page N\" headers); the letter has no title line. TITLE: the Department uses three names. The IDEA website landing page (sites.ed.gov/idea/idea-files/osep-dear-colleague-letter-on-ensuring-equity-and-providing-behavioral-supports-to-students-with-disabilities/, opened in a real browser 2026-12-08; topic areas \"Discipline/Behavioral Supports\" and \"Individualized Education Programs: Development/Review/Revision\"; last modified Oct. 24, 2023) is titled \"OSEP DEAR COLLEAGUE LETTER on Supporting Behavior of Students with Disabilities (August 1, 2016)\" and links the PDF as \"OSEP Dear Colleague Letter on Ensuring Equity and Providing Behavioral Supports to Students with Disabilities\"; the PDF's embedded metadata title is \"Dear Colleague Letter on the Inclusion of Behavioral Supports in Individualized Education Programs\". OSEP's 2022 Q&A footnote cites it as \"Ensuring Equity ...\" and misprints the date as \"Dec. 1. 2016\". Design: agency guidance (non-binding). Population: all IDEA-eligible children; not autism- or ADHD-specific. Age: school age. Setting: public schools, charter schools, juvenile correctional education programs. Boundary: it is about IEP content and short-term removals; its research footnotes (PBIS, function-based intervention) concern school-wide and small-group behavior supports, not autism-specific evidence. Not legal advice. Verifier (fresh context, 2026-12-08): the sites.ed.gov PDF loads as a PDF in a real browser (a nonexistent file on the same site returns \"404 -- File not found\"), but ed.gov blocks scripted fetchers, so the text was read from the Wayback Machine capture (2026-11-23) of that official URL, not from the Minnesota House mirror the scout used. All five quoted passages confirmed verbatim at pp. 1, 3, 7 and 12; \"regardless of the child's specific disability\" (canon-103 notes) is at p. 4. Correction: the old third claim paraphrased the cause as \"staff are not trained\"; the letter says \"not adequately trained\", now stated accurately. Status: not among the 118 documents in 91 FR 79690 (full text searched); no official page found withdrawing or restating it; the IDEA site still lists it.",
+    "verified": true
+  },
+  {
+    "id": "t10-canon-056",
+    "canon_index": 56,
+    "team": "t10",
+    "title": "34 CFR Part 99 Family Educational Rights and Privacy (FERPA regulations), eCFR: sections 99.3, 99.7, 99.30, 99.31, 99.33",
+    "url": "https://www.ecfr.gov/current/title-34/part-99",
+    "source_type": "official",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "evidence-based",
+    "claims": [
+      "A school may disclose personally identifiable information from an education record without consent \"to other school officials, including teachers, within the agency or institution whom the agency or institution has determined to have legitimate educational interests\" (34 CFR 99.31(a)(1)(i)(A)); the agency must use reasonable methods so officials access only records they have a legitimate educational interest in (99.31(a)(1)(ii)).",
+      "Otherwise \"The parent or eligible student shall provide a signed and dated written consent before an educational agency or institution discloses personally identifiable information from the student's education records\" (34 CFR 99.30(a)); consent must specify the records, purpose, and recipient (99.30(b)).",
+      "\"Education records\" are records \"Directly related to a student\" and \"Maintained by an educational agency or institution or by a party acting for the agency or institution\"; records \"kept in the sole possession of the maker, ... used only as a personal memory aid\" and not shared are excluded (34 CFR 99.3, definition of education records (a) and (b)(1)).",
+      "Personally identifiable information includes a student's name, family members' names, personal identifiers, and \"Other information that, alone or in combination, is linked or linkable to a specific student that would allow a reasonable person in the school community, who does not have personal knowledge of the relevant circumstances, to identify the student with reasonable certainty\" (34 CFR 99.3).",
+      "An agency that discloses education-record information may do so \"only on the condition that the party to whom the information is disclosed will not disclose the information to any other party without the prior consent of the parent or eligible student\" (34 CFR 99.33(a)(1); exceptions in 99.33(b)-(c)); if the agency has a policy of disclosing records to school officials under 99.31(a)(1), its annual notification must specify \"criteria for determining who constitutes a school official and what constitutes a legitimate educational interest\" (99.7(a)(3)(iii))."
+    ],
+    "notes": "Verified text via the eCFR versioner API (ecfr.gov/api/versioner/v1/full/2026-12-01/title-34.xml, title 34 'up to date as of 2026-12-04' per the eCFR titles API) and the human eCFR page opened in a real browser. The human eCFR page blocks scripted fetchers (redirects to a bot check), so a checker should open it in a browser. eCFR history: sections 99.3, 99.7, 99.30, 99.31, 99.33 last changed 2016-12-08 (re-codification) after the 2011 amendment (76 FR 75641). I did not find any 2025-2026 amendment to Part 99. The student-privacy function now has a joint ED-DOJ partnership (x-01, x-04) but that does not change the regulation text. Design: federal regulation. Population: all students at institutions receiving ED funds; IDEA adds stricter confidentiality (canon-108). Setting: K-12 and higher ed. Boundary: the regulation is silent on social media, group chats, or hallway talk; the 'sole possession' exclusion is narrow and is lost once a note is shown to anyone but a substitute. District policy and state privacy law may be stricter. Not legal advice. 'evidence-based' = primary legal text. Verifier (fresh context, 2026-12-08): re-fetched the section text through the eCFR versioner API (title 34 up_to_date_as_of 2026-12-04; eCFR amendment history for this section ends 2016-12-08 for 99.3, 99.7, 99.30, 99.31, 99.33 (Part 99 latest amendment 2017-03-21)) and opened the human eCFR page in a real browser (tab title 'eCFR :: 34 CFR Part 99 -- Family Educational Rights and Privacy'); every double-quoted string in the claims matches the current text verbatim. Correction: the fifth claim paraphrased 99.33(a)(1) and 99.7(a)(3)(iii) without their conditions; it now quotes both and notes that the 99.7 specification applies where the agency has a policy of disclosing under 99.31(a)(1). A Federal Register API search found no ED rule or proposed rule citing 34 CFR Part 99 since 2025-01-01.",
+    "verified": true
+  },
+  {
+    "id": "t10-canon-107",
+    "canon_index": 56,
+    "team": "t10",
+    "title": "What is an education record? (FERPA FAQ) and FERPA regulation page, Student Privacy Policy Office, studentprivacy.ed.gov",
+    "url": "https://studentprivacy.ed.gov/faq/what-education-record",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "SPPO describes education records as records directly related to a student and maintained by an agency or institution or a party acting for it, which \"include but are not limited to grades, transcripts, class lists, student course schedules, health records (at the K-12 level), student financial information (at the postsecondary level), and student discipline files\".",
+      "SPPO says records can be recorded \"in any way, including, but not limited to, handwriting, print, computer media, videotape, audiotape, film, microfilm, microfiche, and e-mail\".",
+      "SPPO's FERPA page reproduces 34 CFR Part 99 and notes that 34 CFR 300.610 through 300.626 hold the IDEA Part B confidentiality requirements for children with disabilities (Note to section 99.2).",
+      "As of 2026-12-08 the SPPO site is live, shows annual notices to chief state school officers and superintendents dated 08/26/2026, and advertises a FERPA scenarios webinar on December 15, 2026."
+    ],
+    "notes": "Student Privacy Policy Office, U.S. Department of Education (site: 'A Service of the Student Privacy Policy Office's Privacy Technical Assistance Center'). I opened the FAQ page, /ferpa, and the home page in a real browser on 2026-12-08. The FAQ page cites 'Source: 34 CFR 99.2' but the definition of education records is in 99.3; a checker should confirm the pinpoint. In June 2026 ED announced a Student Privacy Protection partnership with DOJ (x-01); the Nov. 18, 2026 ED release says SPPO and DOJ 'combined enforcement authorities' (x-04). I did not read the interagency agreement PDF. Design: agency FAQ (non-binding plain-language summary). Population: all students. Boundary: gives no specific answer on whether a teacher may discuss an identifiable student in a non-school setting; the regulation's consent-or-exception structure applies. Not legal advice. Verifier (fresh context, 2026-12-08): fetched the FAQ page (HTTP 200), /ferpa and the home page directly: both education-record quotes verbatim; the FAQ cites \"Source: 34 CFR § 99.2\" while the definition sits in 99.3 (pinpoint discrepancy is on the SPPO page, as the scout said); /ferpa shows \"Note to §99.2: 34 CFR 300.610 through 300.626 contain requirements regarding the confidentiality of information relating to children with disabilities ...\"; the home page lists 08/26/2026 annual-notice letters and \"Day 3: FERPA Scenarios: FAQs & Facts, December 15, 2026, 2-3:15pm ET\". Verdict: VERIFIED.",
+    "verified": true
+  },
+  {
+    "id": "t10-canon-108",
+    "canon_index": 56,
+    "team": "t10",
+    "title": "34 CFR 300.622 Consent and 300.623 Safeguards (IDEA Part B confidentiality of personally identifiable information), eCFR",
+    "url": "https://www.ecfr.gov/current/title-34/section-300.623",
+    "source_type": "official",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "evidence-based",
+    "claims": [
+      "\"Each participating agency must protect the confidentiality of personally identifiable information at collection, storage, disclosure, and destruction stages\" (34 CFR 300.623(a)).",
+      "\"All persons collecting or using personally identifiable information must receive training or instruction regarding the State's policies and procedures under § 300.123 and 34 CFR part 99\" (34 CFR 300.623(c)).",
+      "Parental consent is required before personally identifiable information is disclosed to parties other than officials of participating agencies, \"unless the information is contained in education records, and the disclosure is authorized without parental consent under 34 CFR part 99\" (34 CFR 300.622(a)).",
+      "Parental consent is not required before information is released to officials of participating agencies \"for purposes of meeting a requirement of this part\" (34 CFR 300.622(b)(1))."
+    ],
+    "notes": "Verified text via the eCFR versioner API (ecfr.gov/api/versioner/v1/full/2026-12-01/title-34.xml, title 34 'up to date as of 2026-12-04' per the eCFR titles API) and the human eCFR page opened in a real browser. The human eCFR page blocks scripted fetchers (redirects to a bot check), so a checker should open it in a browser. Subpart F of Part 300 (Confidentiality). Adds IDEA-specific duties on top of FERPA for children with IEPs: training or instruction for everyone using PII (300.623(c)) and a public list of staff with access (300.623(d), not quoted). Design: federal regulation. Population: IDEA-eligible children. Boundary: 'participating agency' is defined in Part 300 (300.611); not read in full here. Not legal advice. 'evidence-based' = primary legal text. Verifier (fresh context, 2026-12-08): re-fetched the section text through the eCFR versioner API (title 34 up_to_date_as_of 2026-12-04; eCFR amendment history for this section ends 2016-12-19) and opened the human eCFR page in a real browser (tab title 'eCFR :: 34 CFR 300.623 -- Safeguards.'); every double-quoted string in the claims matches the current text verbatim. Verdict: VERIFIED.",
+    "verified": true
+  }
+]

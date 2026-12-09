@@ -1,0 +1,330 @@
+[
+  {
+    "id": "t11-x-01",
+    "team": "t11",
+    "title": "Behavior Progress Monitoring Tools Chart, National Center on Intensive Intervention (NCII), American Institutes for Research, last updated April 2026",
+    "url": "https://charts.intensiveintervention.org/bprogressmonitoring",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "The chart lists Direct Behavior Rating single-item scales (DBR-SIS) for academically engaged behavior and for disruptive behavior at grades K-5 and grades 6-8, and lists momentary time sampling for academic engagement at early childhood/K and grades K-5.",
+      "Tools are reviewed on three groups of standards: performance level (including reliability, validity and bias analysis), growth (including sensitivity to behavior change) and usability (including administration and scoring time and whether a usability study was conducted).",
+      "The chart states that \"The presence of a particular tool on the chart does not constitute endorsement and should not be viewed as a recommendation\" and that it shows all tools that were reviewed, not only approved ones.",
+      "NCII's overview says submissions are voluntary and tools are not compared with or ranked against each other, so a teacher should read all chart elements and use a team process rather than pick the top-listed tool."
+    ],
+    "notes": "NCII (OSEP-funded) chart page text read via curl on 2026-12-08, 'Last updated: April 2026'; overview page at intensiveintervention.org/tools-charts/overview read the same day. Individual ratings are bubble images that I did not extract, so I make no claim about how well any tool scored. The chart contains no entries I could confirm as validated specifically on autistic students or students with ADHD. DBR-SIS evidence base is mostly general elementary and middle school samples (see t11-canon-010 to t11-canon-013). Behavior only; K-8 relevant. Verifier (2026-12-08): Re-read page text and HTML (HTTP 200). DBR-SIS rows for Academically Engaged Behavior and Disruptive Behavior at Grades K-5 and 6-8, and Momentary Time-Sampling rows (informant: researcher) for Early childhood/K and Grades K-5, are present; the overview page says tools are 'not compared to each other or ranked,' submission is voluntary, and users should review all chart elements and gather a team.",
+    "verified": true
+  },
+  {
+    "id": "t11-x-02",
+    "team": "t11",
+    "title": "A systematic review and summarization of the recommendations and research surrounding Curriculum-Based Measurement of Oral Reading Fluency (CBM-R) decision rules, Ardoin, Christ, Morena, Cormier & Klingbeil, Journal of School Psychology 51(1), 1-18, 2013",
+    "url": "https://doi.org/10.1016/j.jsp.2012.09.004",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The review identified 171 journal articles, chapters and instructional manuals and evaluated recommendations and evidence from the 102 documents that met its criteria for how to use CBM-R data to monitor and evaluate individual student progress.",
+      "The abstract states that \"most decision-making practices are based on expert opinion and that there is very limited psychometric or empirical support for such practices.\"",
+      "The authors conclude there is a lack of published evidence to support program evaluation and progress monitoring with CBM-R and that more research is required to inform data collection procedures and interpretive guidelines; the review emphasized the recommended number of data points to collect."
+    ],
+    "notes": "Ardoin et al., Journal of School Psychology 51(1):1-18, DOI 10.1016/j.jsp.2012.09.004 (DOI resolved HTTP 200). ABSTRACT ONLY (ERIC EJ1001681 and Crossref). Design: systematic review of recommendations and research. Scope: oral reading fluency CBM only (not math or behavior); 2013, so newer work may exist that I did not search for. Population and age band: not stated in the abstract (CBM-R literature in general); not autism- or ADHD-specific. Counter-evidence for treating the four-point rule, trend-line rules and 'six weeks' guidance (t11-canon-009) as empirically settled; those rules are practice conventions. Verifier (2026-12-08): Abstract confirmed on ERIC EJ1001681; the quoted sentence is verbatim from the abstract's results sentence; counts (171 and 102) match.",
+    "verified": true
+  },
+  {
+    "id": "t11-x-03",
+    "team": "t11",
+    "title": "Strategies for Setting High-Quality Academic Individualized Education Program Goals (Version 2, updated December 2022), Tessie Rose Bailey & Zachary Weingarten, NCII / American Institutes for Research",
+    "url": "https://intensiveintervention.org/resource/high-quality-academic-IEP-goals",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "The guide gives four steps for a valid academic IEP goal: select a measure, establish baseline performance, choose a goal-setting strategy, and write a measurable goal, with all IEP team members including families involved in setting the goal (Introduction).",
+      "Baseline can be set from a universal screening score, or from the median or average of three progress monitoring probes, using the same tool that will track progress (Step 2).",
+      "Three goal-setting strategies are described: end-of-year or middle-of-year benchmarks, national norms for weekly rate of improvement (formula: ROI x number of weeks + baseline = goal), and an intra-individual framework (goal = slope x 1.5 x number of weeks + baseline) (Step 3).",
+      "The guide states: \"Many teacher-developed measures, such as spelling tests or other common formative assessments, have not been validated for individual progress monitoring\" (Questions and Answers, item 3), and recommends curriculum-independent general outcome measures instead.",
+      "The guide says that a graph without a goal line cannot show whether the rate of improvement is adequate (Questions and Answers, item 6)."
+    ],
+    "notes": "NCII (OSEP-funded), PDF 'NCII-SetAcademicIEPGoals508.pdf' downloaded and read in full text via pdftotext on 2026-12-08; resource page shows January 2023. The guide cites Endrew F. and 34 CFR 300.320(a)(2) as its legal frame. Population: students with IEPs working on reading, math or written language with GOM probes (Exhibit 1 lists grades K-8 probes such as oral reading fluency, math computation, words spelled correctly); not autism- or ADHD-specific. Boundary: the guide itself says the procedures apply to general outcome measures and not to single-skill measures. For a gen ed teacher the practical point is that the school team, not the teacher alone, chooses the measure. Verifier (2026-12-08): Re-read the NCII PDF in full text (HTTP 200): version 2, updated December 2022; the resource page shows January 2023; the four steps, the three baseline options, both formulas, the verbatim sentence in Q&A item 3 and the goal-line point in item 6 all match.",
+    "verified": true
+  },
+  {
+    "id": "t11-x-04",
+    "team": "t11",
+    "title": "Strategies for Setting Data-Driven Behavioral Individualized Education Program Goals, Teri A. Marx & Faith G. Miller, NCII / American Institutes for Research, February 2020",
+    "url": "https://intensiveintervention.org/resource/high-quality-behavior-IEP-goals",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "The guide says behavioral IEP goals should focus on an observable replacement behavior the student can learn (example: raising a hand) rather than only on decreasing a behavior of concern (example: loud outbursts), while the behavior of concern can still be monitored alongside.",
+      "Unless there is an ethical reason to start intervention immediately, it recommends at least five data points to establish a behavioral baseline, ideally stable ones.",
+      "It lists measurement options for goals (systematic direct observation, Direct Behavior Rating, frequency counts) and says the goal should be measured with an objective, valid and reliable measure such as DBR or systematic direct observation rather than teacher anecdotal notes.",
+      "It suggests long-term goals around 80-90% for behaviors to increase or 10-20% for behaviors to decrease, or a level commensurate with typical peers, and says if peers are not expected to perform at 100%, students with disabilities should not be expected to either.",
+      "If a student consistently meets the goal, the guide suggests gradually raising it or fading supports while continuing to collect data; if progress is inadequate it suggests adapting instruction, changing the reinforcer or schedule of reinforcement, and revisiting the antecedent-behavior-consequence data to check the function."
+    ],
+    "notes": "NCII (OSEP-funded), PDF 'Behavior_IEP_Guide-508.pdf' downloaded and read in full text via pdftotext on 2026-12-08 (authored February 2020; the resource page shows no date). Cites Endrew F. and recommends DBR as a feasible tool. Population: students with IEPs and behavior goals; not autism- or ADHD-specific. Neurodiversity caution: the guide's 'replacement behavior' framing is appropriate for behaviors that interfere with the student's learning or wellbeing, but harmless traits such as stimming or limited eye contact should not become goal targets; the guide itself says behaviors can be problematic to the student, not just to others. Motivation tension for team t05: the guide's advice to 'change the reinforcer or increase the schedule of reinforcement' leans on external reinforcement without discussing intrinsic motivation. Verifier (2026-12-08): Re-read the NCII PDF in full text (HTTP 200; February 2020). All five claims match. Annotation from the t02 board review, checked against the PDF: the prioritization filter reads '(e.g., high intensity, increased frequency, dangerous, or self-injurious)'; replacement behaviors 'address the same function as a student's behavior of concern but in a more socially acceptable way'; goals may be set 'at a rate/level that is commensurate with typical peers' performance'; a text search of the PDF finds no mention of stimming, eye contact, autism, ADHD, intrinsic motivation or student input into choosing targets. The guide also notes that behaviors can be 'problematic to the student,' which supports a harm-to-the-student filter.",
+    "verified": true
+  },
+  {
+    "id": "t11-x-05",
+    "team": "t11",
+    "title": "Endrew F. v. Douglas County School District RE-1, No. 15-827, 137 S. Ct. 988 (2017), decided March 22, 2017 (slip opinion), U.S. Supreme Court",
+    "url": "https://www.supremecourt.gov/opinions/16pdf/15-827_0pm1.pdf",
+    "source_type": "official",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The Court held: \"To meet its substantive obligation under the IDEA, a school must offer an IEP reasonably calculated to enable a child to make progress appropriate in light of the child's circumstances\" (Syllabus, Held; Opinion, p. 11).",
+      "The Court wrote that a child's educational program \"must be appropriately ambitious in light of his circumstances\" and that \"every child should have the chance to meet challenging objectives\" (Opinion, p. 14).",
+      "The Court called this standard \"markedly more demanding than the 'merely more than de minimis' test applied by the Tenth Circuit\" (Opinion, p. 14).",
+      "The opinion sets a general standard, not a formula, and does not prescribe how progress must be measured or which data a teacher must collect; the data implications come from agency and NCII guidance built on it."
+    ],
+    "notes": "Slip opinion PDF downloaded and read as text on 2026-12-08 (page numbers are slip-opinion pages). Legal authority, not empirical evidence; 'evidence-based' here only means settled, binding law. Petitioner Endrew F. was a child with autism (Opinion, facts section), but the holding covers all children with IEPs. Not legal advice; teachers should take questions to their IEP team and district. Classic evergreen case, but check for later legislation or federal guidance changes at the refresh of the related federal entries. Verifier (2026-12-08): Re-read the slip opinion PDF (HTTP 200): the three quotes and the 'general standard, not a formula' sentence are verbatim, and the page numbers are right (holding on slip p. 11; 'appropriately ambitious,' 'challenging objectives' and 'markedly more demanding' on p. 14); argued January 11, 2017, decided March 22, 2017; the opinion's facts section says Endrew F. was diagnosed with autism at age two.",
+    "verified": true
+  },
+  {
+    "id": "t11-x-06",
+    "team": "t11",
+    "title": "Questions and Answers (Q&A) on U.S. Supreme Court Case Decision Endrew F. v. Douglas County School District Re-1, U.S. Department of Education, Office of Special Education and Rehabilitative Services, December 7, 2017",
+    "url": "https://sites.ed.gov/idea/files/qa-endrewcase-12-07-2017.pdf",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "evidence-based",
+    "claims": [
+      "ED says that if a child is not making the progress the IEP team expected despite receiving the services in the IEP, the IEP team must meet to review and revise the IEP so that the interventions and supports are appropriate and the goals are \"individualized and ambitious\" (Q&A 15, paraphrase of the passage).",
+      "ED says IEP teams \"should use the periodic progress reporting required at 34 CFR §300.320(a)(3)(ii) to inform parents of their child's progress\" (Q&A 15), and that parents can request an IEP meeting at any time.",
+      "ED says IEP teams must implement policies, procedures and practices relating to present levels, measurable annual goals, and \"how a child's progress toward meeting annual goals will be measured and reported\" so that the Endrew F. standard is met for each child (Q&A 18).",
+      "ED says determining an appropriate and challenging level of progress is an individualized determination that considers the child's present levels of performance, the child's previous rate of progress, and information from parents (Q&A 12)."
+    ],
+    "notes": "Official ED PDF (OSERS). The sites.ed.gov server returned HTTP 403 to my automated fetch, so I read the Internet Archive copy of the identical PDF (web.archive.org/web/20240202135814/https://sites.ed.gov/idea/files/qa-endrewcase-12-07-2017.pdf, 9 pages) via pdftotext on 2026-12-08. Check at the 2027-01 refresh that ED has not withdrawn or replaced the Q&A, since federal guidance pages can be moved or withdrawn. Guidance, not law, and not legal advice. Population: all children with IEPs; not autism- or ADHD-specific. Verifier (2026-12-08): The sites.ed.gov server also returned HTTP 403 to the verifier's curl, so the text was checked on the Internet Archive copy (510,560 bytes, 9 pages). Quotes confirmed verbatim in Q&A 15 and Q&A 18. Corrected the citation for claim 4 from Q&A 11 to Q&A 12 (the 'previous rate of progress' sentence is in Q&A 12). Q&A 15 also says parents have the right to request an IEP Team meeting at any time.",
+    "verified": true
+  },
+  {
+    "id": "t11-x-07",
+    "team": "t11",
+    "title": "34 CFR 300.320 Definition of individualized education program, Electronic Code of Federal Regulations (current text)",
+    "url": "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300/subpart-D/section-300.320",
+    "source_type": "official",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "evidence-based",
+    "claims": [
+      "The IEP must include \"A statement of measurable annual goals, including academic and functional goals\" designed to meet needs that result from the disability and to enable the child to be involved in and make progress in the general education curriculum (300.320(a)(2)(i)).",
+      "The IEP must include a description of \"How the child's progress toward meeting the annual goals described in paragraph (2) of this section will be measured\" (300.320(a)(3)(i)).",
+      "The IEP must also state \"When periodic reports on the progress the child is making toward meeting the annual goals (such as through the use of quarterly or other periodic reports, concurrent with the issuance of report cards) will be provided\" (300.320(a)(3)(ii)).",
+      "A description of benchmarks or short-term objectives is required only for children who take alternate assessments aligned to alternate academic achievement standards (300.320(a)(2)(ii))."
+    ],
+    "notes": "Text read on 2026-12-08 from the eCFR versioner API for the same section (full XML, date 2026-12-01); the public eCFR page redirects scripted requests to a bot-check page (see the verifier note). Quotes are verbatim from that text. The regulation does not prescribe the measurement method, tool or reporting frequency; those are left to the IEP team and to state and local rules (IRIS makes the same point, t11-canon-019). Related provisions I also read but did not ledger: 34 CFR 300.321(a)(2) (the IEP team must include not less than one regular education teacher of the child), 300.323(d) (each regular education teacher responsible for implementing the IEP must have access to it and be informed of specific responsibilities and required accommodations, modifications and supports), and 300.324(a)(3) (the regular education teacher must, to the extent appropriate, participate in developing the IEP including positive behavioral interventions and supports); these belong to team t10. Not legal advice. Verifier (2026-12-08): The public eCFR URL answered the verifier's curl with a 302 redirect to unblock.federalregister.gov (a bot-check page), so the earlier statement that it returned HTTP 200 was misleading; the section text was instead read from the eCFR versioner API (date 2026-12-01, requested with gzip as the API requires). All four quoted passages are verbatim there, and the summaries of 300.321(a)(2), 300.323(d) and 300.324(a)(3) in these notes also match the API text.",
+    "verified": true
+  },
+  {
+    "id": "t11-x-08",
+    "team": "t11",
+    "title": "A Meta-Analysis of Co-Teaching Research: Where Are the Data?, Wendy W. Murawski & H. Lee Swanson, Remedial and Special Education 22(5), 258-267, 2001",
+    "url": "https://doi.org/10.1177/074193250102200501",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Of 89 data-based articles on co-teaching between general and special education personnel, only 6 provided enough quantitative information for an effect size to be calculated.",
+      "Effect sizes and dependent measures varied widely across those studies.",
+      "The authors concluded that further research is needed to substantiate the effectiveness of co-teaching for students with disabilities.",
+      "The Crossref abstract adds that effect sizes for the six usable studies ranged from 0.24 to 0.95 with an average total effect size of 0.40, across dependent measures that included grades, achievement scores, and social and attitudinal outcomes."
+    ],
+    "notes": "Murawski and Swanson, RASE 22(5):258-267, DOI 10.1177/074193250102200501 (bibliographic data confirmed on Crossref; the Crossref title omits the subtitle 'Where Are the Data?'). ABSTRACT ONLY (ERIC EJ634879); publisher page blocks automated fetch (HTTP 403). Design: meta-analysis on a tiny usable base (6 studies), so this is evidence that evidence was thin in 2001, not evidence for or against co-teaching. Superseded for effect-size questions by King-Sears 2021 (t11-x-09) and Vembye 2024 (t11-x-10). Population: students with disabilities; no autism- or ADHD-specific data. Verifier (2026-12-08): Abstract confirmed on ERIC EJ634879 and Crossref; the full title, 'A Meta-Analysis of Co-Teaching Research: Where Are the Data?', matches ERIC. The range and mean in claim 4 come from the Crossref (publisher) abstract and are not in the shorter ERIC abstract; the six-study base makes that mean fragile.",
+    "verified": true
+  },
+  {
+    "id": "t11-x-09",
+    "team": "t11",
+    "title": "Does co-teaching improve academic achievement for students with disabilities? A meta-analysis, King-Sears, Stefanidis, Berkeley & Strogilos, Educational Research Review 34, 100405, 2021",
+    "url": "https://doi.org/10.1016/j.edurev.2021.100405",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "A meta-analysis of 26 eligible studies with 3,714 students with disabilities found a moderate effect (g = 0.47) on academic achievement for students in co-taught classes compared with students with disabilities in special education settings.",
+      "The comparison was co-taught class versus special education setting, not co-teaching versus a single gen ed teacher, so it speaks to placement and service model rather than to the added value of the second adult.",
+      "The authors say more information is needed on what distinguishes the students placed in each setting and on the instruction delivered in each setting, because the studies lacked information on instructional practices and on whether the groups were equivalent.",
+      "The authors caution against widespread placement in either setting without monitoring that effective instructional practices are in place and that students receive the specially designed instruction their IEPs require."
+    ],
+    "notes": "King-Sears et al., Educational Research Review 34:100405, DOI 10.1016/j.edurev.2021.100405 (DOI resolved HTTP 200). ABSTRACT ONLY, read via the Semantic Scholar API; bibliographic data confirmed on Crossref. Design: meta-analysis of published and gray literature; the abstract does not state the included studies' designs, but it flags missing information about instructional practices and about whether students assigned to co-taught and special education settings were equivalent, which is a selection threat. Population: students with disabilities across categories and grades; no autism- or ADHD-specific breakdown in the abstract. Tagged contested because Vembye et al. 2024 (t11-x-10) found a much smaller effect against single-taught controls and Losinski et al. 2019 (not ledgered; abstract seen in ERIC EJ1254201) found no significant effect for secondary students. Verifier (2026-12-08): Abstract text confirmed (Semantic Scholar record; Crossref has no abstract): 26 eligible studies, 3,714 students with disabilities, g = 0.47 for co-taught classes compared with special education settings, and the caution about widespread placement in either setting. The venue is Educational Research Review (Crossref); Semantic Scholar mislabels it. Losinski et al. 2019 is confirmed on ERIC EJ1254201 (nine articles, secondary students, no significant effect, no study met all quality indicators).",
+    "verified": true
+  },
+  {
+    "id": "t11-x-10",
+    "team": "t11",
+    "title": "The Effects of Co-Teaching and Related Collaborative Models of Instruction on Student Achievement: A Systematic Review and Meta-Analysis, Vembye, Weiss & Hamilton Bhat, Review of Educational Research 94(3), 376-422, 2024 (online 2023)",
+    "url": "https://doi.org/10.3102/00346543231186588",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The authors found 128 treatment-control studies from 1984 to 2020, excluded 52 for critical risk of bias, and meta-analyzed 76 studies with 280 short-term effect sizes.",
+      "The mean effect of collaborative instruction compared with single-taught controls was g = 0.11 (95% CI 0.035 to 0.184); the authors call it moderate, positive and statistically significant, although by usual conventions 0.11 is a small effect.",
+      "Effects were mostly the same size whether the collaborative instruction was delivered by trained teachers or by assistants without teaching qualifications.",
+      "Factors that the co-teaching literature highlights as preconditions for success did not explain differences in effect sizes."
+    ],
+    "notes": "Vembye, Weiss and Hamilton Bhat, RER 94(3):376-422, DOI 10.3102/00346543231186588 (Crossref shows online August 2023; ERIC EJ1422967 dates the issue 2024). ABSTRACT ONLY (ERIC and Crossref); publisher page blocks automated fetch (HTTP 403). Design: systematic review and meta-analysis with Cochrane risk-of-bias screening. Population: primary and secondary students in general; the abstract does not say the sample was limited to students with disabilities, so it cannot be read as an autism or ADHD finding. Strengths: largest and most risk-of-bias-screened synthesis I found. It does not show that Friend's six approaches differ in effect. Verifier (2026-12-08): Abstract confirmed on ERIC EJ1422967 and Crossref (the effect-size symbol renders as g-bar on ERIC); counts, interval and moderator findings match. The abstract also says a large number of the included studies were nonrandomized and that more rigorous experimental research is needed, and reports no clear evidence of publication bias.",
+    "verified": true
+  },
+  {
+    "id": "t11-x-11",
+    "team": "t11",
+    "title": "Special Education Teachers' Perceptions and Intentions Toward Data Collection, Ruble, McGrew, Wong & Missall, Journal of Early Intervention 40(2), 177-191, 2018",
+    "url": "https://doi.org/10.1177/1053815118771391",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The study applied the theory of planned behavior to early childhood special educators' intentions to collect data and found that attitude, social norms and perceived behavioral control all correlated positively with intention to collect data.",
+      "Only perceived behavioral control of barriers correlated positively with actual data collection, and it accounted for the most variance in actual data collection behavior.",
+      "Teacher self-efficacy and administrative support correlated positively with intention to collect data, but not with actual data collection behaviors."
+    ],
+    "notes": "Ruble et al., Journal of Early Intervention 40(2):177-191, DOI 10.1177/1053815118771391. ABSTRACT ONLY (ERIC EJ1179700 and Crossref); publisher page blocks automated fetch (HTTP 403). Population: early childhood special educators, not K-8 gen ed teachers; design: survey and correlational. Barrier evidence (time, collecting data while teaching, managing data) was reported in my search summaries but I did not confirm it in the source text, so it is not claimed here. Use as a signal that removing practical barriers matters more than persuasion, not as K-8 gen ed data. Verifier (2026-12-08): Abstract confirmed on ERIC EJ1179700 and Crossref. Claim 3 was rewritten: the original attached the inference that believing data matter is not enough to self-efficacy and support, while the abstract's actual statement is the one now made. ERIC subject terms also list autism, but the abstract gives no child sample.",
+    "verified": true
+  },
+  {
+    "id": "t11-x-12",
+    "team": "t11",
+    "title": "Special Education Teacher Time Use in Four Types of Programs, Vannest, Hagan-Burke, Parker & Soares, The Journal of Educational Research 104(4), 219-230, 2011",
+    "url": "https://doi.org/10.1080/00220671003709898",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Using direct observation and one-hour interval self-reports, the study tracked time use of 31 special education teachers in 24 schools in 9 districts in the Southwestern US across an academic year, in adaptive behavior units, content mastery, co-teaching and resource room programs.",
+      "Across programs, the average special education teacher spent only about 20% of class time on academic instruction and nearly 17% on special and general education paperwork.",
+      "Differences between the four program types were reliably established, with some anticipated and others not; the abstract does not say which categories differed."
+    ],
+    "notes": "Vannest et al., J. Educational Research 104(4):219-230, DOI 10.1080/00220671003709898. ABSTRACT ONLY (ERIC EJ928247 and Crossref); publisher page blocks automated fetch (HTTP 403). Population: special education teachers, not gen ed teachers; US Southwest sample; the abstract does not give the data-collection year (published 2011), so it may not reflect current load. It is not a measure of progress-data burden specifically (paperwork includes IEPs and other documents). Use only as a signal that data and paperwork compete with instruction time. Verifier (2026-12-08): Abstract confirmed on ERIC EJ928247: over 7,000 pieces of data, 31 teachers, 24 schools, 9 districts, interrater reliability from concurrent observers. The earlier claim that paperwork load varied by setting was not in the abstract and was removed.",
+    "verified": true
+  },
+  {
+    "id": "t11-v-01",
+    "team": "t11",
+    "title": "School-based interventions for attention-deficit/hyperactivity disorder: A systematic review with multiple synthesis methods, Moore, Russell, Matthews, Ford, Rogers, Ukoumunne, Kneale, Thompson-Coon, Sutcliffe, Nunns, Shaw & Gwernan-Jones, Review of Education 6(3), 209-263, 2018",
+    "url": "https://doi.org/10.1002/rev3.3149",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A systematic review of randomised controlled trials of school-based interventions for children with ADHD included 28 studies (n = 1,807), covering eight intervention types and a range of ADHD symptoms, difficulties and school outcomes.",
+      "Meta-analyses showed beneficial effects for interventions that combine multiple features (median effect size g = 0.37, interquartile range 0.32, range 0.09 to 1.13).",
+      "The authors say the meta-analyses \"suggest some promise for daily report card interventions\" (median g = 0.62, IQR = 0.25, range 0.13 to 1.62) (abstract), a wide spread across studies.",
+      "Meta-regression did not give a consistent message about which intervention types were more effective, and qualitative comparative analysis found self-regulation and one-to-one delivery were important components of interventions that were effective for academic outcomes."
+    ],
+    "notes": "Moore et al., Review of Education 6(3):209-263, 2018, DOI 10.1002/rev3.3149 (Crossref confirmed; doi.org resolves 302 to Wiley). ABSTRACT ONLY (Crossref publisher abstract). Added from the team t03 board post, which called 0.62 a 'pooled median'; the abstract reports a median of study effect sizes with a wide range, and the number of daily report card studies is not in the abstract. Population: children with ADHD in school settings; design: systematic review of RCTs with meta-analysis, meta-regression and qualitative comparative analysis; age band not stated in the abstract; not autism-specific. Second source for the daily report card claims in t11-canon-015 (single-case) and t11-canon-024 (g = 0.36 teacher-rated). Same paper as t03-canon-007. The CDC classroom page (t03-canon-023, page updated 21 October 2026) says behavioral classroom management 'uses a reward system or a daily report card,' which links the daily report card to the reward question for team t05.",
+    "verified": true
+  },
+  {
+    "id": "t11-v-02",
+    "team": "t11",
+    "title": "A Systematic Evidence Review of the Check-In/Check-Out Program for Reducing Student Challenging Behaviors, Maggin, Zurheide, Pickett & Baillie, Journal of Positive Behavior Interventions 17(4), 197-208, 2015",
+    "url": "https://doi.org/10.1177/1098300715573630",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The review applied What Works Clearinghouse procedures for single-case and group-based research to Check-In/Check-Out (CICO), a widely used secondary (Tier 2) behavior intervention, and reported mixed support for the program.",
+      "There were enough single-case studies for the authors to deem CICO evidence-based, while the group-based research had no demonstrated effects."
+    ],
+    "notes": "Maggin et al., JPBI 17(4):197-208, 2015, DOI 10.1177/1098300715573630 (Crossref confirmed; doi.org resolves 302 to SAGE). ABSTRACT ONLY (Crossref publisher abstract). Added from the team t06 board post. Population: students needing Tier 2 behavior support in schools; the abstract names no age band, disability category, autism or ADHD. Design: systematic evidence review using WWC standards. Why it matters for data: single-case support means each student is judged against their own baseline, so a team can check CICO for one student by comparing that student's daily progress-report data with baseline (the verifier's reading, not a claim of the authors). The board post's statement that CICO runs on a daily progress report and tracking sheet comes from Hawken et al. (t06-canon-016), which the verifier did not open. Same paper as t06-canon-114. CICO uses reinforcement, so motivation questions belong to teams t05 and t06.",
+    "verified": true
+  },
+  {
+    "id": "t11-v-03",
+    "team": "t11",
+    "title": "Token Economy: A Systematic Review of Procedural Descriptions, Ivy, Meindl, Overley & Robson, Behavior Modification 41(5), 708-737, 2017",
+    "url": "https://doi.org/10.1177/0145445517699559",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The authors describe a token economy as six procedural components: the target response(s), a token that functions as a conditioned reinforcer, backup reinforcers, and three interconnected schedules of reinforcement.",
+      "In articles published between 2000 and 2015 that implemented a token economy in an applied setting, components were regularly omitted or described in vague terms.",
+      "Only 19% (18 of 96 articles reviewed) included replicable and complete descriptions of all primary components."
+    ],
+    "notes": "Ivy et al., Behavior Modification 41(5):708-737, 2017, DOI 10.1177/0145445517699559 (Crossref confirmed; doi.org resolves 302 to SAGE). ABSTRACT ONLY (Crossref publisher abstract). Added from the team t05 board post. This is a finding about how completely studies report their procedures, not about whether token economies work, and the abstract does not name the populations or ages in the 96 articles. The post's practical reading (a teacher-run token plan should log target behavior, token, backup reinforcers and the three schedules) is an inference from the six components, not a recommendation the abstract makes. Same paper as t05-canon-418. Whether token systems fit autistic or ADHD students, and the intrinsic motivation questions, belong to team t05.",
+    "verified": true
+  },
+  {
+    "id": "t11-v-04",
+    "team": "t11",
+    "title": "Autism spectrum disorder in under 19s: support and management (NICE clinical guideline CG170), Recommendations 1.4.7 to 1.4.9 on psychosocial interventions for behaviour that challenges, National Institute for Health and Care Excellence, published 28 August 2013, last updated 14 June 2021",
+    "url": "https://www.nice.org.uk/guidance/cg170/chapter/Recommendations",
+    "source_type": "standards-body",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "NICE recommends offering autistic children and young people a psychosocial intervention \"informed by a functional assessment of behaviour\" as first-line treatment for behaviour that challenges when no coexisting mental health, behavioural, physical or environmental problem has been identified as triggering or maintaining it (1.4.7).",
+      "Recommendation 1.4.9 says such interventions should include \"a systematic measure of the target behaviour taken before and after the intervention to ascertain whether the agreed outcomes are being met\" (1.4.9).",
+      "The same recommendation lists a \"clearly identified target behaviour,\" \"a focus on outcomes that are linked to quality of life,\" and \"a specified timescale to meet intervention goals\" (1.4.9).",
+      "It also lists \"consistent application in all areas of the child or young person's environment (for example, at home and at school)\" and \"agreement among parents, carers and professionals in all settings about how to implement the intervention\" (1.4.9)."
+    ],
+    "notes": "NICE (England) clinical guideline CG170, Recommendations chapter read via curl on 2026-12-08 (HTTP 200); the page shows published 28 August 2013 and last updated 14 June 2021. Added from the team t12 board post (the guideline overview is t12-canon-001). Population: autistic children and young people under 19, no intellectual disability or ability restriction stated; setting: all settings including school; design: clinical guideline recommendations. Tagged practitioner because the verifier did not open the evidence reviews behind 1.4.9 and the list reads as good-practice components. Scope limit: these recommendations are about 'behaviour that challenges' and say the target should be tied to quality-of-life outcomes, which supports the neurodiversity point that targets should be behaviors affecting the child's learning or wellbeing, not harmless traits (the verifier's annotation; the guideline does not name stimming). UK guidance with no US legal force; use only as a cross-check on what a data requirement can look like. The verifier did not use the later recommendations on antipsychotic medication and gives no medication advice.",
+    "verified": true
+  },
+  {
+    "id": "t11-v-05",
+    "team": "t11",
+    "title": "Intensive Intervention Practice Guide: Increasing Opportunities to Respond as an Intensive Intervention, Martin, Sargent, Van Camp & Wright, U.S. Department of Education, Office of Special Education Programs (OSEP-funded practice guide, Spring 2018; ERIC ED591076)",
+    "url": "https://files.eric.ed.gov/fulltext/ED591076.pdf",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "The guide defines an opportunity to respond (OTR) as a behavior that requires a student response and is usually followed by feedback; a teacher question, a student response and teacher feedback make up one OTR.",
+      "For teacher self-monitoring, it says a teacher may audio or video record short segments of instruction, review them later, code the number of OTR presented, graph the counts and set a goal to increase them.",
+      "It says self-monitoring needs an audio recorder for lessons of at least 15 minutes, time to listen to and code a 5-minute sample, and time to graph and review the data weekly, and calls this weekly investment of time feasible.",
+      "The guide notes a research gap: the magnitude of effect of OTR interventions has not been assessed, nor the relative effectiveness of different methods of increasing OTR."
+    ],
+    "notes": "Martin, Sargent, Van Camp and Wright (2018), Spring 2018 practice guide produced under OSEP grant H325H140001; full PDF read via curl and pdftotext on 2026-12-08 (HTTP 200). Added from the team t07 board post (same document as t07-canon-004). This is data about the teacher's own instruction (how often students are asked to respond), not student progress data. Population: students with and without disabilities in elementary, middle and high schools, per the guide's description of the 2015 synthesis it cites; not autism- or ADHD-specific. The self-monitoring evidence it cites (Partin et al., 2010) was not opened. Design: practitioner practice guide summarizing single-case and other studies, with an admitted gap on effect size.",
+    "verified": true
+  },
+  {
+    "id": "t11-v-06",
+    "team": "t11",
+    "title": "Visual Supports EBP Brief Packet (planning, implementation and monitoring-progress checklists), Sam, A. & AFIRM Team, Autism Focused Intervention Resources and Modules, UNC Frank Porter Graham Child Development Institute, 2024 update",
+    "url": "https://afirm.fpg.unc.edu/wp-content/uploads/Visual-Supports-Brief-Packet.pdf",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "The packet says that, based on the 2020 NCAEP systematic review, visual supports meet evidence-based practice criteria with 104 single-case design and 2 group design studies, with effects reported for learners from early intervention (0-2) through young adults (19-22) on the spectrum.",
+      "Its Planning Checklist (pp. 13-14) asks whether the target goal, behavior or skill has been identified, whether baseline data or a functional behavior assessment have been collected through direct observation, and whether the target is measurable and observable.",
+      "Its Monitoring Progress Checklist (pp. 18-19) is a data form for collecting data on target behaviors that includes the level of support needed for each step or task, a prompt key (verbal, gestural, model, physical, independent) and time on-task or off-task.",
+      "Separate Implementation Checklists for visual boundaries, cues and schedules (pp. 24-26) are meant to check whether visual supports are being implemented as intended."
+    ],
+    "notes": "AFIRM (UNC Frank Porter Graham Child Development Institute) packet, 35 pages, updated 2024; read via curl and pdftotext on 2026-12-08 (HTTP 200). Added from the team t08 board post (same document as t08-canon-001). Only the Visual Supports packet was opened; the post also mentions packets for other practices, which the verifier did not open. Population: learners on the autism spectrum from birth to 22 across educational and community settings; not limited to high-ability students or to gen ed. The checklists are practitioner tools, and the pages read report no reliability or validity data for them, so they are not validated progress monitoring instruments. Two cautions: the Planning Checklist asks whether reinforcers or rewards have been identified (a motivation question for team t05), and the packet's wording speaks of an 'interfering behavior,' so teams should choose targets that affect the learner's learning or wellbeing, not harmless traits such as stimming.",
+    "verified": true
+  }
+]

@@ -1,0 +1,37 @@
+---
+generated_by: "brainstein"
+type: "canon"
+title: "458. Approved Private Schools for Students with Disabilities Tentative Tuition Rate 2"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/canon"
+  - "confidence/practitioner"
+confidence: "practitioner"
+related:
+  - "[[Approved Private Schools for Students with Disabilities Tentative Tuition Rate 2]]"
+source_urls:
+  - "https://www.nj.gov/education/apssd/tuition/docs/ExhibitA_26-27.pdf"
+---
+
+# 458. Approved Private Schools for Students with Disabilities Tentative Tuition Rate 2
+
+Ledger: 458 | source: Approved Private Schools for Students with Disabilities Tentative Tuition Rate 2 | confidence: practitioner | fold: [[Approved Private Schools for Students with Disabilities Tentative Tuition Rate 2]] | status: captured.
+
+## What It Says
+
+- Paraphrase: the New Jersey Department of Education's 2026-2027 tuition-rate table of Approved Private Schools for Students with Disabilities lists, under Union County (county code 40), "Newmark School, Inc., The" (school code 8282) and "Newmark High School, Inc., The" (school code 8378).
+- Paraphrase: the document is a tuition-rate sheet (its columns are the 2026-2027 tentative tuition per diem rate, 2024-2025 enrolled days, and a 2026-2027 projected school-year amount), so it documents that the schools are on the state's approved private school list for 2026-27 but says nothing about program quality or student outcomes.
+
+## Source
+
+Source: [Approved Private Schools for Students with Disabilities Tentative Tuition Rate 2](https://www.nj.gov/education/apssd/tuition/docs/ExhibitA_26-27.pdf); type government; retrieved 2026-12-08; refresh_due 2027-03-08.
+
+## Brain Hooks
+
+- Folded concept: [[Approved Private Schools for Students with Disabilities Tentative Tuition Rate 2]]
+- Source ledger: `references/source-ledger.json`
+- Verification path: [[Claim Verification Flow]]

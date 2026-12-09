@@ -1,0 +1,39 @@
+---
+generated_by: "brainstein"
+type: "canon"
+title: "033. Q & A with Temple Grandin on The Autistic Brain, interview by Scott Barry Kaufma"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/canon"
+  - "confidence/practitioner"
+confidence: "practitioner"
+related:
+  - "[[Q & A with Temple Grandin on The Autistic Brain, interview by Scott Barry Kaufma]]"
+source_urls:
+  - "https://www.scientificamerican.com/blog/beautiful-minds/q-a-with-temple-grandin-on-the-autistic-brain/"
+---
+
+# 033. Q & A with Temple Grandin on The Autistic Brain, interview by Scott Barry Kaufma
+
+Ledger: 033 | source: Q & A with Temple Grandin on The Autistic Brain, interview by Scott Barry Kaufma | confidence: practitioner | fold: [[Q & A with Temple Grandin on The Autistic Brain, interview by Scott Barry Kaufma]] | status: captured.
+
+## What It Says
+
+- Grandin describes herself as an object visualizer who thinks "in specific photo realistic pictures", contrasts spatial visualizers who think in patterns and spatial location and often are good at math, and says "Many people have mixtures of object and spatial visualization." (answer on visualizers).
+- She says "Algebra is difficult for many object visualizers" and that spatial visualizers excel in math, engineering and computer programming; she says she observed "by talking to many people" that object visualizers like her "are often really good at art/design", and that The Autistic Brain "has numerous scientific references on the two types of visualizers" (answer on visualizers).
+- On teaching she says: "I tell parents and teachers to tap into child's obsessions and special interests and use them to motivate." and gives the example of using Ford cars in math problems and reading about the company's history (answer on obsessions as motivators).
+- On challenge she says: "If a child has ability in math, he/she should be allowed to do more difficult math. A child will turn into a behavior problem if he/she is not challenged." (answer on obsessions as motivators).
+
+## Source
+
+Source: [Q & A with Temple Grandin on The Autistic Brain, interview by Scott Barry Kaufma](https://www.scientificamerican.com/blog/beautiful-minds/q-a-with-temple-grandin-on-the-autistic-brain/); type market; retrieved 2026-12-08.
+
+## Brain Hooks
+
+- Folded concept: [[Q & A with Temple Grandin on The Autistic Brain, interview by Scott Barry Kaufma]]
+- Source ledger: `references/source-ledger.json`
+- Verification path: [[Claim Verification Flow]]

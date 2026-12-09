@@ -1,0 +1,449 @@
+[
+  {
+    "id": "t03-canon-001",
+    "canon_index": 4,
+    "team": "t03",
+    "title": "Taking Charge of ADHD: The Complete, Authoritative Guide for Parents (4th ed.), Russell A. Barkley, Guilford Press, 2020",
+    "url": "https://guilford.com/books/Taking-Charge-of-ADHD/Russell-Barkley/9781462542673",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "This book is written for parents of children with ADHD (the title page and Guilford description say so), not as a teacher manual; its parts cover understanding ADHD, taking charge as a parent, managing life at home and school, and medications.",
+      "The table of contents frames the core problem as self-regulation: Chapter 2 is titled \"What's Really Wrong with My Child?\": Poor Self-Regulation (Part I, table of contents page).",
+      "Chapter 11 is titled \"Eight Steps to Better Behavior\", and the Guilford description promises a \"proven eight-step behavior management plan\" for parents to implement; Chapters 16 and 17, written with Linda J. Pfiffner, cover managing a child's education and school methods \"from Kindergarten through Grade 12\" (table of contents page; description)."
+    ],
+    "notes": "Barkley, R. A. (2020), 4th ed., Guilford Press, 381 pp.; ISBN 9781462542673 (paperback), 9781462543199 (hardcover); Guilford lists June 12, 2020. I saw only the publisher page and table of contents, not the book text, so every claim is about structure and framing, not about the evidence behind it. Population: parents of school-age children with ADHD; setting: home and school; design: practitioner/clinician book, not a study. It is not about autistic students and does not test classroom methods. The 'executive function self-regulation model' that this canon target names is stated in Barkley's journal papers (see t03-canon-002, -003) and the 2012 book (t03-canon-004), not in this parent guide's front matter. Contested elements of Barkley's theory: see t03-x-03 (Willcutt 2005). Verifier (t03-v, 2026-12-08): re-read the live Guilford page (200 OK, redirects to www.guilford.com); ISBNs, dates, page count, description, and table of contents match. Changed claim 3: the page does not call Chapter 11 a 'home' program, so that word was removed.",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-002",
+    "canon_index": 4,
+    "team": "t03",
+    "title": "Behavioral inhibition, sustained attention, and executive functions: Constructing a unifying theory of ADHD, Barkley, Psychological Bulletin 121(1), 1997",
+    "url": "https://doi.org/10.1037/0033-2909.121.1.65",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Barkley proposed that ADHD is fundamentally a deficit in behavioral inhibition, which in turn impairs four executive functions that depend on it: working memory, self-regulation of affect-motivation-arousal, internalization of speech, and reconstitution (behavioral analysis and synthesis) (abstract).",
+      "The model predicts that ADHD should come with secondary impairments in those four executive abilities and the motor control they afford (abstract).",
+      "Barkley's own literature review found the evidence strongest for deficits in behavioral inhibition, working memory, regulation of motivation, and motor control, and he concluded that \"far more research is required to evaluate its merits and the many predictions it makes about ADHD\" (abstract)."
+    ],
+    "notes": "Barkley, R. A. (1997), Psychological Bulletin 121(1), 65-94. DOI 10.1037/0033-2909.121.1.65; PMID 9000892. I read the abstract (Europe PMC record; DOI registration confirmed in Crossref), not the full paper. Design: theoretical model plus narrative review; no intervention data. Population: mostly clinic-referred children with ADHD in the 1990s literature; no autistic samples; no classroom setting. Boundary conditions: a single-core-deficit (inhibition) account. Later evidence is mixed: Willcutt et al. 2005 (t03-x-03) found executive-function weaknesses are neither necessary nor sufficient for all cases of ADHD, and Sonuga-Barke's dual-pathway work (t03-canon-010, -011) argues for more than one pathway, so this is tagged contested. The model is influential for teacher training, but this paper does not test any classroom method. Verifier (t03-v, 2026-12-08): the DOI resolves but the APA page returns 403 to scripts, so I did not read it there; title, author, volume, pages, and year confirmed in Crossref, and the abstract (including the quoted sentence) confirmed in the PubMed record (PMID 9000892; my Europe PMC request timed out).",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-003",
+    "canon_index": 4,
+    "team": "t03",
+    "title": "Attention-deficit/hyperactivity disorder, self-regulation, and time: toward a more comprehensive theory, Barkley, Journal of Developmental and Behavioral Pediatrics 18(4), 1997",
+    "url": "https://doi.org/10.1097/00004703-199708000-00009",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "This shorter statement of the model says behavioral inhibition is necessary for four executive functions that serve self-regulation: nonverbal working memory, internalization of speech, self-regulation of affect, motivation and arousal, and reconstitution (abstract).",
+      "These functions let internally held information, not just the immediate context, steer behavior; Barkley writes that ADHD \"returns control of behavior to the temporal now\" (abstract).",
+      "The model predicts \"A blindness to past, future, and time more generally\" and difficulty directing and sustaining behavior toward the future in ADHD (abstract)."
+    ],
+    "notes": "Barkley, R. A. (1997), J Dev Behav Pediatr 18(4), 271-279. DOI 10.1097/00004703-199708000-00009; PMID 9276836. Abstract only (Europe PMC; DOI registered in Crossref). Design: theory paper aimed at pediatric clinicians. Population: children with ADHD, mostly clinical literature; no autistic samples; no classroom test. This is the source of the 'time blindness' idea that circulates in teacher trainings; the lab literature on timing is supportive but separate (Zheng et al. 2022 meta-analysis, t03-x-08), and no source in this ledger shows that classroom time supports work because of this model. Tagged contested for the same reasons as t03-canon-002. Verifier (t03-v, 2026-12-08): DOI resolves (Ovid); title, author, volume, pages, and year confirmed in Crossref; abstract and both quotes confirmed verbatim in the Europe PMC record (PMID 9276836).",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-004",
+    "canon_index": 4,
+    "team": "t03",
+    "title": "Executive Functions: What They Are, How They Work, and Why They Evolved, Russell A. Barkley, Guilford Press, 2012",
+    "url": "https://www.guilford.com/books/Executive-Functions/Russell-Barkley/9781462545933",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Per the publisher, the book presents Barkley's theory of executive functioning with clinical implications, drawing on neuropsychological and evolutionary research and framing executive functions around everyday activities.",
+      "The publisher says it covers abilities such as emotion regulation, self-motivation, planning, and working memory, and how they help people pursue personal and collective goals.",
+      "The publisher says it identifies stages of executive-function development, describes the individual and social costs of executive-function deficits, and suggests how the model could inform assessment and treatment."
+    ],
+    "notes": "Barkley, R. A. (2012), Guilford Press, 244 pp.; hardcover ISBN 9781462505357 (May 1, 2012), paperback ISBN 9781462545933 (Nov 29, 2020). I saw only the publisher's description, not the book text or table of contents, so claims are limited to what Guilford says the book covers. Design: theoretical/clinical book; not a study; no intervention data. Population: general executive-function theory with ADHD as the main application; not autism-specific. Tagged contested because the executive-function account of ADHD is itself disputed (t03-x-03; t03-canon-011). Verifier (t03-v, 2026-12-08): re-read the live Guilford page (200 OK); ISBNs, dates, page count, and the description match; the page shows no chapter list, so the claims correctly stay within the description.",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-005",
+    "canon_index": 5,
+    "team": "t03",
+    "title": "ADHD in the Schools: Assessment and Intervention Strategies (3rd ed.), George J. DuPaul and Gary Stoner, Guilford Press, 2014",
+    "url": "https://www.guilford.com/books/ADHD-in-the-Schools/DuPaul-Stoner/9781462526000",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Per the publisher, this is a practitioner guide to academic and behavioral support for PreK-12 students with ADHD, covering screening and assessment for data-based decision making and individualized plans that combine behavioral, academic, and social supports built with teachers and parents.",
+      "The third edition adds multi-tiered service delivery, DSM-5 changes, and a separate chapter on interventions for middle and high school students including the transition to college (publisher page; table of contents lists Chapter 5 elementary supports and Chapter 6 secondary and postsecondary).",
+      "The table of contents includes a chapter on comorbidity for school professionals (with a checklist for evaluating eligibility for special education services), a chapter on adjunctive interventions, and a chapter on communicating with parents, professionals, and students."
+    ],
+    "notes": "DuPaul, G. J., & Stoner, G. (2014), 3rd ed., Guilford Press, 366 pp.; hardcover ISBN 9781462516711 (July 10, 2014), paperback ISBN 9781462526000 (Dec 2, 2015). I saw the publisher page and table of contents only, not the book text, so the claims describe scope, not findings. Design: practitioner textbook by school-psychology researchers. Population: PreK-12 students with ADHD; setting: schools; covers medication monitoring and physician collaboration only as context for school staff. Not autism-specific. Not a source of effect sizes; for effect sizes see t03-canon-006 and -007. Verifier (t03-v, 2026-12-08): re-read the live Guilford page (200 OK); ISBNs, dates, page count, description, and new-edition list match; the table of contents in the page source lists Ch. 3 (comorbidity, with Appendix 3.1 Zirkel eligibility checklist), Ch. 5 (elementary), Ch. 6 (secondary and postsecondary), Ch. 8 (adjunctive interventions), and Ch. 9 (communication).",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-006",
+    "canon_index": 5,
+    "team": "t03",
+    "title": "The effects of school-based interventions for attention deficit hyperactivity disorder: A meta-analysis 1996-2010, DuPaul, Eckert & Vilardo, School Psychology Review 41(4), 2012",
+    "url": "https://doi.org/10.1080/02796015.2012.12087496",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The meta-analysis pooled 60 outcome studies from 1996 to 2010 (85 effect sizes) of school-based interventions for students with ADHD, analyzed separately by between-subjects, within-subjects, and single-subject designs (abstract).",
+      "For behavior outcomes, mean effects were positive and significant in within-subjects designs (0.72) and single-subject designs (2.20) but not significant in between-subjects designs (0.18) (abstract).",
+      "For academic outcomes, mean effects were positive but not significant in between-subjects (0.43) and within-subjects (0.42) designs, and significant only in single-subject designs (3.48) (abstract).",
+      "Contingency management, academic intervention, and cognitive-behavioral intervention strategies were all associated with positive effects for academic and behavioral outcomes (abstract)."
+    ],
+    "notes": "DuPaul, G. J., Eckert, T. L., & Vilardo, B. (2012), School Psychology Review 41(4), 387-412. DOI 10.1080/02796015.2012.12087496 (Crossref confirms authors, journal, pages). I read the abstract via OpenAlex's copy; the publisher page blocked my fetch, so I did not see the full text or the moderator tables. Design: meta-analysis of mixed designs; single-subject effect sizes are not comparable to group effect sizes. Population: students with ADHD in school settings (ages and grade bands not in the abstract); not autism-specific. Boundary condition: the weak between-subjects effect for behavior (0.18, not significant) sits alongside strong single-case and within-subject effects, which means the most controlled comparisons are the least impressive. Same study as t04-canon-018. Predecessor meta-analysis: DuPaul & Eckert 1997 (63 outcome studies per ERIC EJ590916), listed separately by t04 as t04-canon-019. Verifier (t03-v, 2026-12-08): the Taylor & Francis page returns 403 to scripts; title, authors, volume, and pages confirmed in Crossref, and the full abstract, including every figure in the four claims, confirmed in ERIC record EJ1001907. The scout's '1971-1995' range for the 1997 predecessor could not be confirmed from any source I opened, so I replaced it with the ERIC-confirmed study count.",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-007",
+    "canon_index": 5,
+    "team": "t03",
+    "title": "School-based interventions for attention-deficit/hyperactivity disorder: A systematic review with multiple synthesis methods, Moore et al., Review of Education 6(3), 2018",
+    "url": "https://doi.org/10.1002/rev3.3149",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "This systematic review of randomized controlled trials of school-based interventions for children with ADHD included 28 studies (n = 1,807) and evaluated eight intervention types (abstract).",
+      "Meta-analyses showed beneficial effects for interventions that combine multiple features (median g = 0.37, range 0.09-1.13) and \"some promise\" for daily report card interventions (median g = 0.62, range 0.13-1.62) (abstract).",
+      "Meta-regression did not give a consistent message on which intervention types work better; qualitative comparative analysis suggested self-regulation components and one-to-one delivery mattered for academic outcomes, which the authors call tentative (abstract)."
+    ],
+    "notes": "Moore, D. A., Russell, A. E., Matthews, J., Ford, T. J., et al. (2018), Review of Education 6(3), 209-263. DOI 10.1002/rev3.3149. I read the abstract through Crossref's record (publisher and repository pages blocked my fetch), not the full text. Design: systematic review of RCTs with three synthesis methods. Population: children with ADHD in school settings; ages and grade bands not in the abstract; not autism-specific. The CDC classroom page (t03-canon-023) cites this review as its reference 4, for the statement that clear expectations, immediate positive feedback, and a daily report card can help. Different author set from the 2019 overarching synthesis by Moore, Richardson, Gwernan-Jones et al. (J Atten Disord), which I did not use. Verifier (t03-v, 2026-12-08): the Wiley page returns 403 to scripts; bibliographic data and the full abstract (every figure in the claims) confirmed from Crossref. Corrected the CDC attribution above (CDC cites Evans et al. 2018 for the school-based strategies statement).",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-008",
+    "canon_index": 11,
+    "team": "t03",
+    "title": "The impact of reinforcement contingencies on AD/HD: A review and theoretical appraisal, Luman, Oosterlaan & Sergeant, Clinical Psychology Review 25(2), 2005",
+    "url": "https://doi.org/10.1016/j.cpr.2004.11.001",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The review covered 22 studies (N = 1,181 children) that used AD/HD samples and reinforcement contingencies, looking at task performance, motivation, and psychophysiology (abstract).",
+      "Reinforcement contingencies had a positive effect on task performance and motivation for both children with AD/HD and typical controls; the performance effect was \"somewhat more prominent in AD/HD\" (abstract).",
+      "There was some evidence that high-intensity reinforcement is highly effective in AD/HD, and children with AD/HD prefer immediate over delayed reward (abstract).",
+      "Psychophysiologically, children with AD/HD seemed less sensitive to reinforcement than controls, and the authors report \"a discrepancy between the theoretical models and the behavioural findings\"; many studies did not control for oppositional defiant or conduct disorder (abstract)."
+    ],
+    "notes": "Luman, M., Oosterlaan, J., & Sergeant, J. A. (2005), Clin Psychol Rev 25(2), 183-213. DOI 10.1016/j.cpr.2004.11.001; PMID 15642646. Abstract only (Europe PMC). Design: systematic narrative review of mostly lab-task studies up to about 2004. Population: children (not adults) with AD/HD versus controls; comorbid ODD/CD often unmeasured; no autistic samples; classroom use is an inference. Key takeaway for the motivation questions: contingencies helped typical children too, so 'ADHD needs rewards' is a difference of degree and timing, not kind. The review does not address overjustification or intrinsic motivation. CHADD's rewards article (t03-canon-021) does not cite this review; its one reference is van der Oord & Tripp 2020 (t03-x-11). Verifier (t03-v, 2026-12-08): DOI resolves (ScienceDirect); confirmed in Crossref and the Europe PMC abstract (PMID 15642646); both quotes verbatim. The CHADD page's only reference is van der Oord & Tripp 2020, as stated.",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-009",
+    "canon_index": 11,
+    "team": "t03",
+    "title": "Hyperactivity and delay aversion--I. The effect of delay on choice, Sonuga-Barke, Taylor, Sembi & Smith, Journal of Child Psychology and Psychiatry 33(2), 1992",
+    "url": "https://doi.org/10.1111/j.1469-7610.1992.tb00874.x",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "In two experiments, hyperactive and control children repeatedly chose between small immediate rewards and large delayed rewards (abstract).",
+      "Both groups were equally efficient at earning points under most conditions, but hyperactive children showed a \"maladaptive preference for the small reward\" under the trials constraint (abstract).",
+      "The results suggest that hyperactive children were more concerned to reduce overall delay than to maximize reward amount or immediacy (abstract)."
+    ],
+    "notes": "Sonuga-Barke, E. J., Taylor, E., Sembi, S., & Smith, J. (1992), J Child Psychol Psychiatry 33(2), 387-398. DOI 10.1111/j.1469-7610.1992.tb00874.x; PMID 1564081. Abstract only (Europe PMC). Design: two lab choice experiments; sample sizes and ages not in the abstract; 'hyperactive' predates DSM-IV/5 ADHD terminology. This is the origin of the delay-aversion idea: the child is trying to reduce total waiting time, not just preferring a sooner reward. Single early study, so tagged practitioner; later meta-analytic support for impulsive choice is in t03-x-09 (Patros 2016) and Faraone 2021 (t03-x-01, statements 65-66). No classroom test, no autistic sample. Verifier (t03-v, 2026-12-08): the Wiley page returns 403 to scripts; confirmed in Crossref and the Europe PMC abstract (PMID 1564081). Claim 3 changed from 'The authors concluded' to 'The results suggest' to keep the abstract's hedge; the quoted phrase is verbatim.",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-010",
+    "canon_index": 11,
+    "team": "t03",
+    "title": "The dual pathway model of AD/HD: an elaboration of neuro-developmental characteristics, Sonuga-Barke, Neuroscience and Biobehavioral Reviews 27(7), 2003",
+    "url": "https://doi.org/10.1016/j.neubiorev.2003.08.005",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The paper contrasts the executive-dysfunction account of AD/HD (frontal-dorsal striatal circuit) with a motivational account, delay aversion, which presents AD/HD as a motivational style marked by \"attempts to escape or avoid delay\" linked to reward circuits (abstract).",
+      "It describes the two accounts as complementary rather than competing: two psycho-pathophysiological subtypes with different developmental pathways, underpinned by different cortico-striatal circuits and different branches of the dopamine system (abstract).",
+      "It elaborates the neurocircuitry possibly underlying the two pathways and their developmental significance within a neuro-ecological framework (abstract)."
+    ],
+    "notes": "Sonuga-Barke, E. J. S. (2003), Neurosci Biobehav Rev 27(7), 593-604. DOI 10.1016/j.neubiorev.2003.08.005; PMID 14624804. Abstract only (Europe PMC). Design: theoretical review. Population: children with AD/HD in the clinical literature; no autistic samples; no classroom work. The earlier statement of the model is Sonuga-Barke (2002), Behav Brain Res 130, 29-36 (abstract seen on Europe PMC, not entered in this ledger). Tagged contested because the two-pathway split is a hypothesis: the 2008 review by the same group (t03-canon-011) says neither deficit is necessary or specific. Verifier (t03-v, 2026-12-08): DOI resolves (ScienceDirect); confirmed in Crossref and the Europe PMC abstract (PMID 14624804). The 2002 paper named above is real: Sonuga-Barke (2002), 'Psychological heterogeneity in AD/HD - a dual pathway model of behaviour and cognition', Behav Brain Res 130, 29-36 (Crossref DOI 10.1016/s0166-4328(01)00432-6).",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-011",
+    "canon_index": 11,
+    "team": "t03",
+    "title": "Executive dysfunction and delay aversion in attention deficit hyperactivity disorder: nosologic and diagnostic implications, Sonuga-Barke, Sergeant, Nigg & Willcutt, Child and Adolescent Psychiatric Clinics of North America 17(2), 2008",
+    "url": "https://doi.org/10.1016/j.chc.2007.11.008",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The authors' empirical review concludes executive-function deficits and delay aversion are implicated in ADHD, \"although neither is necessary for ADHD nor specific to it\" (abstract).",
+      "The two constructs are somewhat dissociable, so each may mark a distinct subsample of children with ADHD (abstract).",
+      "They argue neither construct adds much value to diagnosis as currently defined, but both may help partition heterogeneity and refine ADHD nosology (abstract)."
+    ],
+    "notes": "Sonuga-Barke, E. J., Sergeant, J. A., Nigg, J., & Willcutt, E. (2008), Child Adolesc Psychiatr Clin N Am 17(2), 367-384, ix. DOI 10.1016/j.chc.2007.11.008; PMID 18295151. Abstract only (Europe PMC). Design: expert narrative review by authors with differing theoretical positions. Population: ADHD generally; no autistic or classroom sample. This is the best same-group counterweight to the 2003 dual-pathway paper (t03-canon-010) and to Barkley's single-deficit model (t03-canon-002); it is why the reinforcement/delay entries are tagged contested at the theory level even though immediate-reward preference is well supported (t03-canon-008, t03-x-09). Verifier (t03-v, 2026-12-08): DOI resolves (ScienceDirect); confirmed in Crossref and the Europe PMC abstract (PMID 18295151); the quotation is verbatim.",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-012",
+    "canon_index": 42,
+    "team": "t03",
+    "title": "Hyperactivity in boys with attention-deficit/hyperactivity disorder (ADHD): a ubiquitous core symptom or manifestation of working memory deficits?, Rapport, Bolden, Kofler, Sarver, Raiker & Alderson, Journal of Abnormal Child Psychology 37(4), 2009",
+    "url": "https://doi.org/10.1007/s10802-008-9287-8",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Twenty-three boys aged 8-12 (12 with ADHD, 11 typically developing) wore wrist and ankle actigraphs sampling 16 times per second while doing control tasks and working-memory tasks of increasing demand (abstract).",
+      "All children moved more under working-memory conditions than control conditions, and children with ADHD moved more than typically developing children under all conditions (abstract).",
+      "Activity level was associated with central-executive working-memory functioning but not storage/rehearsal functioning, and the higher activity of children with ADHD under control conditions was \"fully attenuated\" after removing variance tied to central-executive processes (abstract)."
+    ],
+    "notes": "Rapport, M. D., Bolden, J., Kofler, M. J., Sarver, D. E., Raiker, J. S., & Alderson, R. M. (2009), J Abnorm Child Psychol 37(4), 521-534. DOI 10.1007/s10802-008-9287-8; PMID 19083090. Online-first 2008; print 2009. Abstract only (Europe PMC). Design: small lab experiment with objective actigraphy; boys only; n = 23; correlational link between activity and central executive load, not a classroom test. The authors frame movement as functionally tied to working-memory demand rather than a ubiquitous core symptom; that interpretation is from one research group and is tagged contested (counter-evidence on fidget objects: t03-x-10). Autistic participants not described. Emerging-evidence note: this line of work is often cited in support of not suppressing movement, but no study here tests a classroom policy. Verifier (t03-v, 2026-12-08): DOI resolves (Springer); Crossref shows online 2008-12-13 and print 2009-05, matching the note; abstract confirmed in Europe PMC (PMID 19083090); 'fully attenuated' is verbatim.",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-013",
+    "canon_index": 42,
+    "team": "t03",
+    "title": "Hyperactivity in Attention-Deficit/Hyperactivity Disorder (ADHD): Impairing deficit or compensatory behavior?, Sarver, Rapport, Kofler, Raiker & Friedman, Journal of Abnormal Child Psychology 43(7), 2015",
+    "url": "https://doi.org/10.1007/s10802-015-0011-1",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Boys aged 8-12 with ADHD (n = 29) and typically developing boys (n = 23) did four counterbalanced phonological working-memory tasks across four sessions, with gross motor activity coded from behavioral observation and sequenced from lowest to highest activity (abstract).",
+      "For boys with ADHD, higher activity level predicted significantly better, though not normalized, working-memory performance; for typically developing boys, higher activity predicted somewhat lower performance (abstract).",
+      "Variations in movement did not predict changes in attention for either group (abstract).",
+      "The authors say the findings fit models giving hyperactivity a functional role, and caution against \"overcorrecting gross motor activity during academic tasks that rely on phonological WM\" (abstract)."
+    ],
+    "notes": "Sarver, D. E., Rapport, M. D., Kofler, M. J., Raiker, J. S., & Friedman, L. M. (2015), J Abnorm Child Psychol 43(7), 1219-1232. DOI 10.1007/s10802-015-0011-1; PMID 25863472. Abstract only (Europe PMC). Design: lab experiment with within-child analysis; boys only (8-12), ADHD n = 29; one task type (phonological working memory); not a classroom trial and no teacher-delivered intervention. Gross motor activity here is not the same as disruptive behavior, and the results do not say that all movement is helpful or that fidget objects help. Same research group as t03-canon-012 and t03-canon-014; independent replication in classrooms was not found. Tagged contested. Autistic participants not described. Verifier (t03-v, 2026-12-08): DOI resolves (Springer); confirmed in Crossref and the Europe PMC abstract (PMID 25863472); the quotation is verbatim.",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-014",
+    "canon_index": 42,
+    "team": "t03",
+    "title": "Is hyperactivity ubiquitous in ADHD or dependent on environmental demands? Evidence from meta-analysis, Kofler, Raiker, Sarver, Wells & Soto, Clinical Psychology Review 46, 2016",
+    "url": "https://doi.org/10.1016/j.cpr.2016.04.004",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A meta-analysis of 63 studies of mechanically measured activity found elevated gross motor activity in ADHD overall (d = 0.86) (abstract).",
+      "Activity differences were larger during high cognitive load (d = 1.14) and high executive-functioning demands (d = 1.39) than during low cognitive load (d = 0.36) and in-class schoolwork (d = 0.50) (abstract).",
+      "Neither participant age (child versus adult) nor the share of the sample with the inattentive presentation moderated the overall effect; low-stimulation settings, actigraph measurement, more rigorous diagnostics, and samples with fewer females were associated with larger effects (abstract).",
+      "The authors say the results are inconsistent with models that treat hyperactivity as ubiquitous, predict a developmental decline in it, or separate presentations by hyperactive behavior, and suggest environmental and cognitive demands shape how much movement shows up (abstract)."
+    ],
+    "notes": "Kofler, M. J., Raiker, J. S., Sarver, D. E., Wells, E. L., & Soto, E. F. (2016), Clin Psychol Rev 46, 12-24. DOI 10.1016/j.cpr.2016.04.004; PMID 27131918; PMC4902796 (free). Abstract only (Europe PMC). Design: random-effects meta-analysis corrected for publication bias; objective activity measures, not teacher ratings. Population: children, adolescents, and adults with ADHD versus typically developing groups; autistic samples not described; setting mostly lab versus some school observation. The descriptive findings are strong; the 'movement is purposeful coping' reading is a hypothesis from the same group as t03-canon-012 and -013. Note the tension with Faraone et al. 2021 (t03-x-01, statement 17), which says hyperactivity often decreases by adolescence while inattention persists; this meta-analysis found no age moderation of measured activity. Verifier (t03-v, 2026-12-08): DOI resolves (ScienceDirect); confirmed in Crossref and the Europe PMC abstract (PMID 27131918; PMC4902796 exists); all effect sizes match.",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-015",
+    "canon_index": 61,
+    "team": "t03",
+    "title": "Clinical Practice Guideline for the Diagnosis, Evaluation, and Treatment of Attention-Deficit/Hyperactivity Disorder in Children and Adolescents, Wolraich et al. (AAP Subcommittee on ADHD), Pediatrics 144(4):e20192528, 2019",
+    "url": "https://doi.org/10.1542/peds.2019-2528",
+    "source_type": "standards-body",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "Key action statement 2 says diagnosis requires DSM-5 criteria with symptoms and impairment documented in more than 1 major setting, \"with information obtained primarily from reports from parents or guardians, teachers, other school personnel, and mental health clinicians\" (KAS 2, Table 1).",
+      "For ages 6 to the 12th birthday, KAS 5b recommends parent training in behavior management and/or behavioral classroom intervention (preferably both; Grade A) and states that \"Educational interventions and individualized instructional supports, including school environment, class placement, instructional placement, and behavioral supports, are a necessary part of any treatment plan and often include an IEP or a rehabilitation plan (504 plan)\" (KAS 5b; medication decisions sit with clinicians and families and are not summarized here).",
+      "The text says \"Behavioral parent and classroom training are well-established treatments with preadolescent children\" and describes school services in two categories: interventions that help the student independently meet expectations (daily report cards, training interventions, point systems, academic remediation) and accommodations such as extended time (Psychosocial treatments; School Programming and Supports).",
+      "The guideline warns that \"In the absence of such interventions, long-term accommodations may lead to reduced expectations\" (School Programming and Supports).",
+      "KAS 3 tells clinicians to screen for comorbid conditions including autism spectrum disorders, and the guideline lists mindfulness, cognitive training, diet modification, EEG biofeedback, and supportive counseling as having too little evidence or little to no benefit as ADHD treatments (KAS 3; Psychosocial treatments)."
+    ],
+    "notes": "Wolraich, M. L., Hagan, J. F., Allan, C., Chan, E., Davison, D., Earls, M., Evans, S. W., et al. (2019), Pediatrics 144(4), e20192528. DOI 10.1542/peds.2019-2528; PMID 31570648; full text read at PMC7067282 (the publisher page returned 403 to my fetch). Design: evidence-based clinical practice guideline (AAP Subcommittee on Children and Adolescents with ADHD); recommendations graded A/B. Population: children and adolescents ages 4-18, mostly general pediatric primary care; the guideline is for pediatricians, so teachers are described as information sources and implementers, not decision makers. The guideline's medication recommendations (KAS 5a-c) are not summarized in these claims; treatment decisions belong to families and clinicians. The guideline text (School Programming and Supports) reads: \"ADHD qualifies as a disability under a 504 plan. It does not qualify under an IEP unless its severity impairs the child's ability to learn.\" That is the guideline's summary, not the law: IDEA's definition (34 CFR 300.8(c)(9), checked in the eCFR text) lists attention deficit hyperactivity disorder under other health impairment and requires that it \"Adversely affects a child's educational performance\", and Section 504 uses a separate test; legal specifics belong with t10. Not about autism-specific supports. Second source for the school-supports claims: CDC classroom page (t03-canon-023), NICE NG87 (t03-x-02), and the 2026 accommodations RCT (t03-canon-024). Verifier (t03-v, 2026-12-08): the AAP page returns 403 to scripts; bibliographic data confirmed in Crossref and Europe PMC, and every quotation, KAS number, table, and section label confirmed in the PMC full text (PMC7067282, fetched directly). Changes: claim 2 no longer restates the medication part of KAS 5b; the 504/IEP sentence in these notes was misparaphrased (the severity condition applies to the IEP only, not to 504) and is corrected above. The t03 dossier (Q6) and the t03 board post to t10 carry the earlier wording.",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-016",
+    "canon_index": 70,
+    "team": "t03",
+    "title": "A 14-month randomized clinical trial of treatment strategies for attention-deficit/hyperactivity disorder, MTA Cooperative Group, Archives of General Psychiatry 56(12), 1999",
+    "url": "https://doi.org/10.1001/archpsyc.56.12.1073",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The trial randomized 579 children aged 7 to 9.9 years with ADHD Combined Type to 14 months of medication management, intensive behavioral treatment (parent, school, and child components), both combined, or standard community care (abstract).",
+      "All four groups showed sizable symptom reductions; for most ADHD symptoms, the combined and medication-management groups improved significantly more than the intensive behavioral and community care groups (abstract).",
+      "Combined treatment, but not medication management alone, was superior to behavioral treatment and/or community care on oppositional/aggressive symptoms, internalizing symptoms, teacher-rated social skills, parent-child relations, and reading achievement (abstract).",
+      "The authors conclude combined treatment was not significantly better than medication management for core ADHD symptoms but \"may have provided modest advantages for non-ADHD symptom and positive functioning outcomes\" (abstract)."
+    ],
+    "notes": "MTA Cooperative Group (1999), Arch Gen Psychiatry 56(12), 1073-1086. DOI 10.1001/archpsyc.56.12.1073; PMID 10591283. Abstract only (Europe PMC; the JAMA page is paywalled). Design: multisite RCT, intent-to-treat, 6 sites. Population: 579 children with DSM-IV ADHD Combined Type, ages 7-9.9, in grades 1-4 at entry (per Molina 2009, t03-canon-018); autism status not reported in what I read. Setting: clinic- and school-linked treatments, including school-based components; not a gen-ed teacher-delivered trial. Treatment details (27-session group parent training plus 8 individual sessions, 8-week summer treatment program, 12 weeks of classroom behavior therapy with a half-time aide and 10 teacher consultation sessions) are from Molina 2009 full text. Included here as context for teachers only: treatment choices belong to families and clinicians. Boundary condition: the MTA behavioral arm was far more intensive than a typical classroom. Verifier (t03-v, 2026-12-08): the JAMA page returns 403 to scripts; Crossref lists the paper under a group author (pages from 1073); title, design, numbers, and the quoted conclusion confirmed in the Europe PMC abstract (PMID 10591283).",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-017",
+    "canon_index": 70,
+    "team": "t03",
+    "title": "Moderators and mediators of treatment response for children with attention-deficit/hyperactivity disorder: the Multimodal Treatment Study of Children with ADHD, MTA Cooperative Group, Archives of General Psychiatry 56(12), 1999",
+    "url": "https://doi.org/10.1001/archpsyc.56.12.1088",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "In exploratory subgroup analyses of the 579 children, the main trial results held for boys and girls, children with and without prior medication, and children with and without comorbid disruptive disorders (abstract).",
+      "Comorbid anxiety disorder moderated outcome: for children with anxiety disorders, behavioral treatment gave significantly better outcomes than community care and was no longer statistically different from medication management or combined treatment on ADHD-related and internalizing symptoms (abstract).",
+      "Treatment acceptance and attendance mattered: results held in high-acceptance families, and acceptance/attendance was particularly important for the medication treatments (abstract)."
+    ],
+    "notes": "MTA Cooperative Group (1999), Arch Gen Psychiatry 56(12), 1088-1096. DOI 10.1001/archpsyc.56.12.1088; PMID 10591284. Abstract only (Europe PMC). Design: exploratory moderator/mediator re-analysis of the MTA randomized trial (the abstract calls the analyses exploratory). Population: same 579 children (ages 7-9.9, Combined Type). Boundary condition: the anxiety finding comes from one subgroup analysis; it is not evidence about autism, although anxiety is common in autistic children (that overlap belongs with t09). Context only, no treatment advice. Verifier (t03-v, 2026-12-08): confidence changed from evidence-based to practitioner: this is a single exploratory moderator re-analysis (the abstract's own word is 'exploratory'), not replicated controlled evidence; the pre-specified randomized results are t03-canon-016. The JAMA page returns 403 to scripts; claims confirmed against the Europe PMC abstract (PMID 10591284); Crossref lists a group author (pages from 1088).",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-018",
+    "canon_index": 70,
+    "team": "t03",
+    "title": "The MTA at 8 years: prospective follow-up of children treated for combined-type ADHD in a multisite study, Molina et al., Journal of the American Academy of Child and Adolescent Psychiatry 48(5), 2009",
+    "url": "https://doi.org/10.1097/chi.0b013e31819c23d0",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Six and eight years after enrollment (N = 436 of the original sample), the originally randomized treatment groups did not differ significantly in nearly every analysis, including grades earned in school, arrests, and psychiatric hospitalizations (abstract).",
+      "Early ADHD symptom trajectory over the first 3 years predicted 55% of the outcomes, regardless of treatment type (abstract).",
+      "MTA participants fared worse than a local normative comparison group (N = 261) on 91% of the variables tested, so initial improvement did not translate into typical functioning in adolescence (abstract).",
+      "The 14-month behavioral treatment in the trial combined a 27-session group parent training (plus 8 individual sessions), an 8-week summer treatment program, and 12 weeks of classroom behavior therapy with a half-time aide plus 10 teacher consultation sessions (Introduction, full text)."
+    ],
+    "notes": "Molina, B. S. G., Hinshaw, S. P., Swanson, J. M., Arnold, L. E., Vitiello, B., Jensen, P. S., et al. (2009), J Am Acad Child Adolesc Psychiatry 48(5), 484-500. DOI 10.1097/chi.0b013e31819c23d0; PMID 19318991; full text read at PMC3063150. Design: prospective follow-up of a randomized trial; after the 14 months, treatment was not controlled (medication use fell by 62%). Population: children with Combined-type ADHD enrolled at ages 7.0-9.9, followed to adolescence; autism status not reported in what I read. Boundary conditions: it shows that a fixed 14-month treatment package did not predict later functioning; it does not show that ongoing school supports are unnecessary, and it does not test teacher-delivered methods. The 3-year follow-up (Jensen et al. 2007, JAACAP 46(8), doi 10.1097/chi.0b013e3180686d48) found no group differences at 36 months (abstract seen, not entered). Verifier (t03-v, 2026-12-08): DOI resolves (Elsevier); confirmed in Crossref, the Europe PMC abstract (PMID 19318991), and the PMC full text (PMC3063150, fetched directly), where the Introduction gives the behavioral-treatment components in claim 4 and 'first through fourth grade' at entry; no mention of autism. The 3-year follow-up named above is real (Jensen et al. 2007, JAACAP 46(8), 989-1002, doi 10.1097/chi.0b013e3180686d48; Crossref and Europe PMC: no significant group differences at 36 months).",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-019",
+    "canon_index": 70,
+    "team": "t03",
+    "title": "Young adult outcomes in the follow-up of the Multimodal Treatment Study of ADHD: symptom persistence, source discrepancy, and height suppression, Swanson et al., Journal of Child Psychology and Psychiatry 58(6), 2017",
+    "url": "https://doi.org/10.1111/jcpp.12684",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The MTA transitioned from a 14-month randomized trial into a long-term observational follow-up (515 consented cases and 289 classmates added as a local normative comparison group), with hypothesis-generating analyses at about age 25 (abstract).",
+      "Compared with local norms, the ADHD group showed symptom persistence: parent/self-report average severity differed by 0.51 (d = 1.11), and the groups also differed on the discrepancy between parent and self reports (d = 0.60) (abstract)."
+    ],
+    "notes": "Swanson, J. M., Arnold, L. E., Molina, B. S. G., Sibley, M. H., Hechtman, L. T., Hinshaw, S. P., et al. (2017), J Child Psychol Psychiatry 58(6), 663-678. DOI 10.1111/jcpp.12684; PMID 28295312; PMC6168061. Abstract only (Europe PMC). Design: observational follow-up; the abstract labels the analyses hypothesis-generating and the medication subgroups naturalistic (not randomized), so this is tagged practitioner. Population: adults aged about 25 who had Combined-type ADHD as children; not about school-age students, not autism-specific. I report only the symptom-persistence result as teacher context (supports the case for ongoing supports across years); the paper also reports adult-height findings and a comparison of naturalistic medication-use subgroups, which are left out because they concern medication decisions for clinicians and families (the verifier removed the scout's third claim, on the subgroup comparison, for the same reason). Verifier (t03-v, 2026-12-08): the Wiley page returns 403 to scripts; Crossref and the full PubMed abstract (PMID 28295312; Europe PMC truncated it at a '<' sign) confirm d = 1.11 and d = .60, the 515 and 289 counts, and the 'hypothesis-generating' wording.",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-020",
+    "canon_index": 76,
+    "team": "t03",
+    "title": "For Educators (overview), CHADD National Resource Center on ADHD, chadd.org",
+    "url": "https://chadd.org/for-educators/overview/",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "CHADD's National Resource Center on ADHD hosts a free For Educators section with fact sheets on classroom accommodations, instructional process, assignment accommodations, reading, written and math assignments, an attention-strategies infographic, a teacher card, and a Tips for Teachers video series.",
+      "Its behavior-related pages include Adapting Positive Behavior Interventions, How Rewards and Punishment Work, and Using Structure and Guidance to Support Adaptive Behavior; the section also lists an Educational Rights page.",
+      "The overview describes its Providing Classroom Accommodations fact sheet as presenting accommodations for inattentive, hyperactive-impulsive, or combined symptoms, with tips for helping students with social challenges also included; the overview itself cites no studies and names no individual authors."
+    ],
+    "notes": "CHADD (Children and Adults with ADHD) / National Resource Center on ADHD; page undated (newest educator posts listed are August 2024; site footer 2026). The page carries a disclaimer that the information is supported by a CDC cooperative agreement and does not necessarily represent CDC or HHS views. I read the overview and the educator archive listing, not every linked fact sheet. Population: teachers and families of children with ADHD; US advocacy organization. Practitioner-level resource: useful as a teacher-facing index, but claims inside linked pages need their own sources (see t03-canon-021 for the rewards page). I searched for a current 'What We Know' educator sheet series and did not find one on the current site; older NRC 'What We Know' packets exist on third-party sites, and I could not confirm their current status. Verifier (t03-v, 2026-12-08): re-read the live page (200 OK); the fact-sheet list, infographic, teacher card, video series, Educational Rights link, and CDC cooperative-agreement disclaimer match. Claim 3 changed because the grouping by presentation belongs to the linked fact sheet, which the overview describes, not to the overview itself.",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-021",
+    "canon_index": 76,
+    "team": "t03",
+    "title": "How Rewards and Punishment Work for Children with ADHD, CHADD National Resource Center on ADHD (For Educators), chadd.org",
+    "url": "https://chadd.org/for-educators/how-rewards-and-punishment-work-for-children-with-adhd/",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "CHADD says rewards can work well for children with ADHD when given quickly and often, especially while a child is learning a new behavior or skill, and that reinforcement can be gradually reduced once the behavior is learned.",
+      "CHADD describes punishment as less effective for changing behavior and recommends clear instruction, reminders, and rewards for alternative behaviors first; it adds that the threat of losing a reward can feel like punishment, especially to a child who doubts they can earn it, and that mild consequences may help on-task behavior only briefly and only if the child sees them as mild.",
+      "CHADD warns that tangible rewards such as stickers, tokens, or prizes last longer and serve as reminders but can reduce motivation if the child sees them as payment, and that over-praise may undermine motivation; it also recommends rewarding effort and teaching children self-reward.",
+      "The page's only listed reference is van der Oord and Tripp (2020), doi 10.1007/s10567-020-00327-z (t03-x-11)."
+    ],
+    "notes": "CHADD National Resource Center on ADHD, For Educators section; page undated, no author named (a PDF path suggests July 2024). Practitioner/advocacy source summarizing a research review; the motivation-undermining statements ('tangible rewards can reduce motivation', 'over-praise may undermine motivation') are not tied on the page to ADHD-specific studies, and the cited van der Oord and Tripp review does not discuss intrinsic motivation (checked its full text), so treat those two statements as contested for ADHD (the overjustification question is for t05). Population: children with ADHD in school and home; grade bands not specified. Not about autism. Verifier (t03-v, 2026-12-08): re-read the live page (200 OK); every claim matches the page text; the PDF link path is dated 2024/07; the single reference is van der Oord & Tripp 2020 (listed without a DOI on the page; the DOI in claim 4 is correct per Crossref).",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-022",
+    "canon_index": 76,
+    "team": "t03",
+    "title": "About the National Resource Center on ADHD, CHADD, chadd.org",
+    "url": "https://chadd.org/about/about-nrc/",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "The National Resource Center on ADHD (NRC) is a program of CHADD that describes itself as a national clearinghouse for evidence-based ADHD information and is primarily funded through a cooperative agreement with the CDC's National Center on Birth Defects and Developmental Disabilities.",
+      "The NRC offers fact sheets and infographics, a staffed ADHD helpline (1-866-200-8098, weekdays 1 to 5 p.m. ET as listed), newsletters, webinars, toolkits, a health sciences library service with more than 8,000 ADHD publications, and professional training for educators and health care providers."
+    ],
+    "notes": "CHADD; page undated; read December 8, 2026. Provenance note for t03-canon-020 and -021: the NRC resources are federally co-funded but remain an advocacy organization's materials, not CDC guidance and not peer review. The helpline number and hours are as printed on the page and may change. Population: families, adults with ADHD, and health and education professionals. Verifier (t03-v, 2026-12-08): re-read the live page (200 OK); the clearinghouse wording, CDC NCBDDD funding, helpline number and hours, 8,000-publication library, and professional training all match.",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-023",
+    "canon_index": 76,
+    "team": "t03",
+    "title": "ADHD in the Classroom, Centers for Disease Control and Prevention (CDC), cdc.gov",
+    "url": "https://www.cdc.gov/adhd/treatment/classroom.html",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "CDC describes behavioral classroom management, a teacher-led approach using a reward system or a daily report card, as shown to influence student behavior effectively and increase academic engagement; it notes that most studies were done in elementary schools but says the approach \"has been shown to work for students of all ages\" (Behavioral classroom management section).",
+      "CDC says there is limited information on which accommodations are effective for children with ADHD, while some evidence supports setting clear expectations, giving immediate positive feedback, and communicating with parents daily through a report card.",
+      "CDC says parents report only about 1 in 3 children with ADHD receive behavioral classroom management.",
+      "The page's reference list cites Evans et al. 2018 for the school-based strategies statement, Harrison et al. 2013 for the limited-evidence statement on accommodations, and Moore et al. 2018 (t03-canon-007) for the statement that clear expectations, immediate positive feedback, and a daily report card can help; its classroom tips include extra warnings before transitions, shorter assignments, allowing breaks to move, and minimizing distractions (References; Tips for classroom success)."
+    ],
+    "notes": "CDC, ADHD in the Classroom (published May 15, 2024; the page says it was last reviewed October 21, 2026). The verifier read the page directly (200 OK), and the wording matches; the page also shows parent-reported IEP (42.9%) and Section 504 (13.6%) rates for students with ADHD. Population: students with ADHD, mostly elementary evidence; not autism-specific. Government summary whose reference list is Evans et al. 2018, DuPaul et al. 2019, Harrison et al. 2013, and Moore et al. 2018 (t03-canon-007); the text also says the AAP recommends including the school setting in any treatment plan (t03-canon-015). Check the page again at refresh. Verifier (t03-v, 2026-12-08): footnote numbers checked in the page source (1 = Evans 2018; 2 = DuPaul 2019; 3 = Harrison 2013; 4 = Moore 2018); Published May 15, 2024 and Updated and Reviewed October 21, 2026 confirmed on the page. The scout's claim 4 had attributed the school-based strategies statement to Moore 2018; corrected above.",
+    "verified": true
+  },
+  {
+    "id": "t03-canon-024",
+    "canon_index": 42,
+    "team": "t03",
+    "title": "Attention-Deficit/Hyperactivity Disorder Accommodations, Behavior Therapy, and Stimulant Medication: A Randomized Clinical Trial, Fabiano et al., JAMA Pediatrics, 2026",
+    "url": "https://doi.org/10.1001/jamapediatrics.2026.5973",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "contested",
+    "claims": [
+      "This crossover randomized trial was run in summer treatment program classrooms with children with ADHD enrolled in kindergarten through sixth grade (255 started, 235 completed); accommodations were changed daily in randomized order (abstract).",
+      "The accommodations tested were extended time on tasks, frequent breaks during tasks, a low-distraction workspace, and the ability to stand at the desk, compared with a condition without an accommodation (abstract).",
+      "The abstract reports \"There was no evidence that any of the academic accommodations significantly improved behavior or academic outcomes. No interactions were significant.\" (Results).",
+      "In the same trial the enhanced behavior classroom intervention (the behavior therapy condition) reduced classroom rule-breaking by 61% (RR 0.39; 95% CI 0.37-0.42), whereas the abstract's conclusion says \"accommodations were ineffective when used alone or in combination with other ADHD treatments\" (abstract, Results and Conclusions)."
+    ],
+    "notes": "Fabiano, G. A., Merrill, B. M., Gallo, R. F., et al. (2026), JAMA Pediatrics; first published online 2026-11-13 per Europe PMC; DOI 10.1001/jamapediatrics.2026.5973; PMID 43023970; ClinicalTrials.gov NCT05469386. Abstract only (Europe PMC; the DOI resolves to jamanetwork.com but the page returns 403 to scripted access, so the full text was not read; authors, journal, and online date 2026-11-13 confirmed in Crossref). Found via a t04 board post and then checked here. Design: crossover RCT, 280 enrolled, 255 started, 235 completed, 79% male. Setting: summer treatment program classrooms, not a regular school year and not a gen ed class, so exposure to each accommodation was short. Population: ADHD only, K-6; autistic participants not described. Boundary conditions: the abstract does not say whether each accommodation was tested separately or as a package, only 'any of the academic accommodations'; a null result on behavior and productivity does not speak to access, comfort, or legal entitlement to plan-listed supports (t10). The trial tested standing and breaks as accommodations, not self-selected movement during working-memory-heavy tasks, so it does not directly contradict the lab movement studies (t03-canon-012 to -014). Emerging evidence: a single trial; check for commentary and replication. Tagged contested because accommodations are widely used and the AAP treats them as access supports rather than treatments (t03-canon-015). Verifier (t03-v, 2026-12-08): checked every claim against the Europe PMC abstract: crossover design, K-6, summer treatment program classrooms, 255 started and 235 completed, the four accommodations as listed (extended time, frequent breaks, low-distraction workspace, standing at the desk), the verbatim null sentence, and 'No interactions were significant' all match. The medication clause was removed from claim 4. Judgment call for the orchestrator: this entry keeps canon_index 42 and a canon id although it is an extra source beyond Rapport 2009 and Sarver 2015; I left the id because other teams cite it.",
+    "verified": true
+  }
+]

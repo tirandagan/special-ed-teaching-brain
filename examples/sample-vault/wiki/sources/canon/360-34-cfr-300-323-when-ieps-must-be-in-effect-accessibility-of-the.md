@@ -1,0 +1,39 @@
+---
+generated_by: "brainstein"
+type: "canon"
+title: "360. 34 CFR 300.323 When IEPs must be in effect (accessibility of the IEP to teachers"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/canon"
+  - "confidence/evidence-based"
+confidence: "evidence-based"
+related:
+  - "[[34 CFR 300.323 When IEPs must be in effect (accessibility of the IEP to teachers]]"
+source_urls:
+  - "https://www.ecfr.gov/current/title-34/section-300.323"
+---
+
+# 360. 34 CFR 300.323 When IEPs must be in effect (accessibility of the IEP to teachers
+
+Ledger: 360 | source: 34 CFR 300.323 When IEPs must be in effect (accessibility of the IEP to teachers | confidence: evidence-based | fold: [[34 CFR 300.323 When IEPs must be in effect (accessibility of the IEP to teachers]] | status: captured.
+
+## What It Says
+
+- The public agency must ensure "The child's IEP is accessible to each regular education teacher, special education teacher, related services provider, and any other service provider who is responsible for its implementation" (34 CFR 300.323(d)(1)).
+- The agency must also ensure each such teacher and provider is informed of "His or her specific responsibilities related to implementing the child's IEP" and "The specific accommodations, modifications, and supports that must be provided for the child in accordance with the IEP" (34 CFR 300.323(d)(2)(i)-(ii)).
+- "At the beginning of each school year, each public agency must have in effect, for each child with a disability within its jurisdiction, an IEP" (34 CFR 300.323(a)).
+- A meeting to develop an IEP must be held within 30 days of a determination that the child needs special education and related services (300.323(c)(1)); services must follow "As soon as possible" after the IEP is developed (300.323(c)(2)).
+
+## Source
+
+Source: [34 CFR 300.323 When IEPs must be in effect (accessibility of the IEP to teachers](https://www.ecfr.gov/current/title-34/section-300.323); type official; retrieved 2026-12-08; refresh_due 2027-01-07.
+
+## Brain Hooks
+
+- Folded concept: [[34 CFR 300.323 When IEPs must be in effect (accessibility of the IEP to teachers]]
+- Source ledger: `references/source-ledger.json`
+- Verification path: [[Claim Verification Flow]]

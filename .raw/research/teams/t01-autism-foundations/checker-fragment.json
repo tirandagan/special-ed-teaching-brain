@@ -1,0 +1,232 @@
+[
+  {
+    "id": "t01-x-01",
+    "team": "t01",
+    "title": "Time trends in the male to female ratio for autism incidence: population based, prospectively collected, birth cohort study, Fyfe et al. (senior author Sandin), BMJ 392, e084164, 2026-02-04",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12961995/",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "In 2,756,779 children born in Sweden between 1985 and 2020, ASD was diagnosed in 78,522 (2.8%) by the end of follow-up in 2022 (Abstract, Results).",
+      "The male-to-female ratio of diagnoses decreased with increasing age at diagnosis and, for those older than 10, over calendar time; the cumulative male-to-female ratio for ASD incidence was 1.2 by age 20 years at the final year of follow-up (2022) (Abstract, Results).",
+      "Diagnosis incidence in 2020-2022 peaked at ages 10-14 for the male cohort (645.5 per 100,000 person-years) and at ages 15-19 for the female cohort (602.6), so girls tended to be diagnosed later than boys (Abstract, Results).",
+      "The authors conclude \"This male to female ratio may therefore be substantially lower than previously thought\" and that the findings highlight \"a need to investigate why girls and women receive diagnoses of ASD later than boys and men\" (Abstract, Conclusion)."
+    ],
+    "notes": "Single large Swedish register cohort (clinically ascertained diagnoses, ICD-10 categories, publicly funded universal healthcare), BMJ 2026; abstract and the Strengths and limitations section read in PMC12961995. Limits stated by the authors: no analysis of co-occurring intellectual disability or ADHD; the projection to parity by 2024 is model-based and extends beyond the last year of follow-up (2022), and I did not check its interval widths; not US, not school-based. Relevance for K-8: it describes when girls tend to be diagnosed (later, often after age 10), not how many girls sit undiagnosed in a classroom. It sits in tension with the 3:1 meta-analysis (t01-canon-022) and the US CDC ratio of 3.4 (t01-canon-024), whose authors warn the falling ratio is not proof of better identification of girls; tagged contested for that reason. Verifier: the paper also reports that the male-to-female rate ratio was about 3 until age 10 ('The MFR was approximately 3 until individuals reached 10 years of age', Results), so the narrowing concerns diagnoses after age 10; DOI 10.1136/bmj-2025-084164.",
+    "verified": true
+  },
+  {
+    "id": "t01-x-02",
+    "team": "t01",
+    "title": "Camouflaging in autism: A systematic review, Cook, Hull, Crane & Mandy, Clinical Psychology Review 89, 102080, 2021",
+    "url": "https://doi.org/10.1016/j.cpr.2021.102080",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A systematic search of eight databases found 29 studies quantifying camouflaging in children and adults with autism diagnoses or high levels of autistic traits (Abstract).",
+      "The studies used two broad approaches, internal-external discrepancy measures and self-report, which tap two distinct but possibly connected things: observable behavioural presentation and self-perceived camouflaging effort (Abstract).",
+      "Despite considerable variation across studies, the authors report three preliminary findings: adults with more self-reported autistic traits report more camouflaging; sex and gender differences exist; and higher self-reported camouflaging is associated with worse mental health outcomes (Abstract).",
+      "The authors caution that the research base was limited in participant characterisation and representativeness, so conclusions \"cannot be applied to the autistic community as a whole\" (Abstract)."
+    ],
+    "notes": "Peer-reviewed systematic review; I read the abstract through PubMed (PMID 34563942) and confirmed the DOI resolves, but did not read the full text. Most included work involves adults, and the authors call their findings preliminary; for school-age data see Wood-Downie et al. 2021 (t01-canon-023, ages 8-14). Camouflaging is hard to see by definition; the link to worse mental health is correlational. The review does not test classroom screening or supports. Population: autistic children and adults; the abstract does not report intellectual ability.",
+    "verified": true
+  },
+  {
+    "id": "t01-x-03",
+    "team": "t01",
+    "title": "Barriers to Autism Spectrum Disorder Diagnosis for Young Women and Girls: a Systematic Review, Lockwood Estrin, Milner, Spain, Happé & Colvert, Review Journal of Autism and Developmental Disorders 8(4), 454-470, 2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8604819/",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "This mixed-methods systematic review (PROSPERO CRD42018087235) screened 795 papers and included 20 (13 quantitative, six qualitative, one mixed methods) on obtaining an ASD diagnosis in girls and young women under 21 (Methods).",
+      "It identified six themes about perceived gendered symptoms (behavioural problems, social and communication abilities, language, relationships, additional diagnoses/difficulties, restricted and repetitive behaviours and interests) and five themes about perceived barriers: compensatory behaviours, parental concerns, others' perceptions, lack of information/resources and clinician bias (Abstract).",
+      "The authors identify ASD being perceived as a male disorder as one overarching concept highlighted as a barrier at all levels of identification and diagnosis in females (Discussion).",
+      "In the additional-diagnoses theme, one interview study found that 10 of 13 girls with ASD received a co-occurring diagnosis before ASD, parents in another study reported misdiagnosis as a cause of delay, and a third found boys with an additional diagnosis were diagnosed significantly later; for girls that model was not significant, although a trend in the same direction was seen (Results, Additional Diagnoses/Difficulties).",
+      "Across the included papers it was mostly parents' concerns that were reported, even though the review searched for perspectives of clinicians, health workers and teachers, so teacher views are largely missing (Discussion)."
+    ],
+    "notes": "Peer-reviewed systematic review (open access PMC8604819, abstract and Discussion read; I did not extract per-study sample details). Evidence is mainly parent-reported barriers in studies of varying quality and consistency, not school screening trials. It does not separate girls without intellectual disability in the abstract. The finding that teacher perspectives were not found is relevant to a gen ed teacher's role: teachers' observations are a gap in the research, not evidence that they cannot help recognize masked students. Not a diagnostic or referral guide; route concerns to the school team and family. Verifier: the original wording that girls with additional diagnoses were diagnosed later overstated the girls-only result, so it was replaced by the separate claim above.",
+    "verified": true
+  },
+  {
+    "id": "t01-x-04",
+    "team": "t01",
+    "title": "Which terms should be used to describe autism? Perspectives from the UK autism community, Kenny, Hattersley, Molins, Buckley, Povey & Pellicano, Autism 20(4), 442-462, 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26134030/",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "An online survey of 3,470 UK residents (autistic people, parents and their wider support network) found people use many terms for autism; the most highly endorsed were \"autism\" and \"on the autism spectrum\", with consensus across groups, and to a lesser extent \"autism spectrum disorder\" (Abstract).",
+      "\"Autistic\" was endorsed by a large percentage of autistic adults, family members/friends and parents but by considerably fewer professionals, while \"person with autism\" was endorsed by almost half of professionals but by fewer autistic adults and parents (Abstract).",
+      "The authors conclude there is no single way of describing autism that is universally accepted and that some disagreements appear deeply entrenched (Abstract)."
+    ],
+    "notes": "Survey study; abstract read on PubMed (PMID 26134030; DOI 10.1177/1362361315588200; the publisher blocked my command-line fetch with HTTP 403). UK sample (the survey year is not stated in the abstract), so US teachers should also see the US survey in t01-x-05. Describes preferences, not rules; a teacher can follow the student's and family's own stated preference. Kenny et al. is the source the ASSIGNMENT named; I did not open the full text for the open-ended qualitative analysis. Verifier: retagged from evidence-based to practitioner because the brief reserves evidence-based for replicated controlled evidence or syntheses and treats single studies as practitioner; the preference pattern is replicated in t01-x-05.",
+    "verified": true
+  },
+  {
+    "id": "t01-x-05",
+    "team": "t01",
+    "title": "Preferences for identity-first versus person-first language in a US sample of autism stakeholders, Taboas, Doepke & Zimmerman, Autism 27(2), 565-570, 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36237135/",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "In a survey of US autism stakeholders, autistic adults (n = 299) overwhelmingly preferred identity-first language terms to refer to themselves or others with autism (Abstract).",
+      "Professionals who work in the autism community (n = 207) were more likely to support and use person-first language (Abstract).",
+      "The authors note earlier UK and Australian surveys also found both language styles preferred by different stakeholder groups, and say findings support open communication among professionals about how they refer to autistic people and families (Abstract)."
+    ],
+    "notes": "Peer-reviewed US survey; abstract read on PubMed (PMID 36237135; DOI 10.1177/13623613221130845; publisher blocked my fetch with 403). Sample sizes for parents or other groups are not given in the abstract. Adult and professional views are not the same as students' own preferences; for students, ask the student and family. Fills the US gap left by Kenny et al. 2016 (UK). Verifier: retagged from evidence-based to practitioner for the same reason as t01-x-04 (single survey); it replicates the UK finding rather than being a controlled test.",
+    "verified": true
+  },
+  {
+    "id": "t01-x-06",
+    "team": "t01",
+    "title": "Avoiding Ableist Language: Suggestions for Autism Researchers, Bottema-Beutel, Kapp, Lester, Sasson & Hand, Autism in Adulthood 3(1), 18-29, 2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8992888/",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The commentary argues that language used about autism in much autism research can reflect and perpetuate ableist ideologies whether or not researchers intend it, drawing largely on autistic scholarship, disability studies and discourse analysis (Abstract).",
+      "It gives a historical overview of ableist language used to describe autism and reviews calls from autistic researchers and laypeople for alternative ways of speaking and writing (Abstract).",
+      "Its lay summary says many autistic people find the terms \"special interests\" and \"special needs\" patronizing and suggests \"focused interests\" and descriptions of specific needs instead (Lay summary, What do the authors recommend?).",
+      "It also recommends replacing medicalized or deficit wording such as \"at risk for autism\" with neutral wording such as \"increased likelihood of autism\", and avoiding discourse about the \"economic burden of autism\" (Lay summary, What do the authors recommend?)."
+    ],
+    "notes": "Peer-reviewed commentary by autistic and non-autistic scholars; a position paper, not an empirical test, so its tag is practitioner. I read the abstract and lay summary (PubMed 36601265 and PMC8992888 open access); not the full body. Written for researchers; teachers can borrow the principle that language should not frame harmless traits as deficits to eliminate. This is a lived-experience-informed norm that conflicts with wording on other sources in this ledger (APA fact sheets, Attwood, NAS and Grandin all use \"special interests\" or \"obsessions\").",
+    "verified": true
+  },
+  {
+    "id": "t01-x-07",
+    "team": "t01",
+    "title": "Hans Asperger, National Socialism, and \"race hygiene\" in Nazi-era Vienna, Herwig Czech, Molecular Autism 9, article 29, 2018",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5907291/",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Drawing on contemporary publications and archival documents (including Asperger's personnel files and his clinical assessments of patients), the paper re-examines the narrative that Asperger was an active opponent of National Socialism (Abstract, Methods).",
+      "It reports that Asperger \"managed to accommodate himself to the Nazi regime and was rewarded for his affirmations of loyalty with career opportunities\", publicly legitimized race hygiene policies including forced sterilizations, and on several occasions actively cooperated with the child 'euthanasia' program (Abstract, Results).",
+      "Czech concludes the narrative of Asperger as a principled opponent \"does not hold up in the face of the historical evidence\" and that \"Future use of the eponym should reflect the troubling context of its origins in Nazi-era Vienna.\" (Abstract, Conclusion)."
+    ],
+    "notes": "Peer-reviewed historical study (single author, archival evidence); abstract read on PubMed (PMID 29713442) and DOI/PMC resolve. I did not read the full text. I did not open other work on this history or any responses to Czech, so I make no claim about the strength of the debate beyond this paper. DSM-5 (2013) had already removed Asperger's disorder for diagnostic reasons (t01-canon-005), so this history explains community language preferences, not clinical criteria. A teacher need not decide the debate: follow the student's and family's own term.",
+    "verified": true
+  },
+  {
+    "id": "t01-x-08",
+    "team": "t01",
+    "title": "An Evaluation of Education-Based Interventions for Students with Autism Spectrum Disorders Without Intellectual Disability: a Systematic Review, Macmillan, Pecora, Ridgway, Hooley, Thomson, Dymond, Donaldson, Mesibov & Stokes, Review Journal of Autism and Developmental Disorders 10(2), 220-238 (online 2021-08-30)",
+    "url": "https://doi.org/10.1007/s40489-021-00289-0",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The review covered school-based interventions published 2000 to June 2019 for students (kindergarten/pre-school through secondary) with a formal ASD diagnosis and IQ above 70 (Abstract; Method), i.e. autistic students without intellectual disability.",
+      "Studied interventions most commonly targeted six areas: academic skills, on-task behaviour, play behaviour, social cognition, social interaction and verbal skills, and the abstract says results \"indicated significant improvement in each area\" (Abstract).",
+      "The authors say the variability in intervention types and outcomes and the descriptive nature of many studies prevented them from classifying any intervention as evidence-based, potentially evidence-based or negative-impact under the Council for Exceptional Children standards, and for single-case studies often only the direction or percentage change of an effect could be determined (Methods).",
+      "The review retained 146 publications (from 14,998 records) covering 589 participants, 83.5% male and 13.6% female; IQ was reported for 235 participants (range 70-140, mean 96.75) and race for 19.2% (Results: Study Selection, Participants).",
+      "The authors state that generalization and maintenance of gains were not consistently evaluated, that female participants were few and race rarely reported (mostly Caucasian participants), and they call for larger samples and more stringent statistical approaches (Abstract)."
+    ],
+    "notes": "Peer-reviewed systematic review (146 publications reported; searches identified 14,998 records). The abstract, methods and results text were read on the Springer page (curl 200); the per-study supplementary tables were not reviewed. Method note: the abstract says IQ above 70 while the Method says full-scale IQ of 70 or higher, and some Asperger/high-functioning participants entered without IQ data. Findings are largely single-case and small-sample, effects counted as improvement rather than pooled effect sizes, so strength varies by intervention. Classroom delivery by general education teachers is not the focus; use with t01-canon-001 for the intervention-delivery gap. This is the most direct systematic review in the ledger for autistic students without ID, and it still leaves gen ed teacher-delivered, average-ability-specific evidence thin. Verifier: retagged from evidence-based to practitioner because the authors themselves could not classify any intervention as evidence-based (small, mostly single-case or descriptive studies); the abstract's 'significant improvement' is therefore a count of improvement, not a pooled effect.",
+    "verified": true
+  },
+  {
+    "id": "t01-x-09",
+    "team": "t01",
+    "title": "The who, how and what of educational outcome research for autistic students published in the last decade: A systematic quantitative literature review, Smart, Adams & Simpson, British Journal of Educational Psychology 96(1), 286-305, 2026",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12879530/",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Following PRISMA, the review searched ERIC, Scopus, PsycINFO and PubMed (updated October 2023) and included 112 articles, theses and reports published 2012-2023 that quantitatively examined academic, disciplinary or attendance outcomes for autistic students, covering 226,314 participants (Abstract, Methods).",
+      "Most items (76%) examined academic achievement, few examined disciplinary or attendance outcomes, and research was largely conducted in North America (Abstract, Results).",
+      "Reporting of co-occurring conditions and diverse gender presentations was limited, and ethnicity and socio-economic status were rarely reported; among academic-achievement items the proportion with intellectual disability was reported in just under half (44 items, 48.9%) (Abstract; Results).",
+      "The authors conclude these reporting gaps limit the practical usefulness of findings for educators and researchers, and call for comprehensive demographic reporting (Abstract, Conclusions)."
+    ],
+    "notes": "Peer-reviewed systematic quantitative review (open access PMC12879530; abstract, results and discussion skimmed). It is a meta-research description of what has been studied, not an effect estimate, so it tells a teacher how hard it is to know whether outcome findings apply to a student without ID, with ADHD, or who is a girl. Among the 72 academic-achievement items that reported it, mean participant age ranged from 4.4 to 16.6 years (overall mean 10.6), so elementary and middle school are well covered by age but not by profile.",
+    "verified": true
+  },
+  {
+    "id": "t01-x-10",
+    "team": "t01",
+    "title": "Visuo-spatial performance in autism: a meta-analysis, Muth, Hönekopp & Falter, Journal of Autism and Developmental Disorders 44(12), 3245-3263, 2014",
+    "url": "https://doi.org/10.1007/s10803-014-2188-5",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The meta-analysis tested Figure Disembedding, Block Design, Mental Rotation and Navon tasks in autism spectrum samples versus neurotypical samples (Abstract).",
+      "Block Design (d = 0.32) and Figure Disembedding (d = 0.26) showed superior performance for the ASD samples, with large heterogeneity that is unaccounted for; no clear differences were found for Mental Rotation (Abstract).",
+      "ASD samples showed a stronger local processing preference on Navon tasks (d = 0.35), with less clear evidence for performance differences of a similar magnitude (Abstract)."
+    ],
+    "notes": "Peer-reviewed meta-analysis; abstract read on PubMed (PMID 25022252; full text not opened). Effects are small and task-specific, so visual or detail strengths are a tendency in group averages, not a rule for each student; the authors discuss weak central coherence, enhanced perceptual functioning and extreme male brain theories. Tagged contested because the companion meta-analysis (t01-x-11) finds no overall local-processing advantage. Participants are lab samples, not K-8 students in classrooms; the abstract does not give age or IQ moderators.",
+    "verified": true
+  },
+  {
+    "id": "t01-x-11",
+    "team": "t01",
+    "title": "Global processing takes time: A meta-analysis on local-global visual processing in ASD, Van der Hallen, Evers, Brewaeys, Van den Noortgate & Wagemans, Psychological Bulletin 141(3), 549-573, 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25420221/",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The meta-analysis combined 56 articles testing about 1,000 ASD participants on a wide range of local-global visual processing stimuli and tasks (Abstract).",
+      "Overall results show \"no enhanced local visual processing nor a deficit in global visual processing\", but a difference in timing: slow global processing in individuals with ASD (Abstract).",
+      "Gender, age and IQ of either participant group seemed to have no direct influence on performance, and task-dependent interaction effects were obtained (Abstract)."
+    ],
+    "notes": "Peer-reviewed meta-analysis (Psychological Bulletin); abstract read on PubMed (PMID 25420221; DOI 10.1037/bul0000004; publisher blocked fetch). Lab visual-perception data, not learning outcomes; it argues against a blanket claim that autistic students are detail-focused and cannot see the big picture, and suggests extra time for global integration. Conflicts with the stronger local-processing preference on Navon tasks in Muth et al. 2014 (t01-x-10) and with accounts that stress excellent attention to detail, such as the hyper-systemizing account of Baron-Cohen et al. 2009 (Phil Trans R Soc B 364:1377, PubMed 19528020, abstract only, not ledgered), which contrasts itself with weak central coherence while both postulate excellent attention to detail. Murray et al. 2005 (t01-canon-010) also says there is no reason to expect a local over global preference.",
+    "verified": true
+  },
+  {
+    "id": "t01-x-12",
+    "team": "t01",
+    "title": "Assessment of Adverse Events, Side Effects, and Social Validity in Evidence-Based Behavioral Interventions for Autistic Students, Schuck, Baiden, Wang, Olis, Ingram & Fisher, Review of Research in Education 48(1), 154-190, 2024",
+    "url": "https://doi.org/10.3102/0091732X241281268",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The review examined 98 studies that the National Clearinghouse on Autism Evidence and Practice had identified as evidence-based and found that evaluation of side effects and social validity in behavioral intervention research is lacking (Abstract).",
+      "It notes that recent studies had already identified methodological shortcomings in the behavioral intervention evidence base, including lack of reporting on side effects and social validity (Abstract).",
+      "It offers suggestions on assessing side effects, embedding social validity into intervention, and practical takeaways for educators, and says future research and practice should prioritize potential side effects and ethical implementation (Abstract)."
+    ],
+    "notes": "Peer-reviewed review in Review of Research in Education 48(1), 154-190 (Crossref lists March 2024). The publisher blocks command-line fetches (HTTP 403) and the full text was not opened; the abstract above was confirmed through the Crossref record for the DOI. I therefore did not verify how many of the 98 studies reported side effects or social validity. This is counter-evidence to the NCAEP report (t01-canon-001), whose authors say they excluded null findings (t01-canon-003); it targets the ABA-aligned evidence base, where there is an active dispute, so I tagged it contested. A 2021 critique of the NCAEP report by Leaf et al. (Behavioral Interventions 36:457-472, doi 10.1002/bin.1771) exists but I could not open its abstract or text and use nothing from it.",
+    "verified": true
+  },
+  {
+    "id": "t01-v-01",
+    "team": "t01",
+    "title": "Prevalence of co-occurring mental health diagnoses in the autism population: a systematic review and meta-analysis, Lai, Kassee, Besney, Bonato, Hull, Mandy, Szatmari & Ameis, The Lancet Psychiatry 6(10), 819-829, 2019",
+    "url": "https://doi.org/10.1016/S2215-0366(19)30289-5",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Pooled across the 96 studies in the meta-analyses, the prevalence of co-occurring ADHD in autism populations was 28% (95% CI 25-32) and of anxiety disorders 20% (17-23); other pooled estimates were sleep-wake disorders 13%, disruptive, impulse-control and conduct disorders 12%, depressive disorders 11% and obsessive-compulsive disorder 9% (Abstract).",
+      "Estimates from clinical-sample studies were higher than those from population-based and registry-based studies, and mostly higher than general-population estimates; unexplained heterogeneity remained substantial (all I2 above 95%) (Abstract).",
+      "Age, gender, intellectual functioning and country of study were associated with heterogeneity in the prevalence estimates (Abstract).",
+      "The authors conclude that careful assessment of mental health is an essential component of care for all people on the autism spectrum (Abstract, final sentences)."
+    ],
+    "notes": "Systematic review and meta-analysis (PROSPERO CRD42018103176; searches to 1 Feb 2019; 9,746 unique studies identified, 432 reviewed in full text, 100 in the qualitative synthesis, 96 in meta-analyses). I read the abstract on PubMed (PMID 31447415) and confirmed the citation in Crossref; the publisher full text was not opened. Population: people with autism diagnoses made by DSM or ICD criteria across ages and ability levels, with intellectual functioning as a moderator; clinical and population samples; not a school sample. It shows ADHD and autism co-occur often (about 1 in 4 on the pooled estimate) but the range is wide and clinical samples run higher, so 28% is not a classroom base rate. Added by the verifier from t09's board post; the t01 dossier already uses these figures.",
+    "verified": true
+  }
+]

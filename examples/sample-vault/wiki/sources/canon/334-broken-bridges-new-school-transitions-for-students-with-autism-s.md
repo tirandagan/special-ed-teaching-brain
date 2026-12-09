@@ -1,0 +1,38 @@
+---
+generated_by: "brainstein"
+type: "canon"
+title: "334. Broken bridges new school transitions for students with autism spectrum disorder"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/canon"
+  - "confidence/practitioner"
+confidence: "practitioner"
+related:
+  - "[[Broken bridges new school transitions for students with autism spectrum disorder]]"
+source_urls:
+  - "https://doi.org/10.1177/1362361318754529"
+---
+
+# 334. Broken bridges new school transitions for students with autism spectrum disorder
+
+Ledger: 334 | source: Broken bridges new school transitions for students with autism spectrum disorder | confidence: practitioner | fold: [[Broken bridges new school transitions for students with autism spectrum disorder]] | status: captured.
+
+## What It Says
+
+- Paraphrase: The review included 27 studies (10 on the transition to primary school, 17 on the transition to secondary school) with data from 443 students with autism, 453 parents and 546 teachers across four continents (Abstract).
+- Paraphrase: Studies reported that students struggled with anxiety and increased social pressure, parents felt overwhelmed by complex placement decisions, and teachers tried to support students with often inadequate resources (Abstract).
+- Paraphrase: The strategies reported as most useful were helping the student adjust to the new school setting, individualizing transition supports, clarifying the transition process for parents, and fostering communication both between sending and receiving schools and between school and home (Abstract).
+
+## Source
+
+Source: [Broken bridges new school transitions for students with autism spectrum disorder](https://doi.org/10.1177/1362361318754529); type primary; retrieved 2026-12-08.
+
+## Brain Hooks
+
+- Folded concept: [[Broken bridges new school transitions for students with autism spectrum disorder]]
+- Source ledger: `references/source-ledger.json`
+- Verification path: [[Claim Verification Flow]]

@@ -1,0 +1,45 @@
+---
+generated_by: "brainstein"
+type: "concept"
+title: "FAQs Practice Implications for ASHA's Position Statements on Facilitated Communi"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/concept"
+  - "confidence/practitioner"
+confidence: "practitioner"
+related:
+  - "[[wiki/concepts/_index|Concepts Hub]]"
+  - "[[Claim Verification Flow]]"
+source_urls:
+  - "https://www.asha.org/slp/fc-and-rpm-faqs/"
+---
+
+# FAQs Practice Implications for ASHA's Position Statements on Facilitated Communi
+
+## What It Says
+
+- ASHA says school-based speech-language pathologists must implement an IEP as written and may not change a student's IEP without an IEP team meeting; if FC or RPM appears in an IEP, the SLP should bring evidence, the position statements, potential for harm and opportunity costs to the IEP team (FAQ: What should an SLP do if FC or RPM is already included on a student's IEP?).
+- ASHA contrasts AAC, whose goal is independent access to communication systems, with FC and RPM, which are characterised by prompt dependence; any prompting in AAC should aim at fading toward independent communication (FAQs on AAC and prompting).
+- ASHA says students, parents, teachers and administrators may not understand the opportunity costs of FC or RPM (lost time, money, energy and chances to practise independent communication), and lists what SLPs should share when asked to use them (FAQ on informing others).
+
+## Source
+
+Source: [FAQs Practice Implications for ASHA's Position Statements on Facilitated Communi](https://www.asha.org/slp/fc-and-rpm-faqs/); type standards-body; retrieved 2026-12-08; refresh_due 2027-03-08.
+
+> [!gap]
+> Ledger confidence is medium/practitioner. Treat this as useful operating evidence, not settled authority, until stronger support is captured.
+
+## Canon Backlink
+
+- Canon ledger entry: [[wiki/sources/canon/428-faqs-practice-implications-for-asha-s-position-statements-on-fac|428. FAQs Practice Implications for ASHA's Position Statements on Facilitated Communi]]
+- Source ledger: `references/source-ledger.json`
+
+## Related
+
+- [[Claim Verification Flow]]
+- [[Source Intake Workflow]]
+- [[Research Refresh Workflow]]

@@ -1,0 +1,37 @@
+{
+  "allowed_actions": [
+    "run validate",
+    "run audit",
+    "run eval",
+    "run package scans",
+    "record release decision"
+  ],
+  "blockers": [
+    "critical audit failures",
+    "stale sources",
+    "dirty tracked files",
+    "secret scan hit"
+  ],
+  "evidence_paths": [
+    "dist/RELEASE_MANIFEST.json",
+    "dist/SHA256SUMS",
+    "references/orchestration/run.json"
+  ],
+  "forbidden_actions": [
+    "package market-ready with critical failures or stale sources",
+    "bypass dirty tree or secret scans"
+  ],
+  "gates": [
+    "validate, eval, and audit pass at the requested maturity"
+  ],
+  "inputs": [
+    "RELEASE_CHECKLIST.md"
+  ],
+  "mission": "Decide release readiness from validation, audit, evals, packaging, and checklist evidence.",
+  "next_handoff": "wizard-conductor",
+  "outputs": [
+    "release decision",
+    "blocking checklist"
+  ],
+  "role": "release-gatekeeper"
+}

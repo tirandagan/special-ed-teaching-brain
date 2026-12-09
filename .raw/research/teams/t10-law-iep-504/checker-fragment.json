@@ -1,0 +1,405 @@
+[
+  {
+    "id": "t10-x-01",
+    "team": "t10",
+    "title": "U.S. Department of Education Announces Additional Partnerships to Strengthen Coordination for Individuals with Disabilities Programs, Bolster Civil Rights Enforcement (ED press release, June 16, 2026)",
+    "url": "https://www.ed.gov/about/news/press-release/us-department-of-education-announces-additional-partnerships-strengthen-coordination-individuals-disabilities-programs-bolster-civil-rights",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "contested",
+    "claims": [
+      "ED announced on June 16, 2026 four new interagency agreements (IAAs) following 10 earlier partnerships; the release says \"HHS will partner with ED on special education and rehabilitative services, and DOJ will partner with ED on civil rights enforcement, student privacy protection, and training and advisory services.\"",
+      "On the HHS special education partnership the release says the Administration \"remains firmly committed to carrying out the federal government’s duty to enforce the federal laws that provide rights and protections for individuals with disabilities and invest in critical support for them. This partnership does not alter that obligation.\"",
+      "On the DOJ civil rights partnership it says \"The enforcement of federal civil rights laws will continue without interruption, and ED will retain all statutory authorities and functions.\"",
+      "On student privacy it says ED and DOJ \"will provide guidance to education agencies and institutions regarding their student privacy obligations and investigate violations through a coordinated federal effort.\""
+    ],
+    "notes": "ed.gov returns HTTP 403 to scripted fetchers, so the verifier opened the page in a real Chrome session on 2026-12-08. Page dated June 16, 2026; all four quotes confirmed verbatim. The release links one fact sheet per partnership and, through the \"Returning Education to the States\" page, the interagency agreements; the verifier read the ED-HHS agreement (signed June 15, 2026) and its fact sheet (t10-v-01, t10-v-02). Confidence \"contested\": these are ED's own statements about its legal authority and the effect of the agreements, and the legal basis is disputed (impeachment resolution H.Res. 1391 alleges the HHS agreement violates the Department of Education Organization Act, t10-v-03; S.5046, x-06; Education Week, x-12). Not a legal change to IDEA or 34 CFR Part 300: eCFR shows no Part 300 section cited in this team's entries amended after 2017 (latest Part 300 amendment anywhere: 2017-08-10), and a Federal Register API search found no ED rule or proposed rule citing 34 CFR Part 300 since 2025-01-01. Population: federal administration; no direct classroom effect described. Not legal advice. Verifier (fresh context, 2026-12-08): removed the scout's mention of \"Forbes commentary\" (never opened by anyone); H.Res. 1391 is now ledgered from its primary text (t10-v-03). Verdict: FIXED (notes only; claims verbatim).",
+    "verified": true
+  },
+  {
+    "id": "t10-x-02",
+    "team": "t10",
+    "title": "Returning Education to the States (ED initiative page listing all interagency partnerships, including the HHS Special Education and Rehabilitative Services Partnership), U.S. Department of Education",
+    "url": "https://www.ed.gov/about/initiatives/returning-education-states",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "contested",
+    "claims": [
+      "The page lists 14 announced partnerships, including \"Department of Education and Department of Health and Human Services Special Education and Rehabilitative Services Partnership\", three Department of Justice partnerships (civil rights, student privacy protection, training and advisory services), three with Labor, and others with Interior, State, Treasury, and HHS.",
+      "It states: \"These agreements do not change funding, eligibility, or legal protections for states and territories\" and \"All safeguards under federal education law, including ESEA, HEA, IDEA, and Section 504, continue to apply.\"",
+      "For the HHS special education partnership it repeats that the Administration \"remains firmly committed to carrying out the federal government’s duty to enforce the federal laws that provide rights and protections for individuals with disabilities\" and links the agreement, a fact sheet, and a letter to parents.",
+      "The page frames the project as \"breaking up the education bureaucracy in D.C.\" and returning responsibility to states, which is the administration's stated purpose for the agreements."
+    ],
+    "notes": "ed.gov returns HTTP 403 to scripted fetchers (curl and the fetch tool), so I read this page in a real Chrome browser session on 2026-12-08; a checker should do the same. Page text was read in full and the links to the agreements were listed from the page. Page is a living page: a checker should note the access date. The 'territories' sentence sits in a section about U.S. territories but is phrased generally. Confidence 'contested' for the reasons given in t10-x-01 (administration's own characterization of legal effect). Not a legal source for IDEA rights; the regulations are. Not legal advice. Verifier (fresh context, 2026-12-08): ed.gov returns HTTP 403 to scripted fetchers, so the verifier opened the page in a real Chrome session on 2026-12-08. All quotes verbatim. The 14 partnerships listed on the page: HHS special education; DOJ civil rights, student privacy protection, training and advisory services; DOL workforce development, elementary and secondary, postsecondary; Interior Indian education; HHS foreign medical accreditation, CCAMPIS, family engagement and school support; State international education and Section 117; Treasury federal student assistance. The \"do not change funding, eligibility, or legal protections\" sentence sits under the heading \"Interagency Agreements and U.S. Territories\" and names Puerto Rico, the U.S. Virgin Islands, Guam, American Samoa and the Northern Mariana Islands, so it is a statement about territories that also lists IDEA and Section 504 among safeguards that \"continue to apply\". The page links \"Read the Interagency Agreement\", \"Read the Partnership Fact Sheet\" and \"Letter to Parents\" for the HHS special education partnership. Verdict: VERIFIED.",
+    "verified": true
+  },
+  {
+    "id": "t10-x-03",
+    "team": "t10",
+    "title": "Secretary McMahon's Letter to Parents of Individuals with Disabilities (U.S. Department of Education, June 16, 2026)",
+    "url": "https://www.ed.gov/about/news/speech/secretary-mcmahons-letter-parents-of-individuals-disabilities",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "contested",
+    "claims": [
+      "The Secretary writes \"we are partnering with the Department of Health and Human Services (HHS) to support the administration of the Office of Special Education and Rehabilitative Services (OSERS) and with the Department of Justice to bolster the Office for Civil Rights’ enforcement of federal civil rights laws.\"",
+      "\"No partnership can alter OSERS’ or OCR’s legal responsibilities, or the rights individuals are afforded under federal law.\"",
+      "\"OSERS and OCR will maintain their independent statutory functions without interruption, and will continue to partner together, just as they always have, to vigorously enforce the law to ensure states and schools are in compliance.\"",
+      "The letter says IDEA \"predates the Department of Education and will continue to exist long after\" and that the FY2027 budget request includes an increase of \"more than half a billion dollars above the previous appropriation Congress made for special education services\" (the Secretary's characterization; not verified against the budget documents)."
+    ],
+    "notes": "ed.gov returns HTTP 403 to scripted fetchers (curl and the fetch tool), so I read this page in a real Chrome browser session on 2026-12-08; a checker should do the same. Signed 'Linda McMahon, U.S. Secretary of Education', dated June 16, 2026. Letter of assurance, not a legal instrument. Confidence 'contested' because it states the administration's position on disputed legal questions. Not legal advice. Verifier (fresh context, 2026-12-08): ed.gov returns HTTP 403 to scripted fetchers, so the verifier opened the page in a real Chrome session on 2026-12-08. Letter dated June 16, 2026, signed Linda McMahon, U.S. Secretary of Education; all four quotes verbatim (the FY2027 \"more than half a billion dollars\" sentence is the Secretary's own characterization and was not checked against budget documents). Verdict: VERIFIED.",
+    "verified": true
+  },
+  {
+    "id": "t10-x-04",
+    "team": "t10",
+    "title": "U.S. Department of Education Highlights Major Wins for Students and Families One Year After Launching Interagency Agreements (ED press release, November 18, 2026)",
+    "url": "https://www.ed.gov/about/news/press-release/us-department-of-education-highlights-major-wins-students-and-families-one-year-after-launching-interagency-agreements",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "contested",
+    "claims": [
+      "ED says the partnerships have expanded to 14 across six departments (HHS, Interior, Justice, Labor, State, Treasury).",
+      "Of special education it says \"ED’s Office of Special Education and Rehabilitative Services continues to lead all special education policy, oversight, compliance, and enforcement while HHS contributes administrative capacity and expertise.\"",
+      "It says \"All protections, eligibility rules, and federal enforcement responsibilities under the Individuals with Disabilities Education Act (IDEA) remain completely unchanged\" and \"Every FY26 IDEA Part B allocation reached states on time and in full, supporting 8.2 million students with disabilities\" (ED's own figures, not independently verified).",
+      "Through the Student Privacy Protection Partnership, it says ED's Student Privacy Policy Office and DOJ \"combined enforcement authorities\" to coordinate investigations to protect parents' access to education records and consent rights.",
+      "The release says the date coincides with introduction in the Senate of the \"Less Bureaucracy, Better Education Framework\", companion legislation to a ten-bill package advanced by the House Committee on Education and Workforce \"to codify ED’s partnerships into law.\""
+    ],
+    "notes": "ed.gov returns HTTP 403 to scripted fetchers (curl and the fetch tool), so I read this page in a real Chrome browser session on 2026-12-08; a checker should do the same. This is the most recent official ED statement I found on special education administration (Nov. 18, 2026). It describes OSERS (inside ED) as the policy and enforcement office and HHS as supplying administrative capacity; it does not say where OSERS staff sit. It contains no mention of the 2016 behavior letter or the 2022 discipline Q&A. Confidence 'contested': promotional framing by the agency; opposing views are in the Senate bill (x-06) and press (x-12). Not legal advice. Verifier (fresh context, 2026-12-08): ed.gov returns HTTP 403 to scripted fetchers, so the verifier opened the page in a real Chrome session on 2026-12-08. Release dated November 18, 2026; all quotes verbatim, including \"ED's Office of Special Education and Rehabilitative Services continues to lead all special education policy, oversight, compliance, and enforcement while HHS contributes administrative capacity and expertise\". The \"8.2 million\" and \"on time and in full\" figures are ED's own and were not independently checked; the House ten-bill package and Senate \"Less Bureaucracy, Better Education Framework\" were not looked up. Verdict: VERIFIED.",
+    "verified": true
+  },
+  {
+    "id": "t10-x-05",
+    "team": "t10",
+    "title": "Notice of the Rescission of Guidance Documents, Department of Education, 91 FR 79690 (Federal Register, December 4, 2026), document 2026-24677",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-04/pdf/2026-24677.pdf",
+    "source_type": "official",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "evidence-based",
+    "claims": [
+      "The notice \"announces the rescission of the following 118 guidance documents because they are outdated or conflict with the law and presidential priorities\" and says the Department \"will no longer rely on these documents as statements of its current interpretation, policy, or enforcement position.\"",
+      "The only entries attributed to the Office of Special Education and Rehabilitative Services (OSERS), listed as joint OESE-OSERS guidance, are three memoranda to states on waivers of the one percent alternate-assessment cap for 2021-22, 2022-23, and 2023-24, said to be superseded by a September 25, 2025 program memorandum.",
+      "One OCR entry touching special education is the 2016 Dear Colleague Letter \"Preventing Racial Discrimination in Special Education\" [OCR-00098].",
+      "A text search of the notice for behavior, discipline, ADHD, 504, IDEA, and special education found no entry for the Aug. 1, 2016 OSERS behavior letter, the July 2022 OSEP Q&A 22-02 or guide 22-01, the July 2016 OCR ADHD letter, or the Dec. 2016 OCR Section 504 resource guide.",
+      "\"The Department will issue additional announcements and update the website as more rescissions are completed,\" so the list can grow."
+    ],
+    "notes": "Signed by Secretary Linda E. McMahon; published Vol. 91, No. 232 (Dec. 4, 2026), starting at page 79690 (confirmed on the govinfo PDF; federalregister.gov API gives html_url https://www.federalregister.gov/documents/2026/12/04/2026-24677/notice-of-the-rescission-of-guidance-documents and citation 91 FR 79690). I read the full text of the public-inspection PDF with pdftotext and confirmed the count against the ed.gov 'Archive of Rescinded Guidance' page, which says 'Showing 1 to 10 of 118 entries' (opened in a real browser). The notice lists entries in tables by office; the absence claim comes from a text search, not from reading every row, so a checker should scan the OSERS and OCR tables. A separate joint DOJ-ED notice (91 FR 66840, Oct. 23, 2026, document 2026-21685) declared seven joint guidance documents non-enforceable; none concern IDEA or Section 504 behavior supports. Guidance has no force of law; a rescission changes what the agency says it will rely on, not the regulations. Not legal advice. Verifier (fresh context, 2026-12-08): read the full Federal Register text (federalregister.gov API raw_text_url; 91 FR 79690, pages 79690-79702; Vol. 91, No. 232; Dec. 4, 2026; signed Linda E. McMahon) and the govinfo PDF. Confirmed verbatim: the SUMMARY sentence, \"The Department will no longer rely on these documents as statements of its current interpretation, policy, or enforcement position\", the OESE/OSERS \"Joint Guidance\" table (three one-percent-cap waiver memoranda for 2021-22, 2022-23, 2023-24, each \"superseded by subsequent guidance\", footnoted to the Sept. 25, 2025 program memorandum), the OCR entry \"2016 Dear Colleague Letter: Preventing Racial Discrimination in Special Education [OCR-00098]\", and the closing \"The Department will issue additional announcements and update the website as more rescissions are completed.\" A case-insensitive search of the whole notice returned zero hits for \"sites.ed.gov\", \"OSEP\", \"Positive\", \"Behavioral\", \"PBIS\", \"Questions and Answers\", \"22-02\", \"22-01\", \"504\", \"ADHD\", \"Proactive\", \"Ensuring Equity\", \"Supporting Behavior\", \"Delisle\", \"twice\", \"Endrew\", \"restraint\", \"seclusion\" and \"functional behavioral\"; there is no OSERS-only or OSEP table. The ed.gov Archive of Rescinded Guidance page (opened in Chrome) shows \"Showing 1 to 10 of 118 entries\", matching the notice; row-by-row paging of that page was not completed, so the absence claim rests on the notice text. Joint DOJ-ED notice 91 FR 66840 (Oct. 23, 2026, document 2026-21685) confirmed: seven joint documents (three English learner/limited English proficient parent items, COVID-19 harassment, racial discrimination in student discipline, and two SFFA Q&As); none concern IDEA or Section 504 behavior supports. Verdict: VERIFIED.",
+    "verified": true
+  },
+  {
+    "id": "t10-x-06",
+    "team": "t10",
+    "title": "S.5046, A bill to prohibit the transfer of certain offices and functions of the Department of Education to other Federal agencies, and for other purposes, 119th Congress (Congress.gov actions page)",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5046/all-actions",
+    "source_type": "official",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "evidence-based",
+    "claims": [
+      "S.5046 was introduced July 21, 2026 by Sen. Tim Kaine (D-VA) with Sens. Collins (R-ME) and Murkowski (R-AK) as original cosponsors and referred to the Senate Health, Education, Labor, and Pensions (HELP) Committee; the committee was \"Ordered to be reported with an amendment favorably\" on July 30, 2026, and Sen. Cassidy reported it on August 4, 2026 \"Without written report.\"",
+      "Latest action shown (as of 2026-12-08): 08/04/2026, \"Placed on Senate Legislative Calendar under General Orders. Calendar No. 541.\" No floor vote is recorded; the bill has passed neither chamber and is not law. Congress.gov lists 6 cosponsors (Collins, Murkowski, Baldwin, Hassan, Van Hollen, Coons).",
+      "The Congress.gov (CRS) summary says the bill \"prohibits the Department of Education (ED) from transferring specified offices and functions to other federal agencies,\" naming the Office of Special Education and Rehabilitative Services, the Office of Postsecondary Education, the Office of Indian Education, and the Office of Elementary and Secondary Education, and \"does not apply to agreements in effect on February 1, 2025, or renewals with substantially similar terms.\"",
+      "Sen. Collins's release says the bill \"advanced by a bipartisan vote of 13 to 9\" at the HELP markup; a House companion, H.R. 10232 (Rep. Mannion), was referred to the House Committee on Education and Workforce on September 2, 2026."
+    ],
+    "notes": "Verified 2026-12-08 against the official Congress.gov API for this bill (api.congress.gov/v3/bill/119/s/5046 and its /actions, /cosponsors, /committees, /summaries and /relatedbills endpoints, using the public DEMO_KEY), the GPO text of the reported bill (govinfo BILLS-119s5046rs: \"Calendar No. 541\", \"Reported by Mr. Cassidy, with an amendment\", Sec. 1(a)(2) lists the four offices), and the Congress.gov actions page opened in a real browser (page title \"Actions - S.5046 - 119th Congress (2025-2026)\"). Congress.gov serves a challenge page to scripted page fetchers, so the verifier used its own public API instead of working around the challenge. The 13-9 committee vote comes from Sen. Collins's official press release (collins.senate.gov), not from a committee record; the scout's search-result summaries (EdWeek, K-12 Dive) report the same number and were not opened. The text of the committee amendment was not compared with the introduced text. No law has been enacted blocking the HHS agreement as of this check. Check Congress.gov again after 2027-01-07. Confidence \"evidence-based\" here means primary legislative record, not empirical evidence. Population: federal administration; no direct classroom effect. Not legal advice. Verifier (fresh context, 2026-12-08): Corrections: the scout said the committee only \"met on it\" July 30 (it ordered the bill reported with an amendment), dropped an unverified \"tracker status\" line, and replaced the unopened-news claim about the four offices with the Congress.gov summary text. Verdict: FIXED.",
+    "verified": true
+  },
+  {
+    "id": "t10-x-07",
+    "team": "t10",
+    "title": "Disability Discrimination: Specific Illnesses and Medical Conditions (OCR listing of Section 504 fact sheets, including ADHD), U.S. Department of Education",
+    "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/disability-discrimination/disability-discrimination-key-issues/disability-discrimination-specific-illnesses-and-medical-conditions",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "As of 2026-12-08 OCR still lists under Attention-Deficit/Hyperactivity Disorder (ADHD): \"Dear Colleague Letter and Resource Guide on Students with ADHD and Section 504\" (July 2016) and \"Know Your Rights: Students with ADHD\" (July 2016).",
+      "The page says \"An illness or medical condition can be a disability for a particular person, depending on how the illness or medical condition affects that person\" and lists later OCR fact sheets (for example Anxiety, Depression and Bipolar Disorder, each dated September 2024); autism is not listed as a condition on the page.",
+      "OCR's \"Providing a Free Appropriate Public Education (FAPE)\" key-issues page shows \"No documents currently available\" under Policy Guidance. Its \"Discipline, Restraint, and Seclusion\" page has one row in its Policy Guidance table, dated May 15, 2012 (\"Restraint and Seclusion: Resource Document\"), but that row's PDF link points to colleague-201612-504-restraint-seclusion-ps.pdf, OCR's December 28, 2016 Dear Colleague Letter \"Restraint and Seclusion of Students with Disabilities\" (see t10-v-05)."
+    ],
+    "notes": "ed.gov returns HTTP 403 to scripted fetchers (curl and the fetch tool), so I read this page in a real Chrome browser session on 2026-12-08; a checker should do the same. This is evidence of posting status only: the ADHD letter has not been removed from this OCR page and is not on the 118-document rescission list (x-05). The two 'no documents currently available' notes are observations about page content and do not mean those pages' topics have been rescinded; the OCR Reading Room may hold more. Autism is not listed as a condition on this page. Not legal advice. Verifier (fresh context, 2026-12-08): ed.gov returns HTTP 403 to scripted fetchers, so the verifier opened the page in a real Chrome session on 2026-12-08. Opened this page and the two key-issues pages. The ADHD row lists the July 2016 Dear Colleague Letter and Resource Guide (link: www.ed.gov/sites/ed/files/about/offices/list/ocr/letters/colleague-201607-504-adhd.pdf, the file used in x-08) and \"Know Your Rights: Students with ADHD\" (July 2016). Corrections: the Anxiety, Depression and Bipolar fact sheets are dated September 2024 (the scout wrote December 2024), and the discipline page's single row is labeled 2012 but links the December 2016 OCR letter, a labeling mismatch on the page, not a missing file. Posting status only; nothing here shows OCR currently endorses the documents. Verdict: FIXED.",
+    "verified": true
+  },
+  {
+    "id": "t10-x-08",
+    "team": "t10",
+    "title": "Dear Colleague Letter and Resource Guide on Students with ADHD and Section 504, U.S. Department of Education, Office for Civil Rights (July 26, 2016)",
+    "url": "https://www.ed.gov/sites/ed/files/about/offices/list/ocr/letters/colleague-201607-504-adhd.pdf",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "PDF p. 11: \"If a student has a written Section 504 Plan, it is vital that teachers and appropriate staff have access to it so that the plan is implemented consistently.\"",
+      "PDF p. 17: OCR \"will presume, unless there is evidence to the contrary, that a student with a diagnosis of ADHD is substantially limited in one or more major life activities\" (resource guide discussion; footnote 38 says that since the ADA Amendments Act the disability question \"should not demand extensive analysis as the law requires broad coverage\").",
+      "PDF p. 35: a school district may wrongly think aids and services are unnecessary because a student is academically gifted; \"A gifted student may still need specific and explicit instruction on how to reliably record homework assignments, organize information into class notes, start a multi-stage project\".",
+      "PDF p. 2: the letter and guide are \"significant guidance\"; \"Significant guidance is non-binding and does not create or impose new legal requirements.\""
+    ],
+    "notes": "Letter signed by Catherine E. Lhamon, Assistant Secretary for Civil Rights, dated July 26, 2016, with a 42-page combined PDF (page numbers above are PDF pages). The official ed.gov file (link taken from OCR's Specific Illnesses page, x-07) loads as a PDF in a real browser on 2026-12-08. Population: students with ADHD under Section 504 (also relevant to students with ADHD who have IEPs); the gifted/twice-exceptional point is stated directly. Not autism-specific. Setting: K-12 public schools. Status: still posted (x-07); not in the 91 FR 79690 rescission notice (x-05). Not legal advice. Verifier (fresh context, 2026-12-08): ed.gov blocks scripted fetchers, so the text was read from the Wayback Machine capture (2026-11-23) of the same official URL (PDF title \"Dear Colleague Letter and Resource Guide on Students with ADHD\", 42 pages), not the Wrightslaw copy the scout used. All four quotes confirmed verbatim at PDF pp. 11, 17 (twice, including footnote 38), 35 and 2. Removed from the scout's notes: a sentence about a 2017 deregulatory review considering withdrawal, which no one opened. Verdict: FIXED (notes only; claims verbatim).",
+    "verified": true
+  },
+  {
+    "id": "t10-x-09",
+    "team": "t10",
+    "title": "34 CFR 300.530 Authority of school personnel and 34 CFR 300.536 Change of placement because of disciplinary removals (IDEA Part B regulations), eCFR",
+    "url": "https://www.ecfr.gov/current/title-34/section-300.530",
+    "source_type": "official",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "evidence-based",
+    "claims": [
+      "School personnel may remove a child with a disability who violates a code of student conduct for \"not more than 10 consecutive school days\" (to the extent those alternatives are applied to children without disabilities), plus further removals of not more than 10 consecutive school days for separate incidents so long as they do not constitute a change of placement (34 CFR 300.530(b)(1)).",
+      "For a later short removal after 10 school days in the year that is not a change of placement, \"school personnel, in consultation with at least one of the child's teachers, determine the extent to which services are needed\" (34 CFR 300.530(d)(4)).",
+      "Within 10 school days of a decision to change placement, \"the LEA, the parent, and relevant members of the child's IEP Team\" must review \"all relevant information in the student's file, including the child's IEP, any teacher observations, and any relevant information provided by the parents\" to decide whether the conduct was caused by, or had a direct and substantial relationship to, the disability, or was the direct result of the LEA's failure to implement the IEP (34 CFR 300.530(e)(1)).",
+      "If the conduct is a manifestation, the IEP Team must conduct a functional behavioral assessment (unless one was done before) and implement a behavioral intervention plan, or review and modify an existing plan, and must return the child to the prior placement unless the parent and LEA agree to a change (34 CFR 300.530(f)).",
+      "A change of placement occurs if a removal is for more than 10 consecutive school days or a series of removals forms a pattern (total more than 10 school days, substantially similar behavior, and other factors) (34 CFR 300.536(a)); school personnel may remove a child to an interim alternative educational setting for up to 45 school days for weapons, illegal drugs, or serious bodily injury regardless of manifestation (300.530(g))."
+    ],
+    "notes": "Verified text via the eCFR versioner API (ecfr.gov/api/versioner/v1/full/2026-12-01/title-34.xml; title 34 up to date as of 2026-12-04) and the human eCFR page opened in a real browser; the human page blocks scripted fetchers. Pinned sections requested in the assignment (300.530). Both sections last changed in eCFR history on 2016-12-19. Design: federal regulation. Population: IDEA-eligible children; Section 504 has parallel but different procedures (OCR guide, canon-105, pp. 22-23 describe significant change in placement and manifestation determination under 504). Classroom relevance: a general educator's role is as a consulted teacher and as a source of 'teacher observations', not as a decision-maker. Not legal advice. 'evidence-based' = primary legal text. Verifier (fresh context, 2026-12-08): every quoted string in the claims matches the eCFR text of 300.530 and 300.536 (title 34 up to date as of 2026-12-04; both sections last amended 2016-12-19); human eCFR page 300.530 opened in a real browser (title \"eCFR :: 34 CFR 300.530 -- Authority of school personnel.\"). Correction: in OCR's 2016 Section 504 guide the significant-change-in-placement discussion is on p. 22 (exclusions of more than 10 consecutive school days; patterns of short removals) and the manifestation-determination example is on p. 23, not pp. 24-25. Verdict: FIXED (notes only).",
+    "verified": true
+  },
+  {
+    "id": "t10-x-10",
+    "team": "t10",
+    "title": "Positive, Proactive Approaches to Supporting Children with Disabilities: A Guide for Stakeholders, OSEP Policy Support 22-01 (U.S. Department of Education, OSERS, July 19, 2022)",
+    "url": "https://sites.ed.gov/idea/idea-files/guide-positive-proactive-approaches-to-supporting-children-with-disabilities/",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "OSERS states that \"exclusionary discipline should not be used for non-violent offenses such as, tardiness, absenteeism, or subjective offenses such as defiance or disrespect\" (Section I).",
+      "The guide describes a functional behavioral assessment as a process \"rooted in the understanding that behavior is a form of communication\" and says an effective FBA process should \"Clearly define the interfering behavior\", collect indirect and direct data, develop a hypothesis of the function, and lead to a behavior intervention plan that is monitored and adjusted (Section I.A.3).",
+      "It lists aversive practices as including \"restraint, seclusion, unpleasant spray to the face, securing a student to a chair (unrelated to providing occupational therapy or other medical support), and taping a student’s mouth\" (footnote 7).",
+      "Footnote 33: after a 2020 Second Circuit decision (D.S. v. Trumbull Board of Education, 975 F.3d 152), \"OSERS intends to review its previously stated positions on this matter, including whether an LEA must seek parental consent before conducting an FBA for an eligible child with a disability.\" A joint OSERS-OESE document of November 2024 later says OSERS reviewed those statements (see t10-v-07).",
+      "Section I introduces OSEP's resources, strategies and evidence-based practices as ones that \"(while not required by law)\" can help States, LEAs, schools, educators and families meet IDEA requirements (guide p. 3), and describes a multi-tiered system of supports as \"a comprehensive prevention framework designed to improve developmental, social, emotional, academic, and behavioral outcomes using a continuum of evidence-based strategies and supports\" (Section I.A)."
+    ],
+    "notes": "OSEP/OSERS technical-assistance guide, a companion to the 2022 Q&A (canon-054) and Dear Colleague letter. Page opened in a real browser on 2026-12-08. Still posted; not on the 2026-12-04 rescission list. Design: agency technical assistance summarizing frameworks; its effectiveness claims rest on the cited literature (for example PBIS and restorative-practice studies), which I did not check. Population: all children with disabilities and early childhood through school age; not autism- or ADHD-specific. Fit with the brain's themes: the stance that behavior communicates a need and that exclusionary discipline is a last resort aligns with neurodiversity-affirming practice, but the guide does not discuss reinforcement versus intrinsic motivation. Not legal advice. Verifier (fresh context, 2026-12-08): confirmed the page title (\"Positive, Proactive Approaches to Supporting Children with Disabilities: A Guide for Stakeholders (July 19, 2022)\", Topic Areas: Discipline/Behavioral Supports, last modified Aug. 16, 2023) and read the whole guide text from the Wayback capture (2026-06-07) of the same page; quotes 1-3 verbatim (Section I; Section I.A.3 \"Individualized or Intensive Supports\" for the FBA language; footnote 7 for aversive practices) and footnote 33 verbatim. Corrections: (1) the scout had found no later statement on the FBA-consent question, but OSERS and OESE issued \"Using Functional Behavioral Assessments to Create Supportive Learning Environments\" in November 2024, which says OSERS \"has reviewed its previous statements\" (t10-v-07); (2) the \"not required by law\" quote is about OSEP-provided resources and practices generally (guide p. 3), not specifically UDL, PBIS or MTSS, so the fifth claim is rewritten. Not on the 91 FR 79690 rescission list. Verdict: FIXED.",
+    "verified": true
+  },
+  {
+    "id": "t10-x-11",
+    "team": "t10",
+    "title": "Q&A: Endrew F. v. Douglas County School District Case Q&A (U.S. Department of Education, OSERS, December 7, 2017), IDEA website page",
+    "url": "https://sites.ed.gov/idea/idea-files/qa-endrew-f-v-douglas-county-school-district-case-qa/",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "OSERS describes the holding as: to meet its substantive obligation under IDEA, a school must offer an IEP reasonably calculated to enable a child to make progress appropriate in light of the child's circumstances.",
+      "OSERS says the Court \"additionally emphasized the requirement that 'every child should have the chance to meet challenging objectives'\" (landing-page summary).",
+      "The page says the Q&A gives an overview of the facts and issue, a discussion of IDEA FAPE requirements, and questions on implementation considerations for IEP Teams; the page shows 'Last modified on October 24, 2023' and is tagged to FAPE and IEP development/review/revision.",
+      "Q15 (p. 7 of the Q&A): \"An IEP is not a guarantee of a specific educational or functional result for a child with a disability.\" The answer adds that IDEA provides for revisiting the IEP if the expected progress is not occurring, and that IEP Teams must review the IEP at least once a year to determine whether the annual goals are being achieved.",
+      "Q18 (p. 9): after Endrew F., IEP Teams must implement policies, procedures and practices on identifying present levels of academic achievement and functional performance, setting measurable annual goals, and how progress toward the goals \"will be measured and reported\" (paraphrase of the Q&A answer; it does not name who collects the data)."
+    ],
+    "notes": "Second source for canon-052. The landing page was opened in a real browser on 2026-12-08 and links the Q&A PDF at sites.ed.gov/idea/files/qa-endrewcase-12-07-2017.pdf. Design: agency guidance summarizing a Supreme Court decision. Not legal advice. Verifier (fresh context, 2026-12-08): the Q&A PDF also opens as a PDF in a real browser; its full text (embedded in the Wayback capture of the same official page, 2026-06-07) was read for Q15 and Q18, which t11 had cited; 20 numbered questions, signed December 7, 2017. The first three claims are verbatim from the landing-page summary. Corrections/additions: claims 4-5 added from the Q&A text (Q18 is paraphrased because the PDF text layer has spacing artifacts). Verdict: FIXED.",
+    "verified": true
+  },
+  {
+    "id": "t10-x-12",
+    "team": "t10",
+    "title": "Education Department Moves Special Ed. and Civil Rights to Other Agencies, Mark Lieberman, Education Week (June 16, 2026)",
+    "url": "https://www.edweek.org/policy-politics/education-department-moves-special-ed-and-civil-rights-to-other-agencies/2026/06",
+    "source_type": "market",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: Education Week (Mark Lieberman, June 16, 2026) reported that ED announced four new interagency agreements: special education and rehabilitative services programs would \"move to the Administration on Disabilities, a sub-agency of HHS,\" and DOJ would take on the civil rights office and student privacy enforcement; the article places these after 10 previously announced agreements.",
+      "Paraphrase: Critics quoted include a former ED attorney who called the OCR move illegal, a school administrators' group leader who said IDEA is an education law rather than a healthcare law, and a former OSEP division director who called HHS's approach incompatible with education.",
+      "Paraphrase: The article says ED officials stated the OCR move would not affect students, parents and families, and that it gave no date for when OSERS staff would move to HHS.",
+      "Paraphrase: The article reports that Congress's FY2026 spending report expressed concern about fragmenting education programs but Republicans blocked Democratic efforts to explicitly prohibit the agreements."
+    ],
+    "notes": "News source (counter-evidence and independent confirmation of x-01). The \"Sept. 10, 2026\" HHS staff start date reported in search snippets was not confirmed by any page opened. Population: federal administration, no classroom effect measured. Not legal advice. Verifier (fresh context, 2026-12-08): fetched the original article (HTTP 200, full text; byline Mark Lieberman, published June 16, 2026) and confirmed each claim: ED officials said the OCR move \"will not affect students, parents, and families\"; Jill Siegelbaum (former ED attorney) \"believes the OCR move is illegal\"; Phyllis Wolfram (CASE) said \"IDEA is fundamentally an education law—not a healthcare law—\"; Larry Wexler (OSEP division director 2006-2024) called HHS \"inherently a model that is incompatible with education because it's a medical model\"; the FY2026 spending-bill explanation said appropriators were \"concerned that fragmenting responsibilities for education programs across multiple agencies will create inefficiencies\", and \"Republican lawmakers blocked efforts from Democrats to amend the legislation to explicitly prohibit those agreements.\" The article gives no date for the OSEP move. Note the difference in wording: the article says the offices \"will move to\" HHS's Administration on Disabilities, while the agreement itself (t10-v-01) has HHS provide services \"in coordination with and at the direction of ED-OSERS\" with ED retaining final authority; treat the article as a journalist's characterization. Verdict: FIXED (claim 1 reworded to match the article; notes updated).",
+    "verified": true
+  },
+  {
+    "id": "t10-v-01",
+    "team": "t10",
+    "title": "Interagency Agreement Between the U.S. Department of Education and the U.S. Department of Health and Human Services Relating to Special Education and Rehabilitative Services (signed June 15, 2026), U.S. Department of Education",
+    "url": "https://www.ed.gov/media/document/ed-and-hhs-interagency-osers-partnership-updated-61526-114241.pdf",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "contested",
+    "claims": [
+      "The agreement is between ED's Office of Special Education and Rehabilitative Services (OSERS) and HHS; it says OSERS' components, \"the Office of Special Education Programs and the Rehabilitation Services Administration, will partner with HHS\" (p. 1), and it carries signature dates of June 15, 2026 for Chris Klomp (HHS Chief Counselor) and Madison Biedermann (ED Chief of Staff) (p. 8).",
+      "HHS \"commits to carry out the following services in coordination with and at the direction of ED-OSERS\" (Sec. 3.A, p. 2), the first being \"Provision of services to support the administration of formula grant program components and discretionary grant program components authorized under the Individuals with Disabilities in Education Act\" (Parts B, C and D) (3.A.1, p. 2), and including services \"to support OSERS' enforcement, compliance, and monitoring activities\" (3.A.10, p. 3).",
+      "ED-OSERS keeps \"Resolution of matters requiring the exercise of final and conclusive authority that has been assigned by statute to the Secretary of Education, including making final determinations with respect to any enforcement decisions, programs, policies, practices, personnel decisions\" (3.B.15, p. 5) and \"Coordination of clearance of documents that communicate or implement policy including non-regulatory guidance, Federal Register notices, budget justifications, and legislation, including circulation to HHS\" (3.B.3, p. 4).",
+      "The activities \"will be primarily carried out by personnel detailed from ED to HHS\" (Sec. 4, p. 5), and the agreement \"may be terminated upon 90 calendar days advance written agreement by either Party\" (Sec. 5.C, p. 6).",
+      "Sec. 5.G (p. 7): \"This Agreement is not intended to confer any right upon any person. Nothing in this Agreement shall be interpreted as limiting, superseding, or otherwise affecting either party's normal operations or decisions in carrying out its statutory or regulatory duties.\""
+    ],
+    "notes": "This is the agreement ED links as \"Read the Interagency Agreement\" for the HHS special education partnership on its \"Returning Education to the States\" page (x-02); ED announced it June 16, 2026 (x-01) and the signatures are dated June 15, 2026. ed.gov returns HTTP 403 to scripted fetchers, so the verifier read the text (8 pages; PDF created 2026-06-15) from the Wayback Machine capture of the same ed.gov URL (2026-09-20); page numbers are the PDF pages. Design: interagency agreement under the Economy Act and ED statutory authorities (it cites 20 U.S.C. 1231(a), 3475, 3479 and 31 U.S.C. 1535). Population: federal administration of IDEA Parts B, C, D and the Rehabilitation Act; no classroom effect described. Confidence \"contested\": the wording is verbatim, but its legal basis is disputed (H.Res. 1391, t10-v-03; S.5046, x-06; Education Week, x-12) and no court ruling on this agreement was found. The agreement does not change IDEA or 34 CFR Part 300 and does not say which functions have physically moved or when; Education Week's phrase that OSEP \"will move to the Administration on Disabilities\" is not in this text. Section 3.B.3 means HHS sees policy documents (including non-regulatory guidance) in clearance, which matters for whether older guidance such as the 2016 OSERS letter is revisited, but the agreement says nothing about those letters. Not legal advice. Verifier (fresh context, 2026-12-08): added from the t10 scout's admitted gap (agreement not read); quotes confirmed verbatim at the cited pages. No second reader has checked this entry.",
+    "verified": true
+  },
+  {
+    "id": "t10-v-02",
+    "team": "t10",
+    "title": "Fact Sheet: Department of Education (ED) and Department of Health and Human Services (HHS) Special Education and Rehabilitative Services Partnership (announced June 16, 2026), U.S. Department of Education",
+    "url": "https://www.ed.gov/media/document/fact-sheet-department-of-education-and-department-of-health-and-human-services-special-education-and-rehabilitative-services-partnership-114238.pdf",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "contested",
+    "claims": [
+      "\"The Trump Administration remains firmly committed to carrying out the Federal government's duty to enforce IDEA and invest in critical supports for individuals with disabilities. This partnership does not alter that obligation.\" (p. 1)",
+      "\"The ED-HHS partnership follows a commonly utilized Interagency Agreement (IAA) framework, set forth under the Economy Act (see 31 U.S.C. § 1535),\" and \"Under this partnership, HHS will provide grant administration services to ED in managing and overseeing this program.\" (p. 3)",
+      "\"The partnership will completely preserve the independent statutory functions of OSERS in overseeing special education.\" (p. 3)",
+      "\"All Fiscal Year 2026 grant awards, and supplemental awards, will be awarded through ED's G5 system. Subsequent grant awards will be awarded and managed through HHS's GrantSolutions and Payment Management System.\" (p. 3)"
+    ],
+    "notes": "Five-page ED fact sheet linked from the June 16, 2026 press release (x-01) and the \"Returning Education to the States\" page (x-02). ed.gov blocks scripted fetchers (403); the verifier read the Wayback Machine capture (2026-10-29) of the same ed.gov URL; page numbers are PDF pages and quotes were confirmed verbatim. Design: agency fact sheet (advocacy for the agreement, not a legal instrument). Population: federal administration of IDEA; no classroom effect described. Confidence \"contested\" for the same reasons as t10-v-01: these are ED's own characterizations (for example \"completely preserve\") of a disputed arrangement. The sheet names the programs HHS will support as IDEA Part B, Part C and Part D formula and discretionary grant program components, so it speaks to grants administration, not to a teacher's duties under an IEP. Not legal advice. Verifier (fresh context, 2026-12-08): added to document the June 2026 wording requested by the t10 assignment; no second reader has checked this entry.",
+    "verified": true
+  },
+  {
+    "id": "t10-v-03",
+    "team": "t10",
+    "title": "H. Res. 1391, 119th Congress: Impeaching Linda M. McMahon, Secretary of Education, for high crimes and misdemeanors (introduced June 25, 2026), bill text, U.S. Government Publishing Office",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hres1391ih/html/BILLS-119hres1391ih.htm",
+    "source_type": "official",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "contested",
+    "claims": [
+      "H.Res. 1391 was introduced June 25, 2026 by Rep. Bonamici (D-OR) with co-sponsors and referred to the House Committee on the Judiciary; the Congress.gov API shows no later action (latest action 06/25/2026), so it has not been adopted.",
+      "Article I alleges that \"On June 15, 2026, Linda M. McMahon approved an interagency agreement moving the provision of essential programs and services under the Individuals with Disabilities Education Act ... and the Rehabilitation Act of 1973 to the Department of Health and Human Services. This action represents a willful violation of the Department of Education Organization Act (20 U.S.C. 3401 et seq.).\"",
+      "The same article asserts that \"the Department of Education cannot be dismantled, nor can statutory functions be reassigned to another Federal agency without an Act of Congress.\""
+    ],
+    "notes": "Primary legislative text, read on govinfo (BILLS-119hres1391ih); status checked through the Congress.gov API (api.congress.gov/v3/bill/119/hres/1391, public DEMO_KEY). This replaces the scout's unopened \"secondary reports\" of a House resolution. Design: an introduced House resolution; it records an allegation by the sponsors, not a finding, ruling, or law. Confidence \"contested\": ED's position is in x-01 to x-04 and t10-v-01; the legal question is open and no court ruling on the June 2026 agreement was found (secondary reports describe a pending case, New York v. McMahon, D. Mass. No. 1:25-cv-10601, in which plaintiffs amended their complaint to challenge interagency agreements; the verifier did not open the docket). Article I also lists the other offices the sponsors say were moved by agreements. Population: federal administration; no classroom effect. Not legal advice. Verifier (fresh context, 2026-12-08): added from the scout's unverified lead (H.Res. 1391); quotes verified verbatim in the GPO text. No second reader has checked this entry.",
+    "verified": true
+  },
+  {
+    "id": "t10-v-04",
+    "team": "t10",
+    "title": "H.R. 6617, 119th Congress: Keeping All Students Safe Act (introduced December 11, 2025), Congress.gov",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6617",
+    "source_type": "official",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "evidence-based",
+    "claims": [
+      "H.R. 6617 was introduced December 11, 2025 by Rep. Donald Beyer (D-VA), has 53 cosponsors listed, and was referred to the Committee on Education and Workforce and, in addition, the Committee on Armed Services; the latest action on Congress.gov as of 2026-12-08 is that 12/11/2025 referral, so it is a bill, not law.",
+      "The Congress.gov (CRS) summary says: \"This bill prohibits the use of seclusion and limits the use of physical restraint in schools and Head Start programs that receive federal funding.\"",
+      "The summary says that for physical restraint the bill requires \"that the student's behavior must pose an imminent danger of serious physical injury to the student or other individual,\" and that states must ensure enough program personnel are trained and certified in a state-approved crisis intervention training program."
+    ],
+    "notes": "Added from a t06 board post addressed to t10. Verified on the Congress.gov bill page opened in a real browser (title \"H.R.6617 - 119th Congress (2025-2026): Keeping All Students Safe Act\", Latest Action 12/11/2025, Cosponsors (53)) and through the Congress.gov API (/actions and /summaries). Congress.gov blocks scripted page fetchers, so the API was used for the summary text. Design: pending federal legislation; no legal effect. Confidence \"evidence-based\" here means a verified primary legislative record, not empirical evidence. Population: all students in federally funded schools and Head Start; not specific to autism or ADHD. Boundary: restraint and seclusion rules currently vary by state (t06 post; the scout and verifier did not review state laws), and the non-binding ED Resource Document (t10-v-06) and OCR letter (t10-v-05) are the federal guidance. Not legal advice. Verifier (fresh context, 2026-12-08): no second reader has checked this entry.",
+    "verified": true
+  },
+  {
+    "id": "t10-v-05",
+    "team": "t10",
+    "title": "Dear Colleague Letter: Restraint and Seclusion of Students with Disabilities, U.S. Department of Education, Office for Civil Rights (December 28, 2016)",
+    "url": "https://www.ed.gov/sites/ed/files/about/offices/list/ocr/letters/colleague-201612-504-restraint-seclusion-ps.pdf",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "PDF p. 2: \"Significant guidance is non-binding and does not create or impose new legal requirements.\"",
+      "PDF p. 2: the Assistant Secretary for Civil Rights writes \"to explain the limits that Federal civil rights laws enforced by the U.S. Department of Education's Office for Civil Rights (OCR) impose on the use of restraint and seclusion by public elementary and secondary school districts,\" under Section 504 and Title II of the ADA.",
+      "PDF p. 3: for 2013-14, \"students with disabilities served by the Individuals with Disabilities Education Act (IDEA) represented 12% of students enrolled in public schools nationally, but 67% of the students who were subjected to restraint or seclusion in school\" (OCR Civil Rights Data Collection).",
+      "PDF p. 3: \"Data disparity alone does not prove discrimination. The existence of a disparity, however, does raise a question regarding whether school districts are imposing restraint or seclusion in discriminatory ways.\""
+    ],
+    "notes": "Found while checking x-07: on OCR's \"Discipline, Restraint, and Seclusion\" page (opened in a real browser 2026-12-08) the only Policy Guidance row is labeled \"May 15, 2012 ... Restraint and Seclusion: Resource Document\" but its PDF link is this December 2016 letter (24 pages; PDF title \"Dear Colleague Letter: Restraint and Seclusion of Students with Disabilities\"). The 2012 document itself is t10-v-06. ed.gov blocks scripted fetchers (403); text read from the Wayback capture (2026-11-23) of this exact ed.gov URL. Design: OCR significant guidance with Q&A; the data are self-reported CRDC counts from 2013-14, so t06's 2023-24 first-look numbers are more current. Population: students with disabilities (IDEA and Section 504); not autism- or ADHD-specific. Setting: public elementary and secondary schools. Status: not in the 91 FR 79690 list (full text has no \"restraint\" or \"seclusion\" hit). Added from a t06 board post that the scout did not act on. Not legal advice. Verifier (fresh context, 2026-12-08): no second reader has checked this entry.",
+    "verified": true
+  },
+  {
+    "id": "t10-v-06",
+    "team": "t10",
+    "title": "Restraint and Seclusion: Resource Document, U.S. Department of Education (Secretary Arne Duncan), May 2012",
+    "url": "https://www.ed.gov/sites/ed/files/policy/seclusion/restraints-and-seclusion-resources.pdf",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "PDF p. 6: \"This document does not set forth any new requirements, does not create or confer any rights for or on any person or require specific actions by any State, locality, or school district.\"",
+      "PDF p. 3: the principles \"make clear that restraint or seclusion should never be used except in situations where a child's behavior poses imminent danger of serious physical harm to self or others, and restraint and seclusion should be avoided to the greatest extent possible without endangering the safety of students and staff.\"",
+      "PDF p. 16 (principle 6): \"Restraint or seclusion should never be used as punishment or discipline (e.g., placing in seclusion for out-of-seat behavior), as a means of coercion or retaliation, or as a convenience.\"",
+      "PDF p. 3: \"there continues to be no evidence that using restraint or seclusion is effective in reducing the occurrence of the problem behaviors that frequently precipitate the use of such techniques.\"",
+      "PDF p. 16 (note 7): \"Federal laws, including the IDEA, the Americans with Disabilities Act of 1990, as amended, and Section 504 of the Rehabilitation Act of 1973, as amended, must be followed in any instance in which a student with a disability is restrained or secluded, or where such action is contemplated. This Resource Document does not, however, address the legal requirements contained in those laws.\""
+    ],
+    "notes": "Added from a t06 board post addressed to t10. 45-page ED document dated May 2012, produced under a contract with the American Institutes for Research; it states its views \"do not necessarily represent the positions or policies of the Department\". The official ed.gov URL opens as a PDF in a real browser (2026-12-08); ed.gov blocks scripted fetchers (403), so the text was read from the Wayback capture of the same URL (2024-12-28) that t06 supplied, and every quote was confirmed verbatim at the stated PDF pages. OSEP's 2022 Q&A (canon-054, B-3) refers to this document for ED's position on restraint and seclusion. Design: non-binding federal guidance (15 principles); it explicitly does not create requirements. Population: all students, with or without disabilities; not autism- or ADHD-specific. Setting: K-12 schools. Boundary: it predates the 2016 OCR letter (t10-v-05) and today's state laws, which vary (t06 post). Status: nothing found withdrawing it; the 91 FR 79690 notice does not list it. Not legal advice. Verifier (fresh context, 2026-12-08): no second reader has checked this entry.",
+    "verified": true
+  },
+  {
+    "id": "t10-v-07",
+    "team": "t10",
+    "title": "Using Functional Behavioral Assessments to Create Supportive Learning Environments, U.S. Department of Education, Office of Special Education and Rehabilitative Services and Office of Elementary and Secondary Education (November 2024)",
+    "url": "https://sites.ed.gov/idea/files/Functional-Behavioral-Assessments-11-19-2024.pdf",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "PDF p. 3 (letter p. 2): \"OSERS has reviewed its previous statements\" on whether and when IDEA requires an LEA to seek parental consent before conducting an FBA, and \"the Department is not changing fact-specific conclusions in previously published Office of Special Education Programs (OSEP) policy letters.\"",
+      "PDF p. 3: for a student with or suspected of having a disability, consent \"would be required, for a particular child, if the FBA is one of the assessment tools and strategies conducted as part of an initial evaluation or reevaluation that meets the IDEA requirements.\"",
+      "PDF p. 3: \"an FBA cannot be used to delay or deny an evaluation to a child suspected of having a disability, pursuant to the IDEA or Section 504.\"",
+      "PDF pp. 2-3: \"an FBA is a process for identifying the reasons behind, or factors contributing to, a student's behavior\" (p. 2); the document says FBAs should be used more often, including for behaviors that interfere with learning but are not safety-related (for example talking out, not following directions) (p. 3).",
+      "PDF p. 13: where an IEP Team must conduct an FBA after a manifestation finding (34 CFR 300.530(f)), the document says \"In such circumstances, under the IDEA, parental consent is required prior to conducting an FBA.\""
+    ],
+    "notes": "Joint OSERS-OESE guidance (26 pages) dated November 2024 (file name 11-19-2024), issued before the January 2025 change of administration. It resolves the question left open in footnote 33 of OSEP's 2022 guide (x-10, \"OSERS intends to review\"): OSERS reports it reviewed its prior statements and clarifies when consent applies. The PDF opens as a PDF in a real browser (2026-12-08); ed.gov blocks scripted fetchers (403), so the verifier read the Wayback capture (2026-11-23) of the same sites.ed.gov URL and confirmed each quote verbatim; the IDEA site's own search lists the document. Page numbers are PDF pages (PDF p. 3 = letter p. 2). Status: not on the 91 FR 79690 rescission list (full text: no \"functional behavioral\" hit); no page found restating or withdrawing it. Design: agency guidance with research citations (not checked). Population: students with and without disabilities, preschool through K-12; not autism- or ADHD-specific. Classroom relevance: a gen ed teacher may be asked for observations during an FBA; whether and when parent consent is needed is a district/IEP-team and legal question, not a teacher's call. Not legal advice. Verifier (fresh context, 2026-12-08): found while resolving x-10's open question; no second reader has checked this entry.",
+    "verified": true
+  },
+  {
+    "id": "t10-v-08",
+    "team": "t10",
+    "title": "Dear Colleague Letter on Inclusive Educational Practices, U.S. Department of Education, OSERS and OESE (January 16, 2025)",
+    "url": "https://sites.ed.gov/idea/files/DCL-Inclusive-Educational-Practices-Guidance-01-16-2025.pdf",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "p. 1: OSERS and OESE \"are jointly affirming that the Individuals with Disabilities Education Act (IDEA) and the Elementary and Secondary Education Act of 1965 (ESEA) are aligned with the use of inclusive educational practices.\"",
+      "p. 2: in 2023-24 nearly 7.9 million students ages 3 through 21 received special education and related services, and \"the vast majority of students with disabilities were educated alongside their peers without disabilities.\"",
+      "p. 3: \"Research has shown that low expectations can negatively impact critical decision-making for students with disabilities, which can lead to more restrictive educational settings instead of participating in classes with their peers and receiving rigorous general education instruction.\"",
+      "Footnote 5 (p. 2) restates the least restrictive environment rule: \"to the maximum extent appropriate, children with disabilities must be educated with children who are nondisabled,\" citing 34 CFR 300.114(a)(2)(i) and 300.116(c), and says placement decisions \"must meet the requirements in 34 C.F.R. §§ 300.114-300.118.\""
+    ],
+    "notes": "Second source for canon-053 (least restrictive environment). Five-page letter issued four days before the January 20, 2025 change of administration. The PDF opens as a PDF in a real browser (2026-12-08) and is listed by the IDEA site's own search; ed.gov blocks scripted fetchers (403), so the verifier read the Wayback capture (2026-03-07) of the same sites.ed.gov URL and confirmed all quotes verbatim at the cited pages. Status unclear: it is not on the 91 FR 79690 rescission list (full text: no \"inclusive\" guidance hit) and no page restating or withdrawing it was found. Design: agency guidance (the letter does not itself say whether it is \"significant guidance\"); the binding text is 34 CFR 300.114-300.120 (canon-053). Population: all IDEA-eligible students; not autism- or ADHD-specific. Setting: K-12 public schools. Not legal advice. Verifier (fresh context, 2026-12-08): added as a second LRE source; no second reader has checked this entry.",
+    "verified": true
+  },
+  {
+    "id": "t10-v-09",
+    "team": "t10",
+    "title": "28 CFR 35.160 General (effective communication, auxiliary aids and services), ADA Title II regulations, eCFR",
+    "url": "https://www.ecfr.gov/current/title-28/section-35.160",
+    "source_type": "official",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "evidence-based",
+    "claims": [
+      "\"A public entity shall take appropriate steps to ensure that communications with applicants, participants, members of the public, and companions with disabilities are as effective as communications with others.\" (28 CFR 35.160(a)(1))",
+      "\"A public entity shall furnish appropriate auxiliary aids and services where necessary to afford individuals with disabilities, including applicants, participants, companions, and members of the public, an equal opportunity to participate in, and enjoy the benefits of, a service, program, or activity of a public entity.\" (35.160(b)(1))",
+      "\"In determining what types of auxiliary aids and services are necessary, a public entity shall give primary consideration to the requests of individuals with disabilities.\" (35.160(b)(2))"
+    ],
+    "notes": "Added from a t12 board post asking t10 to check the legal statements in ASHA's FC/RPM FAQ (asha.org/slp/fc-and-rpm-faqs/, which quotes DOJ for Title II \"primary consideration\"). Text fetched through the eCFR versioner API (title 28, current as of 2026-12-04; latest amendment to this section 2016-12-19); the \"primary consideration\" wording is in 35.160(b)(2). Design: federal regulation (DOJ ADA Title II). Population: all individuals with disabilities served by public entities, including public schools; not autism- or ADHD-specific. Boundary: this entry confirms only the regulation text. How a student's request for an auxiliary aid or service interacts with an IEP team's decision, and what the 2014 DOJ-ED Dear Colleague Letter on Effective Communication adds, were not evaluated here. For the same ASHA FAQ, the statement that a school SLP \"must implement the IEP as written\" is consistent with 34 CFR 300.17(d) (FAPE is provided \"in conformity with\" the IEP) and 300.323(c)(2); IDEA also lets the parent and agency amend an IEP without a meeting by written agreement (300.324(a)(4)), so ASHA's \"may not change a student's IEP without an IEP team meeting\" is best read as limiting what an individual clinician may do unilaterally. Not legal advice. Verifier (fresh context, 2026-12-08): no second reader has checked this entry.",
+    "verified": true
+  }
+]

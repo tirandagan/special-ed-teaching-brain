@@ -1,0 +1,39 @@
+---
+generated_by: "brainstein"
+type: "canon"
+title: "258. High-Leverage Practices for Students with Disabilities (22 HLPs, four domains),"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/canon"
+  - "confidence/practitioner"
+confidence: "practitioner"
+related:
+  - "[[High-Leverage Practices for Students with Disabilities (22 HLPs, four domains),]]"
+source_urls:
+  - "https://highleveragepractices.org/"
+---
+
+# 258. High-Leverage Practices for Students with Disabilities (22 HLPs, four domains),
+
+Ledger: 258 | source: High-Leverage Practices for Students with Disabilities (22 HLPs, four domains), | confidence: practitioner | fold: [[High-Leverage Practices for Students with Disabilities (22 HLPs, four domains),]] | status: captured.
+
+## What It Says
+
+- CEC, in partnership with the CEEDAR Center, publishes 22 high-leverage practices organized into four domains: Collaboration; Data-Driven Planning; Instruction in Behavior and Academics; and Intensify and Intervene as Needed.
+- The site says the special-education HLPs were first introduced in 2017 by team leads James McLeskey and Mary-Dean Barringer and colleagues, and links a second edition of the book (HLP 2.0).
+- The site states "HLPs are meant for ALL educators to support all students", on the reasoning that students with disabilities are in nearly every general education classroom.
+- The site's HLP pages label HLPs 15-18 as the Instruction HLPs: HLP 15 (provide scaffolded supports), HLP 16 (use explicit instruction), HLP 17 (use flexible groupings) and HLP 18 (use strategies to promote active student engagement).
+
+## Source
+
+Source: [High-Leverage Practices for Students with Disabilities (22 HLPs, four domains),](https://highleveragepractices.org/); type authority; retrieved 2026-12-08; refresh_due 2027-03-08.
+
+## Brain Hooks
+
+- Folded concept: [[High-Leverage Practices for Students with Disabilities (22 HLPs, four domains),]]
+- Source ledger: `references/source-ledger.json`
+- Verification path: [[Claim Verification Flow]]

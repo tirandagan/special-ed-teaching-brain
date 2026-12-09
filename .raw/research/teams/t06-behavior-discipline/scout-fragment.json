@@ -1,0 +1,555 @@
+[
+  {
+    "id": "t06-canon-001",
+    "canon_index": 1,
+    "team": "t06",
+    "title": "Lost at School: Why Our Kids with Behavioral Challenges Are Falling Through the Cracks and How We Can Help Them, Ross W. Greene, Scribner, 2008 (Publishers Weekly review listing)",
+    "url": "https://www.publishersweekly.com/9781416572268",
+    "source_type": "market",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The Publishers Weekly review (reviewed 10/20/2008) quotes Greene's premise: \"kids who haven't responded to natural consequences don't need more consequences, they need adults who are knowledgeable about how challenging kids come to be challenging.\" (review, first paragraph)",
+      "Paraphrase of the review: the \"Plan B\" system, which the reviewer says is \"fully and clearly explained\" in the book, emphasizes identifying challenging behaviors (the review lists acting out, hitting, swearing, and poor performance in class) and then working with students to find practical ways to avoid them.",
+      "The reviewer says Plan B has \"all the qualities of accessibility, logic and compassion\" to be a solid strategy for parents and educators, but that it is \"not fail-proof, principally because it requires the good will and hard work of all participants,\" and that a section on implementing Plan B \"in the face of real disagreement or apathy would have been helpful.\""
+    ],
+    "notes": "Original-author practitioner book (Scribner 2008, ISBN 978-1-4165-7226-8, 303 pp per the Publishers Weekly record). The URL is the Publishers Weekly review page, which was opened and read in full on 2026-12-08, so every claim rests on the review text, not on the book. The Simon & Schuster page returned a Cloudflare 403 to scripted fetch and the book was not opened; retailers report a later revised edition, also not opened. Verifier fixes 2026-12-08: claims rewritten to follow the review wording (the earlier paraphrase turned \"consequences\" into \"punishment\" and credited the student with identifying the problems); source_type changed from primary to market because the source actually opened is a trade-magazine review. Population: behaviorally challenging children generally (parents/teachers), not autism- or ADHD-specific. Design: practitioner book with a fictional-school example; no controlled data in the book. For the evidence base for the model see t06-canon-102, t06-canon-119, t06-x-01 to t06-x-03.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-101",
+    "canon_index": 1,
+    "team": "t06",
+    "title": "Educators Tour (Collaborative & Proactive Solutions model overview), Lives in the Balance, accessed 2026-12-08",
+    "url": "https://livesinthebalance.org/educators-tour",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "The page states the model's premise: \"Concerning behavior is not the result of poor parenting, faulty learning, or poor motivation.\" (Step 1 section)",
+      "Paraphrase: Step 2 has the team identify lagging skills (skills that make it hard for the child to respond adaptively to problems and frustrations) and unsolved problems, which the page defines as \"the specific expectations the child is having difficulty meeting\", using the Assessment of Skills and Unsolved Problems (ASUP).",
+      "Paraphrase: Step 3 centers on Plan B, solving problems collaboratively and proactively with the child; video titles on the page include 'Solving Problems Rather Than Modifying Behavior' and 'Solving Problems Collaboratively Rather Than Unilaterally', so the model positions itself as an alternative to reward-and-consequence behavior modification."
+    ],
+    "notes": "Developer's own nonprofit site (Lives in the Balance, founded by Ross Greene), so treat as the model's self-description, not independent evidence. The page names the tool ASUP; older studies call it ALSUP (Assessment of Lagging Skills and Unsolved Problems). The sister page https://livesinthebalance.org/educators-schools/ says CPS has 'dramatically reduced discipline referrals, detentions, suspensions, restraint, and seclusion in lots of schools' but cites no data on that page; the research page https://livesinthebalance.org/research/ lists the school studies, all developer-affiliated and, for the four-school discipline study, still 'under review'. The research page also lists non-school items on autistic or ADHD samples (Maddox 2018 and Tshida 2021 on autistic children; Johnson 2012, an open clinic study of ADHD with ODD), but no school study there is described as involving autistic students or students with ADHD. The educators-tour page header calls CPS \"AN EVIDENCE-BASED MODEL (COMPASSION AND VALUES INCLUDED)\", which is the developer's own label; the research page says the California Evidence-Based Clearinghouse for Child Welfare recognizes CPS (not checked). Opened and both quoted passages confirmed verbatim 2026-12-08.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-102",
+    "canon_index": 1,
+    "team": "t06",
+    "title": "Collaborative & Proactive Solutions (CPS): A Review of Research Findings in Families, Schools, and Treatment Facilities, Greene & Winkler, Clinical Child and Family Psychology Review 22(4), 549-561, 2019",
+    "url": "https://doi.org/10.1007/s10567-019-00295-z",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The authors, one of whom (Greene) developed the model, report that CPS has been applied in families, schools, and therapeutic facilities.",
+      "Abstract: \"Data have thus far shown that, with regard to behavioral improvements, CPS is at least the equivalent of the standard of care for externalizing youth, Parent Management Training, and that CPS may hold additional benefits as regards parent-child interactions and children's skill enhancement.\"",
+      "The abstract reports no effect sizes and no school-specific controlled comparison; it asserts that numerous studies have documented effectiveness and mediators and moderators."
+    ],
+    "notes": "Narrative review written by the model's developer and a colleague. Abstract only (via PubMed record PMID 31240487 and Crossref); I did not open the publisher full text (paywalled). The equivalence claim comes mostly from clinic trials of children diagnosed with oppositional defiant disorder (see t06-x-01), not from classroom trials. Treat as practitioner-level evidence until independent school RCTs exist. Population: externalizing youth, mixed ages; not autism- or ADHD-specific.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-119",
+    "canon_index": 1,
+    "team": "t06",
+    "title": "The Collaborative Problem Solving approach: outcomes across settings, Pollastri, Epstein, Heath & Ablon, Harvard Review of Psychiatry 21(4), 188-199, 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24651507/",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Abstract: \"In contrast with standard behavioral methods that provide incentives for meeting adult expectations, CPS focuses on identifying and treating lagging cognitive skills that interfere with children's ability to meet these expectations.\"",
+      "Abstract: \"Since the majority of CPS outcomes have been evaluated in clinical and educational settings as part of internal quality-improvement efforts, only a small proportion of these findings has been published in peer-reviewed academic journals.\"",
+      "Paraphrase: the review summarizes published and unpublished CPS findings from outpatient, inpatient, residential, juvenile justice, and educational settings and recommends specific future research."
+    ],
+    "notes": "Narrative review, 2013. Abstract only, read from the PubMed record (PMID 24651507, which lists DOI 10.1097/HRP.0b013e3182961017; that DOI returned 'not found' at doi.org on 2026-12-08, so the PubMed page is used as the URL); publisher full text not opened. Useful because it states plainly that school outcomes were mostly internal quality-improvement data, which matches what a 2026 reader finds on the developer's research page. Population: children and adolescents with challenging behavior in several settings; not autism- or ADHD-specific. Do not read 'educational settings' as controlled school trials.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-012",
+    "canon_index": 12,
+    "team": "t06",
+    "title": "Out-of-School Suspension and Expulsion, AAP Council on School Health (Lamont et al.), Pediatrics 131(3), e1000-e1007, 2013 (policy statement)",
+    "url": "https://doi.org/10.1542/peds.2012-3932",
+    "source_type": "standards-body",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Abstract: \"Out-of-school suspension and expulsion are the most severe consequences that a school district can impose for unacceptable behavior.\"",
+      "Abstract: \"The indications and effectiveness of exclusionary discipline policies that demand automatic or rigorous application are increasingly questionable.\"",
+      "Abstract: pediatricians \"should be willing to guide school districts in their communities to find more effective and appropriate alternatives to exclusionary discipline policies for the developing child.\"",
+      "Abstract: \"School-wide positive behavior support/positive behavior intervention and support is discussed as an effective alternative.\""
+    ],
+    "notes": "AAP Council on School Health policy statement (DOI confirmed through Crossref: authors Council on School Health, Lamont, Devore, Allison et al.; Pediatrics 131(3), March 2013). The AAP publisher site returned HTTP 403 to automated fetch, so only the abstract (read via Crossref) was seen; I did not read the full text, so I make no claim about what it says on students with disabilities. This 2013 statement is superseded by the Oct 2024 update (t06-canon-103), which AAP calls its first update since 2013. Policy statement built on literature review and expert consensus, not a systematic review. Population: all K-12 students; not autism- or ADHD-specific.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-103",
+    "canon_index": 12,
+    "team": "t06",
+    "title": "School Suspension and Expulsion: Policy Statement, Jain, Beers, Padrez & AAP Council on School Health, Pediatrics 154(4), 2024 (updates the 2013 statement)",
+    "url": "https://doi.org/10.1542/peds.2024-068466",
+    "source_type": "standards-body",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Abstract: \"There is little evidence that exclusionary school discipline practices make schools safer or deter future misbehavior.\"",
+      "Abstract: students \"with disabilities are disproportionately disciplined with suspension and expulsion\" (the sentence also names American Indian/Alaska Native, Black, low-income, male, and LGBTQ students).",
+      "Abstract: \"Children and adolescents affected by exclusionary school discipline are at higher risk for dropping out of high school and for involvement with the juvenile justice system.\" (an association, not proof that suspension causes these outcomes)",
+      "Abstract: \"Currently, the most common indications for exclusionary school discipline are for behaviors that are neither violent nor criminal.\"",
+      "Paraphrase: the statement describes a multidisciplinary, trauma-informed approach to reducing exclusion, with recommendations for pediatric providers and, at the systems level, for educators; the AAP news release (2024-10-01) adds that schools should collect and analyze their own exclusionary discipline data."
+    ],
+    "notes": "Current AAP policy (online 2024-10-01). Abstract read through Crossref and the AAP news release https://www.aap.org/en/news-room/news-releases/aap/2024/american-academy-of-pediatrics-examines-the-impact-of-school-expulsion-and-recommends-ways-to-create-supportive-learning-environments-for-all-students/ (opened). The Pediatrics full text was not opened (publisher blocks automated fetch). Consensus policy statement, not a systematic review; the dropout and justice-involvement links are associations. Population: all K-12 students plus preschool; it names students with disabilities as disproportionately disciplined but this is not an autism- or ADHD-specific source.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-104",
+    "canon_index": 12,
+    "team": "t06",
+    "title": "Relationship Between School Suspension and Student Outcomes: A Meta-Analysis, Noltemeyer, Ward & Mcloughlin, School Psychology Review 44(2), 224-240, 2015",
+    "url": "https://doi.org/10.17105/spr-14-0008.1",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A meta-analysis of 53 cases from 34 studies (1986-2012) examined in-school and out-of-school suspension against achievement and dropout.",
+      "Abstract: \"The results revealed a significant inverse relationship between suspensions and achievement, along with a significant positive relationship between suspensions and dropout.\"",
+      "Study or participant characteristics and the type of suspension significantly changed the size of these relationships."
+    ],
+    "notes": "Meta-analysis (abstract read through OpenAlex, bibliographic details confirmed in Crossref; publisher full text not opened). The abstract describes relationships between suspension and achievement or dropout, that is, associations; I did not see the study designs, so it does not show that suspension caused lower achievement or dropout (students who are suspended may differ in other ways). Population: general K-12; not disability-specific, not autism- or ADHD-specific. Use alongside t06-canon-103 and t06-x-05.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-105",
+    "canon_index": 12,
+    "team": "t06",
+    "title": "School-Based Interventions for Reducing Disciplinary School Exclusion: An Updated Systematic Review, Valdebenito et al., Campbell Systematic Reviews 21(4), 2025",
+    "url": "https://doi.org/10.1002/cl2.70063",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A multilevel meta-analysis of 32 studies (2,765 effect sizes from 67 primary evaluations, 1980-2022, roughly 394,000 students) found school-based interventions associated with a small but statistically significant reduction in school exclusion (SMD 0.104, 95% CI 0.04 to 0.17).",
+      "Effects on conduct problems and delinquency were negligible or non-significant, and the effect on substance use was small and not significant.",
+      "Paraphrase: permanent exclusion and out-of-school suspension looked less responsive to interventions than in-school exclusion.",
+      "Paraphrase of the qualitative synthesis: consistent school policy, senior-leader buy-in, flexible well-structured interventions, and visible improvement in pupil behavior helped implementation."
+    ],
+    "notes": "Updated Campbell systematic review (open access; abstract read via Crossref, including the numbers quoted; full text not opened). The abstract says randomized studies generally had lower risk of bias than quasi-experimental ones. The key lesson for teachers is modesty: programs can reduce exclusion a little, they do not by themselves change student behavior outcomes. Population: general mainstream K-12 students; the abstract does not state the countries of the quantitative studies (the qualitative synthesis used nine UK process evaluations) and does not break out students with disabilities, autism, or ADHD. Reported as the successor to Valdebenito et al. 2018 (doi 10.4073/csr.2018.1, confirmed in Crossref).",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-013",
+    "canon_index": 13,
+    "team": "t06",
+    "title": "Restraint and Seclusion: Resource Document, U.S. Department of Education (Secretary Arne Duncan), May 2012",
+    "url": "https://web.archive.org/web/20241228100316/https://www.ed.gov/sites/ed/files/policy/seclusion/restraints-and-seclusion-resources.pdf",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "Status (p. 2, note 1): the document \"does not set forth any new requirements, does not create or confer any rights for or on any person or require specific actions by any State, locality, or school district.\" It is federal guidance, not law.",
+      "Principle 3 (p. 12): \"Physical restraint or seclusion should not be used except in situations where the child's behavior poses imminent danger of serious physical harm to self or others and other interventions are ineffective and should be discontinued as soon as imminent danger of serious physical harm to self or others has dissipated.\"",
+      "Principle 6 (p. 12): \"Restraint or seclusion should never be used as punishment or discipline (e.g., placing in seclusion for out-of-seat behavior), as a means of coercion or retaliation, or as a convenience.\"",
+      "Secretary's letter (p. iii): \"there continues to be no evidence that using restraint or seclusion is effective in reducing the occurrence of the problem behaviors that frequently precipitate the use of such techniques.\"",
+      "Principle 9 (p. 12): \"Behavioral strategies to address dangerous behavior that results in the use of restraint or seclusion should address the underlying cause or purpose of the dangerous behavior.\" Paraphrase of principle 8 (pp. 12, 17): repeated use for one child, multiple uses in the same classroom, or multiple uses by the same individual should trigger a review and, if appropriate, revision of the behavioral strategies in place; p. 17 says a plan for a student with such a history should be developed with parents and relevant professionals using practices such as functional behavioral assessments (FBAs) and behavioral intervention plans (BIPs)."
+    ],
+    "notes": "Official federal resource document, 15 principles, produced under U.S. Department of Education contract ED-OSE-09-O-0058 with the American Institutes for Research; covers all students (principle 4 says policies \"should apply to all children, not just children with disabilities\"). Note 7 (p. 12) says IDEA, the ADA, and Section 504 must be followed when a student with a disability is restrained or secluded and that the document does not address those legal requirements. This reports what the guidance says; it is not a behavior strategy and not legal advice. Verifier 2026-12-08: the live ed.gov URL (https://www.ed.gov/sites/ed/files/policy/seclusion/restraints-and-seclusion-resources.pdf) returned HTTP 403 to curl and to the standard fetch tool, so the Internet Archive capture dated 2024-12-28 is kept as the URL; every quotation was found verbatim in that capture at the printed pages cited. The earlier note that an archive capture of the ed.gov landing page dated 2026-04-12 shows no rescission was not rechecked. Status check 2026-12-08: the Department of Education notice of rescission of 118 guidance documents (91 FR 79690, 4 December 2026, FR Doc. 2026-24677, read on GovInfo) does not mention restraint or seclusion (text search found no match for \"restraint\", \"seclusion\", or \"resource document\"), and the notice says more rescissions may be announced, so the document is not known to be rescinded as of that notice but future status is unverified. The document's Attachment A state summary is dated; state laws vary widely and some have changed since 2012, so do not treat any state's rules as universal. Population: all K-12 students; not autism- or ADHD-specific, though see t06-x-06 for how unevenly these practices fall on students with disabilities.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-121",
+    "canon_index": 13,
+    "team": "t06",
+    "title": "What We Believe (School section: \"No More Abuse at School\" and \"No More Aversives\"), Autistic Self Advocacy Network, accessed 2026-12-08",
+    "url": "https://autisticadvocacy.org/about-asan/what-we-believe/",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "The page says: \"We need to make sure that restraint and seclusion are never seen as okay things to do.\"",
+      "The page says: \"ASAN thinks aversives are abuse, and should never be used.\" It adds that \"Aversives are not a good way to teach disabled students.\"",
+      "Paraphrase: under 'No More Abuse at School' the page describes teachers hurting disabled children, for example by hitting them, holding them down, or locking them in a closet, and says teachers do not always get in trouble for it."
+    ],
+    "notes": "Advocacy-organization position statement written in plain language (undated; footer copyright 2026); not a study and not a legal or clinical document. Included as the autistic-advocacy side of the restraint and aversives conversation, to sit beside the Education Department's guidance (t06-canon-013), which does not rule out all emergency restraint. The page treats 'aversives' as a category without defining specific procedures, so it cannot tell a teacher where a given classroom practice falls. Surfaced by a t02 board post; wording checked in the page's raw HTML text. Population: disabled students in general; not specific to autistic students without intellectual disability.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-014",
+    "canon_index": 14,
+    "team": "t06",
+    "title": "What is PBIS? (tiered framework), Center on PBIS, University of Oregon, accessed 2026-12-08",
+    "url": "https://www.pbis.org/pbis/what-is-pbis",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "The page defines PBIS as \"an evidence-based, tiered framework for supporting students' behavioral, academic, social, emotional, and mental health.\"",
+      "Tier 1 (all students): \"Tier 1 support is robust, differentiated, and enables most (80% or more) students to experience success.\" Tier 1 practices include explicitly teaching expectations and skills, acknowledging expected behavior, and responding to unwanted behavior \"in a respectful, instructional manner.\"",
+      "Tier 2 (some students): \"On average, about 10-15% of your students will need some type of Tier 2 support,\" such as added instruction and practice, more adult support and supervision, more positive reinforcement, more prompts, and more school-family communication.",
+      "Tier 3 (few students): \"a small number (1-5%) of students for whom Tier 1 and Tier 2 supports have not been sufficient\"; practices include functional behavioral assessment, wraparound and person-centered planning, and individualized function-based support. \"Tier 3 supports are available to any student with intensive need, whether they receive special education services or not.\"",
+      "\"PBIS is not a curriculum you purchase or something you learn during a one-day professional development training.\""
+    ],
+    "notes": "National technical-assistance center funded by the U.S. Department of Education (grant H326S230002 in the footer); page shows no date or version. Verifier 2026-12-08: all five quoted passages confirmed verbatim; https://www.pbis.org/pbis/tiered-framework redirects to this page. Confidence lowered from evidence-based to practitioner because the claims on this page are definitions and planning benchmarks (80% / 10-15% / 1-5%), not tested cutoffs, and the page itself gives no study; the effect evidence for school-wide PBIS is t06-canon-109 (small-to-medium effects). Population: all students; students with disabilities served across tiers; not autism- or ADHD-specific. The Center also hosts a Restraint/Seclusion topic hub, which was not opened.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-106",
+    "canon_index": 14,
+    "team": "t06",
+    "title": "Supporting and Responding to Students' Social, Emotional, and Behavioral Needs: Evidence-Based Practices for Educators (Version 2), Center on PBIS (Simonsen et al.), April 2025",
+    "url": "https://www.pbis.org/resource/supporting-and-responding-to-behavior-evidence-based-classroom-strategies-for-teachers",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "The guide \"summarizes evidence-based, positive, and proactive practices that support and respond to students' social, emotional, and behavioral (SEB) needs in classrooms\" (p. 6); Version 2 replaces the 2015 OSEP version.",
+      "Paraphrase (pp. 11-20): Table 1 lists five practices that create a positive classroom environment (safe environment, positive connections, predictable routines, define and teach positive expectations, relevant instruction); Table 2 lists five that actively promote growth (engage students in relevant learning, positive relationships, prompt and supervise skills, specific feedback, other response strategies).",
+      "Practice 2.4 (p. 19): the guide recommends specific feedback and to \"give at least five positive praise statements for each 1 corrective statement (≥5:1 ratio)\"; the same table says to \"increase this ratio for students demonstrating SEB risk (e.g., ≥9:1).\" This is a practice recommendation, not a tested cutoff (see t06-v-01 and t06-v-02 for studies that found no threshold in general classrooms and about 9:1 for students at risk for emotional and behavioral disorders).",
+      "Paraphrase (pp. 6-7): the practices work best inside a schoolwide MTSS framework, with classroom and schoolwide expectations linked, practices merged with good instructional design, and classroom data used to continue, adjust, or fade supports.",
+      "Paraphrase (p. 8): the guide is a Tier 1 foundation, not a complete resource on Tier 2 or Tier 3 support; additional training and coaching are likely needed for students with targeted or intensive needs."
+    ],
+    "notes": "Practice guide from a federally funded center; the full 2025 PDF was read (page numbers are the guide's own and match the PDF pages). Each practice carries research footnotes; the guide is not itself a systematic review, and I did not check the cited sources. The 5:1 ratio is a practice recommendation rather than a tested threshold: Caldarella et al. 2020 found no ratio threshold (t06-v-01). Provides elementary and secondary examples. Does not single out autism or ADHD; supports for students with disabilities are in t06-canon-108. Companion hub page https://pbis.org/classroom-pbis says classroom PBIS practices implemented \"with fidelity\" may improve on-task behavior and academic engagement and reduce disruptive behavior, and lists the 2025 guide, a teaching-matrix template, de-escalation strategies, and \"Ditch the Clip\". Verifier 2026-12-08: the quote on p. 6, the ten practice names in Tables 1 and 2 (pp. 11-20), the MTSS conditions on pp. 6-7, and the Tier 1 scope on p. 8 all confirmed.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-107",
+    "canon_index": 14,
+    "team": "t06",
+    "title": "DITCH THE CLIP! Why Clip Charts Are Not a PBIS Practice and What to Do Instead, McIntosh, Sugai & Simonsen, Center on PBIS practice brief, February 2020",
+    "url": "https://www.pbis.org/resource/ditch-the-clip-why-clip-charts-are-not-a-pbis-practice-and-what-to-do-instead",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "The authors argue \"such strategies are inconsistent with a PBIS approach and, more importantly, can be harmful\" (p. 2); clip charts publicly display each student's behavior level in green, yellow, and red zones.",
+      "Paraphrase of listed side effects (pp. 3-4): public correction can shame students, repeatedly clipped students can be labeled by peers, the chart can raise anxiety and pull attention from the lesson, and it does not teach the replacement behavior. Quote: \"Most misbehavior comes from skill deficits, and clip charts do not address those missing skills.\"",
+      "Paraphrase of alternatives (p. 5): teach and practice expectations, use an interdependent group reward system (the Student/Teacher Game), 'praise around' nearby students doing what is expected, state what to do rather than what not to do, correct instructionally but privately, and teach emotional regulation skills.",
+      "Paraphrase (p. 3): the authors say that if the students who are clipped are mostly students of color, students with disabilities, or students experiencing trauma, the use of clip charts \"may be contributing to inequities.\" This is a conditional statement, not data on who is clipped."
+    ],
+    "notes": "Practice brief, not a study: the harms are argued from related research (for example Okonofua & Eberhardt 2015, cited in the brief) and I saw no clip-chart-specific trial. The full brief PDF was opened; page numbers are PDF pages (page 1 is the cover, content on pages 2-5). Directly relevant to owner question 4: public color-coded behavior displays are a carrot-and-stick tool that the PBIS center itself advises against. Population: all K-12 classrooms; no autism- or ADHD-specific data, though public displays plausibly add to anxiety for students who already struggle to meet expectations (this is an inference, not a finding of the brief). Verifier 2026-12-08: quotes on pp. 2 and 4 and the alternatives on p. 5 confirmed.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-108",
+    "canon_index": 14,
+    "team": "t06",
+    "title": "Supporting Students with Disabilities in the Classroom within a PBIS Framework, Simonsen, Putnam, Yanek, Evanovich, Shaw, Shuttleton, Morris & Mitchell, Center on PBIS, September 2020",
+    "url": "https://www.pbis.org/resource/supporting-students-with-disabilities-in-the-classroom-within-a-pbis-framework",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "The brief cites 2018 OCR data: \"students with disabilities comprise 12% of the school enrollment; however, they experience 26% of out of school suspensions, 24% of expulsions, 28% of referrals to law enforcement or arrests, 71% of restraints, and 66% of seclusions\" (p. 2).",
+      "It names four core features for supporting all students, including students with disabilities, in classrooms: invest in prevention, integrate classroom practices, Tier 1 is for all, and all means all.",
+      "Paraphrase: the brief rejects the myth that special education equals Tier 3; students with disabilities may receive and benefit from supports at every tier.",
+      "Paraphrase: when learners have more intensive needs, educators intensify Tier 1 practices (more explicit social skills instruction, frequent prompts, engaging instruction, opportunities for reinforcement, specific feedback) before or alongside moving to more individualized support."
+    ],
+    "notes": "Practice brief from the Center on PBIS; read the full PDF. The disparity figures come from OCR's 2018 release (an older CRDC year) and are superseded by the 2023-24 figures in t06-x-06. It does not give autism- or ADHD-specific guidance, and legal obligations under an IEP or 504 plan are outside its scope (see t10). A matching 2020 hashtag in the brief (#DitchTheClip) links to t06-canon-107.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-109",
+    "canon_index": 14,
+    "team": "t06",
+    "title": "Updating and expanding systematic reviews and meta-analyses on the effects of school-wide positive behavior interventions and supports, Lee & Gage, Psychology in the Schools 57(5), 783-804, 2020",
+    "url": "https://doi.org/10.1002/pits.22336",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A robust-variance meta-analysis of 29 studies from the United States and Europe (7 randomized controlled trials, 22 quasi-experimental group designs), including unpublished work, examined school-level SWPBIS outcomes.",
+      "Abstract: \"Overall, statistically significant reductions in school discipline and increased academic achievement were found. Effect sizes were small to medium.\"",
+      "Paraphrase: the abstract states limitations and implications are discussed; it does not report separate results for students with disabilities."
+    ],
+    "notes": "Meta-analysis (abstract read through Crossref; the NCJRS abstract page https://ojp.gov/ncjrs/virtual-library/abstracts/updating-and-expanding-systematic-reviews-and-meta-analyses-effects matched). Outcomes are school-level (discipline, achievement), so it speaks to the PBIS framework, not to how an individual autistic or ADHD student responds. Wide variation in implementation fidelity is a standard caveat. Population: all students, K-12; US and Europe.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-015",
+    "canon_index": 15,
+    "team": "t06",
+    "title": "Good Behavior Game: Effects of Individual Contingencies for Group Consequences on Disruptive Behavior in a Classroom, Barrish, Saunders & Wolf, Journal of Applied Behavior Analysis 2(2), 119-124, 1969",
+    "url": "https://doi.org/10.1901/jaba.1969.2-119",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Setting: a regular fourth-grade class that included several \"problem children\" (the authors' phrase); the targets were out-of-seat and talking-out behaviors.",
+      "Paraphrase of the procedure: the class was split into two teams; each out-of-seat or talking-out response by a student put a mark on the chalkboard against that student's team, meaning possible loss of privileges (extra recess, first in line for lunch, time for special projects, stars, name tags) for all team members.",
+      "Abstract: \"The individual contingencies for the group consequences were successfully applied first during math period and then during reading period.\" The experimental analysis combined reversal and multiple-baseline elements."
+    ],
+    "notes": "Original 1969 single-class study (abstract confirmed against PubMed PMID 16795208 and Crossref; full text not opened, so details beyond the abstract, such as the number of teachers or pupils, are not claimed). The abstract describes a mark on the chalkboard meaning \"a possible loss of privileges by all members of the student's team,\" with privileges such as extra recess and first in line, \"as well as winning the game\": a team-based loss-of-privileges and winning-privileges contingency, relevant to owner question 4. Population: general-education fourth graders; no autism or ADHD data. Later work (t06-canon-110, -111, -112) tests whether and how well it generalizes.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-110",
+    "canon_index": 15,
+    "team": "t06",
+    "title": "Effects of a universal classroom behavior management program in first and second grades on young adult behavioral, psychiatric, and social outcomes, Kellam et al., Drug and Alcohol Dependence 95(Suppl 1), S5-S28, 2008",
+    "url": "https://doi.org/10.1016/j.drugalcdep.2008.01.004",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Design: the Good Behavior Game was tested beginning 1985-86 in first- and second-grade classrooms in 19 Baltimore City public schools; schools were matched and randomly assigned to the game, a reading-achievement curriculum program, or the standard program, with classrooms and teachers also randomly assigned in intervention schools.",
+      "Abstract: \"By young adulthood significant impact was found among males, particularly those in first grade who were more aggressive, disruptive, in reduced drug and alcohol abuse/dependence disorders, regular smoking, and antisocial personality disorder.\"",
+      "In a replication with the next first-grade cohort and the same teachers but diminished mentoring and monitoring, there was significant impact for males on drug abuse/dependence disorders; for other outcomes the effects were generally smaller but in the predicted direction."
+    ],
+    "notes": "Randomized multi-site prevention trial with follow-up at ages 19-21 (abstract read via PubMed PMID 18343607; full text not opened). Population: mostly African American, poor to lower-middle-class urban first and second graders; universal classroom program delivered by teachers, not designed for autism or ADHD. Effects concentrated in males and in the more aggressive-disruptive first graders; the replication weakened when teacher support was reduced, which matters for any claim that the game works 'out of the box'. Outcomes are long-term adult outcomes, not classroom attention.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-111",
+    "canon_index": 15,
+    "team": "t06",
+    "title": "Promoting Positive Behavior Using the Good Behavior Game: A Meta-Analysis of Single-Case Research, Bowman-Perrott, Burke, Zaini, Zhang & Vannest, Journal of Positive Behavior Interventions 18(3), 180-190, 2016",
+    "url": "https://doi.org/10.1177/1098300715592355",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A meta-analysis of single-case research synthesized 21 studies representing 1,580 students from pre-kindergarten through Grade 12.",
+      "Abstract: the Tau-U effect size across 137 phase contrasts \"was .82 with a confidence interval 95% CI = [0.78, 0.87],\" indicating a substantial reduction in problem behavior and increase in prosocial behavior.",
+      "Findings suggest the game is most effective for disruptive and off-task behavior, and that students with or at risk for emotional and behavioral disorders benefit most."
+    ],
+    "notes": "Single-case meta-analysis (abstract read via Crossref; full text not opened). Single-case effect sizes are typically much larger than randomized-trial effects; compare t06-canon-112 (g about 0.09-0.32). Moderators examined: EBD risk status, reinforcement frequency, target behaviors, game format, grade level. The abstract does not break out autism or ADHD. Population: pre-K to Grade 12, general and special education.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-112",
+    "canon_index": 15,
+    "team": "t06",
+    "title": "A Meta-Analytic Review of Randomized Controlled Trials of the Good Behavior Game, Smith, Barajas, Ellis, Moore, McCauley & Reichow, Behavior Modification 45(4), 641-666, 2021",
+    "url": "https://doi.org/10.1177/0145445519878670",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A meta-analysis of seven randomized controlled trials representing 4,700 children found modest effects (Hedges' g = 0.09 to 0.32), much smaller than single-case reviews report.",
+      "The game outperformed comparison conditions for peer-rated conduct problems, peer-rated shy/withdrawn behavior, and teacher-rated conduct problems (a larger effect for girls than boys); a reading-comprehension benefit was specific to boys.",
+      "Abstract: \"No significant differences were found between the GBG and comparison conditions for inattention and teacher-rated shy/withdrawn behavior.\"",
+      "Abstract: \"These results suggest that the GBG may not be as impactful as originally reported and the intended population and treatment targets should be considered before its implementation in the classroom.\""
+    ],
+    "notes": "Meta-analysis of RCTs (abstract read via PubMed PMID 31578077; full text not opened). The most important counterweight to the single-case literature. The null result for inattention matters for ADHD: the game is a conduct-management tool in these trials, not shown to improve attention. Population: school-age children in general classrooms; no autism- or ADHD-specific subgroup in the abstract.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-113",
+    "canon_index": 15,
+    "team": "t06",
+    "title": "An Evaluation of Group Contingency Interventions: The Role of Teacher Preference, Ennis, Cho Blair & George, Journal of Positive Behavior Interventions 18(1), 17-28, 2016",
+    "url": "https://doi.org/10.1177/1098300715577663",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Three general education teachers and their students compared four group contingency types (independent, interdependent, dependent, randomized); all four reduced disruption and increased appropriate behavior across all three classrooms, with no pattern of difference between types.",
+      "Teachers selected independent or dependent contingencies as their preferred reward system, and using the teacher's preferred contingency produced further improvement in classwide behavior in all classes.",
+      "The abstract notes some evidence of generalization and maintenance in all three classrooms."
+    ],
+    "notes": "Small classroom study of three general education teachers (abstract read via Crossref; full text not opened; the abstract does not name the design or the grade levels). Useful because it shows classwide contingencies need not be team-vs-team (interdependent): the independent version worked as well here, which may matter for students who find team-based loss stressful (that last point is my inference, not a finding). Crossref lists the second author as Cho Blair. Population: general education; no autism or ADHD data.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-016",
+    "canon_index": 16,
+    "team": "t06",
+    "title": "Responding to Problem Behavior in Schools, Third Edition: The Check-In, Check-Out Intervention, Hawken, Crone, Bundock & Horner, Guilford Press, 2020",
+    "url": "https://www.guilford.com/books/Responding-to-Problem-Behavior-in-Schools/Hawken-Crone-Bundock-Horner/9781462539512",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The publisher describes Check-In, Check-Out (CICO) as \"the most widely implemented Tier 2 behavior intervention.\"",
+      "\"CICO is designed for the approximately 10–15% of students who fail to meet schoolwide behavioral expectations but who do not require intensive, individualized supports.\"",
+      "Paraphrase: the third edition adds chapters on CICO in alternative education settings and for students with internalizing behavior problems, plus uses for attendance, academic and organizational skills, and recess behavior, and advice on layering other targeted interventions.",
+      "Paraphrase: the companion website offers reproducible tools, sample daily progress reports, and an Excel database for managing daily data."
+    ],
+    "notes": "Author book by the developers of CICO (the publisher page notes that the second edition subtitle was The Behavior Education Program). Publisher page only (269 pp; paperback ISBN 9781462539512; hardcover 9781462546060; November 2020); the book was not read, so effectiveness claims come from the reviews in t06-canon-114 and -115, not from this entry. The \"most widely implemented\" line is publisher copy. Setting: school teams running a Tier 2 program; the page lists daily progress reports and an Excel database for daily data. The third edition adds chapters on alternative settings, internalizing problems, layering other targeted interventions, and coaching school teams, and expands chapters on FAQs, high school, and culturally responsive practice. The page does not mention autism or ADHD. Verifier 2026-12-08: both quotations confirmed verbatim on the publisher page.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-114",
+    "canon_index": 16,
+    "team": "t06",
+    "title": "A Systematic Evidence Review of the Check-In/Check-Out Program for Reducing Student Challenging Behaviors, Maggin, Zurheide, Pickett & Baillie, Journal of Positive Behavior Interventions 17(4), 197-208, 2015",
+    "url": "https://doi.org/10.1177/1098300715573630",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The review applied What Works Clearinghouse single-case and group-design standards to the CICO research and concluded the evidence shows \"mixed support for the program.\"",
+      "Abstract: \"there were a sufficient number of single-case research studies to deem the CICO program as evidence-based, while the group-based research had no demonstrated effects.\"",
+      "CICO is framed as a secondary (Tier 2) intervention for students who need support but are not candidates for individualized interventions."
+    ],
+    "notes": "Systematic review (abstract read via Crossref; full text not opened). Evidence is split by design: positive in single-case studies, none shown in group-design studies at the time. That is why this entry is tagged contested rather than evidence-based. Population and age band are not stated in the abstract; no autism- or ADHD-specific result. Read with t06-canon-115 (large pooled effect from mostly single-case data) and t06-x-12 (autism evidence gap).",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-115",
+    "canon_index": 16,
+    "team": "t06",
+    "title": "A meta-analytic review of the evidence for check-in check-out, Drevon, Hixson, Wyse & Rigney, Psychology in the Schools 56(3), 393-412, 2019",
+    "url": "https://doi.org/10.1002/pits.22195",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A meta-analysis of 32 studies (59 dependent variables) using a between-case d statistic found an overall effect of 1.22 (95% CI 1.00 to 1.44).",
+      "Abstract: studies \"were characterized by considerable heterogeneity that went largely unexplained in moderator analyses.\"",
+      "Abstract: \"at this time, it is unclear what study- and sample-level variables may impact its effectiveness.\""
+    ],
+    "notes": "Meta-analysis mixing single-case and group studies on a common metric (abstract read via Crossref; full text not opened). A pooled d above 1 should be treated cautiously because it is dominated by small single-case studies and unexplained heterogeneity (compare the mixed group-design picture in t06-canon-114). Population: students receiving CICO in PBIS schools; no breakdown by autism or ADHD in the abstract.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-116",
+    "canon_index": 16,
+    "team": "t06",
+    "title": "Check-In Check-Out Behavior Support in Mainstream Schools: Intervention Response and Moderators, Paananen, Karhu, Tolvanen & Savolainen, Behavioral Disorders 51(2), 63-72 (online September 2025)",
+    "url": "https://doi.org/10.1177/01987429251363206",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Fifty-one students in Finnish mainstream schools were followed before, during, and after CICO; at the group level the effect sizes for behavior change were large.",
+      "Abstract: \"CICO support appeared effective across all grade levels, regardless of the pupil's need for pedagogical support, behavioral diagnosis, or preintervention problem behavior level.\"",
+      "Individual-level factors tested as moderators were not connected to changes in behavior."
+    ],
+    "notes": "Single study of 51 students (abstract read via Crossref; full text not opened, so design details and diagnosis categories are unknown to me). Setting: mainstream (general education) schools in Finland, grade range not given in the abstract. 'Behavioral diagnosis' is reported as a non-moderator but the abstract does not split autism from ADHD, and small subgroups can hide differences. Tagged practitioner as a single uncontrolled-looking study; do not read it as proof CICO works equally for autistic and ADHD students.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-017",
+    "canon_index": 17,
+    "team": "t06",
+    "title": "Functional Behavioral Assessment (Elementary): Identifying the Reasons for Student Behavior, IRIS Center, Vanderbilt University (online module)",
+    "url": "https://iris.peabody.vanderbilt.edu/module/fba-elem/",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: the module presents an FBA as a four-step process: define the behavior in observable, measurable, actively stated terms; collect indirect data (records, interviews, rating scales); conduct a descriptive assessment (an objective observer records antecedent-behavior-consequence data in the natural setting); then interpret the data and write a hypothesis statement.",
+      "Paraphrase: the module sorts behavior functions into four categories: attention, items or activities, escape, and automatic.",
+      "Paraphrase: before hypothesizing function, the team checks the data for skill deficits (academic, communication, executive function, social), summarizes context, setting events, antecedents, and consequences, and writes a statement of the form 'During ___, when ___ occurs, the student ___, which results in ___.'",
+      "Paraphrase: the module advises avoiding guesses about feelings or motives (its example is 'because he is embarrassed') and recommends a team that includes the student, parents, school personnel such as general education teachers and administrators, and someone who knows the FBA process, because judging function is subjective.",
+      "Paraphrase (Perspectives & Resources, Page 3, \"Reducing Subjectivity\"): the module says some behaviors characteristic of autism (it names rocking, hand flapping, and lack of eye contact) \"have historically been treated as undesired, even when they do not interfere with learning,\" and tells teams to focus on behaviors that \"negatively impact learning rather than those that simply deviate from a traditional norm of school behavior.\" Page 1 says automatic functions are rare and that \"Because there are complex ethical considerations for attempting to change self-stimulatory behavior, educators should always consult with other relevant professionals\" if that function is suspected."
+    ],
+    "notes": "Free online training module (about 2 hours). The URL was updated to the address the old one redirects to (module/fba-elem, the Elementary version, matching the title). Verifier 2026-12-08: read the landing page and the module pages Behavioral Form and Function (p. 1), Reducing Subjectivity (p. 3), Hypothesis Statements (p. 7), and the Wrap Up, and confirmed the four steps, four functions, hypothesis template, skill-deficit check (academic, communication, executive functioning, social), the \"because he is embarrassed\" example, and the team membership (student, parents, school personnel such as general education teachers and administrators, someone knowledgeable about FBA). The pages show no revision date or named authors (Vanderbilt copyright 2026); a separate Secondary version exists, so check the live module. The pages read do not mention IDEA requirements (see t10). Training content, not a study; support for acting on FBA hypotheses is in t06-canon-118 and t06-x-09. Population: K-12 students generally; no autism- or ADHD-specific intervention content, but the module does warn against treating harmless autistic traits as targets (new fifth claim).",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-117",
+    "canon_index": 17,
+    "team": "t06",
+    "title": "Functional Assessment and Program Development for Problem Behavior: A Practical Handbook, Third Edition, O'Neill, Albin, Storey, Horner & Sprague, Cengage, 2015",
+    "url": "https://www.cengage.com/c/functional-assessment-and-program-development-for-problem-behavior-3e-o-neill/9781285734828/",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The publisher says the handbook \"guides readers through the procedures of conducting a functional assessment, including a variety of strategies for assessing problem behavior situations.\"",
+      "It also presents a systematic approach for designing behavioral support programs based on those assessment results.",
+      "Paraphrase: the book includes sample and blank forms, such as an observation form and interview formats for gathering information from people who know the individual, and is aimed at community, residential, vocational, and educational settings."
+    ],
+    "notes": "Foundational practitioner text by original authors (paperback ISBN 9781285734828; Cengage lists \"3rd Edition (c) 2015\"; I did not verify other publication dates). Publisher page only, opened 2026-12-08; I did not read the book. The page quotation is verbatim; it also lists a Student-Directed Functional Assessment Interview Form among its appendices. The handbook is the source of the interview-and-observation FBA toolkit many school teams use, but it is not school-specific, general-education-specific, or autism/ADHD-specific. Effectiveness evidence for FBA-based support in schools is in t06-canon-118.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-118",
+    "canon_index": 17,
+    "team": "t06",
+    "title": "Individualized Positive Behavior Support in School Settings: A Meta-Analysis, Goh & Bambara, Remedial and Special Education 33(5), 271-286, 2012",
+    "url": "https://doi.org/10.1177/0741932510383990",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A meta-analysis of FBA-based school intervention research included 83 studies representing 145 participants, measuring effects with percentage of nonoverlapping data points.",
+      "Abstract: \"Overall, FBA-based interventions were found to be equally effective across diverse student populations and educational settings, including inclusive classrooms.\"",
+      "Team decision making during intervention planning led to significantly larger effects; the review also noted deficiencies in how some studies applied individualized support practices."
+    ],
+    "notes": "Meta-analysis of mostly single-case studies (abstract read via Crossref; full text not opened). Percentage of nonoverlapping data points is a crude effect measure and publication bias is a standing concern for single-case syntheses. The abstract does not break out autism or ADHD. Gen-ed-specific meta-analysis: t06-x-09.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-120",
+    "canon_index": 17,
+    "team": "t06",
+    "title": "34 CFR 300.530 Authority of school personnel (IDEA discipline regulation; text as published in the Legal Information Institute copy of the eCFR)",
+    "url": "https://www.ecfr.gov/current/title-34/section-300.530",
+    "source_type": "official",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "Paragraph (d)(1)(ii): a child with a disability removed from the current placement under paragraphs (c) or (g) must \"Receive, as appropriate, a functional behavioral assessment, and behavioral intervention services and modifications, that are designed to address the behavior violation so that it does not recur.\"",
+      "Paragraph (f)(1): if the conduct is determined to be a manifestation of the disability, the IEP Team must either \"Conduct a functional behavioral assessment, unless the LEA had conducted a functional behavioral assessment before the behavior that resulted in the change of placement occurred, and implement a behavioral intervention plan for the child,\" or, if a behavioral intervention plan already exists, review and modify it as necessary.",
+      "Paragraph (e)(1): within 10 school days of a decision to change placement for a code-of-conduct violation, the LEA, parent, and relevant IEP Team members \"must review all relevant information in the student's file, including the child's IEP, any teacher observations, and any relevant information provided by the parents.\"",
+      "Paragraph (d)(4): after a child with a disability has been removed from the current placement for 10 school days in the same school year, for a current removal of not more than 10 consecutive school days that is not a change of placement, \"school personnel, in consultation with at least one of the child's teachers, determine the extent to which services are needed\" so the child can keep participating in the general education curriculum and progress toward IEP goals."
+    ],
+    "notes": "Federal regulation. The URL was switched to the official eCFR page. Verifier 2026-12-08: the eCFR page loads but is script-rendered, so the text was checked through eCFR's own public versioner API (title 34, section 300.530, as of 2026-12-04, the title's latest issue date; the section was last amended 2016-12-19), and the Cornell LII copy also matched; all four quotations are verbatim. Reported as what the regulation says, not legal advice and not a reading of when an FBA is required; the words \"as appropriate\" and the manifestation-determination trigger are for the IEP team and district counsel to apply. These provisions apply to students with IDEA IEPs, not automatically to 504-only students (t10 covers the 504 side). Surfaced by a t10 board post. Teachers' named touchpoints (teacher observations; consultation with at least one teacher) are the practical gen-ed hooks for FBA/BIP data collection.",
+    "verified": true
+  },
+  {
+    "id": "t06-canon-019",
+    "canon_index": 19,
+    "team": "t06",
+    "title": "Reducing Behavior Problems in the Elementary School Classroom: A Practice Guide (NCEE 2008-012), Epstein, Atkins, Cullinan, Kutash & Weaver, IES What Works Clearinghouse, September 2008",
+    "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/4",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "Paraphrase: the panel rated its five recommendations as follows: identify the antecedents and consequences of the problem behavior (moderate evidence), modify the classroom learning environment (strong), teach and reinforce new skills (strong), draw on colleagues and families (moderate), and assess whether schoolwide strategies are warranted (moderate).",
+      "Recommendation 3's strong rating rests on five randomized controlled trials and three single-subject studies of teaching and reinforcing replacement behaviors to students with problem behaviors (p. 29).",
+      "Paraphrase (pp. 30, 33, 35): the guide acknowledges the intrinsic-motivation controversy over classroom rewards, cites two meta-analyses that found little or no detrimental effect of external reinforcers, and advises small frequent rewards delivered quickly, praising behavior rather than the person, using varied reinforcers, and gradually fading extrinsic rewards toward naturally occurring reinforcement.",
+      "Paraphrase (p. 35, 'Roadblock 3.2'): rewards that are expected, tangible, and unrelated to performance can erode engagement, but positive reinforcement tied to competence can raise appropriate behavior and achievement without undermining intrinsic motivation.",
+      "Paraphrase (Recommendation 3, p. 33): teachers should withhold reinforcement for problem behavior by changing the setting or task rather than removing the student; for example, if the behavior is reinforced by task avoidance, adjust the task so the student can succeed rather than dismissing the student from the activity."
+    ],
+    "notes": "IES practice guide; the full 2008 PDF (https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/behavior_pg_092308.pdf) and the landing page both load live. The landing page tags grades K-6; the guide text says it addresses kindergarten through 5th grade. Expert-panel guide with evidence ratings (its Table 1 says \"strong\" requires studies with high internal validity and high external validity, for example several well-designed randomized trials), not a meta-analysis; nearly 20 years old. It makes no autism- or ADHD-specific recommendations (the evidence rated is for elementary students with problem behavior generally). Printed page numbers in the claims equal PDF page minus 6. Motivation-balance note: claims 3 and 4 give the guide's position in the intrinsic-motivation debate: the guide itself says researchers disagree (p. 30, citing Deci 1971, Deci, Koestner & Ryan 1999, and Kohn 1993 as the concern) and relies on Akin-Little et al. 2004 and Cameron et al. 2001 for the view that rewards need not undermine motivation (footnotes 61, 76, 77), so treat the reward-and-fade advice as contested and cross-read the t05 sources. The evidence-based tag covers the recommendation ratings, not the reward advice. Clearinghouse page content may change; the PDF retains 2008 wording. Verifier 2026-12-08: ratings (Table 2), the five-RCT and three-single-subject basis (p. 29), and the quoted reward and withholding passages (pp. 30, 33, 35) confirmed.",
+    "verified": true
+  }
+]

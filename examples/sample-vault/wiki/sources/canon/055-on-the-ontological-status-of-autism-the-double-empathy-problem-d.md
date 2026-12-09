@@ -1,0 +1,39 @@
+---
+generated_by: "brainstein"
+type: "canon"
+title: "055. On the ontological status of autism the 'double empathy problem', Damian E. M. M"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/canon"
+  - "confidence/contested"
+confidence: "contested"
+related:
+  - "[[On the ontological status of autism the 'double empathy problem', Damian E. M. M]]"
+source_urls:
+  - "https://doi.org/10.1080/09687599.2012.710008"
+---
+
+# 055. On the ontological status of autism the 'double empathy problem', Damian E. M. M
+
+Ledger: 055 | source: On the ontological status of autism the 'double empathy problem', Damian E. M. M | confidence: contested | fold: [[On the ontological status of autism the 'double empathy problem', Damian E. M. M]] | status: captured.
+
+## What It Says
+
+- Paraphrase (abstract only): Milton explores contested social interactions through the term "double empathy problem" and says this re-frames the question of autism and "theory of mind" as one of reciprocity and mutuality.
+- The abstract says the concept produces "a critique of autism being defined as a deficit in ‘theory of mind’" (abstract).
+- The paper uses identity-first language: "In keeping with other autistic self-advocates, this piece will refer to ‘autistic people’" (abstract). This brain follows the same convention.
+- The paper is a five-page "current issues" essay (pp. 883-887); the abstract describes no classroom, intervention, or experimental data. Any teacher-facing reading (a teacher-student misunderstanding may be a mutual mismatch between differently disposed people, not only a student skill gap) is an applied interpretation that this source does not test.
+
+## Source
+
+Source: [On the ontological status of autism the 'double empathy problem', Damian E. M. M](https://doi.org/10.1080/09687599.2012.710008); type primary; retrieved 2026-12-08.
+
+## Brain Hooks
+
+- Folded concept: [[On the ontological status of autism the 'double empathy problem', Damian E. M. M]]
+- Source ledger: `references/source-ledger.json`
+- Verification path: [[Claim Verification Flow]]

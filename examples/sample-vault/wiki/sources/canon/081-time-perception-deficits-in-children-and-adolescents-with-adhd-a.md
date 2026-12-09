@@ -1,0 +1,38 @@
+---
+generated_by: "brainstein"
+type: "canon"
+title: "081. Time perception deficits in children and adolescents with ADHD a meta-analysis,"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/canon"
+  - "confidence/evidence-based"
+confidence: "evidence-based"
+related:
+  - "[[Time perception deficits in children and adolescents with ADHD a meta-analysis,]]"
+source_urls:
+  - "https://doi.org/10.1177/1087054720978557"
+---
+
+# 081. Time perception deficits in children and adolescents with ADHD a meta-analysis,
+
+Ledger: 081 | source: Time perception deficits in children and adolescents with ADHD a meta-analysis, | confidence: evidence-based | fold: [[Time perception deficits in children and adolescents with ADHD a meta-analysis,]] | status: captured.
+
+## What It Says
+
+- A meta-analysis of 27 studies (1,620 participants with ADHD and 1,249 controls) found significant timing deficits in children and adolescents with ADHD (abstract).
+- Children and adolescents with ADHD perceived time less accurately (Hedges' g > 0.40) and less precisely (g = 0.66), and had a higher tendency to overestimate time than controls (abstract).
+- The group difference was not affected by the type of timing task or the modality of the stimuli, but was moderated by age and gender (abstract; the direction of those moderators is not stated in the abstract).
+
+## Source
+
+Source: [Time perception deficits in children and adolescents with ADHD a meta-analysis,](https://doi.org/10.1177/1087054720978557); type primary; retrieved 2026-12-08.
+
+## Brain Hooks
+
+- Folded concept: [[Time perception deficits in children and adolescents with ADHD a meta-analysis,]]
+- Source ledger: `references/source-ledger.json`
+- Verification path: [[Claim Verification Flow]]

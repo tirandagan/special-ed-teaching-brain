@@ -1,0 +1,249 @@
+[
+  {
+    "id": "t08-x-01",
+    "team": "t08",
+    "title": "Evidence-Based Practices for Children, Youth, and Young Adults with Autism, Steinbrenner, Hume, Odom, Morin, Nowell, Tomaszewski, Szendrey, McIntyre, Yucesoy-Ozkan & Savage, UNC Frank Porter Graham Child Development Institute, National Clearinghouse on Autism Evidence and Practice (NCAEP) Review Team, 2020",
+    "url": "https://ncaep.fpg.unc.edu/wp-content/uploads/EBP-Report-2020.pdf",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "confidence": "evidence-based",
+    "claims": [
+      "NCAEP found 28 evidence-based practices in 972 studies published 1990-2017; a practice qualifies with two high-quality group studies from two research groups, or five high-quality single-case studies from three research groups involving at least 20 participants, or one group study plus three single-case studies from two independent groups (Chapter 2, p. 24).",
+      "Article counts for 1990-2017 in Table 3.1 (pp. 28-29) include Visual Supports 65 (34 + 31), Antecedent-Based Intervention 49, Video Modeling 97, Prompting 140, Self-Management 26, Social Narratives 21, Peer-Based Instruction and Intervention 44, Social Skills Training 74, Cognitive Behavioral/Instructional Strategies 50 and Reinforcement 106; the Appendix 3 fact sheets mark social outcomes at both elementary (6-11) and middle school (12-14) ages for Social Narratives, Self-Management and Peer-Based Instruction and Intervention.",
+      "Participant reporting is thin for the profile this brain targets: Asperger/high-functioning autism was reported in 97 of 972 studies (10.0%), intellectual disability in 202 (20.8%), ADHD in 50 (5.1%), and 'Over 55% of the studies failed to report any information on co-occurring conditions' (Table 3.3 and text, Chapter 3, p. 33).",
+      "Few studies were delivered by general education teachers: in the 2012-2017 review period (545 studies), general education teachers were implementers in 5 studies (0.9%), special education teachers in 57 (10.5%), and researchers served as interventionists in 284 (52.1%) (Table 3.6, p. 38); the review also excluded studies with null findings (Limitations, p. 52).",
+      "Practices with 'some evidence' but not enough for EBP status include COMPASS, a parent-teacher consultation and coaching model aimed at IEP goals, which had only one research group (Table 3.2, p. 31)."
+    ],
+    "notes": "NCAEP 2020 report PDF downloaded from the NCAEP site and read in text form (tables 3.1, 3.2, 3.3, criteria, fact sheets for SN, SM, PBII, SST); page numbers are the printed numbers in the report footer. The peer-reviewed version is Hume et al. 2021 (t08-x-02), by the same team, so they are not independent confirmations. VERIFIER: the downloaded 143-page PDF was checked for Table 3.1, Table 3.3 (Asperger/HFA 97 = 10.0%, intellectual disability 202 = 20.8%, ADHD 50 = 5.1%, not reported 550 = 56.6%, and the sentence 'Over 55% of the studies failed to report any information on co-occurring conditions' on p. 33), the criteria on p. 24, Table 3.2 and the fact sheets. Social Stories (Gray, 2010) is listed as a manualized intervention under Social Narratives and PEERS under Social Skills Training (Table 4.1, p. 42). The implementer and null-findings claim was added from a t01 board post and verified in the report; Table 3.6 covers only the 2012-2017 period. The report also says sensory diet and auditory integration each had one supporting study and that 'Practitioners should not interpret their inclusion in this review as an endorsement of their evidence base' (p. 43). The NCAEP homepage and FAQ (last updated May 16, 2020) still present this 2020 report as the current one. POPULATION: autistic children, youth and young adults aged birth to 22 across the spectrum; the report allows co-occurring conditions including ID and ADHD (Chapter 2). Because few studies report IQ or ID status, practice-level EBP status does not show that a practice works for autistic students without ID in gen ed; this is the main caution for owner question 1. DESIGN: systematic review with criteria that require independent replication; most evidence is single-case design. COVERAGE: studies through 2017, so 2018+ trials are not included; refresh when NCAEP posts an update. CROSS-CHECK (confirmed): AFIRM's Visual Supports packet cites 104 single-case + 2 group studies, but Table 3.1 lists 65 articles for Visual Supports (34 + 31) and the VS fact sheet lists 65 references; AFIRM's ABI and Prompting counts match Table 3.1 (see t08-canon-001). ANNOTATION: the report uses 'autistic' language; the evidence base is dominated by adult-delivered, child-skill interventions; NCAEP lists reinforcement and differential reinforcement as EBPs, which sit in tension with the brain's goal of limiting carrot-and-stick control (route to t05/t06).",
+    "verified": true,
+    "refresh_due": "2027-03-08"
+  },
+  {
+    "id": "t08-x-02",
+    "team": "t08",
+    "title": "Evidence-Based Practices for Children, Youth, and Young Adults with Autism: Third Generation Review, Kara Hume, Jessica R. Steinbrenner, Samuel L. Odom, Kristi L. Morin, Sallie W. Nowell, Brianne Tomaszewski, Susan Szendrey, Nancy S. McIntyre, Serife Yucesoy-Ozkan & Melissa N. Savage, Journal of Autism and Developmental Disorders 51(11), 4013-4032, 2021",
+    "url": "https://doi.org/10.1007/s10803-020-04844-2",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The peer-reviewed article describes the third iteration of the NCAEP/National Professional Development Center review, covering articles published 1990 to 2017.",
+      "The search yielded 31,779 articles, and screening kept 567 new studies; combined with the previous review, 972 articles were synthesized and 28 focused intervention practices met the criteria for evidence-based practice.",
+      "Former evidence-based practices were recategorized, some manualized interventions were identified as meeting criteria, and the authors discuss implications for practice and future research (abstract)."
+    ],
+    "notes": "Metadata and abstract read from the PubMed record (PMID 33449225); the publisher page was not retrievable, so only the abstract was seen. POPULATION and DESIGN: identical to t08-x-01 (autistic individuals birth to 22, mostly single-case studies); it is the same research team and dataset as the NCAEP report, so treat it as the peer-reviewed citation for the report rather than independent evidence. Use this entry when a journal citation is needed for 'NCAEP 2020' claims.",
+    "verified": true
+  },
+  {
+    "id": "t08-x-03",
+    "team": "t08",
+    "title": "Effects of Cognitive Training Programs on Executive Function in Children and Adolescents with Autism Spectrum Disorder: A Systematic Review, Angela Pasqualotto, Noemi Mazzoni, Arianna Bentenuto, Anna Mule, Francesco Benso & Paola Venuti, Brain Sciences 11(10), 1280, 2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8534174/",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The review included 19 randomized or quasi-experimental studies (705 participants) of executive function (EF) training for autistic children and young people up to age 23; meta-analysis was judged inappropriate because protocols and outcome measures were too varied.",
+      "Most interventions improved EF outcomes compared with controls, including non-computerized programs such as Unstuck and On Target (greater gains in flexibility and problem-solving than a social skills group), but evidence for generalization to untrained skills and for long-term effects was limited.",
+      "The authors write that 'the proof of EF training effectiveness emerging from this review is still inconclusive' (Section 6, Conclusions).",
+      "Quality problems included unclear assessor blinding, RCTs that did not specify how randomization was done, small samples, mostly short-term outcomes, few replications, and the authors say dropout in non-randomized studies 'was a relevant phenomenon, occurring in 55% of cases' (Section 4.2.1); most interventions were delivered in schools or at participants' homes and only one study was clinic-based (Section 4.2.3)."
+    ],
+    "notes": "Brain Sciences 2021, DOI 10.3390/brainsci11101280 (Crossref-confirmed; PMCID PMC8534174); the first 100,000 characters of the full text were read, so later sections (including full risk-of-bias tables) were not. POPULATION: autistic children and young people (reported age ranges 4-20 in Results, up to 23 in the abstract); IQ/ID reported for about 60% of studies and the authors say future work should include people with ID; the UOT study enrolled children without ID. ADHD symptoms were an outcome in some studies and some study samples included participants with ADHD (Table 2), but ADHD was not the target population. DESIGN: systematic review without meta-analysis. VERIFIER: full text read through Europe PMC (CC BY); both quotes and their section numbers (4.2.1 and 6) are verbatim. Note the abstract's Conclusions say 'growing evidence for overall effectiveness of EF training, particularly when computerized', while Section 5 says non-computerized techniques proved more beneficial on far-transfer measures (cognitive flexibility, emotional regulation) and Section 6 calls the proof 'still inconclusive'; do not cite computerized EF training as superior. This is the main post-2018 counterweight to the single positive UOT trial (t08-canon-004). TAGGED contested because the direction of results is mostly positive while the authors themselves call the evidence inconclusive.",
+    "verified": true
+  },
+  {
+    "id": "t08-x-04",
+    "team": "t08",
+    "title": "Efficacy of group social skills interventions for youth with autism spectrum disorder: A systematic review and meta-analysis, Jacquelyn A. Gates, Erin Kang & Matthew D. Lerner, Clinical Psychology Review 52, 164-181, 2017",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5358101",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The meta-analysis pooled randomized trials of group social skills interventions for autistic youth aged 5 to 21 (19 RCTs met criteria, 18 in the overall analysis, about 735 participants) and found a medium overall effect on social competence (Hedges g = 0.51).",
+      "The overall gain was driven by informant type: self-report g = 0.92 (driven by social knowledge measures, g = 1.15, while self-reported social performance was not significant, g = 0.28), task-based g = 0.58, parent g = 0.47, observer g = 0.40, and teacher ratings not significant (g = 0.41, p = 0.11).",
+      "Mean standardized IQ across the studies was about 102 (range 87.55-112.45), so the evidence mostly describes autistic youth with average or above-average cognitive ability.",
+      "The authors list limits: most studies used waitlist or no-treatment controls, few had follow-up, and the review tests efficacy rather than real-world effectiveness or implementation fidelity."
+    ],
+    "notes": "Gates, Kang & Lerner (2017), DOI 10.1016/j.cpr.2017.01.006, PMCID PMC5358101; full text read by the verifier through the NCBI BioC text-mining API (the PMC web page returned a reCAPTCHA to scripted requests). The page text gives 735 participants in the text and 745 in Table 1; both figures appear, so use 'about 735-745'. POPULATION: autistic children and adolescents, mean IQ near 102, the setting split was not established in the text read (the abstract says the effects may not generalize to school settings); Methods restrict studies to RCTs published January 2010 to July 2014 with a waitlist, treatment-as-usual or no-treatment control, and only 44.4% of studies reported comorbidity data. Co-occurring conditions (comorbidity) did not significantly moderate the self-report effects. DESIGN: meta-analysis of RCTs, possible publication bias flagged by the authors (Egger's test significant for the overall analysis, b = 0.93, p < 0.01). ANNOTATION: gains in knowing what to do exceed gains in doing it with peers or in teacher ratings, which supports pairing any social skills teaching with in-class practice and peer-mediated support (t08-canon-015) instead of expecting transfer; the review does not examine autistic-led or strengths-based social support.",
+    "verified": true
+  },
+  {
+    "id": "t08-x-05",
+    "team": "t08",
+    "title": "Evidence-based social skills training for adolescents with autism spectrum disorders: the UCLA PEERS program, Elizabeth A. Laugeson, Fred Frankel, Alexander Gantman, Ashley R. Dillon & Catherine Mogil, Journal of Autism and Developmental Disorders 42(6), 1025-1036, 2012",
+    "url": "https://doi.org/10.1007/s10803-011-1339-1",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "28 adolescents aged 12-17 (mean 14.6) with a prior diagnosis of high-functioning autism, Asperger's disorder or PDD-NOS (23 male, 5 female) completed the PEERS program with a parent; three teens in the treatment group and four in the delayed-treatment control group also had an ADHD diagnosis (Methods, Participants).",
+      "PEERS is fourteen 90-minute weekly sessions in which teens and parents attend separate concurrent groups, with homework and behavioral rehearsal (Methods, Procedures).",
+      "Teens receiving PEERS improved in social skills knowledge, parent-rated social responsiveness and social skills, and frequency of get-togethers, and independent teacher ratings of social skills improved from pre-test to follow-up, although teacher data were complete for fewer than half the sample; most gains were maintained at a 14-week follow-up (abstract; Discussion).",
+      "The authors note limits: a small sample that makes generalizability questionable, no comprehensive diagnostic confirmation, and primary outcomes reported by parents who were active participants (Discussion)."
+    ],
+    "notes": "DOI and metadata confirmed in the PubMed record (PMID 21858588); full text read from a UCLA-hosted PDF copy of the article. POPULATION: adolescents with a prior ASD diagnosis that the researchers could not verify (Discussion) and a KBIT-2 verbal IQ inclusion criterion of 70 (the comparison symbol is garbled in the PDF text layer and was read as at least 70), recruited from UCLA clinics and southern California schools; 16 of the 28 attended regular school settings; autism with a small group of co-occurring ADHD. This is clinic-based and parent-assisted, not a gen ed class program. DESIGN: delayed-treatment-control group design with non-random assignment (the first half of the sample was placed in the delayed-treatment control group and the second half in the treatment group, Methods), so it is not an RCT. FOLLOW-UPS and replications exist (the NCAEP 2020 report lists PEERS as a manualized intervention meeting EBP criteria within Social Skills Training; see t08-x-01), and a separate school-based PEERS curriculum exists, but I did not open those papers. BOUNDARY and ANNOTATION: PEERS teaches teens 'simple rules of social etiquette' for mainstream peer culture (Method, program description), and whether that is the right goal is debated in neurodiversity-affirming circles (see canon 033 on camouflaging); I did not review a specific critique of PEERS. Primary gains are parent-reported. Tagged practitioner because this is one small study; route to t02 for the masking discussion.",
+    "verified": true
+  },
+  {
+    "id": "t08-x-06",
+    "team": "t08",
+    "title": "Social Thinking Methodology: Evidence-Based or Empirically Supported? A Response to Leaf et al. (2016), Pamela J. Crooke & Michelle Garcia Winner, Behavior Analysis in Practice 9(4), 403-408, 2016",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5118262",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The developers of Social Thinking respond that it is a methodology organizing existing research-based practices, that they do not claim it is an empirically supported therapy, and that evidence-based practice, which combines research, clinical expertise and stakeholder input, is the better description.",
+      "They acknowledge that more outcome research on Social Thinking is needed, and cite three peer-reviewed publications and four pilot outcome studies as preliminary data on the potential benefits of individual components.",
+      "Both authors are affiliated with Think Social Publishing; Crooke is a salaried employee and Winner is the founder of the methodology and CEO of the publisher (disclosure statement)."
+    ],
+    "notes": "Peer-reviewed commentary (rebuttal) in Behavior Analysis in Practice, DOI 10.1007/s40617-016-0151-y, PMCID PMC5118262, read by the verifier on the Springer open-access article page (the PMC page returned a reCAPTCHA to scripted requests). The 'three peer-reviewed publications and four pilot outcome studies' wording is in the section 'Evidence-Based Practices vs. Empirically Supported Therapies'. It does not itself review studies systematically. POPULATION: Social Thinking is used with autistic and other students with social-communication differences, commonly in clinics and schools; no sample is reported here. DESIGN: commentary by the product's developers, so it is not independent evidence. Pair with t08-x-07 (the critics' reply) for balance. TAGGED contested: the developers concede the outcome base is limited while the critics call it pseudoscience.",
+    "verified": true
+  },
+  {
+    "id": "t08-x-07",
+    "team": "t08",
+    "title": "Social Thinking: Pseudoscientific, Not Empirically Supported, and Non-Evidence Based: A Reply to Crooke and Winner, Justin B. Leaf, Joseph H. Cihon, Julia L. Ferguson, Mitchell Taubman, Ronald Leaf & John McEachin, Behavior Analysis in Practice 11(4), 456-466, 2018",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6269376",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The authors reviewed the three peer-reviewed empirical studies on Social Thinking: Crooke et al. 2008 (six participants, pretest-posttest), Koning et al. 2013 (randomized, seven treated and eight controls, Social Thinking was one part of a multi-component package), and Lee et al. 2016 (39 participants, one-group pretest-posttest with subjective measures).",
+      "They conclude each study has serious methodological flaws, leaving minimal confidence in effectiveness, and that Social Thinking meets only four of nine established definitions of evidence-based practice.",
+      "They also argue that the conceptual basis of Social Thinking is unclear and creates problems for practicing behavior analysts (earlier Social Thinking papers give conflicting accounts of the mechanism of change; section 'The Conceptual Basis of ST'), and they advise behavior analysts not to endorse, recommend or implement it, alone or combined with ABA procedures (Conclusion).",
+      "Disclosure: all six authors are at the Autism Partnership Foundation and three sell social-skills curricula and training materials and receive royalties (Conflicts of Interest)."
+    ],
+    "notes": "Peer-reviewed reply, DOI 10.1007/s40617-018-0241-0, PMCID PMC6269376, read by the verifier on the Springer open-access article page (the PMC page returned a reCAPTCHA to scripted requests). Their count of three studies excludes commentaries and theses. A later parent-assisted trial that blended Social Thinking with structured teaching appeared in search results but I did not open it, so it is not cited. POPULATION: studies were of children with autism or social-communication difficulties (ages not recorded here). DESIGN: critical review by an ABA-affiliated group; the debate is partly about which framework defines 'evidence' (behavior analytic vs cognitive), and neither paper discusses autistic students' or autistic adults' perspectives on the approach. TAGGED contested. Practical reading: Social Thinking vocabulary may be used by school teams, but outcome evidence is thin; do not present it as an evidence-based practice.",
+    "verified": true
+  },
+  {
+    "id": "t08-x-08",
+    "team": "t08",
+    "title": "Creating Inclusive Schools for Autistic Students: A Scoping Review on Elements Contributing to Strengths-Based Approaches, Jia White, Sarah McGarry, Marita Falkmer, Melissa Scott, P. John Williams & Melissa H. Black, Education Sciences 13(7), 709, 2023",
+    "url": "https://www.mdpi.com/2227-7102/13/7/709",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The scoping review included 18 articles (2009-2022; 15 from the US): 13 primary studies and 5 practitioner articles on strengths-based approaches that use autistic students' strengths and interests in mainstream upper-primary and high schools.",
+      "Intervention studies involved 102 autistic students aged about 8-17; the elements identified included building on students' strengths and interests (for example computer games, vehicles, cooking, comics), visual supports, video self-modeling, priming, curriculum integration, and reciprocal peer roles.",
+      "Seventeen of the 18 articles targeted social/emotional outcomes, ten used students' strengths and interests to improve academic outcomes (including STEM), seven reported teacher-observed increases in on-task behavior, and only two of the seven intervention studies reported on statistical significance (the review does not say whether those two found significant effects)."
+    ],
+    "notes": "Open-access article, DOI 10.3390/educsci13070709 (Crossref-confirmed); MDPI returned 403 to scripted curl requests, so the verifier read verbatim fragments of Sections 2-4 through a web-fetch tool (tables were not available verbatim) and the Crossref abstract; search window 1994 to June 2023. POPULATION: autistic students aged about 8-17 in mainstream schools with a DSM-IV or DSM-5 diagnosis; ID status was not examined in what I read; male skew acknowledged by the authors. ADHD not addressed. DESIGN: scoping review, quality-rated with the Standard Quality Assessment Criteria of Kmet et al. (8 of the 13 primary studies rated strong; the 5 practitioner articles were not appraised); search limited to the term 'strengths-based', so related work may be missing. Emerging-evidence annotation: the review treats interests as a teaching asset rather than a behavior to reduce, which matches neurodiversity-affirming practice, but the outcome evidence is preliminary. Route to t07 (attention) and t02.",
+    "verified": true
+  },
+  {
+    "id": "t08-x-09",
+    "team": "t08",
+    "title": "Using Perseverative Interests to Improve Interactions between Adolescents with Autism and Their Typical Peers in School Settings, Robert L. Koegel, Rosy Fredeen, Sunny Kim, John Danial, Derek Rubinstein & Lynn Koegel, Journal of Positive Behavior Interventions 14(3), 133-141, 2012",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3806136/",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Three verbal boys aged 11-14 (6th to 8th grade; two were fully included in regular classes, one of them excelling academically, and one also attended special education classes) who were \"verbal and conversational, but socially isolated in their school setting\" joined lunchtime clubs built around their own interests: movie trivia, comics and gaming, and card games (Methods).",
+      "In a multiple-baseline design, social engagement and initiations with typical peers were zero or near zero at baseline (about 0-3% of intervals engaged) and rose during the clubs to 100% of intervals by the end of intervention for all three participants, with average initiations of about 2.6 to 16 per session across participants (Results).",
+      "No follow-up phase and no IQ data are reported; the authors note anecdotally that one participant, who had never been invited to hang out with a typical peer, received multiple invitations to hang out and to birthday parties from club peers during the study (Discussion)."
+    ],
+    "notes": "Koegel et al. 2012, DOI 10.1177/1098300712437043 (Crossref-confirmed), PMCID PMC3806136; full text read through the NCBI BioC text-mining API (the PMC web page returned a reCAPTCHA to scripted requests). POPULATION: 3 autistic adolescents in public and private middle schools, verbal but isolated; ID status not reported; ADHD not mentioned. DESIGN: single-case multiple baseline, very small N, no maintenance follow-up. The authors use the deficit word 'perseverative' for interests; prefer 'intense interests' in teacher-facing text. MOTIVATION NOTE: the interest is the vehicle for peer contact; snacks and refreshments (pizza, cookies) were available to all club members, as in the school's existing clubs, so no contingent tangible reward is described, and the authors link the approach to Pivotal Response Treatment motivation variables (preferred activities, natural and direct reinforcers). The target student's diagnosis was not disclosed to peers, and peers were not told the club was built around his interest. Participant 3 also reported serious depression and attended some special education classes (Methods). Larger evidence on interests in classrooms is in Gunn and Delafield-Butt 2016 (a canon target for another team) and in t08-x-08.",
+    "verified": true
+  },
+  {
+    "id": "t08-x-10",
+    "team": "t08",
+    "title": "What are we targeting when we support inclusive education for autistic students? A systematic review of 233 empirical studies and call for community partnerships, Valentine Perrelet, Aline Veyre, Lea Chawki, Claire Margot & Emilie Cappe, Autism 29(12), 2927-2940, 2025",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12618732/",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The PRISMA systematic review (registered on PROSPERO) covers 233 studies from 2006 to 2023 of interventions for autistic students in mainstream schools, with about 15,500 participants (samples may overlap), mostly aged 5 to 11; median sample size was six and 52% of studies had fewer than 10 autistic participants.",
+      "The most common outcomes were student social skills (71 studies), social interactions (56), and academic engagement (54), and cognitive-behavioral interventions were the most common type (56); about half the studies did not measure implementation, and 145 different standardized measures were used.",
+      "Study quality was 13% good, 41% fair and 46% low; co-occurring conditions were reported in only 24 studies, and female participants averaged 18.2% of samples.",
+      "The authors, after two consultation sessions with 18 lived-experience experts including young autistic adults, argue the research fits 'integration' (the student adapts) better than 'inclusion' (the environment adapts), and note the scarcity of interventions that adapt the physical, social or sensory environment."
+    ],
+    "notes": "Perrelet et al. 2025, DOI 10.1177/13623613251352223 (Crossref-confirmed), PMCID PMC12618732; full text read through Europe PMC (CC BY); the target age range was 3-18 but reported participant ages ran 1-20, and about half the studies failed to measure implementation (abstract). TAG NOTE: 'evidence-based' here reflects the PRISMA review method only; the review maps what has been studied (46% of studies low reporting quality, no effect synthesis) and does not show that any intervention works. POPULATION: autistic students aged 3-18 in mainstream compulsory schools; ID status is not broken out in what I read; ADHD not a focus. DESIGN: systematic review with a participatory consultation; no effect sizes, studies not weighted by quality. ANNOTATION (lived experience): this is the most direct source in the ledger on how researchers and autistic consultants view the field's focus; it supports tagging child-skill programs (UOT, PEERS, social stories) as useful but incomplete without environmental changes (visual supports, ABI, predictable routines, peer-mediated approaches). Route to t02 and t12.",
+    "verified": true
+  },
+  {
+    "id": "t08-x-11",
+    "team": "t08",
+    "title": "Autistic peer-to-peer information transfer is highly effective, Catherine J. Crompton, Danielle Ropar, Claire V. Evans-Williams, Emma G. Flynn & Sue Fletcher-Watson, Autism 24(7), 1704-1712, 2020",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7545656/",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "In diffusion chains of eight people, 72 adults (mean age about 36-37, typical IQ) passed along a 30-point story: autistic chains retained about as much as non-autistic chains (about 13 vs 12 details), while mixed autistic and non-autistic chains retained fewer (about 9).",
+      "Participants in mixed chains reported lower rapport than those in non-autistic chains (and, on one rapport measure, moderate evidence of lower rapport than autistic chains), while autistic and non-autistic chains did not differ in rapport.",
+      "The authors say the difficulty lies in the interaction between autistic and non-autistic people, consistent with a double-empathy view, and cite calls for more autistic peer-to-peer support; they also caution that the sample was modest and the autistic-versus-mixed rapport evidence was not especially strong (Bayes factors), so replication is needed."
+    ],
+    "notes": "Crompton et al. 2020, DOI 10.1177/1362361320919286 (Crossref-confirmed), PMCID PMC7545656; full text read through Europe PMC (CC BY-NC). POPULATION: ADULTS (mean about 36-37 years), WASI-II IQ in the typical range (group means about 116), recruited through community networks, social media and local autism organisations; 33 of the 36 autistic participants had a clinical diagnosis and 3 were self-diagnosed with high RAADS-R scores, mean age at diagnosis about 31 years, and the autistic group was 28 women, 5 men and 3 non-binary participants (Table 1). NOT school-age. VERIFIER: the earlier statement that the authors note the results may not apply to autistic people with intellectual disability is not in the text and was removed. DESIGN: between-groups diffusion-chain experiment, modest sample, participants knew each other's diagnostic status. WHY IT IS HERE: it is lived-experience-aligned evidence that communication breakdown is shared, relevant to peer-mediated support and belonging in gen ed (t08-canon-015), and to the Social Stories 10.4 philosophy 'social impairments are always shared' (t08-canon-010). It does not test any school intervention, so it cannot show that autistic peer mentors help K-8 students. Route to t02.",
+    "verified": true
+  },
+  {
+    "id": "t08-x-12",
+    "team": "t08",
+    "title": "Evaluating visual activity schedules as evidence-based practice for individuals with autism spectrum disorders, Victoria Knight, Emily Sartini & Amy D. Spriggs, Journal of Autism and Developmental Disorders 45(1), 157-178, 2015",
+    "url": "https://doi.org/10.1007/s10803-014-2201-z",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The review searched articles published 1993-2013 on visual activity schedules (VAS) and judged them against Horner et al. (2005) quality-indicator criteria; 31 studies met inclusion criteria and 16 met criteria for acceptable quality (abstract).",
+      "The authors conclude VAS can be considered an evidence-based practice for individuals with ASD, especially when combined with systematic instructional procedures (abstract).",
+      "VAS were used to increase, maintain and generalize a range of skills from preschool through adulthood, in settings including general education and community (abstract)."
+    ],
+    "notes": "Metadata confirmed in Crossref and the PubMed record (PMID 25081593); the third author is Amy D. Spriggs in both records (the scout's draft said 'Alicia'); only the abstract was read, because the publisher page was not retrievable. The pointer to this review came from the t07 board post. POPULATION: individuals with ASD from preschool to adulthood, IQ and ID status not reported in the abstract. DESIGN: systematic review of single-case studies using the Horner et al. 2005 criteria (a different standard from NCAEP's), so it is an independent second line of evidence for the AFIRM/NCAEP visual-supports claim (t08-canon-001, t08-x-01), not a duplicate. BOUNDARY: 'visual activity schedule' is only one visual-support type; graphic organizers and picture cues have separate, weaker evidence per AFIRM. Rationale in the review is sequencing and transitions between activities, not motivation.",
+    "verified": true
+  },
+  {
+    "id": "t08-v-01",
+    "team": "t08",
+    "title": "School-Based Interventions for Increasing Autistic Pupils' Social Inclusion in Mainstream Schools: A Systematic Review, Yung-Ting Tsou, Lilla Veronika Kovács, Angeliki Louloumari, Lex Stockmann, Els M. A. Blijd-Hoogewys, Alexander Koutamanis & Carolien Rieffe, Review Journal of Autism and Developmental Disorders 13(1), 45-68, 2026 (online 2024)",
+    "url": "https://doi.org/10.1007/s40489-024-00429-2",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The systematic review covers school-based interventions that targeted at least one level of the school environment (the autistic children, the peers, the staff, and/or the physical environment) and measured autistic pupils' quantity and/or quality of social participation (abstract).",
+      "Findings from 56 studies showed increased accessibility of school activities to autistic pupils, but the reciprocity and friendship between the autistic pupils and the peers were not necessarily improved (abstract).",
+      "Limited interventions were available for modifying the physical environment, and the authors argue for a more holistic strategy that moves the focus from individual children's social skills to the larger context surrounding children (abstract)."
+    ],
+    "notes": "Tsou et al., DOI 10.1007/s40489-024-00429-2 (title, seven authors, volume 13, issue 1, pages 45-68 confirmed in Crossref and PubMed; online 13 Feb 2024, issue dated 2026), PMID 41868250, PMCID PMC13002751. Only the PubMed abstract was read; the full text was not opened, so participant ages, intellectual disability and ADHD status, designs, effect sizes and study quality are unknown. POPULATION: autistic pupils in mainstream schools (ages not stated in the abstract). DESIGN: systematic review; the abstract reports no effect sizes. WHY IT IS HERE: surfaced by a t01 board post (it was not in the t08 fragments); it converges with Perrelet et al. 2025 (t08-x-10) that most school interventions work on the child or on activity access rather than on the environment, and with Chang & Locke 2016 (t08-canon-015) on limited gains in reciprocity and friendship. Treat it as a pointer to the review, not as evidence of what any single intervention does for autistic students without ID.",
+    "verified": true
+  },
+  {
+    "id": "t08-v-02",
+    "team": "t08",
+    "title": "Affirming Neurodiversity within Applied Behavior Analysis, Sneha Kohli Mathur, Ellie Renz & Jonathan Tarbox, Behavior Analysis in Practice 17(2), 471-485, 2024",
+    "url": "https://doi.org/10.1007/s40617-024-00907-3",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The article summarizes criticisms that autistic advocates raise about applied behavior analysis (ABA), discusses the social model of disability and the neurodiversity paradigm, and proposes practical guidance for integrating neurodiversity into ABA research and practice (abstract).",
+      "Table 2 pairs five criticisms (ABA erases autistic identity and encourages masking; ABA causes or worsens mental health conditions; ABA reduces people to individual behaviors; autistic voices are absent from ABA research and practice; parents are pressured to choose ABA) with examples of less-optimal practices and neurodiversity-centered alternatives (Table 2).",
+      "Examples of less-optimal practices in Table 2 include \"Target all stereotypy for reduction by default\" and \"Discourage special interests\"; examples of alternatives include \"Center client values in choosing targets\", \"Build treatment around client’s special interests\", and assessing for client assent and assent-withdrawal (Table 2).",
+      "The authors present the alternatives as \"a nonexhaustive list of examples of potential neurodiversity-centering ABA practices\" (Table 2 caption) and name evaluating how well common ABA procedures affirm neurodiversity as a direction for future research (Discussion), so the guidance is untested."
+    ],
+    "notes": "Mathur, Renz & Tarbox 2024, DOI 10.1007/s40617-024-00907-3 (title, authors, volume, issue and pages confirmed in Crossref; online Jan 2024), PMID 38966275, PMCID PMC11219658; full text read through Europe PMC. POPULATION: no study sample; this is a narrative practice-guidance paper by behavior analysts (University of Southern California, University of Illinois Chicago, and FirstSteps for Kids; the authors declare no conflicts of interest, though Tarbox is affiliated with an ABA provider) that summarizes criticisms voiced by autistic advocates in academic papers, articles and blogs, some of them not peer reviewed. DESIGN: conceptual article, not a study; the alternatives in Table 2 are proposals and have not been tested. WHY IT IS HERE: the brief requires contested ABA and compliance critiques to be reported fairly with sources on both sides, and the NCAEP and AFIRM material in this ledger rests largely on ABA-derived practices (reinforcement, prompting, differential reinforcement, antecedent strategies); this paper is the ABA field's own response to autistic critiques. It was surfaced by a t02 board post. BOUNDARY: it does not evaluate any general education classroom practice. Route to t02, t05 and t06.",
+    "verified": true
+  }
+]

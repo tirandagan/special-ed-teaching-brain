@@ -1,0 +1,452 @@
+[
+  {
+    "id": "t11-canon-001",
+    "canon_index": 57,
+    "team": "t11",
+    "title": "Curriculum-Based Measurement: The Emerging Alternative, Stanley L. Deno, Exceptional Children 52(3), 219-232, 1985",
+    "url": "https://doi.org/10.1177/001440298505200303",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Deno presented curriculum-based measurement (CBM) as a middle path between commercial achievement tests and teachers' informal observation: it standardizes the observation of student performance in the curriculum the student is actually taught.",
+      "The abstract says informal teacher observation is the approach teachers use and prefer, but \"the reliability and validity of teachers' informal observation of student academic performance is unknown\" (abstract).",
+      "The abstract reports that CBM data are reliable and valid with respect to indicators such as achievement test scores, program placement, and teachers' judgments of competence.",
+      "As of 1985 the abstract says CBM data were already being used for screening, referral, IEP planning, pupil progress, and program outcome decisions in special education."
+    ],
+    "notes": "Stanley L. Deno, Exceptional Children 52(3):219-232, November 1985, DOI 10.1177/001440298505200303. ABSTRACT ONLY (via Crossref); the SAGE page blocks automated fetch (HTTP 403). Population: students in special education in the 1985 research base (the abstract does not name the skill areas); not specific to autism, ADHD, high-ability or twice-exceptional learners. Design: conceptual/background article with research illustrations; the strongest controlled evidence for what teachers gain from using CBM is in the entries for Stecker, Fuchs and Fuchs (2005) and Fuchs and Fuchs (1986). 2e caution: grade-level CBM probes can hit a ceiling for high-ability students; I found no study testing that for twice-exceptional students. Verifier (2026-12-08): Abstract text re-read on Crossref; DOI resolves (302 to SAGE, which blocks scripted fetch). Confidence changed from evidence-based to practitioner: the abstract describes a background article that \"provides background on and illustrations of the use of CBM in special education\" rather than a controlled study, the same basis on which the DBR review papers (t11-canon-010, t11-canon-011) are tagged practitioner. The controlled-evidence support for CBM sits in t11-canon-003 and t11-canon-004. The abstract also lists age among the indicators CBM data were valid against.",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-002",
+    "canon_index": 57,
+    "team": "t11",
+    "title": "Academic Progress Monitoring Tools Chart, National Center on Intensive Intervention (NCII), American Institutes for Research, last updated November 2024",
+    "url": "https://charts.intensiveintervention.org/aprogressmonitoring",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "NCII rates each academic progress monitoring tool on three groups of standards, shown as three tabs: performance level (reliability, validity, bias analysis); growth (reliability and validity of slope, alternate forms, and decision rules for setting and revising goals and for changing instruction); and usability (administration format, administration and scoring time, scoring format, and rates of improvement and end-of-year benchmarks).",
+      "The chart's rubric defines a sufficient number and spacing of data points as \"at least 10 regularly collected measurements over a period of at least 20 weeks\" (rubric footnote under Sensitivity to Student Learning: Reliability of Slope).",
+      "The chart's overview text above the tool table states that \"The presence of a particular tool on the chart does not constitute endorsement and should not be viewed as a recommendation\" and that the chart \"represents all tools that were reviewed, not those that were 'approved.'\"",
+      "Teachers can filter the chart by subject (reading, mathematics, spelling and written expression), grade band (Pre-K to high school), and cost and training requirements, so cost and training burden can be compared before choosing a tool."
+    ],
+    "notes": "NCII (OSEP-funded technical assistance center at AIR); page text read via curl and WebFetch on 2026-12-08, 'Last updated: November 2024'. Per NCII's overview page, submissions are voluntary and tools are reviewed by an external Technical Review Committee, so absence from the chart does not mean a tool is invalid. Individual tool ratings are bubble images that I did not extract; I only confirmed structure, rubric wording and that commercial CBM products (for example Acadience, aimswebPlus, easyCBM) are listed. Population: ratings emphasize samples of students needing intensive intervention; academic only; not autism- or ADHD-specific. Companion behavior chart is entry t11-x-01. Verifier (2026-12-08): Re-read page text and HTML (HTTP 200). Claim 1 was corrected: the original put decision rules under performance level and benchmarks under growth; the table header classes show decision rules under Growth and rates of improvement and end-of-year benchmarks under Usability. Quotes in claims 2 and 3 confirmed verbatim ('Last updated: November 2024' also confirmed). The 10-measurements footnote appears under both Reliability of Slope and Validity of Slope. Acadience, aimswebPlus and easyCBM rows are present. The chart rates decision rules on whether they are evidence-based, which bears on t11-x-02.",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-003",
+    "canon_index": 57,
+    "team": "t11",
+    "title": "Using Curriculum-Based Measurement to Improve Student Achievement: Review of Research, Stecker, Fuchs & Fuchs, Psychology in the Schools 42(8), 795-819, 2005",
+    "url": "https://doi.org/10.1002/pits.20113",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A review of experimental-contrast studies in reading and mathematics found that teachers' use of CBM to monitor progress and make instructional decisions produced significant gains in student achievement overall.",
+      "For students with disabilities, the abstract says several variables appeared to be associated with enhanced achievement: teachers' use of systematic data-based decision rules, skills analysis feedback, and instructional recommendations for making program modifications.",
+      "In general education classrooms, positive CBM effects were associated with use of class profiles and with implementing peer-assisted learning strategies."
+    ],
+    "notes": "Stecker, Fuchs and Fuchs, Psychology in the Schools 42(8):795-819, DOI 10.1002/pits.20113. ABSTRACT ONLY (ERIC EJ761851 and Crossref); publisher page blocks automated fetch (HTTP 403). Design: narrative research review of experimental-contrast studies in reading and mathematics, not a quantitative meta-analysis. Population: students with and without disabilities in the reading and mathematics studies reviewed (the abstract gives no age band); not specific to autism or ADHD; not about behavior data. Boundary condition: the benefit depends on teachers acting on the data, which matches NCII's DBI emphasis on decision rules (t11-canon-005). Verifier (2026-12-08): Abstract confirmed on ERIC EJ761851 and Crossref. Removed the earlier parenthetical that collecting scores alone was not the active ingredient, because the abstract does not say that; the abstract also words the link as 'appeared to be associated with,' not a causal finding. The abstract calls the paper a review of experimental-contrast studies and does not call it systematic.",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-004",
+    "canon_index": 57,
+    "team": "t11",
+    "title": "Effects of Systematic Formative Evaluation: A Meta-Analysis, Lynn S. Fuchs & Douglas Fuchs, Exceptional Children 53(3), 199-208, 1986",
+    "url": "https://doi.org/10.1177/001440298605300301",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A meta-analysis of 21 controlled studies (96 effect sizes) of formative evaluation procedures found an average weighted effect size of .70 on student achievement.",
+      "The abstract says the size of the effect was associated with publication type, the data-evaluation method, the data display, and the use of behavior modification, so how data are evaluated and displayed changes the payoff."
+    ],
+    "notes": "Fuchs and Fuchs, Exceptional Children 53(3):199-208, 1986, DOI 10.1177/001440298605300301. ABSTRACT ONLY (ERIC EJ345372 and Crossref); publisher page blocks automated fetch (HTTP 403). Design: meta-analysis of controlled studies from before 1986; the abstract does not state the age band or disability mix, so apply to K-8 inclusion only with caution. Not specific to autism or ADHD. Older, and larger than more recent syntheses: later DBI meta-analyses report smaller effects (g about .31 to .38; see t11-canon-006, t11-canon-007). Verifier (2026-12-08): Abstract confirmed on ERIC EJ345372 and Crossref. Corrected '.24 to .38' to '.31 to .38' (Jung et al. report .37 and .38; Shanahan et al. report .31). The parenthetical defining the intervention as frequent measurement tied to instruction was removed because the abstract does not define it. ERIC subject terms list Elementary Secondary Education, Preschool Education, Exceptional Child Research and Individualized Education Programs, so the research base spans preschool to secondary special education, but the abstract gives no disability mix.",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-005",
+    "canon_index": 58,
+    "team": "t11",
+    "title": "Data-Based Individualization (DBI) framework and Progress Monitoring pages, National Center on Intensive Intervention (NCII), American Institutes for Research",
+    "url": "https://intensiveintervention.org/data-based-individualization",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "NCII defines DBI as \"a research-based process for individualizing and intensifying interventions through the systematic use of assessment data, validated interventions, and research-based adaptation strategies\" and adds that \"DBI is a process, not a specific program or product\" (What is Data-Based Individualization?).",
+      "The DBI flowchart has five steps: a validated intervention program, progress monitoring, diagnostic assessment (or functional behavior assessment), intervention adaptation, and progress monitoring again; students who respond keep going, students who do not return to diagnostic assessment.",
+      "NCII says DBI is intended for a small subgroup of students who are not making adequate progress in their current intervention (often Tier 2), are not meeting IEP goals, have persistently low achievement, or show high-intensity or high-frequency behavior (Who needs DBI?), so it is not a universal whole-class routine.",
+      "NCII's progress monitoring page says educators should \"collect and graph frequent progress monitoring data,\" evaluate it against the student's instructional or behavioral goal, and, if progress is insufficient, consult a team to further intensify the intervention (Progress Monitoring page)."
+    ],
+    "notes": "NCII (OSEP-funded) pages text-verified via curl on 2026-12-08: /data-based-individualization and /data-based-individualization/progress-monitoring (quotes are verbatim from page text). Design: framework/guidance; the effect evidence is in the DBI meta-analyses (t11-canon-006, t11-canon-007), which show modest effects, g about .3. Population: students with intensive academic or behavior needs including students with disabilities; not autism- or ADHD-specific. Setting: intervention teams; classroom teachers implement and share data but a team decides intensification. The NCII page does not give a specific monitoring frequency; IRIS (t11-canon-008) says at least weekly for severe and persistent difficulties. Verifier (2026-12-08): Re-read both NCII pages (HTTP 200). All quoted phrases are verbatim, the five DBI steps match the flowchart alt text on the page, and the 'Who needs DBI?' list matches claim 3. Neither page states a monitoring frequency.",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-006",
+    "canon_index": 58,
+    "team": "t11",
+    "title": "Effects of Data-Based Individualization for Students with Intensive Learning Needs: A Meta-Analysis, Jung, McMaster, Kunkel, Shin & Stecker, Learning Disabilities Research & Practice 33(3), 144-155, 2018",
+    "url": "https://doi.org/10.1111/ldrp.12172",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A meta-analysis of 14 studies (57 effect sizes) on students with intensive learning needs found a mean effect of g = 0.37 for DBI compared with business-as-usual control, and g = 0.38 when DBI implementers also had extra performance information.",
+      "Effects differed by the nature of the CBM tasks, how frequently CBM was administered, and the type and frequency of supports given to teachers, so the same data routine does not work equally well in every set-up.",
+      "The authors conclude that the findings support using DBI to improve student outcomes across academic areas."
+    ],
+    "notes": "Jung et al., Learning Disabilities Research & Practice 33(3):144-155, DOI 10.1111/ldrp.12172. ABSTRACT ONLY (ERIC EJ1187555 and Crossref); publisher page blocks automated fetch (HTTP 403). Population: students with intensive learning needs (academic); academic outcomes only, no behavior outcomes; not autism- or ADHD-specific. The abstract does not say who delivered DBI in the 14 studies, but it reports that effects differed by the \"type and frequency of supports provided to teachers\" (abstract), so a teacher without comparable support should not assume the same effect. Verifier (2026-12-08): Abstract confirmed on ERIC EJ1187555 and Crossref; all numbers match. The earlier statement that the studies were mostly delivered with researcher or specialist support was not in the abstract and was removed.",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-007",
+    "canon_index": 58,
+    "team": "t11",
+    "title": "Ongoing Teacher Support for Data-Based Individualization: A Meta-Analysis and Synthesis, Shanahan, Choi, An, Casey-Wilke, Birinci, Roberts & Reno, Journal of Learning Disabilities 58(1), 3-18, 2025 (online 2024)",
+    "url": "https://doi.org/10.1177/00222194241271335",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A synthesis of 26 studies found that DBI with ongoing support for teachers had a weighted mean effect of g = 0.86 on teacher outcomes (knowledge, skills, beliefs, fidelity) and g = 0.31 on achievement of students with academic difficulties (95% CI 0.19 to 0.42).",
+      "The authors say DBI is difficult for teachers to implement because of its complexity and contextual barriers, which is why they studied ongoing support.",
+      "No moderators of effects were identified, but effects were descriptively larger when support targeted data-based instructional changes or included collaborative problem-solving."
+    ],
+    "notes": "Shanahan et al., Journal of Learning Disabilities 58(1):3-18, DOI 10.1177/00222194241271335. ABSTRACT ONLY (ERIC ED672180 and EJ1453509; Crossref); publisher page blocks automated fetch (HTTP 403). Population: preschool to grade 12 students with academic difficulties (not only those with disability labels); academic outcomes; no autism- or ADHD-specific analysis. Heterogeneity was high (I-squared 83.74% for teacher outcomes, 61.38% for student outcomes). The effect applies to DBI delivered with ongoing teacher support, not to DBI alone. Verifier (2026-12-08): Abstract confirmed on ERIC EJ1453509, ED672180 and Crossref; effect sizes, confidence intervals, I-squared values and study counts all match.",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-008",
+    "canon_index": 58,
+    "team": "t11",
+    "title": "Intensive Intervention (Part 2): Collecting and Analyzing Data for Data-Based Individualization, Page 3: Progress Monitoring, IRIS Center, Vanderbilt University",
+    "url": "https://iris.peabody.vanderbilt.edu/module/dbi2/cresource/q2/p03/",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: IRIS says that for students with severe and persistent learning difficulties, progress monitoring data should be collected at least once a week, and more often if feasible (For Your Information).",
+      "Paraphrase: IRIS defines a general outcome measure as a formative assessment that samples multiple related skills on a regular schedule, and describes curriculum-based measurement as a form of GOM that assesses performance across an entire year's curriculum.",
+      "Paraphrase: the page assigns the data work to the teacher (administering probes, recording errors) and suggests letting the student graph their own data."
+    ],
+    "notes": "IRIS Center (OSEP-funded, Vanderbilt), no publication date shown on the page (footer copyright 2026). Wording paraphrased. Population: the module teaches DBI for students with intensive needs (Tier 3 or special education), not a universal expectation for every student. Academic content; not autism- or ADHD-specific. Verifier (2026-12-08): Re-read the full page text via curl (HTTP 200); all three paraphrases are accurate. The 'at least once a week, and more often if feasible' statement is in the page's For Your Information box.",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-009",
+    "canon_index": 58,
+    "team": "t11",
+    "title": "Intensive Intervention (Part 2): Collecting and Analyzing Data for Data-Based Individualization, Page 4: Analyzing Progress Monitoring Data, IRIS Center, Vanderbilt University",
+    "url": "https://iris.peabody.vanderbilt.edu/module/dbi2/cresource/q2/p04/",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: IRIS says to collect data for a minimum of six weeks, or six data points if collecting more than once a week, before judging whether a student is responding.",
+      "Paraphrase: under the four-point method the teacher compares the four most recent data points with the goal line; if most are on or above it, keep the current program, and if most are below it and the student will not reach the benchmark, change instruction.",
+      "Paraphrase: IRIS describes trend-line analysis as more reliable than the four-point method but more time-consuming and expertise-demanding.",
+      "Paraphrase: an NCII speaker in the module video says to allow about six to eight weeks of well-implemented intervention for younger students and possibly up to twelve weeks for older students before concluding the intervention is not working, while still monitoring throughout."
+    ],
+    "notes": "IRIS Center page (OSEP-funded, Vanderbilt); no page date (footer copyright 2026). Decision rules are field-standard practice but CBM-R decision rules rest largely on expert opinion rather than empirical support per Ardoin et al. 2013 (t11-x-02), so tag is practitioner. Academic CBM context (oral reading fluency example). Population: students receiving intensive intervention; not autism- or ADHD-specific; not about behavior data. Verifier (2026-12-08): Re-read the full page text via curl (HTTP 200); all four paraphrases are accurate. The six-to-eight and up-to-twelve week statement comes from a video transcript by an NCII technical assistance team member, and 'older' means middle and high school students.",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-010",
+    "canon_index": 59,
+    "team": "t11",
+    "title": "Foundation for the Development and Use of Direct Behavior Rating (DBR) to Assess and Evaluate Student Behavior, Christ, Riley-Tillman & Chafouleas, Assessment for Effective Intervention 34(4), 201-213, 2009",
+    "url": "https://doi.org/10.1177/1534508409340390",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Direct Behavior Rating is defined in the abstract as a behavior assessment method that \"combines the immediacy of systematic direct observation and the efficiency of behavior rating scales.\"",
+      "The article discusses the defensibility and usability of DBR, with special emphasis on single-item scale DBR (DBR-SIS) and three general outcome behaviors the authors consider most relevant for school use.",
+      "It reviews the guiding principles for DBR development and the research to date, along with recommendations for standard DBR-SIS instrumentation and procedures."
+    ],
+    "notes": "Christ, Riley-Tillman and Chafouleas (leading authors of the DBR literature), AEI 34(4):201-213, DOI 10.1177/1534508409340390. ABSTRACT ONLY (ERIC EJ850449 and Crossref); SAGE page blocks automated fetch (HTTP 403). Design: conceptual and review article by leading DBR researchers, so confidence is practitioner, not independent replication. Population and setting: general school-based behavior assessment; the abstract does not state an age band (ERIC subject terms list Elementary School Students); not autism- or ADHD-specific. Verifier (2026-12-08): Abstract confirmed on ERIC EJ850449 and Crossref; the quoted phrase is verbatim. The abstract spells the acronym SIS-DBR.",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-011",
+    "canon_index": 59,
+    "team": "t11",
+    "title": "Direct Behavior Rating: A Review of the Issues and Research in Its Development, Sandra M. Chafouleas, Education and Treatment of Children 34(4), 575-591, 2011",
+    "url": "https://doi.org/10.1353/etc.2011.0034",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The review frames DBR as combining the strengths of systematic direct observation and behavior rating scales, which \"may result in a usable and defensible assessment tool for educators engaged in formative purposes.\"",
+      "It gives the rationale for developing DBR single-item scales (DBR-SIS) as general outcome measures of school-based behavioral risk and discusses research on their instrumentation and procedures.",
+      "The abstract describes the article as a review of the conceptual foundation of DBR, written by a leading DBR researcher, that closes with implications for future research and practice."
+    ],
+    "notes": "Chafouleas (a leading DBR researcher), Education and Treatment of Children 34(4):575-591, DOI 10.1353/etc.2011.0034. ABSTRACT ONLY (ERIC EJ951814); the Project MUSE article page was blocked by a verification screen, so bibliographic data came from Crossref. Design: narrative review by a leading DBR researcher. Population: school-aged students generally; not autism- or ADHD-specific. Verifier (2026-12-08): Abstract confirmed on ERIC EJ951814 (Crossref carries no abstract). The earlier claim that the review presents DBR as still under development rather than settled was an inference not in the abstract and was replaced. The quoted phrase in claim 1 is verbatim.",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-012",
+    "canon_index": 59,
+    "team": "t11",
+    "title": "An investigation of the generalizability and dependability of Direct Behavior Rating Single Item Scales (DBR-SIS) to measure academic engagement and disruptive behavior of middle school students, Chafouleas, Briesch, Riley-Tillman, Christ, Black & Kilgus, Journal of School Psychology 48(3), 219-246, 2010",
+    "url": "https://doi.org/10.1016/j.jsp.2010.02.001",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Four raters (2 teachers, 2 research assistants) used DBR-SIS to rate academic engagement and disruptive behavior of 7 middle school students across multiple occasions.",
+      "Variance attributable to rater was unexpectedly low as a proportion, but reliability-like estimates differed substantially depending on which rater was used.",
+      "The authors say ratings and analyses should be conducted within rater (each rater's data analyzed separately) because estimates of rater reliability and firm recommendations about rater training were lacking; in a classroom, that suggests the same person should keep rating the same student.",
+      "The authors suggest that, when choosing a teacher rater, the person most likely to substantially interact with the target students during the specified observation period \"may be the best choice\" (abstract)."
+    ],
+    "notes": "Chafouleas et al., Journal of School Psychology 48(3):219-246, DOI 10.1016/j.jsp.2010.02.001; abstract read on PubMed (PMID 20380948) via NCBI E-utilities; the DOI resolved (HTTP 200). Design: generalizability study with a very small sample (7 students, 4 raters). Population: middle school students, general sample; not autism- or ADHD-specific. Teacher-completed ratings are feasible, but the within-rater caution matters when co-teachers share rating duty. Verifier (2026-12-08): Abstract re-read on PubMed (PMID 20380948); bibliographic data match Crossref; DOI resolves. Claim 4 now carries the abstract's hedge. The final clause of claim 3 is the verifier's reading of 'within rater,' flagged as 'suggests.' IRIS (t11-canon-014) separately advises a consistent rater per class period.",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-013",
+    "canon_index": 59,
+    "team": "t11",
+    "title": "Evaluating Sensitivity to Behavioral Change Using Direct Behavior Rating Single-Item Scales, Chafouleas, Sanetti, Kilgus & Maggin, Exceptional Children 78(4), 491-505, 2012",
+    "url": "https://doi.org/10.1177/001440291207800406",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Using data from 20 completed behavioral consultation cases with a diverse elementary sample and a common intervention in an A-B design, DBR-SIS showed sensitivity to behavior change regardless of which of five change metrics was used.",
+      "The study found limited association between measured student change and teachers' ratings of intervention acceptability, which suggests that how acceptable teachers find an intervention is not a substitute for outcome data."
+    ],
+    "notes": "Chafouleas et al., Exceptional Children 78(4):491-505, DOI 10.1177/001440291207800406. ABSTRACT ONLY (ERIC EJ970692 and Crossref); SAGE page blocks automated fetch (HTTP 403). Design: archival A-B consultation cases (no experimental control), elementary students; not autism- or ADHD-specific. Supports using DBR to detect change but does not show that DBR-guided decisions improve outcomes. Verifier (2026-12-08): Abstract confirmed on ERIC EJ970692 and Crossref; claim 1 matches. The second clause of claim 2 is the verifier's reading, flagged as 'suggests.'",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-014",
+    "canon_index": 59,
+    "team": "t11",
+    "title": "Measuring Behavior (case study with DBR, Systematic Direct Observation and Scatterplot STAR Sheets), IRIS Center, Vanderbilt University",
+    "url": "https://iris.peabody.vanderbilt.edu/case-study/measuring-behavior/",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: IRIS describes Direct Behavior Rating as a data collection method that combines observation and rating scales: educators observe during regularly scheduled periods and rate the extent to which the student shows a target or replacement behavior on a predetermined scale (the sample form uses the approximate percentage of the interval).",
+      "Paraphrase: IRIS lists four systematic direct observation recording types: frequency (count), interval (did the behavior occur in short intervals), duration (how long), and latency (time from instruction to response), and says each fits different behaviors.",
+      "Paraphrase: IRIS notes frequency and duration recording can be hard in a busy classroom because they need the observer's full attention, and describes interval recording as a more practical approximation with short intervals.",
+      "Paraphrase: IRIS says DBR is efficient because the educator can rate the behavior while continuing to teach.",
+      "Paraphrase: IRIS advises assigning a consistent person to observe and rate the student in each class period (for example, the math teacher always rates in math), and notes DBR can be built into check-in/check-out systems, where the rating is shared with the student and reinforcement is given if a predetermined score is met."
+    ],
+    "notes": "IRIS Center case study; the page's citation line reads 'IRIS Center. (2012, 2026). Measuring behavior,' and the footer shows 2026 copyright; wording paraphrased. On interval length the page says intervals between 15 and 20 seconds are commonly recommended and should be no longer than three minutes, so confirm the exact length with the team before teaching it. Practice guidance, not an empirical test of teacher accuracy. Population: general classroom behavior; not autism- or ADHD-specific. Neurodiversity note: choose target behaviors that matter to the student's learning or wellbeing, not harmless traits such as stimming. Verifier (2026-12-08): Re-read the full page text via curl (HTTP 200); all five paraphrases are accurate. The removed sentence about a companion IRIS activity using 5-15 second intervals could not be confirmed. The new claim 5 comes from the DBR STAR Sheet steps; the reinforcement-contingent use of DBR in check-in/check-out is flagged for teams t05 and t06.",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-015",
+    "canon_index": 59,
+    "team": "t11",
+    "title": "Daily Report Card Intervention and Attention Deficit Hyperactivity Disorder: A Meta-Analysis of Single-Case Studies, Pyle & Fabiano, Exceptional Children 83(4), 378-395, 2017",
+    "url": "https://doi.org/10.1177/0014402917706370",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A meta-analysis of single-case studies (14 articles, 40 single-subject cases) found that effect sizes generally showed improvement when students with ADHD used a daily report card (DRC), with some differences across effect-size methods.",
+      "Study quality and class type moderated the outcomes, so the DRC did not work equally well in every classroom.",
+      "The authors conclude that the study supports the use of the DRC with students who have ADHD, and note that much of the support for the DRC comes from single-case studies."
+    ],
+    "notes": "Pyle and Fabiano, Exceptional Children 83(4):378-395, DOI 10.1177/0014402917706370. ABSTRACT ONLY (ERIC EJ1151257 and ED583708; Crossref); SAGE page blocks automated fetch (HTTP 403). Design: meta-analysis of single-case designs (small k). Population: students with ADHD in school settings; the abstract does not give the age band or which class types did better. Not autism-specific. The abstract calls the DRC a commonly employed behavioral intervention for ADHD in schools. Relevant to team t04 (ADHD classroom) and t06; the abstract does not say how rewards are tied to DRC ratings, so team t05 should check that before the brain recommends it as a motivation-neutral tool. Verifier (2026-12-08): Abstract confirmed on ERIC EJ1151257, ED583708 and Crossref; study counts, moderators and conclusion match.",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-016",
+    "canon_index": 59,
+    "team": "t11",
+    "title": "An Investigation of the Technical Adequacy of a Daily Behavior Report Card (DBRC) for Monitoring Progress of Students With Attention-Deficit/Hyperactivity Disorder in Special Education Placements, Fabiano, Vujnovic, Naylor, Pariseau & Robins, Assessment for Effective Intervention 34(4), 231-241, 2009",
+    "url": "https://doi.org/10.1177/1534508409333344",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The study presents initial psychometric information (temporal stability, interrater reliability, content validity) for an idiographic, multi-item daily behavior report card in 63 students with ADHD who receive special education services.",
+      "The authors argue that many children with ADHD have IEPs with operationalized goals and that frequent, sustained monitoring is needed because behavior varies, and that a DBRC may be an efficient mechanism for that monitoring at Tiers 2 and 3."
+    ],
+    "notes": "Fabiano et al., AEI 34(4):231-241, DOI 10.1177/1534508409333344. ABSTRACT ONLY (ERIC EJ850444 and Crossref); SAGE page blocks automated fetch (HTTP 403). The abstract states what was examined, not the numerical results, so I make no claim about how good the reliability or validity was. Design: single psychometric study; practitioner-level confidence. Population: students with ADHD in special education placements (not gen ed K-8 generally); age band not stated in the abstract. I found no peer-reviewed DBR-SIS validation sample of autistic students in my searches (search summaries only), so the autism side is a gap. Verifier (2026-12-08): Abstract confirmed on ERIC EJ850444 and Crossref; title expanded to the published form. ERIC subject terms list Elementary School Students, but the abstract gives no age band. An ERIC title and abstract search on 2026-12-08 for 'direct behavior rating' with autism or Asperger returned no records, which is consistent with the autism gap noted here but is not an exhaustive search.",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-024",
+    "canon_index": 59,
+    "team": "t11",
+    "title": "The Effectiveness of Daily Behavior Report Cards for Children With ADHD: A Meta-Analysis, Iznardo, Rogers, Volpe, Labelle & Robaey, Journal of Attention Disorders 24(12), 1623-1636, 2020 (online 2017)",
+    "url": "https://doi.org/10.1177/1087054717734646",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A meta-analysis of seven group-design studies (272 participants, average age 7.9 years) found that daily behavior report cards (DBRC) were associated with reductions in teacher-rated ADHD symptoms, Hedges' g = 0.36 (95% CI 0.12 to 0.60), with low heterogeneity.",
+      "In a moderator analysis, the effect measured by systematic direct observation was large (g = 1.05, 95% CI 0.66 to 1.44) but with very high heterogeneity (I-squared 93.53%), based on two studies.",
+      "The authors conclude that systematic direct observation may be a more sensitive measure of DBRC treatment effects than teacher ratings of ADHD symptoms, and that DBRCs effectively reduce frequency and severity of ADHD symptoms in classrooms.",
+      "The dependent measures were teacher ratings in five studies and systematic direct observation in two, so the choice of measure and who rates matters for what change looks like."
+    ],
+    "notes": "Iznardo et al., Journal of Attention Disorders 24(12):1623-1636, DOI 10.1177/1087054717734646; abstract read on PubMed (PMID 29135352) via NCBI E-utilities, bibliographic data confirmed on Crossref. Found via a team t04 board post, then verified here. ABSTRACT ONLY. Population: children with ADHD, average age 7.9 (elementary), school-based DBRC interventions; not autism-specific. Design: meta-analysis of only 7 group studies (3 randomized; others pre-post or non-randomized); the 'sensitive measure' conclusion rests on two observational studies with extreme heterogeneity, so read it as a hypothesis, not a finding. Complements Pyle and Fabiano 2017 (t11-canon-015, single-case studies). Verifier (2026-12-08): Abstract re-read on PubMed (PMID 29135352); every number in claims 1-4 matches. The abstract's own conclusion that DBRCs have a significant effect on co-occurring externalizing behaviors sits beside a moderator result with a confidence interval that spans zero (0.34, 95% CI -0.04 to 0.72), so treat that sentence with caution.",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-017",
+    "canon_index": 60,
+    "team": "t11",
+    "title": "IEPs: Developing High-Quality Individualized Education Programs (module overview), IRIS Center, Vanderbilt University",
+    "url": "https://iris.peabody.vanderbilt.edu/module/iep01/",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: the module covers the IEP requirements outlined in IDEA and the implications of the Supreme Court's Endrew F. decision, with an estimated completion time of 3 hours and a free module-only option that needs no login.",
+      "Paraphrase: the module's overview page lists the IEP's parts as the student's present level, annual goals, special education services, accommodations, related services, and a method for monitoring and reporting progress toward the goals (Page 1).",
+      "Paraphrase: the module states it is not a replacement for careful study of IDEA and its regulations, and that state and local agencies may have additional requirements."
+    ],
+    "notes": "IRIS Center module landing page and Page 1 (cresource/q1/p01) opened via WebFetch on 2026-12-08; neither page shows a publication date (footer copyright 2026). Wording paraphrased (read through a fetch summary). Setting: US federal special education framework; the module is addressed to teachers and IEP teams, not to autism- or ADHD-specific practice. Detail on goals and progress reporting is in t11-canon-018 and t11-canon-019. Verifier (2026-12-08): Re-read the landing page and Page 1 via curl (HTTP 200): the 3-hour estimate, the Endrew F. coverage, the free no-login option, the not-a-replacement note and the IEP-parts sentence ('a method for monitoring and reporting the student's progress') all match. Page 1 says 'current level of development'; PLAAFP present levels appear on later pages.",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-018",
+    "canon_index": 60,
+    "team": "t11",
+    "title": "IEPs: Developing High-Quality IEPs, Page 7: Challenging, Ambitious, Measurable Annual Goals, IRIS Center, Vanderbilt University",
+    "url": "https://iris.peabody.vanderbilt.edu/module/iep01/cresource/q3/p07/",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: IRIS says each measurable annual goal has four elements: the target behavior, the condition, the criterion for acceptable performance, and the timeframe, and describes goals as what the student is reasonably expected to accomplish in about 12 months.",
+      "Paraphrase: IRIS says goals should come from the present-levels (PLAAFP) statement and lead to a corresponding special education service, and suggests the SMART check (specific, measurable, actively phrased, realistic, time-limited).",
+      "Paraphrase: under Endrew F., IRIS says goals must be ambitious and challenging as well as measurable, a too-easy goal can make an IEP inappropriate, and goals should not be so ambitious that the student has little chance of reaching them.",
+      "Paraphrase: IRIS says the IEP must state how progress toward each goal will be measured and reported, for example quarterly alongside report cards."
+    ],
+    "notes": "IRIS Center page opened via WebFetch on 2026-12-08; wording paraphrased. Practice guidance and a legal overview, not legal advice; the controlling text is IDEA (34 CFR 300.320, entry t11-x-07) and Endrew F. (t11-x-05). The page does not use the word baseline for goals but the module ties goals to PLAAFP present levels. Population: students with IEPs, all disability categories; not autism- or ADHD-specific. A gen ed teacher usually contributes present-level information and implements goals but does not write the IEP alone. Verifier (2026-12-08): Re-read the full page text via curl (HTTP 200); all four paraphrases are accurate (four goal elements, SMART, Endrew F. ambitious-but-realistic, measured-and-reported statement).",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-019",
+    "canon_index": 60,
+    "team": "t11",
+    "title": "IEPs: Developing High-Quality IEPs, Page 9: Monitoring & Reporting Student Progress, IRIS Center, Vanderbilt University",
+    "url": "https://iris.peabody.vanderbilt.edu/module/iep01/cresource/q3/p09/",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: IRIS says the best progress monitoring uses objective, numerical data that are collected frequently, graphed, analyzed, and used to make instructional decisions, and that anecdotal data and other subjective procedures are not appropriate for monitoring student progress.",
+      "Paraphrase: IRIS cautions against infrequent measurement schedules such as every nine weeks or three times a year and advises measuring frequently and systematically.",
+      "Paraphrase: IRIS says to identify someone with appropriate data-collection training (for example a general education teacher, special education teacher, or school psychologist) and not to assume that a person already has the skills to collect data.",
+      "Paraphrase: IRIS says IDEA requires the IEP to state when periodic progress reports go to parents, suggests reporting at least as often as parents of students without disabilities get reports, and recommends plain language, graphs, and a clear statement of whether the student is on track.",
+      "Paraphrase: IRIS says the plan for monitoring and reporting progress need not be cumbersome or overly time-consuming, because plans that are too unwieldy or burdensome are less likely to be implemented with fidelity, and it urges user-friendly, time-efficient methods."
+    ],
+    "notes": "IRIS Center page opened via WebFetch on 2026-12-08; wording paraphrased. Tension to flag: IRIS dismisses anecdotal records as inadequate for formal IEP monitoring, but teacher observation notes are what many gen ed teachers can realistically keep; the practical reading is that they supplement, not replace, numeric data (team decision). State and local agencies set the measurement method, report content and frequency within IDEA's frame. Population: all IEP students; not autism- or ADHD-specific. Verifier (2026-12-08): Re-read the full page text via curl (HTTP 200); claims 1-4 are accurate and claim 5 was added from the same page. Tension to carry forward: the page lists unit or chapter test scores among its examples of objective measures, while NCII (t11-x-03) says many teacher-developed measures have not been validated for individual progress monitoring. The page also quotes hearing decisions (for example Rhinebeck, 2003) holding that teacher observation alone is not adequate monitoring.",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-020",
+    "canon_index": 60,
+    "team": "t11",
+    "title": "Goal Attainment Scaling: An Idiographic Measure Sensitive to Parent and Teacher Report of IEP Goal Outcome Assessment for Students with ASD, Ruble, McGrew, Dale & Yee, Journal of Autism and Developmental Disorders 52(8), 3344-3352, 2022 (online 2021)",
+    "url": "https://doi.org/10.1007/s10803-021-05213-3",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The abstract says research suggests that many IEP goal areas for young students with ASD (social, communication, learning skills) are hard for special educators because of \"problems with measurability.\"",
+      "The study used goal attainment scaling (GAS), an idiographic approach, to measure IEP progress on individualized skills, with ratings from an independent observer compared against teacher and parent ratings of IEP progress and against the BASC and the Vineland Adaptive Behavior Scales.",
+      "GAS scores were associated with parent and teacher ratings, including the Vineland, so GAS is a candidate way to make individualized autism IEP goals measurable."
+    ],
+    "notes": "Ruble, McGrew, Dale and Yee, JADD 52(8):3344-3352, DOI 10.1007/s10803-021-05213-3 (DOI resolved HTTP 200); ABSTRACT ONLY (ERIC EJ1342246 and Crossref). Population: young students with ASD; the abstract does not give ages, IQ range or setting. Design: cross-sectional association study, so it shows agreement with other ratings, not that GAS improves outcomes. An independent observer produced the GAS ratings, so I cannot tell whether a gen ed teacher can run GAS alone. Autism-specific; no ADHD data. Verifier (2026-12-08): Abstract confirmed on ERIC EJ1342246 (Crossref carries no abstract); the quoted phrase 'problems with measurability' is verbatim; DOI resolves (302 to Springer).",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-021",
+    "canon_index": 68,
+    "team": "t11",
+    "title": "Interactions: Collaboration Skills for School Professionals, Marilyn Friend & Lynne Cook (Pearson; 9th edition by Marilyn Friend, published 18 September 2020, (c) 2021)",
+    "url": "https://www.pearson.com/en-us/subject-catalog/p/interactions-collaboration-skills-for-school-professionals/P200000001064/9780135752418",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The publisher describes the book as blending theory with practical applications to support quality education for all students through cooperation and collaboration.",
+      "The publisher lists coverage of communication and listening skills, group problem solving, and teaming, plus co-teaching, consultation, coaching and mentoring, difficult interactions and conflict and resistance, and chapters on paraeducators and families.",
+      "The publisher says the 9th edition adds information on working with diverse families and paraeducators and includes over 400 new references."
+    ],
+    "notes": "Pearson product page for the 9th edition (ISBN 9780135752418, published 18 Sept 2020, (c) 2021) opened via WebFetch on 2026-12-08; the page names only Marilyn Friend as author. Earlier editions are credited to Friend and Cook. I could not read the book itself, so the dossier makes no claim about its definitions (collaboration, six co-teaching approaches) beyond what other sources I opened state. Design: practitioner textbook by original authors, no new empirical data. Population: school professionals generally; not autism- or ADHD-specific. Evidence caution: Friend et al. (2010, t11-canon-022) themselves call the co-teaching evidence base equivocal. Verifier (2026-12-08): Re-read the Pearson page via curl (HTTP 200): ISBN-13 9780135752418, published 18 September 2020, (c) 2021, author listed as Marilyn Friend; the overview text and table of contents (Co-Teaching is chapter 7; Paraeducators 10; Families 11) support all three claims. Open Library lists Marilyn Friend and Lynne Cook as authors of Pearson editions of Interactions, but the verifier could not confirm an '8th edition, 2017' record (Open Library shows Pearson releases dated 2016), so that edition detail was dropped from the title. The claims describe the publisher's description only.",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-022",
+    "canon_index": 68,
+    "team": "t11",
+    "title": "Co-Teaching: An Illustration of the Complexity of Collaboration in Special Education, Friend, Cook, Hurley-Chamberlain & Shamberger, Journal of Educational and Psychological Consultation 20(1), 9-27, 2010",
+    "url": "https://doi.org/10.1080/10474410903535380",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The abstract defines co-teaching as the sharing of instruction by a general education teacher and a special education teacher or another specialist in a general education class that includes students with disabilities.",
+      "The authors write that most inquiry on co-teaching has emphasized roles, relationships or program logistics rather than demonstrating impact on student achievement, and that far more literature describes co-teaching and offers advice than carefully studies it.",
+      "The abstract refers to \"the admittedly equivocal evidence base for co-teaching\" and names contributing factors: an emerging understanding of the model, inconsistent definitions and implementation, lack of professional preparation, and dilemmas of fitting co-teaching into a supportive collaborative school culture."
+    ],
+    "notes": "Friend, Cook, Hurley-Chamberlain and Shamberger, JEPC 20(1):9-27, DOI 10.1080/10474410903535380. ABSTRACT ONLY (ERIC EJ879670 and Crossref); the publisher page blocks automated fetch (HTTP 403). Design: conceptual review by the authors of the Interactions textbook (t11-canon-021). Why contested: the same authors concede thin outcome evidence while later meta-analyses disagree (King-Sears 2021 g = 0.47 vs special education settings, t11-x-09; Vembye 2024 g = 0.11 vs single-taught classes, t11-x-10; Murawski and Swanson 2001 found only 6 of 89 studies usable, t11-x-08). Population: students with disabilities in gen ed classes, all categories; no autism- or ADHD-specific outcome evidence. Verifier (2026-12-08): Abstract confirmed on ERIC EJ879670 (Crossref carries no abstract); the quoted phrase is verbatim ('admittedly equivocal evidence base for co-teaching'). The claim that the authors originated the six-approach framework was not in the abstract and was removed.",
+    "verified": true
+  },
+  {
+    "id": "t11-canon-023",
+    "canon_index": 68,
+    "team": "t11",
+    "title": "6 Models of Co-Teaching, Amanda Morin (reviewed by Kristen L. Hodnett, MS), Understood.org, March 9, 2020",
+    "url": "https://www.understood.org/en/articles/6-models-of-co-teaching",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "The article lists six co-teaching models: team teaching, parallel teaching, station teaching, alternative teaching, one teach one assist, and one teach one observe.",
+      "In one teach, one observe, one teacher instructs while the other collects data on students, and the article says this model allows uninterrupted observation and data collection.",
+      "The article says data from that observer can inform what instruction comes next, identify students who need more help, guide which co-teaching model to use next, and help track services such as IEPs, 504 plans, FBAs, BIPs and RTI.",
+      "The page does not attribute the models to Friend and Cook or to any research source, so it supports the practice, not the evidence."
+    ],
+    "notes": "Understood.org (nonprofit advocacy and information site) article opened via WebFetch on 2026-12-08. Practitioner source with no empirical evidence cited on the page. Its practical value: co-teaching creates a built-in way for a second adult to collect behavior or academic data without the lead teacher stopping instruction. Population: general; not autism- or ADHD-specific. Setting: gen ed classes with a special education co-teacher. Verifier (2026-12-08): Re-read the page via curl (HTTP 200): byline Amanda Morin with expert review by Kristen L. Hodnett, MS; page metadata datePublished 2020-03-09; the six model names, the one-teach-one-observe passage and the benefits line match; the page text never mentions Friend or Cook.",
+    "verified": true
+  }
+]

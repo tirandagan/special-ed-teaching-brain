@@ -1,0 +1,380 @@
+[
+  {
+    "id": "t07-canon-001",
+    "canon_index": 20,
+    "team": "t07",
+    "title": "Effects of response cards on student participation and academic achievement: A systematic replication with inner-city students during whole-class science instruction, Gardner, Heward & Grossi, Journal of Applied Behavior Analysis 27(1), 1994",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1297777",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "In one fifth-grade inner-city classroom (22 students), write-on response cards produced about 14 times more active student responses than hand raising during whole-class science lessons, in an ABAB design that alternated the two methods.",
+      "All 22 students scored higher on next-day quizzes, and on 2-week review tests, for material taught with response cards than for material taught with hand raising.",
+      "Hand raising meant the teacher called on one student who had raised a hand; response cards meant every student wrote a one- or two-word answer on a laminated board for each teacher question."
+    ],
+    "notes": "Gardner, Heward & Grossi, 1994, JABA 27(1), 63-71, DOI 10.1901/jaba.1994.27-63, PMID 16795826, PMC1297777 (PMC page opened HTTP 200; abstract also read in PubMed). Heward is the lead voice on 'active student responding' (ASR). Design: single classroom, ABAB alternation, so tagged practitioner (single study); the replicated meta-analytic support for response cards is in x-04 and x-31. Population: one general-education fifth-grade class; disability status of the 22 students is not reported in the abstract, and nothing here is specific to autistic or ADHD students. Abstract only (PMC serves the full text as page images). Heward's three 'low-tech' ASR strategies (choral responding, response cards, guided notes; 1994 book chapter) were not opened. No incentives are involved: this compares two participation formats.",
+    "verified": true
+  },
+  {
+    "id": "t07-canon-002",
+    "canon_index": 20,
+    "team": "t07",
+    "title": "Ten faulty notions about teaching and learning that hinder the effectiveness of special education, Heward, The Journal of Special Education 36(4), 2003",
+    "url": "https://doi.org/10.1177/002246690303600401",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: Heward argues that four assumptions underlie special education and that 10 widely held ideas undermine its effectiveness.",
+      "Paraphrase: the ideas he challenges include that structured curricula impede true learning, that teaching discrete skills trivializes education and ignores the whole child, that students must be internally motivated to learn, that every child learns differently, and that a good teacher is a creative teacher."
+    ],
+    "notes": "Heward, 2003, J. Special Education 36(4), 186-205, DOI 10.1177/002246690303600401 (Crossref confirmed; publisher page returns HTTP 403 to scripted access). Abstract read via ERIC EJ662775 only; full text NOT read, so the other five 'faulty notions' are not listed and the arguments for each are not captured. Position paper by a leading proponent of active student responding, not an empirical test; tagged contested because several of its targets (for example that students must be internally motivated to learn) are live disputes with self-determination theory (see t05 canon 008 and 009). Population: special education in general, not autism- or ADHD-specific.",
+    "verified": true
+  },
+  {
+    "id": "t07-canon-003",
+    "canon_index": 20,
+    "team": "t07",
+    "title": "Exploring the relationship between increased opportunities to respond to academic requests and the academic and behavioral outcomes of students with EBD: A review, Sutherland & Wehby, Remedial and Special Education 22(2), 2001",
+    "url": "https://doi.org/10.1177/074193250102200205",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Paraphrase: a literature review on teacher opportunities to respond (OTR) to academic requests reports that, for students with emotional and behavioral disorders (EBD), higher rates of OTR went with higher task engagement and higher academic achievement.",
+      "Paraphrase: the same review reports that higher rates of OTR went with lower rates of inappropriate behavior in students with EBD."
+    ],
+    "notes": "Sutherland & Wehby, 2001, Remedial and Special Education 22(2), 113-121, DOI 10.1177/074193250102200205 (Crossref confirmed; DOI returns HTTP 403 to scripts; ERIC record EJ623234 returns HTTP 200). Abstract only; the number of studies reviewed and their grade levels are NOT visible in the abstract. Population: students with EBD; the abstract does not state setting or grade levels, and the study is NOT about autism or ADHD specifically. Tagged evidence-based because later systematic reviews and a meta-analysis reach the same direction, but this 2001 review is EBD-specific (the number of studies reviewed is not visible in the abstract), so treat transfer to gen-ed autistic or ADHD students as inference. Verifier 2026-12-08: abstract re-read via ERIC EJ623234; removed a claim that described later reviews (x-01, x-17), because Sutherland & Wehby 2001 cannot say what later reviews say; removed the unverified phrases \"in special classes\" and \"small\".",
+    "verified": true
+  },
+  {
+    "id": "t07-canon-004",
+    "canon_index": 20,
+    "team": "t07",
+    "title": "Intensive Intervention Practice Guide: Increasing Opportunities to Respond as an Intensive Intervention, Martin, Sargent, Van Camp & Wright, U.S. Department of Education OSEP, 2018",
+    "url": "https://files.eric.ed.gov/fulltext/ED591076.pdf",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "evidence-based",
+    "claims": [
+      "The guide defines opportunities to respond (OTR) as \"behaviors that require student responses and are usually followed by feedback\" (p. 4); a complete OTR has three parts: a prompt, a student response, and feedback.",
+      "The guide states that \"research has not identified the optimal rate of OTR teachers should provide during different types of instruction\" (p. 8), and lists the optimal rate, and whether it differs by content, among its open questions.",
+      "Response cards and choral responding are presented as practical, low-preparation ways to raise whole-class OTR; in its first-grade phonics example students get about 5 to 10 seconds to choose an answer and then all show it on the teacher's cue (p. 5).",
+      "Teachers can self-monitor their own OTR rate by audio-recording a lesson of at least 15 minutes, coding a 5-minute sample, and graphing the rate weekly (p. 7)."
+    ],
+    "notes": "Martin, Sargent, Van Camp & Wright (2018), Spring 2018, Intensive Intervention Practice Guide, OSEP, U.S. Department of Education (public domain); read in full via the ERIC copy ED591076 (HTTP 200). Authors from Vanderbilt and Virginia Commonwealth University. A short, non-systematic practice summary that relies on MacSuga-Gage & Simonsen 2015 (x-01) and individual studies; it itself notes a gap in knowledge about the size of effects. Population: students with disabilities and students needing Tier 1-2 support, in whole-class, small-group or individual settings; NOT specific to autism or ADHD. Refresh due because it is an OSEP product. Verifier 2026-12-08: full PDF read (11 pages); all quotes and page numbers (p. 4, 5, 7, 8) confirmed. Team inference, not stated in the guide: any per-minute target (for example the 3 OTR per minute goal in its Sutherland, Alder & Gunter example, pp. 7-8) should be treated as a working benchmark rather than a research-established threshold.",
+    "verified": true
+  },
+  {
+    "id": "t07-canon-005",
+    "canon_index": 21,
+    "team": "t07",
+    "title": "Principles of Instruction: Research-Based Strategies That All Teachers Should Know, Rosenshine, American Educator 36(1), 2012",
+    "url": "https://www.aft.org/ae/spring2012/rosenshine",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Rosenshine presents 10 principles drawn from three sources: cognitive science, studies of master teachers (teachers whose classrooms made the highest achievement gains), and research on cognitive supports such as thinking aloud, scaffolds and models (p. 12).",
+      "Present new material in small steps with student practice after each step because working memory is small; in one math study the most effective teachers spent about 23 minutes of a 40-minute period presenting, demonstrating, questioning and working examples, versus 11 minutes for the least effective teachers (pp. 13-14).",
+      "To check every student's understanding, have all students respond (tell a neighbor, write on a card and hold it up, and similar); the article notes that \"all students needed to start together, on a signal\" or only the faster students answered (pp. 14-15).",
+      "In fourth-grade math, 82 percent of answers were correct in the most successful teachers' classrooms versus 73 percent in the least successful; the article says \"the optimal success rate for fostering student achievement appears to be about 80 percent\" (p. 17)."
+    ],
+    "notes": "Rosenshine, 'Principles of Instruction', American Educator 36(1), Spring 2012, pp. 12-19 and 39 (adapted from his 2010 UNESCO-IBE booklet; ERIC EJ971753 and ED540761). I read pp. 12-17 in the AFT issue PDF; the article page itself is HTTP 200. Not a systematic review: a synthesis of process-product studies of teachers, cognitive-science findings, and cognitive-support research, mostly from general-education classrooms and older studies. The article does not discuss autistic or ADHD students. Sound as a design heuristic; do not cite as controlled evidence that each principle works for these populations. The 80% success figure is described as 'appears', not a tested threshold.",
+    "verified": true
+  },
+  {
+    "id": "t07-canon-006",
+    "canon_index": 21,
+    "team": "t07",
+    "title": "Explicit Instruction: Effective and Efficient Teaching, Archer & Hughes, Guilford Press, 2011",
+    "url": "https://www.guilford.com/books/Explicit-Instruction/Archer-Hughes/9781609180416",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Chapter 1 lists 16 instructional elements of explicit instruction and groups them into six teaching functions: review, presentation, guided practice, corrections and feedback, independent practice, and weekly and monthly reviews.",
+      "Element 11 is to require frequent responses (oral, written or action) to keep students active and attentive; element 14 is a brisk pace, described as \"neither so slow that students get bored nor so quick that they can't keep up\" (ch. 1, Figure 1.1).",
+      "The authors stress that the elements are not a rigid recipe: \"not all students need the same amount of explicitness or support\" (ch. 1), so support is adjusted to the task and the learner.",
+      "Chapter 1 supports the approach with general-education teacher-effects research (Brophy & Good 1986) and Project Follow Through, and says Direct Instruction includes most explicit-instruction elements but is distinguished by its emphasis on curriculum design."
+    ],
+    "notes": "Archer & Hughes, 2011, Guilford Press, 290 pp (hardcover 9781462533602, paperback 9781609180416; Guilford catalog page opened, HTTP 200). I read the publisher's free Chapter 1 excerpt (guilford.com/excerpts/archer_ch1.pdf) and the catalog description, NOT the whole book. The authors say their research summary is not exhaustive (\"Our intent is not to present an exhaustive review of all published studies\", ch. 1). Authors' own book, so primary for what the model is, but the effectiveness case is a selective summary; the independent evidence is in Stockard et al. 2018 (x-13), Gersten et al. 2009 (canon 066 second source), and the Nelson et al. 2022 synthesis (canon 022). Population: general and special education, all grades; no study-level data here on high-ability autistic or ADHD students.",
+    "verified": true
+  },
+  {
+    "id": "t07-canon-007",
+    "canon_index": 21,
+    "team": "t07",
+    "title": "Explicit instruction: Historical and contemporary contexts, Hughes, Morris, Therrien & Benson, Learning Disabilities Research & Practice 32(3), 2017",
+    "url": "https://doi.org/10.1111/ldrp.12142",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The abstract states that \"Explicit instruction is not a unitary intervention, but can be a combination of over a dozen teaching behaviors or components used to design and deliver instruction.\"",
+      "Paraphrase: the authors say this multicomponent nature likely explains why definitions of explicit instruction vary across journals and books, and they set out to define the term more precisely.",
+      "Paraphrase: the article traces explicit instruction back to earlier programs such as Direct Instruction and summarizes its effectiveness, especially for students with learning disabilities."
+    ],
+    "notes": "Hughes, Morris, Therrien & Benson, 2017, LDRP 32(3), 140-148, DOI 10.1111/ldrp.12142 (Crossref confirmed; DOI returns HTTP 403 to scripts; ERIC EJ1150825 HTTP 200). Abstract only. A definitional and historical overview, not a new test; tagged practitioner. Population emphasis is students with learning disabilities, not autism or ADHD. Useful because it warns that 'explicit instruction' is a bundle, so a classroom that uses one element (for example, just modeling) is not testing the whole package.",
+    "verified": true
+  },
+  {
+    "id": "t07-canon-008",
+    "canon_index": 22,
+    "team": "t07",
+    "title": "High-Leverage Practices for Students with Disabilities (22 HLPs, four domains), Council for Exceptional Children and CEEDAR Center, website, second edition (HLP 2.0)",
+    "url": "https://highleveragepractices.org/",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "CEC, in partnership with the CEEDAR Center, publishes 22 high-leverage practices organized into four domains: Collaboration; Data-Driven Planning; Instruction in Behavior and Academics; and Intensify and Intervene as Needed.",
+      "The site says the special-education HLPs were first introduced in 2017 by team leads James McLeskey and Mary-Dean Barringer and colleagues, and links a second edition of the book (HLP 2.0).",
+      "The site states \"HLPs are meant for ALL educators to support all students\", on the reasoning that students with disabilities are in nearly every general education classroom.",
+      "The site's HLP pages label HLPs 15-18 as the Instruction HLPs: HLP 15 (provide scaffolded supports), HLP 16 (use explicit instruction), HLP 17 (use flexible groupings) and HLP 18 (use strategies to promote active student engagement)."
+    ],
+    "notes": "Site opened (HTTP 200, footer date August 2026). HLPs are a field-consensus framework of practices, not a single evidence-graded guideline; tagged practitioner. The strength of the research base differs by HLP (see HLP 16, HLP 18 entries and Nelson et al. 2022). Population: students with disabilities of all kinds, K-12; not specific to autism or ADHD. Domain names on this 2026 site were read directly; I did not verify how the 2017 book named its domains. Verifier 2026-12-08: home page and HLP 15/16/18 pages re-read (HTTP 200). Team judgment, not stated on the site: HLPs 16 and 18 are the ones most relevant to attention and engagement. The home page names the four domains Collaboration, Data-Driven Planning, Instruction in Behavior and Academics, and Intensify and Intervene as Needed; the HLP 16 and 18 pages label HLPs 15-18 \"(Instruction)\" and the HLP 16 page text calls HLP 15 \"Use Scaffolding\" while the HLP 15 page title is \"Provide Scaffolded Supports\".",
+    "verified": true
+  },
+  {
+    "id": "t07-canon-009",
+    "canon_index": 22,
+    "team": "t07",
+    "title": "HLP 16: Use Explicit Instruction, Council for Exceptional Children and CEEDAR Center, High-Leverage Practices website",
+    "url": "https://highleveragepractices.org/hlp-16-use-explicit-instruction",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "HLP 16 describes explicit instruction as explaining concepts by highlighting essential content, anticipating common misconceptions, and choosing examples, non-examples and language strategically; modeling and scaffolding processes; and giving supported and independent practice with feedback so skills are learned, maintained and generalized.",
+      "The page states \"Explicit instruction is one of the most well-researched practices in special education.\"",
+      "The page reports that a synthesis of special-education meta-analyses (Nelson et al., 2022) found 20 meta-analyses representing over 500 studies of explicit instruction, covering students with specific learning disability, autism, emotional disturbance and intellectual disability, with 72% of studies showing large positive effects and 19% moderate positive effects.",
+      "The page notes that total-group participation techniques such as response cards or individual whiteboards \"allows students to respond actively and individually without added pressure\", because some students feel anxious reading or performing in front of a large group."
+    ],
+    "notes": "Page opened and read in full (HTTP 200; footer date August 2026). The 72%/19% figures are the HLP page's summary of Nelson et al. 2022 (see t07-canon-011), counted by study, not pooled effect sizes; I saw only the abstract of Nelson et al. and could not verify the percentages. The meta-analyses cover many disability groups and content areas; there is no result specific to high-ability autistic or ADHD students in K-8 general education. The HLP 16 page text cites Hughes (2011) among others; Archer & Hughes (2011) and Hughes et al. (2017) are cited on the HLP 18 page (canon 021). Verifier 2026-12-08: page re-read; all quotes and the 20 meta-analyses / 500+ studies / 72% / 19% figures confirmed as the HLP page states them (Nelson et al. full text not available to me).",
+    "verified": true
+  },
+  {
+    "id": "t07-canon-010",
+    "canon_index": 22,
+    "team": "t07",
+    "title": "HLP 18: Use Strategies to Promote Active Student Engagement, Council for Exceptional Children and CEEDAR Center, High-Leverage Practices website",
+    "url": "https://highleveragepractices.org/hlp-18-use-strategies-promote-active-student-engagement",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "The page says that for HLP 18 \"its unique effectiveness is difficult to detangle from other practices and curriculum teachers are using\", because engagement strategies are always delivered together with a curriculum and a pedagogy.",
+      "The page says \"Educators who use explicit instruction have a leg up for fostering student engagement\" because explicit instruction builds in regular opportunities to respond and feedback.",
+      "The page notes that \"OTRs can be oral, gestural, in writing, teacher-led, peer-led, and numerous other configurations\", and cites response-card studies and a response-card meta-analysis showing positive effects on achievement and behavior.",
+      "The page concludes there is good evidence for HLP 18 when it is paired with other HLPs and pedagogies, and that engagement rises when instructional settings, materials and supports (HLPs 13, 15 and 17) help students succeed."
+    ],
+    "notes": "Page opened and read (HTTP 200; footer date August 2026). The HLP page itself concedes the evidence for 'engagement strategies' as a standalone practice is hard to isolate, which is why this entry is tagged practitioner even though the component practices (OTRs, response cards) have stronger support (x-01, x-04, x-31). Cited studies include response cards for students with intellectual disability and technology prompts; none is specific to autistic or ADHD students. The page also covers culturally inclusive pedagogy, not summarized here.",
+    "verified": true
+  },
+  {
+    "id": "t07-canon-011",
+    "canon_index": 22,
+    "team": "t07",
+    "title": "A systematic review of meta-analyses in special education: Exploring the evidence base for high-leverage practices, Nelson, Cook, Zarate, Powell, Maggin, Drake, Kiss, Ford, Sun & Espinas, Remedial and Special Education 43(5), 2022",
+    "url": "https://doi.org/10.1177/07419325211063491",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The authors reviewed meta-analyses to see what experimental evidence exists for the 22 high-leverage practices (HLPs) proposed by McLeskey and colleagues, for students with or at risk for disabilities.",
+      "They found the largest amount of meta-analytic evidence for intensive instruction, explicit instruction and social skills, and few meta-analyses on collaboration and assessment.",
+      "They report that the evidence was disproportionately distributed across disability categories, so some groups are better served by the research base than others."
+    ],
+    "notes": "Nelson et al., Remedial and Special Education 43(5), 344-358, online 2021-12-29, DOI 10.1177/07419325211063491 (Crossref confirmed; DOI returns HTTP 403 to scripts; ERIC EJ1350502 dates it 2022). Abstract only (ERIC); I could not open the full text, so the percentages quoted on the HLP 16 page are unverified here. This is the second source supporting canon 022 and the explicit-instruction claims in canon 021. It does not say which disability groups are over- or under-represented in the abstract; do not assume autism and ADHD are well covered.",
+    "verified": true
+  },
+  {
+    "id": "t07-canon-012",
+    "canon_index": 23,
+    "team": "t07",
+    "title": "Special Educational Needs in Mainstream Schools: Guidance Report, Davies & Henderson, Education Endowment Foundation, 2020",
+    "url": "https://dera.ioe.ac.uk/37846/1/EEF_Special_Educational_Needs_in_Mainstream_Schools_Guidance_Report.pdf",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "The report makes five recommendations: create a positive and supportive environment for all pupils without exception; build an ongoing, holistic understanding of pupils and their needs; ensure all pupils have access to high quality teaching; complement high quality teaching with carefully selected small-group and one-to-one interventions; and work effectively with teaching assistants.",
+      "Recommendation 3 emphasizes five teaching strategies for pupils with SEND: flexible grouping, cognitive and metacognitive strategies, explicit instruction, using technology, and scaffolding; the summary of recommendations states \"To a great extent, good teaching for pupils with SEND is good teaching for all.\" (Summary, Recommendation 3).",
+      "The report cautions that diagnostic labels give limited information for teaching decisions: \"diagnoses provide general, not specific, indicators for teaching and learning\" (Rec. 2), and recommends understanding each pupil's individual needs through an \"assess, plan, do, review\" approach (Summary, Recommendation 2).",
+      "On scaffolding, the report says that for a pupil with SEND the scaffold \"may be in place for longer\" to build confidence and competence before it is removed (Rec. 3)."
+    ],
+    "notes": "Davies & Henderson (Education Endowment Foundation, 2020); evidence review by CEDAR, University of Warwick (Cullen et al. 2020), pupils aged 5-16 in mainstream schools in England. I read the archived PDF in the Digital Education Resource Archive (DERA, UCL Institute of Education; record dera.ioe.ac.uk/id/eprint/37846 lists Davies, Kath and Henderson, Peter, EEF corp creator, 2020; HTTP 200; PDF metadata dated October 2020). The EEF page educationendowmentfoundation.org.uk/education-evidence/guidance-reports/send returned HTTP 403 to my fetch, so I did not open it. Scope: SEND broadly; the report says it does not \"focus on types of need or conditions\", so it contains no autism- or ADHD-specific findings. English law and terminology (SENCo, EHC plan); US teachers should read it as transferable teaching principles, not legal guidance. Guidance built on a focused (not exhaustive) evidence review; it states the five strategies have 'relatively strong evidence'. Verifier 2026-12-08: the live EEF page was re-tried by curl and by a separate web-fetch tool and returned HTTP 403 both times (also for the longer slug /special-educational-needs-in-mainstream-schools), so the DERA copy remains the URL; no workaround attempted. The archive is DERA, not the UK Government Web Archive. Quotes, the five recommendations, the five strategies, \"relatively strong evidence\", \"may be in place for longer\", and ages 5-16 / CEDAR Warwick review all confirmed in the PDF; the PDF names the report authors as Kath Davies and Peter Henderson.",
+    "verified": true
+  },
+  {
+    "id": "t07-canon-013",
+    "canon_index": 24,
+    "team": "t07",
+    "title": "CAST Universal Design for Learning Guidelines version 3.0, CAST, 2024",
+    "url": "https://udlguidelines.cast.org/",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "contested",
+    "claims": [
+      "CAST released UDL Guidelines 3.0 on July 30, 2024; the Guidelines are organized under Engagement (guidelines 7-9), Representation (guidelines 1-3) and Action & Expression (guidelines 4-6), with the stated goal of learner agency.",
+      "Engagement considerations closest to attention and persistence include 7.1 \"Optimize choice and autonomy\", 7.4 \"Address biases, threats, and distractions\" and 8.2 \"Optimize challenge and support\".",
+      "CAST states that \"UDL is based on scientific insights into how humans learn\" and describes the Guidelines as \"a living, dynamic tool\" updated from research and practitioner feedback (home page)."
+    ],
+    "notes": "Page opened and read (HTTP 200). CAST is the developer of UDL, so claims about its own evidence base are self-description and must be read next to independent critiques. Guidelines 3.0 was a 2024 revision that added attention to bias and exclusion; I did not read the per-consideration pages. Population: all learners; nothing specific to autism or ADHD, although consideration 7.4 (distractions) and choice and autonomy (7.1) overlap with attention supports. Tagged contested: popular and widely adopted, with real evidence on both sides about whether the guidelines raise outcomes. Verifier 2026-12-08: home page re-read; guideline numbering, consideration names and quotes confirmed. Team synthesis, not CAST's statement (moved out of the claims): the Guidelines are a design framework of considerations rather than a tested intervention, and independent reviews (Capp 2017, Boysen 2024, Ok et al. 2017, Almeqdad et al. 2023: x-05, x-06, x-22, x-23) find the outcome evidence limited or mixed.",
+    "verified": true
+  },
+  {
+    "id": "t07-canon-014",
+    "canon_index": 24,
+    "team": "t07",
+    "title": "UDL Guidelines 3.0: Research Evidence page, CAST, 2024",
+    "url": "https://udlguidelines.cast.org/more/research-evidence/",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "contested",
+    "claims": [
+      "CAST says the research supporting UDL falls into three categories: foundational research on UDL, research on the three UDL principles, and research used to develop the guidelines and considerations.",
+      "CAST states \"The research basis for the general principles of UDL is grounded in modern neuroscience\" and \"UDL is based upon the most widely replicated finding in educational research: learners are highly variable.\"",
+      "For Guidelines 3.0 CAST says it expanded the foundational research to include disability studies, inclusive education and asset-based pedagogies, and that earlier versions drew on literature that \"was primarily quantitative research and focused in K-12 environments\".",
+      "Paraphrase: the overview page directs readers to the Research link on each individual Consideration's page for the specific evidence behind it."
+    ],
+    "notes": "Page opened and read in the overview (HTTP 200); I did not open the per-consideration research pages. This is CAST describing its own evidence base. Boysen (2024, x-06) audited a sample of the studies CAST cites and judged them to provide little support for the guideline claims; I have not independently audited the per-consideration lists. The 'replicated finding' that learners vary is not evidence that multiple means of presentation raise achievement. Not specific to autism or ADHD. Verifier 2026-12-08: page re-read; the three quotes and the \"primarily quantitative research and focused in K-12 environments\" wording are verbatim from the Research Evidence page. Team observation, not CAST's: the overview page itself presents no outcome trials showing that students learn more when teachers follow the Guidelines; per-consideration pages were not audited.",
+    "verified": true
+  },
+  {
+    "id": "t07-canon-015",
+    "canon_index": 65,
+    "team": "t07",
+    "title": "Self-Regulated Strategy Development, WWC Intervention Report (Students With a Specific Learning Disability), What Works Clearinghouse, IES, November 2017",
+    "url": "https://ies.ed.gov/ncee/WWC/Docs/InterventionReports/wwc_srsd_111417.pdf",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "The WWC found 10 SRSD studies that met its pilot single-case standards with reservations (43 children ages 7 to 16 with a specific learning disability); no group-design study met WWC standards.",
+      "Based on single-case evidence only, the WWC rated SRSD as having \"potentially positive effects\" on writing achievement (9 studies, 3 research teams, 37 cases; 88% of 17 single-case experiments showed a positive effect and none a negative effect); math evidence did not reach the threshold for a rating.",
+      "The report describes SRSD as a six-stage process (develop background knowledge, discuss it, model it, memorize it, support it, independent performance) that teaches strategies plus self-regulation skills such as goal-setting and self-monitoring, usable in grades 2 through 12 individually, in small groups or with a whole class.",
+      "Lessons generally occur at least three times a week and usually last 20 to 60 minutes (p. 3); materials are free through thinkSRSD, a set of practices rather than a purchased product."
+    ],
+    "notes": "WWC Intervention Report, November 2017 (Students With a Specific Learning Disability protocol v3.0). I read the report text through the ERIC-hosted copy (ED577336) and confirmed the official ies.ed.gov PDF URL resolves (HTTP 200, same title and date). Population: students with a specific learning disability, not autistic or ADHD students; autism and ADHD SRSD studies exist (see x-10, x-11, x-24) but were outside this report's protocol. The rating rests on single-case designs only, and 'potentially positive' is the WWC's weaker positive category. Several of the rated studies were authored by the SRSD developers (for example Graham & Harris 1989; Danoff, Harris & Graham 1993; Sexton, Harris & Graham 1998, from the report's study list). Refresh due because WWC may update ratings.",
+    "verified": true
+  },
+  {
+    "id": "t07-canon-016",
+    "canon_index": 65,
+    "team": "t07",
+    "title": "A meta-analysis of writing instruction for students in the elementary grades, Graham, McKeown, Kiuhara & Harris, Journal of Educational Psychology 104(4), 2012",
+    "url": "https://doi.org/10.1037/a0029185",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The meta-analysis located 115 documents of true and quasi-experiments on writing instruction for elementary-grade students and computed average weighted effect sizes for 13 writing interventions.",
+      "Explicitly teaching writing processes, skills or knowledge produced significant effects: strategy instruction (ES = 1.02), adding self-regulation to strategy instruction (ES = 0.50), text structure instruction (0.59), creativity/imagery instruction (0.70), and teaching transcription skills (0.55); grammar instruction did not.",
+      "Moderator analyses reported that the self-regulated strategy development model improved how well students wrote (ES = 1.17), compared with 0.40 for the process approach to writing instruction.",
+      "Scaffolding-type supports such as peer assistance when writing (0.89), product goals (0.76) and prewriting activities (0.54) also produced significant effects."
+    ],
+    "notes": "Graham, McKeown, Kiuhara & Harris, J. Educational Psychology 104(4), 879-896, DOI 10.1037/a0029185 (Crossref confirmed; DOI returns HTTP 403 to scripts; ERIC EJ994038). Abstract only. A published correction exists (DOI 10.1037/a0029939); I did not open it, so the numbers are as given in the original abstract. Population: general elementary students including struggling writers; NOT specific to autism or ADHD. Conflict-of-interest note: two co-authors (Graham, Harris) developed SRSD. The abstract does not say who delivered the instruction in the included studies. Verifier 2026-12-08: ERIC EJ994038 and OpenAlex abstracts agree with every number in the claims. The published correction (DOI 10.1037/a0029939, J. Educational Psychology 104(4), p. 896) could not be opened (APA returns HTTP 403 to scripted access; OpenAlex has no abstract for it), so what it corrects is unknown; confirm the effect sizes against the correction before quoting them.",
+    "verified": true
+  },
+  {
+    "id": "t07-canon-017",
+    "canon_index": 65,
+    "team": "t07",
+    "title": "Improving the writing, knowledge, and motivation of struggling young writers: Effects of self-regulated strategy development with and without peer support, Harris, Graham & Mason, American Educational Research Journal 43(2), 2006",
+    "url": "https://doi.org/10.3102/00028312043002295",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "SRSD had a positive impact on the writing performance and knowledge of struggling second-grade writers attending urban schools serving a high percentage of low-income families.",
+      "Compared with a Writers' Workshop condition, SRSD students were more knowledgeable about writing and wrote better in the two instructed genres (story and persuasive writing) and in two uninstructed genres (personal narrative and informative writing).",
+      "Adding a peer support component, aimed at maintenance and generalization, enhanced specific aspects of performance in both instructed and uninstructed genres."
+    ],
+    "notes": "Harris, Graham & Mason, AERJ 43(2), 295-340, DOI 10.3102/00028312043002295 (Crossref confirmed; DOI returns HTTP 403 to scripts; ERIC EJ746817). Abstract only; sample size, grouping method and whether teachers were researchers are NOT visible in the abstract. Single study by the SRSD developers, so practitioner. Population: second graders in urban schools identified as struggling writers; not autism or ADHD specific. Useful as a comparison against a widely used alternative (Writers' Workshop).",
+    "verified": true
+  },
+  {
+    "id": "t07-canon-018",
+    "canon_index": 65,
+    "team": "t07",
+    "title": "Self-regulated strategy development for students with writing difficulties, Mason, Harris & Graham, Theory Into Practice 50(1), 2011",
+    "url": "https://doi.org/10.1080/00405841.2011.534922",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The authors describe SRSD as explicit, interactive, scaffolded development of powerful composing strategies plus strategies for self-regulating the writing process.",
+      "The abstract states SRSD \"has had significant and meaningful effects among students with learning disabilities (LD) in both elementary and secondary settings\", and says promising recent findings for students with ADHD are highlighted.",
+      "The article gives examples of SRSD instruction for planning, composing and revision and offers tips for classroom implementation."
+    ],
+    "notes": "Mason, Harris & Graham, Theory Into Practice 50(1), 20-27, DOI 10.1080/00405841.2011.534922 (Crossref confirmed; DOI returns HTTP 403 to scripts; ERIC EJ937321 HTTP 200). Abstract only. Teacher-facing overview written by the model's developers, so practitioner; it is the bridge between the SRSD research (WWC report, Graham 2012) and gen-ed classroom practice. ADHD findings point to Reid & Lienemann 2006 and Lienemann & Reid 2008 (see x-11); autism is not mentioned in the abstract.",
+    "verified": true
+  },
+  {
+    "id": "t07-canon-019",
+    "canon_index": 66,
+    "team": "t07",
+    "title": "Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades (WWC 2021006), Fuchs et al., What Works Clearinghouse practice guide, IES, March 2021",
+    "url": "https://ies.ed.gov/ncee/WWC/PracticeGuide/26",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "The guide makes six recommendations, each rated by the WWC and panel as having a strong level of evidence: systematic instruction; clear mathematical language; concrete and semi-concrete representations; number lines; deliberate instruction on word problems; and regular timed activities as one way to build fluency.",
+      "The systematic-instruction recommendation rests on 43 studies: 32 met WWC group design standards without reservations (RCTs with low attrition) and 11 met them with reservations, with samples totaling 6,990 students in 490 schools (Appendix C).",
+      "The guide is for interventions in grades K-6 delivered 1:1, in small groups or in larger groups to students with or at risk for math disabilities; class-wide general mathematics classes were excluded from the evidence review.",
+      "The guide says its users work with \"students with or at risk for mathematics disabilities who may also have reading, language, attention, behavior, working memory, or processing-speed difficulties\" (p. 3), and states topics such as \"progress monitoring, screening, and motivation, though important, are not included in this guide\" (p. 1)."
+    ],
+    "notes": "WWC 2021006, March 2021, panel chair Lynn S. Fuchs; I opened the WWC page (HTTP 200) and read the full PDF (ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC2021006-Math-PG.pdf). Population: students with or at risk for math disabilities in K-6, mostly in intervention settings, NOT whole-class gen-ed instruction, and not autism- or ADHD-specific (attention difficulties are named only as co-occurring needs). Grades 7-8 are not covered by this update. Explicit instruction is embedded in the 'systematic instruction' recommendation. Gen-ed teachers can borrow the practices, but the evidence is for intervention groups. Verifier 2026-12-08: PDF re-read; Table 1 shows all six recommendations at the Strong level; the 43 / 32 / 11 studies and 6,990 students in 490 schools are in Appendix C; the first quote is on p. 3 and the second on p. 1 of the Introduction.",
+    "verified": true
+  },
+  {
+    "id": "t07-canon-020",
+    "canon_index": 66,
+    "team": "t07",
+    "title": "Mathematics instruction for students with learning disabilities: A meta-analysis of instructional components, Gersten, Chard, Jayanthi, Baker, Morphy & Flojo, Review of Educational Research 79(3), 2009",
+    "url": "https://doi.org/10.3102/0034654309334431",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The meta-analysis synthesized 42 randomized and quasi-experimental interventions on instructional approaches for the mathematics proficiency of students with learning disabilities.",
+      "All instructional components produced significant mean effects (ranging from 0.21 to 1.56) except student feedback with goal-setting and peer-assisted learning within a class.",
+      "Two components gave practically and statistically important increases in effect size in the conditional analyses: teaching students to use heuristics and explicit instruction."
+    ],
+    "notes": "Gersten et al., RER 79(3), 1202-1242, DOI 10.3102/0034654309334431 (Crossref confirmed; DOI returns HTTP 403 to scripts; ERIC EJ879421). Abstract only. Population: students with learning disabilities in math, not autism or ADHD. Second source for the explicit-instruction claims in canon 066 and 021. Note the tension: peer-assisted learning within a class was NOT significant here for math achievement, while classwide peer tutoring improved engagement for autistic and ADHD students in x-19 and x-20; different outcomes and populations.",
+    "verified": true
+  }
+]

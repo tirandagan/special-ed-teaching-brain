@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "special-ed-teaching-brain"
+version = "0.1.0"
+description = "Special Ed Teaching Brain Obsidian brain template and script layer."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+authors = [{name = "Tiran Dagan"}]
+dependencies = []
+
+[project.scripts]
+special-ed-teaching-brain = "special_ed_teaching_brain.cli:main"
+
+[tool.setuptools]
+packages = ["special_ed_teaching_brain"]

@@ -1,0 +1,34 @@
+{
+  "created_at": "2026-12-08T22:48:23+00:00",
+  "gates": {
+    "demo-verified": {
+      "note": "demo-verified gate evaluated from audit status researched",
+      "passed": true,
+      "updated_at": "2026-12-08T22:48:24+00:00"
+    },
+    "domain-adapted": {
+      "note": "domain-adapted gate evaluated from audit status researched",
+      "passed": false,
+      "updated_at": "2026-12-08T22:48:27+00:00"
+    },
+    "market-ready": {
+      "note": "market-ready gate evaluated from audit status researched",
+      "passed": false,
+      "updated_at": "2026-12-08T22:48:27+00:00"
+    }
+  },
+  "goal": "Coordinate Brainstein release work across specialized stages.",
+  "results_dir": "results",
+  "roles": [
+    "spec-architect",
+    "research-scout",
+    "adapter-architect",
+    "demo-verifier",
+    "release-gatekeeper"
+  ],
+  "run_id": "20261208224823",
+  "schema": "brainstein.orchestration.v1",
+  "status": "ready",
+  "tasks_dir": "tasks",
+  "updated_at": "2026-12-08T22:48:27+00:00"
+}

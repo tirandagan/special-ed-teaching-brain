@@ -1,0 +1,36 @@
+{
+  "allowed_actions": [
+    "design schemas",
+    "map importers or declarative evals",
+    "define synthesis and report modules"
+  ],
+  "blockers": [
+    "missing importer or declarative eval suite",
+    "missing synthesis module",
+    "missing report renderer"
+  ],
+  "evidence_paths": [
+    "references/adapter-manifest.json",
+    "scripts/",
+    "tests/eval_suite.json"
+  ],
+  "forbidden_actions": [
+    "call generic scripts domain-adapted",
+    "ignore fixtures or tests"
+  ],
+  "gates": [
+    "domain adapters or declarative evals pass"
+  ],
+  "inputs": [
+    "references/adapter-plan.md",
+    "references/adapter-manifest.json",
+    "tests/eval_suite.json"
+  ],
+  "mission": "Design domain adapter manifests or declarative eval suites, role scripts, and integration boundaries.",
+  "next_handoff": "vault-architect",
+  "outputs": [
+    "adapter backlog",
+    "manifest or eval suite updates"
+  ],
+  "role": "adapter-architect"
+}

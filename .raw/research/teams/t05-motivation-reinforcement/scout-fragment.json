@@ -1,0 +1,445 @@
+[
+  {
+    "id": "t05-canon-008",
+    "canon_index": 8,
+    "team": "t05",
+    "title": "A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation, Deci, Koestner & Ryan, Psychological Bulletin 125(6), 627-668, 1999",
+    "url": "https://doi.org/10.1037/0033-2909.125.6.627",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "In a meta-analysis of 128 studies (from 94 published articles and 19 dissertations) whose primary analyses excluded tasks defined as uninteresting, expected tangible rewards promised for doing the task, for finishing it, or for doing it well each significantly lowered later free-choice engagement with the task once the reward was removed (d = -0.40, -0.36 and -0.28), as did \"all rewards, all tangible rewards, and all expected rewards\" (abstract; Method, Inclusion Criteria and Coding).",
+      "Two reward conditions did not undermine free-choice behavior on interesting tasks: unexpected tangible rewards (9 studies, d = 0.01) and task-noncontingent rewards, which are given for something other than doing the task (7 studies, d = -0.14, not significant) (Results). Tangible rewards on tasks defined as uninteresting showed no significant undermining (d = 0.18, 95% CI -0.03 to 0.39), whereas the same tangible rewards on interesting tasks did (d = -0.68; 11 studies with a free-choice measure) (Supplemental analyses, \"Interesting Versus Boring Tasks\", Table 8).",
+      "Performance-contingent rewards that signaled less than the maximum (participants got less than the top reward) showed larger undermining of free-choice motivation than any other reward group the authors examined (d = -0.88 after one outlier study was dropped, d = -0.80 with it) (Results; Discussion); the authors note that in real settings a substantial share of people receive less than maximal rewards, so a classroom reward scheme in which some students miss the criterion is the analogue (my reading).",
+      "Positive feedback (verbal reward) enhanced free-choice behavior (d = 0.33) and self-reported interest (d = 0.31) overall (abstract), but for children (7 studies) the free-choice effect was not significant (d = 0.11, versus d = 0.43 for 14 college-student effects) (Results, verbal rewards). In a supplemental analysis of 4 studies, positive feedback delivered in a controlling way lowered intrinsic motivation relative to feedback delivered informationally (d = -0.78) (Supplemental analyses, \"Informational Versus Controlling Verbal Rewards\").",
+      "Tangible rewards were more detrimental for children (free-choice d = -0.39, 57 studies) than for college students (d = -0.27, 38 studies), and the authors write that \"such rewards must be used extraordinarily carefully with children in schools, homes, and elsewhere so as not to negatively affect their intrinsic motivation\" (Discussion)."
+    ],
+    "notes": "Authors: Edward L. Deci, Richard Koestner, Richard M. Ryan. Psychological Bulletin 125(6), 627-668, November 1999; DOI 10.1037/0033-2909.125.6.627; PMID 10589297. DESIGN: meta-analysis of 128 studies (94 published articles and 19 dissertations); outcomes are free-choice time with the task after rewards are removed (101 studies) and self-reported interest (84 studies). POPULATION/AGE: college students and children (most children were preschool or elementary; 6 studies used high school students); NOT autism, ADHD or intellectual-disability samples (no disability-specific analysis seen). SETTING: mostly short laboratory or lab-like experiments, not whole-class instruction; the outcome is interest in a task, not achievement or classroom behavior. BOUNDARY CONDITIONS (checked in the full text): the primary analyses excluded tasks defined as uninteresting, so the headline undermining effects are for already-interesting tasks; undermining was found for expected tangible rewards (engagement-, completion- and performance-contingent) but not for unexpected tangible rewards or task-noncontingent rewards; on uninteresting tasks tangible rewards showed no significant undermining; verbal rewards enhanced motivation for college students but not significantly for children, and controlling delivery undermined; expected tangible rewards hurt children more than college students. CONTESTED: Cameron & Pierce (1994; t05-canon-108), Eisenberger & Cameron (1996) and Cameron, Banko & Pierce (2001; t05-x-01) reach a more benign overall conclusion; Deci et al. say those analyses collapsed interesting and dull tasks without moderator analysis (Discussion, 'Relation to previous meta-analyses') and replied again in 2001 (t05-x-02). The authors are SDT proponents. SOURCE COPY: I read the full text from a University of Washington-hosted Ovid printout (an unofficial copy with no journal page numbers, so locations are by section) and the Europe PMC/PubMed abstract; the abstract says '128 studies' (the title says 'experiments'). [t05 verifier, 2026-12-08] Full text re-read; every number and quote above re-checked.",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-108",
+    "canon_index": 8,
+    "team": "t05",
+    "title": "Reinforcement, reward, and intrinsic motivation: A meta-analysis, Cameron & Pierce, Review of Educational Research 64(3), 363-423, 1994",
+    "url": "https://doi.org/10.3102/00346543064003363",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Cameron and Pierce's main meta-analysis included 96 experimental studies that used between-groups designs to compare rewarded subjects with nonrewarded controls on four measures of intrinsic motivation, and reports that \"overall, reward does not decrease intrinsic motivation\" (abstract).",
+      "\"When interaction effects are examined, findings show that verbal praise produces an increase in intrinsic motivation.\" (abstract)",
+      "\"The only negative effect appears when expected tangible rewards are given to individuals simply for doing a task.\" (abstract); the authors call it a \"minimal negative effect on intrinsic motivation as measured by time spent on task following the removal of reward\" (abstract), so the boundary condition is expected, tangible, task-contingent rewards, measured by time on the task after the reward ended.",
+      "A second analysis of five within-subject studies is reported to \"suggest that reinforcement does not harm an individual’s intrinsic motivation\" (abstract)."
+    ],
+    "notes": "Authors: Judy Cameron, W. David Pierce (University of Alberta, per Crossref). Review of Educational Research 64(3), 363-423, Fall 1994; DOI 10.3102/00346543064003363; ERIC EJ495731. VERIFICATION LEVEL: ABSTRACT ONLY. The abstract was read in the Crossref record (publisher-deposited) and the ERIC description; the Sage publisher page returned HTTP 403 to scripted access and I did not work around it, so the full text, effect sizes and the coding of task interest were not seen. DESIGN: meta-analysis (96 between-groups experiments plus 5 within-subject studies). POPULATION: mixed child and adult experimental samples (not stated in the abstract); no autism or ADHD samples seen. CONTESTED: Deci, Koestner & Ryan (1999, 2001; t05-canon-008, t05-x-02) argue the Cameron/Eisenberger analyses collapsed interesting and dull tasks and made procedural errors, and that tangible rewards substantially undermine; Cameron & Pierce answered in 1996 (t05-canon-208) and Cameron, Banko & Pierce (2001; t05-x-01) re-analyzed. Two earlier claims in this entry (what Deci et al. said about the 1994 article) were removed because they describe other sources; they are documented first-hand in t05-canon-008 and t05-x-02. [t05 verifier, 2026-12-08] Abstract-level verification only (see VERIFICATION LEVEL).",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-208",
+    "canon_index": 8,
+    "team": "t05",
+    "title": "The debate about rewards and intrinsic motivation: Protests and accusations do not alter the results, Cameron & Pierce, Review of Educational Research 66(1), 39-51, 1996",
+    "url": "https://doi.org/10.3102/00346543066001039",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "\"The only negative effect of reward occurs under a highly restricted set of conditions, circumstances that are easily avoided.\" (abstract, p. 39).",
+      "Paraphrase: the authors say a slight negative effect can be expected when a teacher offers a tangible reward without regard to students' level of performance (students keep liking the work but may spend slightly less free time on it), and that this is avoided by rewarding successful problem solution, completion of work, or attaining specified performance levels (pp. 39-40).",
+      "Paraphrase: replying to Lepper et al., Ryan and Deci and Kohn, they argue that adding moderators such as initial task interest would only restrict the negative effect further; they accept that, if Lepper et al.'s three factorial studies are reliable, tangible expected noncontingent rewards are harmful only on more interesting tasks, but cite a conflicting study (Mynatt et al., 1978) (p. 48).",
+      "Paraphrase: they defend asking the 'overall effect' question because many educators, parents and administrators had adopted Kohn's (1993) position that rewards and incentive systems are harmful overall (pp. 40-41)."
+    ],
+    "notes": "Authors: Judy Cameron, W. David Pierce. Review of Educational Research 66(1), 39-51, Spring 1996; DOI 10.3102/00346543066001039. This is the original authors' defense of the 1994 meta-analysis against three commentaries in the same issue (Lepper, Keavney & Drake; Ryan & Deci; Kohn). I read the full text (JSTOR-formatted copy hosted at cortland.edu; OCR spacing is poor, so only clean passages are quoted). It is an advocacy-style reply, not new data; the population is the same mixed child/adult experimental literature as the 1994 meta-analysis (no autism or ADHD samples). Boundary conditions it names: reward expectancy, tangibility, whether the reward is tied to performance, task interest. CONTESTED: see t05-canon-008 and t05-x-02 for the reply from the other side. [t05 verifier, 2026-12-08] Full text re-read in the cortland.edu JSTOR copy: the abstract quote, the \"slight negative effect\" passage (pp. 39-40), the Mynatt et al. 1978 passage (p. 48) and the Kohn (1993) passage (pp. 40-41) all match.",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-308",
+    "canon_index": 8,
+    "team": "t05",
+    "title": "A quantitative review of overjustification effects in persons with intellectual and developmental disabilities, Levy, DeLeon, Martinez, Fernandez, Gage, Sigurdsson & Frank-Crawford, Journal of Applied Behavior Analysis 50(2), 206-221, 2017 (second source)",
+    "url": "https://doi.org/10.1002/jaba.359",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Across 65 data sets from people with intellectual and developmental disabilities, response levels in a second no-reinforcement phase were on average no different from levels in an initial no-reinforcement phase (\"the mean effect size did not differ from zero\") (abstract).",
+      "Looking only at the single no-reinforcement sessions immediately before and immediately after reinforcement, levels were higher after reinforcement, which is opposite to what the overjustification hypothesis predicts (abstract).",
+      "Outcomes consistent with overjustification were \"somewhat more likely\" when the target behavior was already occurring at relatively high levels before reinforcement (abstract)."
+    ],
+    "notes": "Authors: Levy A, DeLeon IG, Martinez CK, Fernandez N, Gage NA, Sigurdsson SO, Frank-Crawford MA. J Appl Behav Anal 50(2), 206-221 (Epub 2016); DOI 10.1002/jaba.359; PMID 27739068; PMCID PMC5386788. I read the abstract (PubMed/Europe PMC, Crossref) and the limitations paragraph of the PMC full text. DATA SOURCE: the data sets came from reinforcer-assessment studies found by searching behavior-analytic journals for 1994-2014; the authors caution that arbitrary responses can produce low initial no-reinforcement levels, which may have affected results (PMC full text, Discussion). DESIGN: quantitative review of 65 single-case-style data sets, comparing responding in no-reinforcement phases before and after a reinforcement phase. POPULATION: intellectual and developmental disabilities (clinic/applied behavior-analytic settings), NOT autistic students without intellectual disability, ADHD, or general-education K-8 classrooms, so it is a second source on boundary conditions rather than direct evidence for our students. The outcome is behavior in extinction-like sessions, not self-reported interest. Included as a behavior-analytic counterweight to the social-psychology meta-analyses; the 'already high-rate behavior' finding is the part most relevant to rewarding behavior a child already enjoys. [t05 verifier, 2026-12-08] Abstract re-read via Europe PMC (PMID 27739068) and Crossref; PMC page read for the limitations paragraph.",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-009",
+    "canon_index": 9,
+    "team": "t05",
+    "title": "Self-Determination Theory: Basic Psychological Needs in Motivation, Development, and Wellness, Ryan & Deci, Guilford Press, 2017",
+    "url": "https://www.guilford.com/books/Self-Determination-Theory/Ryan-Deci/9781462538966",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase of the publisher's description: the book is the theory's two co-developers' comprehensive statement of self-determination theory (SDT), covering its six mini-theories and the evidence behind them.",
+      "Paraphrase: it frames meeting versus thwarting the needs for competence, relatedness and autonomy as a driver of motivation, development and well-being across the lifespan.",
+      "Paraphrase: it includes chapters on applying SDT in education, health care, psychotherapy, sport and the workplace."
+    ],
+    "notes": "Authors: Richard M. Ryan, Edward L. Deci. Guilford Press, 2017 (paperback 2018), 756 pages; ISBNs listed on the publisher page: hardcover 9781462528769, paperback 9781462538966, e-book 9781462528776. I opened ONLY the publisher's description page and did not read the book, so these claims describe the book, not its findings. The classroom-relevant SDT claims in this ledger rest on t05-canon-109 (Ryan & Deci 2000, full text read) and t05-x-12 (Reeve & Cheon 2021, 51 autonomy-supportive teaching interventions). POPULATION: general lifespan theory; not specific to autism, ADHD, twice-exceptional or K-8 inclusion; applying SDT to those groups is mostly untested (one qualitative autistic-youth study is t05-canon-209). Tagged practitioner because it is a theory book by the theory's authors, who are also one side of the overjustification debate (t05-canon-008). [t05 verifier, 2026-12-08] Publisher page re-opened: description, three ISBNs, 756 pages and the education/health/psychotherapy/sport/workplace chapter list match; claims describe the book, not its findings.",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-109",
+    "canon_index": 9,
+    "team": "t05",
+    "title": "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being, Ryan & Deci, American Psychologist 55(1), 68-78, 2000 (second source)",
+    "url": "https://doi.org/10.1037/0003-066X.55.1.68",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "SDT postulates three innate psychological needs, \"competence, autonomy, and relatedness\", which when satisfied yield enhanced self-motivation and mental health and when thwarted lead to diminished motivation and well-being (abstract, p. 68).",
+      "Paraphrase (section \"Intrinsic Motivation\", p. 70): citing Deci, Koestner & Ryan (1999), the authors say expected tangible rewards made contingent on task performance reliably undermine intrinsic motivation, as do threats, deadlines, directives, pressured evaluations and imposed goals, whereas choice, acknowledgment of feelings and opportunities for self-direction enhance it.",
+      "Paraphrase (same section, p. 70): field studies cited show students of autonomy-supportive teachers (versus controlling ones) have more intrinsic motivation, curiosity and desire for challenge, and students taught in a controlling way learn less effectively, especially when learning needs conceptual or creative processing.",
+      "Boundary condition: \"people will be intrinsically motivated only for activities that hold intrinsic interest for them\" (section \"Intrinsic Motivation\", p. 71); for activities without such appeal \"the principles of CET do not apply\", so for uninteresting tasks the question becomes how students internalize the value of the task.",
+      "\"SDT proposes that extrinsic motivation can vary greatly in its relative autonomy\" (section \"Self-Regulation of Extrinsic Motivation\", pp. 70-71); the authors contrast a student who does homework because they grasp its value with one who does it only to obey a parent, both extrinsically motivated."
+    ],
+    "notes": "Authors: Richard M. Ryan, Edward L. Deci. American Psychologist 55(1), 68-78, January 2000; DOI 10.1037/0003-066X.55.1.68. I read the full text (PDF hosted on selfdeterminationtheory.org); page numbers (68 for the abstract, 70-71 for the quoted passages) were recovered from the journal pagination printed in the PDF; locations also give the section. DESIGN: theoretical and narrative review by the theory's authors, who also wrote the 1999 meta-analysis (not a neutral party in the overjustification debate, hence 'contested'). POPULATION: general (children through adults); examples from education, health, sport; not autism- or ADHD-specific. It is the best open statement that SDT does NOT say all extrinsic motivation is bad: the internalization continuum is the basis for 'balancing' incentives and autonomy, and is why uninteresting tasks need rationale and choice rather than only rewards. [t05 verifier, 2026-12-08] Full text (selfdeterminationtheory.org PDF) re-read; all four quotes verbatim.",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-209",
+    "canon_index": 9,
+    "team": "t05",
+    "title": "Attendance compulsory, motivation conditional: Autistic youth's psychological need support and satisfaction related to physical education: A qualitative investigation, Wong, Milbourn, Afsharnejad, Ntoumanis et al., Autism 30(7), 1704-1723, 2026 (second source)",
+    "url": "https://doi.org/10.1177/13623613261435412",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: researchers interviewed 26 Australian autistic youth aged 7 to 18 about mainstream physical education and analyzed their answers with SDT's three needs; coded responses were relatedness (k = 165), competence (k = 124) and autonomy (k = 76).",
+      "Paraphrase: extra responses about autistic differences were mapped to adjustment to external demands, predictability and affective experiences, and the authors report that these differences underpin whether basic psychological needs are satisfied or frustrated.",
+      "Paraphrase: the authors conclude that supporting autistic students' basic needs differs from supporting neurotypical peers and that the PE teacher is best positioned to build a need-supportive environment."
+    ],
+    "notes": "Authors: Wong M, Milbourn B, Afsharnejad B, Ntoumanis N, et al. Autism 30(7), 1704-1723, 2026; DOI 10.1177/13623613261435412 (metadata via Crossref; abstract via Semantic Scholar record; full text not opened). DESIGN: qualitative, deductive content analysis guided by SDT; N = 26. POPULATION: autistic youth 7-18 in Australia; intellectual-disability and ADHD status not stated in the abstract. SETTING: mainstream physical education, not academic classes; a single-subject-area study. Valuable as autistic self-report (lived experience) that SDT needs show up differently for autistic students (predictability, adjustment to demands), but it cannot show that any intervention works. Very recent, so unreplicated. [t05 verifier, 2026-12-08] Abstract re-read in the Crossref record (publisher-deposited); N = 26, ages 7-18, k = 165/124/76 and the conclusion match; full text not opened.",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-010",
+    "canon_index": 10,
+    "team": "t05",
+    "title": "Punished by Rewards: The Trouble with Gold Stars, Incentive Plans, A's, Praise, and Other Bribes, Alfie Kohn, Houghton Mifflin, 1993 (rev. 1999, 2018)",
+    "url": "https://alfiekohn.org/punished-rewards/",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Kohn's thesis, as stated on his page: \"manipulating people with incentives seems to work in the short run, it is a strategy that ultimately fails and even does lasting harm\", and \"Promising goodies to children for good behavior can never produce anything more than temporary obedience.\" (book description on author's page)",
+      "\"Even praise can become a verbal bribe that gets kids hooked on our approval.\" and \"Rewards and punishments are just two sides of the same coin\"; he argues for \"an alternative to both ways of controlling people\" (book description on author's page).",
+      "Paraphrase: the table of contents runs from \"The Case Against Rewards\" (including a chapter on the legacy of behaviorism and one titled \"The Praise Problem\") through \"Rewards in Practice\" (workplace, classroom, and behavior) to \"Beyond Rewards\"; the 1999 and 2018 editions have new afterwords (author's page)."
+    ],
+    "notes": "Author: Alfie Kohn. Punished by Rewards, Houghton Mifflin (Boston), 1993; 1999 and 2018 editions have new Afterwords (his essay, t05-canon-110, calls the 2018 edition the twenty-fifth anniversary edition). I opened the AUTHOR'S PAGE for the book, not the book, and the claims are limited to what that page says, so they describe Kohn's stated position, not whether the research supports it. TYPE: single-author trade argument; the page says it draws on 'hundreds of studies' without naming them. It is a widely read statement of the 'rewards undermine motivation' position, so teachers will meet it (my characterization; not on the page). POPULATION: general (parenting, school, work); NOT autism- or ADHD-specific, and the page does not address behavior-analytic supports for students who need explicit teaching of skills. CONTESTED: behavior analysts (e.g. Reitman 1998, t05-canon-210; Cameron & Pierce 1996, t05-canon-208) argue Kohn overgeneralizes; Deci et al. 1999 (t05-canon-008) support only the narrower claim that expected tangible rewards undermine interest in already-interesting tasks, especially for children, and found no significant undermining from unexpected rewards, task-noncontingent rewards or tangible rewards on uninteresting tasks. Neurodiversity note (my reading): Kohn's 'control' critique may be read alongside autistic-led critiques of compliance-focused behavior programs (see t02), though the page I read does not mention autism. [t05 verifier, 2026-12-08] Author page re-read; every quote verbatim on the page.",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-110",
+    "canon_index": 10,
+    "team": "t05",
+    "title": "Rewards Are Still Bad News (25 Years Later), Alfie Kohn, essay first published in The New York Times, October 28, 2018 (expanded version on alfiekohn.org)",
+    "url": "https://alfiekohn.org/?p=4173",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: Kohn argues that being rewarded for an activity tends to reduce interest in it, and that this holds across tasks, cultures, ages and genders.",
+      "Paraphrase: he argues that larger rewards and rewards conditional on performance do more damage, and that unexpected rewards are not a fix because people in real settings come to expect them.",
+      "Paraphrase: he cites a 2015 study of nine-year-olds in a low-income area of India (attendance rose during the reward period, then dropped, for some children below earlier levels) and a Harvard working paper following over 15,000 students in fourteen California districts (rewards had no effect or reduced attendance); I did not check either study.",
+      "\"rewards may also backfire when they’re offered for doing things that aren’t especially interesting\" (Kohn's reading of \"newer research\"), which directly disputes the Deci et al. (1999) finding that tangible rewards on uninteresting tasks did not significantly undermine interest.",
+      "Paraphrase: Kohn qualifies parts of his case: he hedges the pay-for-performance claim with \"to the best of my knowledge\", says earlier research on expected versus unexpected rewards is \"mixed\", and notes some surprise-reward findings come only from \"contrived, one-shot lab studies\"."
+    ],
+    "notes": "Author: Alfie Kohn. Per the page, first run in The New York Times on 28 Oct 2018 as 'Science Confirms It: People Are Not Pets'; this is a slightly expanded republication on his website tied to the 25th-anniversary edition of the book. TYPE: opinion essay by an advocate; his readings of the studies are his own and the studies he cites were NOT independently checked. TENSION: his claim that unexpected rewards are no fix conflicts with Deci, Koestner & Ryan (1999), who found unexpected and task-noncontingent rewards did not undermine free-choice motivation (t05-canon-008). POPULATION: general children and adults (school attendance, laundry workers); not autism/ADHD. Useful for what teachers are being told; not evidence. [t05 verifier, 2026-12-08] Full essay text re-read on alfiekohn.org (header says NEW YORK TIMES October 28, 2018; \"slightly expanded version\" of the article titled \"Science Confirms It: People Are Not Pets\"; refers to the twenty-fifth anniversary edition of the book).",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-210",
+    "canon_index": 10,
+    "team": "t05",
+    "title": "The real and imagined harmful effects of rewards: Implications for clinical practice, Reitman, Journal of Behavior Therapy and Experimental Psychiatry 29(2), 101-113, 1998 (counter-position)",
+    "url": "https://doi.org/10.1016/S0005-7916(98)00011-1",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: Reitman examines the claim, made by researchers and social critics, that behavioral interventions are fundamentally manipulative and damage creative, intrinsically motivated behavior, with concerns centered on the harmful effects of \"extrinsic\" rewards.",
+      "Paraphrase: he considers the behavior-therapy literature on \"natural\" versus \"arbitrary\" rewards and notes \"surprising convergences\" between the views of self-determination theorists and behavioral practitioners (abstract)."
+    ],
+    "notes": "Author: David Reitman (Louisiana State University at time of publication). J Behav Ther Exp Psychiatry 29(2), 101-113, June 1998; DOI 10.1016/S0005-7916(98)00011-1; PMID 9762587. I read the abstract only. TYPE: critique written from a behavior-therapy perspective; it appeared before Deci, Koestner & Ryan (1999) and refers to 'a recent meta-analysis' without naming it in the abstract. A companion review of Kohn's book by the same author exists (David Reitman, 'Punished by Misunderstanding: A Critical Evaluation of Kohn's Punished by Rewards and Its Implications for Behavioral Interventions with Children', The Behavior Analyst 21(1):143-157, April 1998, DOI 10.1007/bf03392789, PMC2731397; authorship, title and pages confirmed via Crossref); I could not read its text or abstract, so I make no claim about its arguments. POPULATION: clinical practice with children, not specific to autism or ADHD in the abstract. Included so the Kohn critique has a documented counter-position. [t05 verifier, 2026-12-08] Abstract re-read via Europe PMC (PMID 9762587).",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-018",
+    "canon_index": 18,
+    "team": "t05",
+    "title": "Evidence-based practices in classroom management: Considerations for research to practice, Simonsen, Fairbanks, Briesch, Myers & Sugai, Education and Treatment of Children 31(3), 351-380, 2008",
+    "url": "https://doi.org/10.1353/etc.0.0007",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "\"20 practices, in general, were identified as having sufficient evidence to be considered for classroom adoption\" by a systematic literature search (abstract); the practices are grouped into five critical features, including \"a continuum of strategies to acknowledge appropriate behavior\" (accepted manuscript p. 12), which pairs specific contingent praise with group contingencies, behavior contracts and token economies.",
+      "\"Praise, the simplest strategy reviewed, has perhaps the strongest evidence base.\" (section on acknowledging appropriate behavior, accepted manuscript p. 13); the review links contingent praise to gains in correct responses, work productivity, on-task behavior, attention and compliance (pp. 13-14).",
+      "\"Group contingencies and token economies have broad evidential support when used in classroom settings\" (accepted manuscript p. 14), and behavior improved when they were combined with taught rules, self-management, social skills training and active supervision (pp. 14-15); compare Maggin et al. 2011 (t05-x-04), which rates the single-case token-economy base as insufficient for \"best practice\" under WWC standards.",
+      "The authors note about 48% of the reviewed studies were published before 1987 (\"~ 48% of studies listed in Table 1 were published prior to 1987\") and call for research on \"the optimal ratio of positive to corrective consequences\" (future-research section, accepted manuscript p. 20), i.e. the review does not give a validated praise-to-correction ratio."
+    ],
+    "notes": "Authors: Brandi Simonsen, Sarah Fairbanks, Amy Briesch, Diane Myers, George Sugai (University of Connecticut). Education and Treatment of Children 31(3), 351-380, 2008; DOI 10.1353/etc.0.0007 (Crossref lists issue 1, Project MUSE lists issue 3; I use 3). The Project MUSE page blocked automated access, so I READ THE ACCEPTED MANUSCRIPT hosted at eastfordct.org, whose title is 'A review of evidence based practices in classroom management...' and whose page numbers (cited above) refer to that manuscript. DESIGN: the authors compiled recommended practices from ten classroom-management texts, grouped them into five categories, then searched the empirical literature for each; it is a systematic search and summary, not a meta-analysis of effect sizes. POPULATION/SETTING: general and special education classrooms across grade levels, many studies old; no autism- or ADHD-specific analysis seen. Practice-level guidance, not a trial. Praise and token claims should be read together with t05-canon-318 (behavior-specific praise review) and t05-canon-418 / t05-x-04 / t05-x-06 (token economy caveats). [t05 verifier, 2026-12-08] Accepted manuscript re-read; quotes and page locations match; abstract matches ERIC EJ798223.",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-118",
+    "canon_index": 18,
+    "team": "t05",
+    "title": "Effects of teachers' praise-to-reprimand ratios on elementary students' on-task behaviour, Caldarella, Larsen, Williams, Downs, Wills & Wehby, Educational Psychology 40(10), 1306-1322, 2020",
+    "url": "https://doi.org/10.1080/01443410.2020.1711872",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "\"no PRR threshold (e.g. 3:1, 4:1) was found where behaviour dramatically improved\" (abstract); in this sample the popular 3:1 or 4:1 praise-to-reprimand rule of thumb did not appear as a cutoff.",
+      "\"a positive linear relationship was evident, showing that the higher the teachers’ PRR, the higher the students’ on-task behaviour percentage\" (abstract).",
+      "Paraphrase: the data came from three years of a multi-site efficacy trial in 19 elementary schools and 151 classrooms across three US states (abstract)."
+    ],
+    "notes": "Authors: Paul Caldarella, Ross A. A. Larsen, Leslie Williams, Kade R. Downs, Howard P. Wills, Joseph H. Wehby. Educational Psychology 40(10), 1306-1322 (online 2020); DOI 10.1080/01443410.2020.1711872 (volume/pages from Crossref; some web pages give a different volume). I read the abstract via a Semantic Scholar record; the publisher page and a mirror PDF blocked automated access, so I did not read the full text and I do not repeat press-release figures (e.g. percentages on task) that I could not confirm. DESIGN: correlational analysis of observational data collected within a multi-site efficacy trial of a classroom behavior program (praise ratio was not randomly assigned). POPULATION/SETTING: general elementary classrooms; no autism or ADHD analysis seen. Association, not proof that raising the ratio causes more on-task behavior. [t05 verifier, 2026-12-08] Abstract re-read via OpenAlex/Crossref metadata (publisher page and a mirror PDF were blocked or 403 and were not worked around); full text not opened.",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-218",
+    "canon_index": 18,
+    "team": "t05",
+    "title": "Teacher praise-to-reprimand ratios: Behavioral response of students at risk for EBD compared with typically developing peers, Caldarella, Larsen, Williams, Wills & Wehby, Education and Treatment of Children 42(4), 447-468, 2019",
+    "url": "https://doi.org/10.1353/etc.2019.0021",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: in a study of 540 students and 149 teachers, as teachers' praise-to-reprimand ratio (PRR) rose, engagement of students at risk for emotional and behavioral disorders (EBD) rose, but engagement of typically developing peers did not (abstract).",
+      "\"A PRR of approximately 9:1 was needed for students at risk for EBD to approximate the engagement levels of their typically developing peers.\" (abstract); the group is defined only as students at risk for EBD, and the abstract reports nothing about autism or ADHD status.",
+      "Paraphrase: no effect of PRR on disruption rates was found for either group, and the authors write that \"students with EBD may need higher ratios to improve their classroom behavior\", so the commonly recommended 3:1 or 4:1 may be too low for students with or at risk for EBD (abstract)."
+    ],
+    "notes": "Authors: Paul Caldarella, Ross A. A. Larsen, Leslie Williams, Howard P. Wills, Joseph H. Wehby. Education and Treatment of Children 42(4), 447-468, November 2019; DOI 10.1353/etc.2019.0021 (Crossref and ERIC EJ1229800 confirm title, authors, year). VERIFICATION LEVEL: abstract only (ERIC and OpenAlex); the Project MUSE full text returned a bot-verification page and I did not work around it. POPULATION: the abstract defines the group only as 'students at risk for EBD' compared with typically developing peers (540 students, 149 teachers); it does not state the grade band, setting, how risk was determined, or autism or ADHD status, so the 9:1 figure applies to students at risk for emotional and behavioral disorders and should not be transferred to autistic students or students with ADHD without evidence. The 2020 paper from the same research group (t05-canon-118) used elementary classrooms, but I could not confirm that the 2019 sample is the same or is elementary. DESIGN: not stated in the abstract; the pattern described (engagement rising with PRR, 'as teacher PRR increased') is an association, and I treat it as correlational (my inference). 9:1 is the ratio at which at-risk students' engagement approximated peers', not an experimentally tested target; 3:1, 4:1 and the PBIS 5:1 figure are rules of thumb. Useful as a caution against treating 3:1 as a ceiling for the students who most need positive attention. [t05 verifier, 2026-12-08] Abstract-level verification only (ERIC EJ1229800).",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-318",
+    "canon_index": 18,
+    "team": "t05",
+    "title": "A systematic review of teacher-delivered behavior-specific praise on K-12 student performance, Royer, Lane, Dunlap & Ennis, Remedial and Special Education 40(2), 112-128, 2019 (second source)",
+    "url": "https://doi.org/10.1177/0741932517751054",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "A systematic review applying Council for Exceptional Children quality indicators found 6 qualifying studies of teacher-delivered behavior-specific praise (BSP) in K-12 school settings, and all met the review's 80% weighted coding criterion (abstract).",
+      "\"Findings indicated using BSP increased student time on task, decreased inappropriate behaviors, and reduced student tardiness.\" (abstract)",
+      "\"We concluded BSP can be categorized as a potentially EBP based on CEC guidelines.\" (abstract); the authors add that \"More studies are needed with high methodological rigor to determine whether BSP in K–12 traditional school settings can be considered an EBP\" (Conclusion).",
+      "Paraphrase: the six studies span 1968 to 2016 and were conducted in four elementary schools, one middle school and one Grades 7-12 high school (Results, descriptive characteristics)."
+    ],
+    "notes": "Authors: David J. Royer, Kathleen Lynne Lane, Kristin D. Dunlap, Robin Parks Ennis. Remedial and Special Education 40(2), 112-128 (online 2018); DOI 10.1177/0741932517751054. I read the full text (PDF hosted at cbmt.franciscan.edu). DESIGN: systematic review with CEC quality indicators; only 6 studies, so the authors' own label is 'potentially' evidence-based. POPULATION: K-12 school classrooms (whole-class or school-wide in most studies, target students in two); a search of the text found no autism- or ADHD-specific samples (autism appears only in the reference list); the review's table abbreviations (SpEd, SLD, ED) suggest some participants were described as receiving special education, so this is not a purely general-education sample. CONFIDENCE: tagged practitioner rather than evidence-based because the authors' own conclusion is 'potentially' an evidence-based practice from only six studies. This is the best second source for the narrow claim that specific, contingent praise helps behavior; it does not test praise's effect on intrinsic motivation, and Deci et al. 1999 (t05-canon-008) warn that praise delivered controllingly can undermine. [t05 verifier, 2026-12-08] Full text (Franciscan University-hosted PDF) re-read; quotes verbatim; ERIC/Crossref/OpenAlex agree on the abstract.",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-418",
+    "canon_index": 18,
+    "team": "t05",
+    "title": "Token economy: A systematic review of procedural descriptions, Ivy, Meindl, Overley & Robson, Behavior Modification 41, 708-737, 2017 (second source on token claims in 018)",
+    "url": "https://doi.org/10.1177/0145445517699559",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Paraphrase: a token economy has six procedural components (target response(s), a token that works as a conditioned reinforcer, backup reinforcers, and three interconnected schedules of reinforcement).",
+      "\"token economy components are regularly omitted or described in vague terms\" in published applied studies from 2000 to 2015 (abstract).",
+      "\"only 19% (18 of 96 articles reviewed) included replicable and complete descriptions of all primary components\" (abstract), so most published token-economy studies cannot be replicated exactly from the write-up."
+    ],
+    "notes": "Authors: Jonathan W. Ivy, James N. Meindl, Eric Overley, Kristen M. Robson. Behavior Modification 41, 708-737, 2017; DOI 10.1177/0145445517699559; PMID 28423911. Abstract read via Europe PMC (full text not read). DESIGN: systematic review of reporting quality, not of effectiveness, across applied settings (not only schools; not only children). Listed under canon 018 because Simonsen et al. (2008) say token economies have 'broad evidential support' (t05-canon-018); this entry, Maggin et al. 2011 (t05-x-04) and Regnier et al. 2022 (t05-x-06) show the published base is thinner on reporting, design standards and maintenance than that sentence suggests. Practical implication (my inference): a teacher adopting a token system should write down all six components herself. [t05 verifier, 2026-12-08] Abstract re-read via Europe PMC (PMID 28423911); full text not opened.",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-027",
+    "canon_index": 27,
+    "team": "t05",
+    "title": "Teaching children with autism spectrum disorder with restricted interests: A review of evidence for best practice, Gunn & Delafield-Butt, Review of Educational Research 86(2), 408-430, 2016",
+    "url": "https://doi.org/10.3102/0034654315604027",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "\"Of 20 published studies that examined 91 children, all reported gains in educational attainment and/or social engagement\" when children's restricted interests (RIs) were incorporated into classroom practice (abstract, manuscript p. 2); negative consequences were limited to a decrease in task performance in one child and a transient increase in perseverative behaviors in two children.",
+      "Paraphrase: the review separates antecedent-based inclusion (the interest is built into the task, e.g. trains in maths problems, writing about the interest) from consequence-based inclusion (access to the interest only after the target behavior); both improved performance, and the authors judge intrinsic, antecedent-based approaches \"more favourable for use in the mainstream classroom\" (Discussion, manuscript p. 29).",
+      "The authors caution that a First-Then board giving access to the interest after a task \"might prevent the child from learning that reading can be pleasurable for its own sake\" (manuscript p. 30).",
+      "Paraphrase: low-effort ways to include interests are to use them in questions, let the child write about their interest rather than the class topic when the learning outcome is the same, or let the child research a non-preferred topic by a preferred method (Discussion, manuscript pp. 29-30)."
+    ],
+    "notes": "Authors: Kerry C. M. Gunn, Jonathan T. Delafield-Butt (University of Strathclyde). Review of Educational Research 86(2), 408-430, 2016 (accepted 25 July 2015); DOI 10.3102/0034654315604027. I read the ACCEPTED AUTHOR MANUSCRIPT on Strathprints (page numbers cited are the manuscript's, not the journal's). DESIGN: review of all peer-reviewed English-language studies 1990-2014 on teaching autistic children with RIs; 20 studies, 91 children in total, mostly small single-case or descriptive designs; no quality weighting, and every included study reported a positive or negative effect (none null), so small-study and publication bias remain possible even though the authors argue it is unlikely (my reading). POPULATION: children with ASD of varying age and support level; the age, IQ and ASD-severity tables were online-only supplements I did not see, so I cannot say how many studies involved autistic children without intellectual disability or what age bands (preschool through secondary) are covered. LANGUAGE: uses 'restricted interests'; newer work prefers 'intense interests' (see t05-canon-127). Practitioner tag because evidence is many small studies, not controlled trials. [t05 verifier, 2026-12-08] Accepted manuscript on Strathprints re-read for the page-cited quotes; abstract matches ERIC EJ1100230 and Crossref.",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-127",
+    "canon_index": 27,
+    "team": "t05",
+    "title": "Autism, intense interests and support in school: From wasted efforts to shared understandings, Rebecca Wood, Educational Review 73(1), 34-54, 2021 (online 2019) (second source, includes autistic adults' views)",
+    "url": "https://doi.org/10.1080/00131911.2019.1566213",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: a case study in five mainstream primary schools in England examined the role of intense interests for 10 autistic children, with the views of 36 school staff, 10 parents and 10 autistic adults.",
+      "The author argues that accepting this trait is linked to educational, social and affective advantages for the children and to \"less effortful, more empathetic and skilled support on the part of school staff, including a reduction in prompting and task repetition\" (abstract).",
+      "Paraphrase: the abstract acknowledges drawbacks such as unwanted repetition, frames the trait as linked to monotropism, and argues all children might gain from interest-based curricular and pedagogical practice."
+    ],
+    "notes": "Author: Rebecca Wood. Educational Review 73(1), 34-54 (online 2019; Crossref lists the 2019 online date, the print issue is 2021); DOI 10.1080/00131911.2019.1566213. I read the abstract via a Semantic Scholar record (which mislabels the venue; Crossref confirms Educational Review); the publisher page blocked automated access, so I did not read the full text. DESIGN: qualitative multi-informant case study with thematic analysis (lived-experience perspectives from autistic adults included). POPULATION: primary-school-age autistic children in mainstream schools in England; intellectual-disability status and exact ages not stated in the abstract. Uses neurodiversity-affirming 'intense interests' language. Cannot show effectiveness; complements Gunn & Delafield-Butt (t05-canon-027). [t05 verifier, 2026-12-08] Abstract re-read via Crossref/ERIC EJ1280940; full text not opened.",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-227",
+    "canon_index": 27,
+    "team": "t05",
+    "title": "Evaluation of the social motivation hypothesis of autism: A systematic review and meta-analysis, Clements, Zoltowski, Yankowitz, Yerys, Schultz & Herrington, JAMA Psychiatry 75(8), 797-808, 2018 (second source on reward and restricted interests)",
+    "url": "https://doi.org/10.1001/jamapsychiatry.2018.1100",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: a meta-analysis of 13 fMRI studies (259 autistic participants, 246 controls) found aberrant processing of both social and nonsocial rewards in striatal regions in autism.",
+      "Paraphrase: the same analysis found increased activation in response to restricted-interest stimuli (caudate and nucleus accumbens cluster, d = 0.42, 95% CI 0.07 to 0.78, a wide interval), i.e. restricted interests appeared to engage reward regions more than they did in comparison participants.",
+      "\"Individuals with ASD show atypical processing of social and nonsocial rewards.\" (Conclusions); the authors read this as support for a broader version of the social motivation hypothesis and suggest earlier mixed results could be driven by sample age differences."
+    ],
+    "notes": "Authors: Clements CC, Zoltowski AR, Yankowitz LD, Yerys BE, Schultz RT, Herrington JD (Children's Hospital of Philadelphia). JAMA Psychiatry 75(8), 797-808, 2018; DOI 10.1001/jamapsychiatry.2018.1100; PMID 29898209. I read the abstract only. DESIGN: fMRI meta-analysis (13 studies, 30 contrasts). POPULATION: autistic people of mixed age (abstract does not give the split) and mixed ability; outcomes are brain activation, not classroom behavior, so this is mechanism-level support for using interests as motivators, not a classroom intervention study. CONTESTED: the social-motivation framing itself is challenged by autistic testimony (Jaswal & Akhtar 2019, t05-x-09). [t05 verifier, 2026-12-08] Abstract re-read via Europe PMC (PMID 29898209); full text not opened.",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-031",
+    "canon_index": 31,
+    "team": "t05",
+    "title": "The PRT Pocket Guide: Pivotal Response Treatment for Autism Spectrum Disorders (front matter and introduction), Robert L. Koegel & Lynn Kern Koegel, Paul H. Brookes Publishing, 2012",
+    "url": "https://brookespublishing.com/wp-content/uploads/2021/07/Koegel-PRT-pocket-guide-intro.pdf",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "\"Pivotal Response Treatment (PRT) is one of the few evidence-based approaches for the treatment of autism.\" (Introduction, p. 1); this is the developers' own claim about their model.",
+      "Paraphrase: the Koegels describe PRT as targeting core \"pivotal\" areas and name as the major core area, which they say affects all other areas, \"motivation to engage in social communication\" (Introduction, pp. 1-2).",
+      "Paraphrase: the table of contents shows a chapter \"How to Teach the Pivotal Area of Motivation\" (ch. 2, p. 39) plus chapters on disruptive behavior, self-initiation, natural environments and data collection; the excerpt I read does not include those chapters."
+    ],
+    "notes": "Authors: Robert L. Koegel, Lynn Kern Koegel (Koegel Autism Center, UC Santa Barbara). Brookes Publishing, 2012; I read the publisher-posted front matter and introduction only (not the full pocket guide, and not the 2006 book 'Pivotal Response Treatments for Autism: Communication, Social, and Academic Development'). TYPE: developers' own practitioner book. POPULATION: autistic children, with emphasis on early childhood; not specifically high-ability autistic students in K-8 general education. FRAMING TENSION: the guide frames low motivation for social communication as the core problem; autistic testimony disputes assuming low social interest (Jaswal & Akhtar 2019, t05-x-09). PRT is a naturalistic, ABA-derived model, so compliance-focused critiques of behavioral approaches (t02) are relevant. The specific motivational procedures (choice, task variation, interspersed maintenance tasks, natural reinforcers) are documented in t05-canon-131 and t05-canon-231, not here. [t05 verifier, 2026-12-08] Publisher-posted excerpt re-read; quotes verbatim, ToC matches.",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-131",
+    "canon_index": 31,
+    "team": "t05",
+    "title": "Improving motivation for academics in children with autism, Koegel, Singh & Koegel, Journal of Autism and Developmental Disorders 40(9), 1057-1066, 2010",
+    "url": "https://doi.org/10.1007/s10803-010-0962-6",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: four autistic children aged 4.3 to 7.8 years (preschool, kindergarten and two first-graders; three fully included in general education, two of those with an aide, and one split between inclusion and a special education class), all selected because parents reported significant difficulties with academics, took part in a non-concurrent multiple-baseline study of writing and math tasks, with sessions in the children's homes and, for one child, an after-school daycare program (Methods, Participants and Procedure).",
+      "Paraphrase: in both conditions the child was told a child-preferred reinforcer could be earned after finishing the work; in baseline the adult chose the materials and setting and \"The reinforcer, although child-preferred, was not related to, or embedded within the task\"; the intervention added choice of materials and seating, easy items interspersed among harder ones, and a reinforcer built into the task (write sentences about playing outside, then play outside) (Methods, Baseline and Independent Variable).",
+      "\"the intervention decreased the children’s latency to begin academic tasks, improved their rate of performance and interest, and decreased their disruptive behavior\" (abstract); post-intervention probes at least 2 weeks after fading, run by unfamiliar adults blind to the study's purpose, were also collected."
+    ],
+    "notes": "Authors: Lynn Kern Koegel, Anjileen K. Singh, Robert L. Koegel. J Autism Dev Disord 40(9), 1057-1066, 2010; DOI 10.1007/s10803-010-0962-6; PMID 20221791; PMCID PMC2926912. I read the PubMed abstract and the Europe PMC full text. DESIGN: single-case multiple baseline, N = 4; the package components (choice, interspersal, natural reinforcer) were introduced together, so I cannot say which did the work. IMPORTANT BOUNDARY: contingent child-preferred rewards were used in BOTH baseline and intervention (the change was making the reinforcer part of the task), so this is not a test of removing rewards or of overjustification. POPULATION: autistic preschool to first-grade children with significant disruptive behavior and academic difficulty; one child (Annie) was at grade level in reading and writing and another (Robbie) was below grade level; IQ and language level not reported; not a high-ability sample. SETTING: the children's homes and, for one child, an after-school daycare program, with an adult delivering tasks; not a whole-class gen-ed setting. Three children were fully included in general education (two with aides); one spent part of the day in a special education class for children with autism. Closest primary evidence in this ledger for task-embedded 'natural reinforcers' as an alternative to unrelated rewards, but small and from the model developers' own lab. [t05 verifier, 2026-12-08] PMC full text re-read (PMC2926912).",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-231",
+    "canon_index": 31,
+    "team": "t05",
+    "title": "Stanford PRT Research and Training Program, Stanford Autism Center, Stanford Medicine (program page)",
+    "url": "https://med.stanford.edu/autismcenter/prt.html",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: the page lists the motivational components of PRT as letting the child choose activities, varying tasks, mixing maintenance tasks with new learning tasks, reinforcing attempts (not just correct responses), and using natural, direct reinforcers.",
+      "Paraphrase: it describes PRT as a naturalistic model derived from applied behavior analysis that targets pivotal skills (motivation, responsivity to multiple cues, self-management and social initiations) and is delivered in home, community and school settings with parent education.",
+      "Paraphrase: the page states outcome percentages (for example, 85-90% of children who begin before age 5 developing verbal communication) and recognition claims with no citation, apart from one unreferenced \"(Simpson, 2005)\" attached to the statement that PRT is one of four scientifically-based practices, so it is a program description, not evidence."
+    ],
+    "notes": "Source: Stanford Autism Center, Stanford Medicine, PRT program page (undated web page; opened 2026-12-08). TYPE: university clinic/program page, tagged practitioner, to be refreshed. POPULATION: the page describes evidence for ages 2 to 16 and lists current studies for ages 2-5 and 11-35; mostly early childhood; autistic children across the spectrum, not specifically high-ability students in K-8 general education. NEURODIVERSITY NOTE: the page states the goal is 'to move the child with ASD towards a more typical developmental trajectory', a normalization goal that autistic self-advocates question (see t02); the motivational procedures can be borrowed without adopting that goal. Useful as a plain-language list of the five motivational procedures that teachers can borrow (choice, task variation, interspersed easy tasks, reinforcing attempts, natural reinforcers); borrowing them in a gen-ed class is an extrapolation from clinic and home settings. [t05 verifier, 2026-12-08] Program page re-read; quotes and age ranges match.",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-069",
+    "canon_index": 69,
+    "team": "t05",
+    "title": "Learner-centered teacher-student relationships are effective: A meta-analysis, Cornelius-White, Review of Educational Research 77(1), 113-143, 2007",
+    "url": "https://doi.org/10.3102/003465430298563",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "\"The author reviewed about 1,000 articles to synthesize 119 studies from 1948 to 2004 with 1,450 findings and 355,325 students.\" (abstract)",
+      "\"Mean correlations ( r= .31) were above average compared with other educational innovations for cognitive and especially affective and behavioral outcomes.\" (abstract)",
+      "\"The results showed that correlations had wide variation.\" and \"Methodological and sample features accounted for some of the variability.\" (abstract), so the average hides large differences between studies."
+    ],
+    "notes": "Author: Jeffrey Cornelius-White (Missouri State University). Review of Educational Research 77(1), 113-143, 2007; DOI 10.3102/003465430298563. I read the full abstract on the Missouri State BearWorks record (publisher page blocked; full text not read). DESIGN: meta-analysis of mostly correlational studies; the abstract frames the model as positing that positive teacher-student relationships are associated with optimal, holistic learning, and 'learner-centered' is broader than relationship quality alone. POPULATION: general students; the abstract does not state grade levels, and no autism or ADHD analysis was seen. Correlation does not show that improving relationships raises outcomes, and relationship quality may partly reflect student behavior. Included as the foundation for a motivation approach that works through relationship rather than through control. [t05 verifier, 2026-12-08] Abstract re-read via Crossref; full text not opened.",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-169",
+    "canon_index": 69,
+    "team": "t05",
+    "title": "The influence of affective teacher-student relationships on students' school engagement and achievement: A meta-analytic approach, Roorda, Koomen, Spilt & Oort, Review of Educational Research 81(4), 493-529, 2011",
+    "url": "https://doi.org/10.3102/0034654311421793",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "\"Results were based on 99 studies, including students from preschool to high school.\" (abstract)",
+      "\"Overall, associations of both positive and negative relationships with engagement were medium to large, whereas associations with achievement were small to medium.\" (abstract)",
+      "\"Overall, stronger effects were found in the higher grades.\" (abstract), but \"the effects of negative relationships were stronger in primary than in secondary school.\" (abstract)",
+      "\"Some of these associations were weaker, but still statistically significant, after correction for methodological biases.\" (abstract)"
+    ],
+    "notes": "Authors: Debora L. Roorda, Helma M. Y. Koomen, Jantine L. Spilt, Frans J. Oort. Review of Educational Research 81(4), 493-529, 2011; DOI 10.3102/0034654311421793. I read the full abstract on the VU Amsterdam research portal (full text not read). DESIGN: meta-analysis of correlational studies (positive relationships and engagement k = 61, N = 88,417; negative relationships and engagement k = 18; positive relationships and achievement k = 61; negative relationships and achievement k = 28). POPULATION: general students preschool to high school; no autism/ADHD analysis seen. CAUTION: associations only; the grade pattern (negative relationships matter more in primary, positive effects larger in higher grades) is one of the few age-band findings in this theme, and suggests relationship work does not stop mattering in middle school. [t05 verifier, 2026-12-08] Abstract re-read via Crossref; full text not opened.",
+    "verified": true
+  },
+  {
+    "id": "t05-canon-269",
+    "canon_index": 69,
+    "team": "t05",
+    "title": "General education teachers' relationships with included students with autism, Robertson, Chamberlain & Kasari, Journal of Autism and Developmental Disorders 33(2), 123-130, 2003 (second source, autism-specific)",
+    "url": "https://doi.org/10.1023/a:1022979108096",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: the study examined relationships between general education teachers and second- and third-grade included students with autism, and found that included students with autism form multidimensional relationships with their general education teachers.",
+      "Paraphrase: when teachers perceived their relationship with an included student with autism as more positive, the child's levels of behavior problems were lower and the child was more socially included in the class (abstract)."
+    ],
+    "notes": "Authors: Kate Robertson, Brenda Chamberlain, Connie Kasari. J Autism Dev Disord 33(2), 123-130, 2003; DOI 10.1023/a:1022979108096. I read the abstract via Europe PMC (full text not read; sample size not seen). DESIGN: correlational, teacher-report based; cannot show that better relationships cause fewer behavior problems (children with more behavior problems may also draw more strained relationships). POPULATION: second- and third-grade included students with autism in general education; the abstract does not say whether students had intellectual disability. One of the few autism-specific sources for the relationship foundation; old and small relative to the meta-analyses. [t05 verifier, 2026-12-08] Abstract re-read via Europe PMC (PMID 12757351); claims match; full text not opened.",
+    "verified": true
+  }
+]

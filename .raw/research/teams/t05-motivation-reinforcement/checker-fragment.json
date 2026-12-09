@@ -1,0 +1,210 @@
+[
+  {
+    "id": "t05-x-01",
+    "team": "t05",
+    "title": "Pervasive negative effects of rewards on intrinsic motivation: The myth continues, Cameron, Banko & Pierce, The Behavior Analyst 24(1), 1-44, 2001",
+    "url": "https://doi.org/10.1007/BF03392017",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "\"Our results suggest that in general, rewards are not harmful to motivation to perform a task.\" (abstract)",
+      "\"Rewards given for low-interest tasks enhance free-choice intrinsic motivation.\" (abstract)",
+      "\"Negative effects are found on high-interest tasks when the rewards are tangible, expected (offered beforehand), and loosely tied to level of performance.\" (abstract); on high-interest tasks, verbal rewards produced positive effects on free-choice motivation and self-reported interest.",
+      "\"When rewards are linked to level of performance, measures of intrinsic motivation increase or do not differ from a nonrewarded control group.\" (abstract), which is the point on which Deci, Koestner & Ryan (1999) disagree (they report undermining by performance-contingent rewards on the free-choice measure, d = -0.28)."
+    ],
+    "notes": "Authors: Judy Cameron, Katherine M. Banko, W. David Pierce. The Behavior Analyst 24(1), 1-44, Spring 2001; DOI 10.1007/BF03392017; PMID 22478353; PMCID PMC2731358. I read the full abstract (Europe PMC and the PMC page); the article body was not read. DESIGN: a new meta-analysis meant to resolve the differences between Cameron & Pierce (1994) and Deci, Koestner & Ryan (1999). POPULATION: mixed children/adult experimental literature; no autism or ADHD samples seen. BOUNDARY CONDITIONS the authors name: task interest (low versus high), verbal versus tangible, expected versus unexpected, and tie to performance level. CONTESTED: Deci, Koestner & Ryan (2001, t05-x-02) and Ryan and Deci (2000, t05-canon-109) reject this conclusion. The authors are behavior analysts; the other side are SDT proponents; neither side tested autistic or ADHD samples. [t05 verifier, 2026-12-08] Abstract re-read via Europe PMC (PMID 22478353); article body not opened.",
+    "verified": true
+  },
+  {
+    "id": "t05-x-02",
+    "team": "t05",
+    "title": "Extrinsic rewards and intrinsic motivation in education: Reconsidered once again, Deci, Koestner & Ryan, Review of Educational Research 71(1), 1-27, 2001",
+    "url": "https://doi.org/10.3102/00346543071001001",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: the authors argue that the Cameron & Pierce (1994) meta-analysis used inappropriate procedures and made numerous errors, and restate from their 128-study meta-analysis that tangible rewards significantly and substantially undermine intrinsic motivation.",
+      "Paraphrase (section \"Verbal Rewards (Positive Feedback)\"): verbal rewards enhanced free-choice motivation for college students (14 studies, d = 0.43) but not for schoolchildren (7 studies, d = 0.11, not significant); the Method section says the child versus college comparison \"seemed very important in terms of the educational relevance of the results\".",
+      "Paraphrase (same section): in a supplemental analysis of 5 studies, verbal rewards delivered in an informational style enhanced intrinsic motivation (d = 0.66) while verbal rewards delivered with a controlling style undermined it (d = -0.44).",
+      "The authors conclude \"there is, in fact, good reason for teachers to think carefully about when and how to use rewards in the classroom\" (final paragraph before the appendix); they do not claim that all rewards are harmful, and they limit the undermining claim to tasks people find interesting (Method: \"intrinsic motivation is pertinent to tasks that people experience as interesting\")."
+    ],
+    "notes": "Authors: Edward L. Deci, Richard Koestner, Richard M. Ryan. Review of Educational Research 71(1), 1-27, Spring 2001; DOI 10.3102/00346543071001001. I read the full text from an OCR scan hosted on selfdeterminationtheory.org (OCR garbles many words, so only clean passages are quoted or paraphrased). DESIGN: a reply and summary of the authors' own 1999 meta-analysis directed at teachers and educational policy; not an independent test. The authors are the 1999 meta-analysts, so this is one side of the debate. POPULATION: school children and college students in lab-style experiments; no autism/ADHD samples. CONTESTED: see t05-x-01 and t05-canon-208 for the other side. [t05 verifier, 2026-12-08] Full text re-read in the OCR scan on selfdeterminationtheory.org; quotes and numbers checked.",
+    "verified": true
+  },
+  {
+    "id": "t05-x-03",
+    "team": "t05",
+    "title": "The effects of choice on intrinsic motivation and related outcomes: A meta-analysis of research findings, Patall, Cooper & Robinson, Psychological Bulletin 134(2), 270-300, 2008",
+    "url": "https://doi.org/10.1037/0033-2909.134.2.270",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "In a meta-analysis of 41 studies with child and adult samples, \"providing choice enhanced intrinsic motivation, effort, task performance, and perceived competence, among other outcomes\" (abstract).",
+      "Paraphrase: the effect of choice on intrinsic motivation was stronger for instructionally irrelevant choices than for choices among activities, task versions, rewards or instructionally relevant options, and when 2 to 4 successive choices were given.",
+      "Paraphrase: the effect was stronger when rewards were not given after the choice manipulation and was stronger for children than for adults."
+    ],
+    "notes": "Authors: Erika A. Patall, Harris Cooper, Jorgianne Civey Robinson. Psychological Bulletin 134(2), 270-300, March 2008; DOI 10.1037/0033-2909.134.2.270; PMID 18298272. I read the abstract only (PubMed). DESIGN: meta-analysis of 41 studies in a variety of settings including laboratory and natural settings. POPULATION: general child and adult samples; no autism or ADHD analysis seen in the abstract. BOUNDARY CONDITIONS from the abstract: a few choices beat many; choice among rewards was weaker; adding rewards after choice weakened the effect. Supports offering a small number of real choices, but the 'choices matter most when they are not about the instructional content' result is counterintuitive and should not be over-read for gen-ed instruction. [t05 verifier, 2026-12-08] Abstract re-read via Europe PMC (PMID 18298272); full text not opened.",
+    "verified": true
+  },
+  {
+    "id": "t05-x-04",
+    "team": "t05",
+    "title": "A systematic evaluation of token economies as a classroom management tool for students with challenging behavior, Maggin, Chafouleas, Goddard & Johnson, Journal of School Psychology 49(5), 529-554, 2011",
+    "url": "https://doi.org/10.1016/j.jsp.2011.05.001",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: a two-part systematic review evaluated token economies for increasing appropriate classroom behavior of students with behavioral difficulties, first against What Works Clearinghouse single-case design standards and then with meta-analytic techniques across four types of effect size.",
+      "\"the extant research on token economies does not provide sufficient evidence to be deemed best-practice based on the WWC criteria\" (abstract)"
+    ],
+    "notes": "Authors: Daniel M. Maggin, Sandra M. Chafouleas, Katelyn M. Goddard, Austin H. Johnson. J Sch Psychol 49(5), 529-554, October 2011; DOI 10.1016/j.jsp.2011.05.001; PMID 21930008. I read the abstract only. DESIGN: systematic review plus meta-analysis of single-case studies. POPULATION: students with challenging behavior in school settings; ages and diagnoses not in the abstract. INTERPRETATION CAUTION (mine): 'insufficient evidence for best practice' is a statement about whether the single-case literature meets WWC design standards, not a finding that token economies do not work; Soares et al. 2016 (t05-x-05) find sizable positive effects in a later single-case meta-analysis. CONTESTED against Simonsen et al. 2008 (t05-canon-018), which says token economies have 'broad evidential support'. [t05 verifier, 2026-12-08] Abstract re-read via Europe PMC (PMID 21930008); full text not opened.",
+    "verified": true
+  },
+  {
+    "id": "t05-x-05",
+    "team": "t05",
+    "title": "Effect size for token economy use in contemporary classroom settings: A meta-analysis of single-case research, Soares, Harrison, Vannest & McClelland, School Psychology Review 45(4), 379-399, 2016",
+    "url": "https://doi.org/10.17105/SPR45-4.379-399",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Paraphrase: a meta-analysis of peer-reviewed single-case token economy research from the post-Public Law 94-142 era; \"Eighty-eight AB phase contrasts were calculated from 28 studies (1980–2014) representing 90 participants and produced a weighted mean ES of 0.82 (SE = 0.03, 95% CI [0.77, 0.88])\" (abstract), with a slightly higher estimate (0.85) for studies rated strong quality.",
+      "Paraphrase: token economies were slightly more effective for ages 6 to 15 than for ages 3 to 5, and more effective when the goal was behavioral than academic.",
+      "Paraphrase: no difference was found between general and special education settings, or with or without response cost or verbal cueing."
+    ],
+    "notes": "Authors: Denise A. Soares, Judith R. Harrison, Kimberly J. Vannest, Sarah S. McClelland. School Psychology Review 45(4), 379-399, 2016; DOI 10.17105/SPR45-4.379-399. I read the full abstract (OpenAlex record of the journal abstract); I did not read the full text. The confidence interval and participant count above are from the abstract. DESIGN: meta-analysis of single-case AB contrasts using a nonparametric effect size that controls baseline trend. POPULATION: students in classroom settings across general and special education; no autism/ADHD-specific analysis seen. LIMIT: single-case AB contrasts overestimate effects relative to controlled designs; the finding concerns short-term behavior change while the token system is running, not maintenance or intrinsic motivation. Read with Maggin et al. 2011 (t05-x-04) and Regnier et al. 2022 (t05-x-06). [t05 verifier, 2026-12-08] Abstract-level verification only.",
+    "verified": true
+  },
+  {
+    "id": "t05-x-06",
+    "team": "t05",
+    "title": "A systematic review of treatment maintenance strategies in token economies: Implications for contingency management, Regnier, Traxler, Devoto & DeFulio, Perspectives on Behavior Science 45(4), 819-861, 2022",
+    "url": "https://doi.org/10.1007/s40614-022-00358-7",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "\"The most successful strategy is to combine procedures.\" (abstract); \"In most cases, thinning or fading was combined with programmed transfer of control via social reinforcement or self-management.\" (abstract)",
+      "\"Social reinforcement and self-monitoring procedures appear to be especially important, and were included in 70% of studies involving combined approaches.\" (abstract)",
+      "\"our primary recommendation is to incorporate multiple maintenance strategies, at least one of which should facilitate transfer of control of the target behavior to other reinforcers.\" (abstract)",
+      "\"Direct comparisons of maintenance procedures are lacking, and should be considered a research priority\" (abstract); 697 articles were screened and 37 included."
+    ],
+    "notes": "Authors: Sean D. Regnier, Haily K. Traxler, Amanda Devoto, Anthony DeFulio. Perspectives on Behavior Science 45(4), 819-861 (2022); DOI 10.1007/s40614-022-00358-7; PMID 36618564; PMCID PMC9712881. I read the abstract and the first part of the PMC full text. DESIGN: systematic review of 37 token-economy studies reporting what happens after the token system is withdrawn. SETTINGS: a mix of classrooms (kindergarten, grade-school and middle-school children), psychiatric and residential institutions and adults with developmental disabilities, not school-only; per the page's limitations, procedures varied widely, follow-ups were short (median about 3 weeks for thinning studies), only two studies met the strict 'fading' definition, and only three studies were published after 2000. Tagged practitioner because the conclusion is descriptive (no controlled comparison of maintenance methods). It is the best source found on how to fade a token system; it did not examine intrinsic motivation outcomes (the page does not mention intrinsic motivation). [t05 verifier, 2026-12-08] Abstract and PMC full text (PMC9712881) re-read.",
+    "verified": true
+  },
+  {
+    "id": "t05-x-07",
+    "team": "t05",
+    "title": "Responsiveness of children with attention deficit-hyperactivity disorder to reward and response cost: Differential impact on performance and motivation, Carlson & Tamm, Journal of Consulting and Clinical Psychology 68(1), 73-83, 2000",
+    "url": "https://doi.org/10.1037/0022-006X.68.1.73",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: a within-subject lab study of 22 children with ADHD and 22 controls compared reward, response cost (losing earned points) and no contingency on both high- and low-interest tasks, measuring performance, self-rated motivation, and a 2-minute post-contingency behavioral measure of motivation.",
+      "\"Neither contingency decreased motivation measures relative to NR for either group.\" (abstract; NR = no contingency), i.e. in this study neither reward nor response cost showed an undermining effect on the post-contingency motivation measures.",
+      "\"relative to R, RC showed stronger effects but at the expense of decreased self-rated motivation on the low-interest task.\" (abstract; R = reward, RC = response cost)",
+      "Paraphrase: controls performed similarly across tasks, whereas children with ADHD performed relatively better on the high-interest task; for children with ADHD, motivational effects \"appeared to be influenced by self-perceptions of performance\" (abstract)."
+    ],
+    "notes": "Authors: Caryn L. Carlson, Leanne Tamm. J Consult Clin Psychol 68(1), 73-83, February 2000; DOI 10.1037/0022-006X.68.1.73; PMID 10710842. I read the abstract only; ages and diagnostic subtype are not in the abstract. DESIGN: small within-subject laboratory experiment with brief contingencies; the motivation measure is short-term. POPULATION: children with ADHD (no autism or co-occurring group stated); not a classroom study. The most direct ADHD test of the overjustification question I found, and it is a single small study from 2000, so 'no undermining' is not established for ADHD; a companion study by Carlson, Mann & Alexander (Cognitive Therapy and Research 24:87-98, 2000, DOI 10.1023/a:1005455009154) exists but I could not open it. Both conditions here are mild punishment/reward procedures, so the response cost result bears on punishment-style systems. [t05 verifier, 2026-12-08] Abstract re-read via Europe PMC (PMID 10710842); full text not opened. The companion citation named above (Carlson, Mann & Alexander, Cognitive Therapy and Research 24(1):87-98, 2000, DOI 10.1023/a:1005455009154) resolves in Crossref with that title (Effects of Reward and Response Cost on the Performance and Motivation of Children with ADHD); I did not read its abstract.",
+    "verified": true
+  },
+  {
+    "id": "t05-x-08",
+    "team": "t05",
+    "title": "Evaluating cognitive and motivational accounts of greater reinforcement effects among children with attention-deficit/hyperactivity disorder, Fosco, Hawk, Rosch & Bubnik, Behavioral and Brain Functions 11:20, 2015",
+    "url": "https://doi.org/10.1186/s12993-015-0065-9",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: 58 children aged 9 to 12 (25 with ADHD, 33 controls) did inhibitory control, working memory and sustained attention tasks under reinforcement and no-reinforcement conditions a week apart.",
+      "Paraphrase: tested separately, diagnostic group, baseline cognition and trait reward sensitivity each moderated how much reinforcement improved cognitive performance; tested together, the diagnostic-group and baseline-cognition effects both remained, but neither diagnostic group nor reward sensitivity explained unique variance once the other was in the model (abstract).",
+      "\"ADHD children’s greater response to reinforcement on cognition is strongly related to their heightened trait sensitivity to rewarding stimuli, consistent with motivational models of ADHD\" (abstract, Conclusions)."
+    ],
+    "notes": "Authors: William D. Fosco, Larry W. Hawk Jr, Keri S. Rosch, Mary G. Bubnik. Behav Brain Funct 11:20, 2015; DOI 10.1186/s12993-015-0065-9; PMID 25926127; PMCID PMC4438621. I read the abstract only. DESIGN: small laboratory experiment (N = 58); reinforcement was incentives on computerized cognitive tasks. POPULATION: children aged 9-12 with and without ADHD; no autism group. It shows reinforcement can raise performance more for children with ADHD than for controls, which concerns performance under incentives, NOT whether rewards change intrinsic motivation or whether the effect carries into class. A single small study; the 'motivational model of ADHD' it supports is itself debated in the ADHD literature (see t03). [t05 verifier, 2026-12-08] Abstract re-read via Europe PMC (PMID 25926127); full text not opened.",
+    "verified": true
+  },
+  {
+    "id": "t05-x-09",
+    "team": "t05",
+    "title": "Being versus appearing socially uninterested: Challenging assumptions about social motivation in autism, Jaswal & Akhtar, Behavioral and Brain Sciences 42:e82, 2019",
+    "url": "https://doi.org/10.1017/S0140525X18001826",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "\"an assumption that is flatly contradicted by the testimony of many autistic people themselves\" is how the authors describe the idea that autistic behaviors indicate a lack of social interest (abstract).",
+      "Paraphrase: they offer alternative explanations for four behaviors often read as low social motivation: low eye contact, infrequent pointing, motor stereotypies and echolalia.",
+      "Paraphrase: they argue that the assumption of diminished social motivation has had profound and often negative effects on how autistic people are studied and treated, and call for taking autistic testimony seriously and investigating idiosyncratic ways autistic people express social interest."
+    ],
+    "notes": "Authors: Vikram K. Jaswal, Nameera Akhtar. Behav Brain Sci 42:e82 (published online 2018); DOI 10.1017/S0140525X18001826; PMID 29914590. I read the abstract only (the target article and the open commentaries were not read; at least one commentary supports the target article, others may not). TYPE: theoretical target article (not an intervention study). POPULATION: autistic people generally. Relevance here: reward and PRT-style programs often rest on the premise that autistic children lack social motivation (e.g. the PRT guide, t05-canon-031); this paper is the leading counter-view and is neurodiversity-affirming. Clements et al. 2018 (t05-canon-227) finds atypical reward processing without resolving whether children want social connection; the two are not necessarily incompatible. [t05 verifier, 2026-12-08] Abstract re-read via Crossref; target article and commentaries not opened.",
+    "verified": true
+  },
+  {
+    "id": "t05-x-10",
+    "team": "t05",
+    "title": "Intrinsic and extrinsic motivational orientations in the classroom: Age differences and academic correlates, Lepper, Corpus & Iyengar, Journal of Educational Psychology 97(2), 184-196, 2005",
+    "url": "https://doi.org/10.1037/0022-0663.97.2.184",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "In 797 ethnically diverse children from 3rd to 8th grade, \"intrinsic motivation showed a significant linear decrease from 3rd grade through 8th grade\" and \"proved positively correlated with children’s grades and standardized test scores at all grade levels\" (abstract).",
+      "\"Extrinsic motivation showed few differences across grade levels and proved negatively correlated with academic outcomes.\" (abstract)",
+      "The authors found intrinsic and extrinsic motivation \"only moderately correlated, suggesting that they may be largely orthogonal dimensions of motivation in school\" (abstract), i.e. a child can be high or low on both, not just on one continuum."
+    ],
+    "notes": "Authors: Mark R. Lepper, Jennifer Henderlong Corpus, Sheena S. Iyengar. J Educ Psychol 97(2), 184-196, 2005; DOI 10.1037/0022-0663.97.2.184. I read the full text (PDF hosted at reed.edu). DESIGN: cross-sectional comparison of grade levels (not following the same children), self-report scales; correlations with grades and test scores cannot show cause. POPULATION: general students 3rd-8th grade; disability status not analyzed. Age-band evidence for K-8: this study covers grades 3 to 8 only, so nothing here speaks to K-2. The negative correlation between extrinsic motivation and grades does not show that rewards cause worse achievement. [t05 verifier, 2026-12-08] Abstract-level verification only (OpenAlex record of the journal abstract).",
+    "verified": true
+  },
+  {
+    "id": "t05-x-11",
+    "team": "t05",
+    "title": "Development of motivational variables and self-esteem during the school career: A meta-analysis of longitudinal studies, Scherrer & Preckel, Review of Educational Research 89(2), 211-258, 2019",
+    "url": "https://doi.org/10.3102/0034654318819127",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A meta-analysis of \"107 independent longitudinal studies with 912 effect sizes\" found an overall small decrease in motivational variables and self-esteem across the school career (Glass’s delta = -.108 over an average of 1.654 years) (abstract).",
+      "Paraphrase: the largest decreases were in intrinsic motivation, math and language academic self-concepts, mastery achievement goals and performance-approach achievement goals; self-esteem, general academic self-concept and academic self-efficacy showed no significant mean-level change.",
+      "\"School stage and transition to middle school or high school were not significantly associated with the change.\" (abstract), so the decline looks gradual rather than a middle-school cliff.",
+      "Paraphrase: the decline was larger in Europe than in North America or Asia."
+    ],
+    "notes": "Authors: Vsevolod Scherrer, Franzis Preckel. Review of Educational Research 89(2), 211-258 (2019; online 2018); DOI 10.3102/0034654318819127. I read the abstract via a Semantic Scholar record (full text not read). DESIGN: meta-analysis of longitudinal studies of general students. POPULATION: general school populations; no autism/ADHD/twice-exceptional breakdown seen. The average yearly change is small; it is a population trend, not a prediction for any child. Stronger age-trend evidence than Lepper et al. 2005 (t05-x-10) because it is longitudinal. [t05 verifier, 2026-12-08] Abstract re-read via Crossref; full text not opened.",
+    "verified": true
+  },
+  {
+    "id": "t05-x-12",
+    "team": "t05",
+    "title": "Autonomy-supportive teaching: Its malleability, benefits, and potential to improve educational practice, Reeve & Cheon, Educational Psychologist 56(1), 54-77, 2021",
+    "url": "https://doi.org/10.1080/00461520.2020.1862657",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Paraphrase: the review covers 51 autonomy-supportive teaching interventions, including 38 randomized controlled trials.",
+      "Paraphrase: findings show teachers can learn to become more autonomy supportive during instruction ('malleable'), and that once learned this teaching produces a wide range of student, teacher and classroom-climate benefits.",
+      "Paraphrase: the authors define autonomy-supportive teaching as a student-focused attitude and an understanding interpersonal tone that enable seven autonomy-satisfying instructional behaviors, serving two purposes: supporting intrinsic motivation and supporting internalization."
+    ],
+    "notes": "Authors: Johnmarshall Reeve, Sung Hyeon Cheon. Educational Psychologist 56(1), 54-77, 2021; DOI 10.1080/00461520.2020.1862657. I read the abstract via a Semantic Scholar record (publisher page blocked; full text not read). DESIGN: narrative-systematic review of intervention studies by SDT researchers (not an independent meta-analysis). POPULATION: general students; the abstract gives no breakdown by age band, autism or ADHD, so whether the effects hold for autistic or ADHD students in K-8 is untested here. Supports 'autonomy support is trainable and helps' with teacher training as the active ingredient; it does not say rewards are harmful or that structure should be dropped. [t05 verifier, 2026-12-08] Abstract re-read in the OpenAlex record of the journal abstract; the review is by SDT researchers, so it is not an independent test; full text not opened.",
+    "verified": true
+  }
+]

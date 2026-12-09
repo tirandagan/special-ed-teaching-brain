@@ -1,0 +1,46 @@
+---
+generated_by: "brainstein"
+type: "concept"
+title: "Fact Sheet Department of Education (ED) and Department of Health and Human Servi"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/concept"
+  - "confidence/contested"
+confidence: "contested"
+related:
+  - "[[wiki/concepts/_index|Concepts Hub]]"
+  - "[[Claim Verification Flow]]"
+source_urls:
+  - "https://www.ed.gov/media/document/fact-sheet-department-of-education-and-department-of-health-and-human-services-special-education-and-rehabilitative-services-partnership-114238.pdf"
+---
+
+# Fact Sheet Department of Education (ED) and Department of Health and Human Servi
+
+## What It Says
+
+- "The Trump Administration remains firmly committed to carrying out the Federal government's duty to enforce IDEA and invest in critical supports for individuals with disabilities. This partnership does not alter that obligation." (p. 1)
+- "The ED-HHS partnership follows a commonly utilized Interagency Agreement (IAA) framework, set forth under the Economy Act (see 31 U.S.C. § 1535)," and "Under this partnership, HHS will provide grant administration services to ED in managing and overseeing this program." (p. 3)
+- "The partnership will completely preserve the independent statutory functions of OSERS in overseeing special education." (p. 3)
+- "All Fiscal Year 2026 grant awards, and supplemental awards, will be awarded through ED's G5 system. Subsequent grant awards will be awarded and managed through HHS's GrantSolutions and Payment Management System." (p. 3)
+
+## Source
+
+Source: [Fact Sheet Department of Education (ED) and Department of Health and Human Servi](https://www.ed.gov/media/document/fact-sheet-department-of-education-and-department-of-health-and-human-services-special-education-and-rehabilitative-services-partnership-114238.pdf); type government; retrieved 2026-12-08; refresh_due 2027-01-07.
+
+> [!contradiction]
+> Ledger confidence is low/contested. Keep disagreement or weak support visible before using this in a deliverable.
+
+## Canon Backlink
+
+- Canon ledger entry: [[wiki/sources/canon/349-fact-sheet-department-of-education-ed-and-department-of-health-a|349. Fact Sheet Department of Education (ED) and Department of Health and Human Servi]]
+- Source ledger: `references/source-ledger.json`
+
+## Related
+
+- [[Claim Verification Flow]]
+- [[Source Intake Workflow]]
+- [[Research Refresh Workflow]]

@@ -1,0 +1,37 @@
+---
+generated_by: "brainstein"
+type: "canon"
+title: "113. About the National Resource Center on ADHD, CHADD, chadd.org"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/canon"
+  - "confidence/practitioner"
+confidence: "practitioner"
+related:
+  - "[[About the National Resource Center on ADHD, CHADD, chadd.org]]"
+source_urls:
+  - "https://chadd.org/about/about-nrc/"
+---
+
+# 113. About the National Resource Center on ADHD, CHADD, chadd.org
+
+Ledger: 113 | source: About the National Resource Center on ADHD, CHADD, chadd.org | confidence: practitioner | fold: [[About the National Resource Center on ADHD, CHADD, chadd.org]] | status: captured.
+
+## What It Says
+
+- The National Resource Center on ADHD (NRC) is a program of CHADD that describes itself as a national clearinghouse for evidence-based ADHD information and is primarily funded through a cooperative agreement with the CDC's National Center on Birth Defects and Developmental Disabilities.
+- The NRC offers fact sheets and infographics, a staffed ADHD helpline (1-866-200-8098, weekdays 1 to 5 p.m. ET as listed), newsletters, webinars, toolkits, a health sciences library service with more than 8,000 ADHD publications, and professional training for educators and health care providers.
+
+## Source
+
+Source: [About the National Resource Center on ADHD, CHADD, chadd.org](https://chadd.org/about/about-nrc/); type practitioner; retrieved 2026-12-08; refresh_due 2027-03-08.
+
+## Brain Hooks
+
+- Folded concept: [[About the National Resource Center on ADHD, CHADD, chadd.org]]
+- Source ledger: `references/source-ledger.json`
+- Verification path: [[Claim Verification Flow]]

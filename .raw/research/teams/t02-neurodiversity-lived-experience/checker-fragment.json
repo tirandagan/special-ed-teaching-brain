@@ -1,0 +1,314 @@
+[
+  {
+    "id": "t02-x-01",
+    "team": "t02",
+    "title": "Evidence of increased PTSD symptoms in autistics exposed to applied behavior analysis, Henny Kupferstein, Advances in Autism 4(1), 19-29, 2018",
+    "url": "https://doi.org/10.1108/AIA-08-2017-0016",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: An online survey of 460 respondents (243 autistic adults and 217 caregivers of autistic children), recruited through social media, adult gatherings, social skills groups and support groups, compared people exposed and not exposed to ABA on post-traumatic stress symptom (PTSS) scales; adult entries included diagnosed or self-diagnosed autistic people.",
+      "Quote: \"Nearly half (46 percent) of the ABA-exposed respondents met the diagnostic threshold for PTSD\" on the study's measures (abstract). This is a questionnaire threshold, not a clinical diagnosis.",
+      "The author reports that caregiver satisfaction with ABA averaged neutral or mild, while adult satisfaction \"tended to take on either extremely low or extremely high ratings\" (abstract).",
+      "The author acknowledges: \"The majority of adult respondents were female, raising questions about the population of online autistic survey respondents.\" (abstract)."
+    ],
+    "notes": "Kupferstein H (2018), Advances in Autism 4(1):19-29, DOI 10.1108/AIA-08-2017-0016. ABSTRACT ONLY, text taken from the Crossref record; the Emerald full text was not opened. Design: self-selected, cross-sectional online survey with retrospective self-report of ABA exposure; groups were not randomized; PTSS were measured by questionnaire (Leaf et al. 2022, t02-x-02, describe it as a self-designed questionnaire). A critique of its methods (Leaf, Ross et al. 2018) is cited in t02-x-02 but was not opened. Population: mixed adults and caregivers of children aged 1-38 per the abstract; exposure to ABA types, ages and eras not separated in the abstract; not K-8 school-based behavior supports. It is the most-cited critique source in the debate, and cannot establish that ABA caused the symptoms or how common harm is. Confidence contested. VERIFIER (2026-12-08): checked via Crossref abstract (Emerald full text not opened; no Europe PMC record). doi.org resolves to the publisher, which returns 403 to scripted access; bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-x-02",
+    "team": "t02",
+    "title": "Concerns About ABA-Based Intervention: An Evaluation and Recommendations, Leaf, Cihon, Leaf, McEachin, Liu, Russell, Unumb, Shapiro & Khosrowshahi, Journal of Autism and Developmental Disorders 52(6), 2838-2853, 2022",
+    "url": "https://doi.org/10.1007/s10803-021-05137-y",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Abstract: \"The authors represent stakeholders from multiple sectors including board certified behavior analysts, licensed psychologists, parents, and autistics/individuals diagnosed with ASD.\"",
+      "Quote (Recommendations after \"Abuse and Long-Term Negative Outcomes\"): \"Currently there is a lack of reliable data and research that ABA-based interventions have resulted in a diagnosis of PTSD, anxiety, or depression.\" The authors still call for well-designed studies of long-term effects on PTSD, anxiety or depression, made with researchers from other fields and autistic people; they say evaluators \"should not include behavior analysts\" and that studies \"should also be authored by individuals other than behavior analysts\".",
+      "Quote: behavior analysts \"should remain compassionately skeptical when confronted with generalizations and broad statements that ABA is abusive,\" which the authors say means \"showing compassion, listening and learning from lived experiences\" without \"negating lived experiences.\"",
+      "Quote (goal selection): \"practicing behavior analysts must include clients when possible, or their proxy when not, in goal selection.\"",
+      "The paper acknowledges (section \"Punishment- and Extinction-based Procedures\") that \"Some agencies and clinicians refuse to implement any punishment-based procedures while other agencies still implement non-invasive punishment-based procedures\", and that \"some agencies still implement more invasive punishment-based procedures\" (it names electric shock as an example)."
+    ],
+    "notes": "Leaf JB, Cihon JH, Leaf R, McEachin J, Liu N, Russell N, Unumb L, Shapiro S, Khosrowshahi D (2022), JADD 52(6):2838-2853, DOI 10.1007/s10803-021-05137-y. Full text read via Europe PMC (PMC9114057). Design: commentary (no new data) from inside the ABA field, covering concerns about compliance, goal selection, stimming, punishment and abuse/PTSD. Five of the nine authors are affiliated with the Autism Partnership Foundation, one with UC Santa Barbara, and three are listed as parents; the paper declares no conflicts of interest. It engages Kupferstein (2018, t02-x-01) and Sandoval-Norton & Shkedy (2019), citing critiques of both by Leaf, Ross et al. (2018) and Gorycki et al. (2020), which were not opened. The evidence it cites is mainly about early intensive ABA for young children, not K-8 general-education behavior supports or high-ability students. This is the behavior-analytic side of a live dispute; read it beside t02-x-01, t02-x-04 and t02-x-05. Confidence contested. VERIFIER (2026-12-08): checked via Europe PMC full text (PMC9114057). doi.org resolves (200); bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-x-03",
+    "team": "t02",
+    "title": "Ethics Code for Behavior Analysts, Behavior Analyst Certification Board (BACB), effective January 1, 2022 (current PDF updated 08/2024)",
+    "url": "https://www.bacb.com/wp-content/ethics-code-for-behavior-analysts/",
+    "source_type": "standards-body",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Quote: \"All BCBA and BCaBA applicants and certificants are required to adhere to the Code effective January 1, 2022.\"",
+      "Core principle 2: behavior analysts \"treat others with compassion, dignity, and respect,\" including \"Respecting and actively promoting clients’ self-determination to the best of their abilities, particularly when providing services to vulnerable populations.\"",
+      "Standard 2.14: behavior-change interventions must \"prioritize positive reinforcement procedures\" and be based on assessment results and scientific evidence.",
+      "Standard 2.15: behavior analysts \"recommend and implement restrictive or punishment-based procedures only after demonstrating that desired results have not been obtained using less intrusive means, or when it is determined by an existing intervention team that the risk of harm to the client outweighs the risk associated with the behavior-change intervention.\"",
+      "Standards 2.09 and 2.11: behavior analysts \"make appropriate efforts to involve clients and relevant stakeholders throughout the service relationship, including selecting goals,\" and are \"responsible for obtaining assent from clients when applicable.\""
+    ],
+    "notes": "Behavior Analyst Certification Board (2020, current edition updated 08/2024), Ethics Code for Behavior Analysts, PDF opened and text extracted; quotes verified against the extracted text. Source type: professional certification body (standards-body). It binds BCBA and BCaBA certificants (for example behavior analysts contracted by a district or clinic), not general education teachers; a classroom point chart is not automatically governed by it. It states what behavior analysts should do, not that all practice matches it, and ASAN (t02-canon-018) disputes the goals and compliance emphasis of ABA. Useful as the professional-body counterweight in the ABA debate: it already requires assent, client involvement in goals and a preference for positive reinforcement. Refresh because the Code is revised periodically. VERIFIER (2026-12-08): checked via BACB PDF text (the URL redirects to the PDF).",
+    "verified": true
+  },
+  {
+    "id": "t02-x-04",
+    "team": "t02",
+    "title": "Autistic experiences of applied behavior analysis, Laura K. Anderson, Autism 27(3), 737-750, 2023",
+    "url": "https://doi.org/10.1177/13623613221118216",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: A qualitative study of seven autistic adults who received ABA interventions as children asked what they think of those interventions, how they feel about them, and what they recommend (lay abstract).",
+      "Lay abstract: the participants \"gained some benefits but suffered significant negative long-term consequences\" and \"do not believe that they should be made to behave like their peers.\"",
+      "Lay abstract: they \"remember traumatic events from applied behavior analysis\" and \"believe that applied behavior analysis is an unethical intervention.\"",
+      "Lay abstract: they \"recommend that applied behavior analysis practitioners listen to autistic people and consider using interventions in place of applied behavior analysis.\""
+    ],
+    "notes": "Anderson LK (2023), Autism 27(3):737-750, DOI 10.1177/13623613221118216 (PMID 35999706). Abstract (Crossref record) and lay abstract (Europe PMC) only; SAGE full text not opened (403), so participant details and data-collection method were not seen. Design: phenomenological qualitative study per the Crossref abstract (the abstract does not state the data-collection method), n = 7, retrospective adult accounts of childhood ABA; self-selected; cannot give prevalence of harm; which ABA practices participants experienced, when, and in what settings is not stated in the abstract. Not a study of school-based supports for K-8 general education. Pair with t02-x-02 (response) and t02-canon-019 (ten-person report). Confidence contested. VERIFIER (2026-12-08): checked via Crossref abstract plus Europe PMC lay abstract (PMID 35999706). doi.org resolves to the publisher, which returns 403 to scripted access; bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-x-05",
+    "team": "t02",
+    "title": "Affirming Neurodiversity within Applied Behavior Analysis, Mathur, Renz & Tarbox, Behavior Analysis in Practice 17(2), 471-485, 2024",
+    "url": "https://doi.org/10.1007/s40617-024-00907-3",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Quote: \"The concerns raised by the autistic community cannot, morally or ethically, be swept aside.\" The authors say providers should \"listen with humility and openness\" (abstract).",
+      "Paraphrase: The article summarises key criticisms autistic advocates raise about ABA, explains the social model of disability and the neurodiversity paradigm, and proposes practical guidance for integrating neurodiversity into ABA practice and research (abstract).",
+      "Paraphrase (Table 2, \"Less-Optimal ABA Practices and Potential Neurodiversity-Centered Practices\"): suggested changes include centring client values in choosing targets, building treatment around the client's special interests, assessing for client assent and assent-withdrawal, teaching self-advocacy skills, adopting trauma-informed care practices, collecting data on client affect, and engaging autistic colleagues to create treatment resources.",
+      "Paraphrase (Conclusion): the authors list criticisms levied against ABA, including the history of conversion-therapy uses, aversive techniques, an emphasis on teaching neurotypical social skills, trying to replace sensory soothing behaviours rather than understanding them, overemphasis on compliance training, and long-term negative mental health impacts; they write \"whether we agree with the criticisms or not, we must listen to the biggest stakeholders in our services, our autistic clients\" and \"We must believe them when they tell us that their experiences were traumatic.\""
+    ],
+    "notes": "Mathur SK, Renz E, Tarbox J (2024), Behavior Analysis in Practice 17(2):471-485, DOI 10.1007/s40617-024-00907-3. Full text read via Europe PMC (PMC11219658). Design: practitioner-facing position and guidance paper written from inside the behavior-analytic field; not an outcome study, and the guidance has not been tested for effect on outcomes. This is the 'neurodiversity-aligned behavioral practice' evidence requested for the ABA debate: it engages seriously with the critiques that ASAN and Anderson raise (the authors say the field must listen 'whether we agree with the criticisms or not') without conceding every point, and differs from the more defensive tone of t02-x-02. Population: autistic clients generally, mostly clinic and home ABA; K-8 gen-ed use would need translation. Confidence practitioner. VERIFIER (2026-12-08): checked via Europe PMC full text (PMC11219658). doi.org resolves (200); bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-x-06",
+    "team": "t02",
+    "title": "Comprehensive ABA-based interventions in the treatment of children with autism spectrum disorder - a meta-analysis, Eckes, Buhlmann, Holling & Möllmann, BMC Psychiatry 23, 133, 2023",
+    "url": "https://doi.org/10.1186/s12888-022-04412-1",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: A meta-analysis of 11 studies with 632 participants compared comprehensive ABA-based interventions with treatment as usual, minimal or no treatment, in children who were preschool-aged at intake (mean ages between 2.2 and 5.5 years).",
+      "Result (preschool-age children): medium effects for intellectual functioning (standardized mean difference 0.51, 95% CI 0.09 to 0.92) and adaptive behavior (SMD 0.37, 95% CI 0.03 to 0.70).",
+      "Quote: \"Language abilities, symptom severity or parental stress did not improve beyond the improvement in control groups.\" (abstract).",
+      "Authors' limits: the studies enrolled children with \"a mean age between 2.2 and 5.5 years at intake\", group assignment was mostly by parental preference, no study reported adequate randomization, and the evidence is \"limited by a very low quality of evidence\" (Discussion, Limitations)."
+    ],
+    "notes": "Eckes T, Buhlmann U, Holling H-D, Möllmann A (2023), BMC Psychiatry 23:133, DOI 10.1186/s12888-022-04412-1. Full text read via Europe PMC (PMC9983163). Design: meta-analysis, random-effects. Population: PRESCHOOL children (mean age 2.2-5.5 years at intake), mostly without comorbidities, mostly Western; intensive comprehensive ABA (early-intervention style). It does NOT test classroom behavior plans, K-8 students, high-ability students, ADHD, or whether the outcomes measured are ones autistic people prioritise (see Leadbitter, t02-canon-010). Contested rather than evidence-based because the authors themselves grade the underlying evidence very low quality and a stricter-bias meta-analysis (t02-x-07) found no significant effects. VERIFIER (2026-12-08): checked via Crossref abstract plus Europe PMC full text. doi.org resolves (200); bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-x-07",
+    "team": "t02",
+    "title": "Project AIM: Autism intervention meta-analysis for studies of young children, Sandbank, Bottema-Beutel, Crowley, Cassidy, Dunham, Feldman, Crank, Albarran, Raj, Mahbub & Woynaroski, Psychological Bulletin 146(1), 1-29, 2020",
+    "url": "https://doi.org/10.1037/bul0000215",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: A meta-analysis of 130 independent samples (1,615 effect sizes; 6,240 children aged 0-8) of nonpharmacological early interventions in seven types: behavioral, developmental, naturalistic developmental behavioral (NDBI), TEACCH, sensory-based, animal-assisted and technology-based.",
+      "Quote: \"when study quality indicators were not taken into account, significant positive effects were found for behavioral, developmental, and NDBI intervention types\" (abstract).",
+      "Quote: \"When effect estimation was limited to RCT designs and to outcomes for which there was no risk of detection bias, no intervention types showed significant effects on any outcome.\" (abstract).",
+      "Paraphrase: The abstract reports that effects were not detectable once bias controls were applied; it does not claim the interventions are harmful, and \"behavioral\" is one category of seven, not ABA alone."
+    ],
+    "notes": "Sandbank M, Bottema-Beutel K, Crowley S, et al. (2020), Psychological Bulletin 146(1):1-29, DOI 10.1037/bul0000215 (PMID 31763860). ABSTRACT ONLY (read via Europe PMC). Design: systematic review and meta-analysis of group-design studies; ages 0-8, so it overlaps early elementary only at the top of the range; not classroom supports, not high-ability, not ADHD. Leadbitter et al. (t02-canon-010) cite this paper in describing the early-intervention evidence base as methodologically weak. Counter-evidence to Eckes et al. (t02-x-06); the two reviews differ in scope (comprehensive ABA-based programmes versus seven intervention types) and in how they handle risk of bias (Sandbank restricts to RCTs and to outcomes with no detection-bias risk; Eckes grades its own evidence very low quality), so neither settles the effectiveness question. Both concern children aged about 0-8, not K-8 classrooms. Confidence contested. VERIFIER (2026-12-08): checked via Europe PMC/PubMed abstract (PMID 31763860). doi.org resolves to the publisher, which returns 403 to scripted access; bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-x-08",
+    "team": "t02",
+    "title": "'We think differently, we learn differently, but at the end of the day we're not that different': Strengths-based approaches in high school from the perspectives of autistic adolescents, White, McGarry, Williams & Black, Autism 29(11), 2804-2817, 2025",
+    "url": "https://doi.org/10.1177/13623613251348557",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: Descriptive phenomenological interviews with 16 autistic adolescents in Western Australia who were in high school (grades 7 to 12) or had recently finished; the first author is an autistic researcher and autistic adolescents and parents gave feedback on the interview guide.",
+      "Quote: \"Adolescents described increased engagement and motivation when learning aligned with their interests, the value of connecting with like-minded peers, and the role of strengths in shaping future aspirations.\"",
+      "Quote: helpful supports included \"trusting teacher-student relationships, opportunities for autonomy through accommodations, interest-driven and hands-on learning, structured social experiences, and future-focused planning.\""
+    ],
+    "notes": "White J, McGarry S, Williams PJ, Black MH (2025), Autism 29(11):2804-2817, DOI 10.1177/13623613251348557. Abstract and Methods read via Europe PMC (PMC12531396, open access). Design: qualitative phenomenology with Colaizzi analysis, purposive sample, eight themes. Population: autistic adolescents in mainstream Australian high schools (grade 7 overlaps U.S. middle school); interview participants (communication mode and intellectual ability not specified in the parts I read); ADHD not addressed. Self-reported perceptions, not outcome data; does not show that interest-based tasks raise achievement. Matches the brain's motivation question: students describe engagement as intrinsically motivated when strengths and interests are used, and describe autonomy through accommodations as helpful. Lived-experience annotation: the first author is an autistic researcher. VERIFIER (2026-12-08): checked via Crossref abstract plus Europe PMC full text (PMC12531396). doi.org resolves to the publisher, which returns 403 to scripted access; bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-x-09",
+    "team": "t02",
+    "title": "Sex/Gender Differences in Camouflaging in Children and Adolescents with Autism, Wood-Downie, Wong, Kovshoff, Mandy, Hull & Hadwin, Journal of Autism and Developmental Disorders 51(4), 1353-1364, 2021",
+    "url": "https://doi.org/10.1007/s10803-020-04615-z",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: A study of 84 children and adolescents aged 8-14 recruited from mainstream schools in southern England (autistic or high autistic traits, and neurotypical, boys and girls) used two operationalisations of camouflaging that compare observed social reciprocity with autistic traits and with theory-of-mind skill.",
+      "Quote: \"Autistic females also had higher reciprocity than autistic males, despite similar levels of autistic traits (behavioural camouflaging).\"",
+      "Quote: \"These findings provide evidence of increased camouflaging in autistic females, which may contribute to delay in the recognition of difficulties and provision of support.\"",
+      "Authors' limits: the autism/high-autistic-traits group had significantly lower verbal IQ (so verbal IQ was a covariate) and the sample size \"was also modest.\""
+    ],
+    "notes": "Wood-Downie H, Wong B, Kovshoff H, Mandy W, Hull L, Hadwin JA (2021), JADD 51(4):1353-1364, DOI 10.1007/s10803-020-04615-z. Abstract, Methods and Limitations read via Europe PMC (PMC7985051). Design: cross-sectional between-groups comparison; camouflaging inferred from discrepancies, not from the self-report CAT-Q used in adults (Hull et al. 2019 describe that measure), so this answers the school-age measurement question differently. Population: 8-14 year olds (K-8 range), mainstream schools in England, group mixes diagnosed children and children with high autistic traits; moderate N; not specific to high-ability or ADHD. Does not measure harm to wellbeing in its abstract; the delayed-recognition point is the authors' inference. Relevance: supports the caution that quiet, compliant-looking girls can still have unmet needs; it does not support concluding that any particular student is camouflaging. VERIFIER (2026-12-08): checked via Europe PMC full text (PMC7985051). doi.org resolves (200); bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-x-10",
+    "team": "t02",
+    "title": "\"Do My Friends Only Like the School Me or the True Me?\": School Belonging, Camouflaging, and Anxiety in Autistic Students, Atkinson, Wright & Wood-Downie, Journal of Autism and Developmental Disorders 56(6), 2231-2245, 2026",
+    "url": "https://doi.org/10.1007/s10803-024-06668-w",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: An anonymous online survey of 72 autistic students aged 11-16 (mean 13.4) in mainstream secondary schools in the UK and Ireland measured school belonging, camouflaging (CAT-Q) and anxiety; 83% had a diagnosis and the rest self-identified as autistic.",
+      "Quote: \"camouflaging did mediate the relationship between school belonging and anxiety\" (abstract); the indirect effect of belonging on anxiety through camouflaging was b = -0.47 (95% bootstrapped CI -0.81 to -0.11), meaning higher belonging was linked to lower anxiety partly via less camouflaging.",
+      "Paraphrase (Results): 28 of 72 students (38.9%) said they felt safe, accepted and comfortable at school and 44 (61.1%) said they did not.",
+      "Quote: \"Social relationships; individual factors; the environment and adaptations, and acceptance and understanding, influence students' sense of belonging.\" (abstract). Students appreciated kind, responsible teachers and help with staying safe, rather than academic support (Discussion)."
+    ],
+    "notes": "Atkinson E, Wright S, Wood-Downie H, JADD 56(6):2231-2245 (2026), DOI 10.1007/s10803-024-06668-w (PMID 39776106). Abstract, Methods and Results read via Europe PMC (PMC13222283, open access). Design: cross-sectional survey with mediation analysis plus open-ended questions; cross-sectional mediation cannot show causal order; self-report; self-selected through support groups and school staff; 81.9% White; participants needed a reading age of at least 8. Population: ages 11-16 (overlaps grades 6-8 only); UK and Ireland; ADHD not addressed. Covers three of the assigned topics at once (CAT-Q in school-age students, link to anxiety, belonging). Lived-experience annotation: the title quotes a participant. VERIFIER (2026-12-08): checked via Europe PMC full text (PMC13222283). doi.org resolves (200); bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-x-11",
+    "team": "t02",
+    "title": "Neurotypical Peers are Less Willing to Interact with Those with Autism based on Thin Slice Judgments, Sasson, Faso, Nugent, Lovell, Kennedy & Grossman, Scientific Reports 7, 40700, 2017",
+    "url": "https://doi.org/10.1038/srep40700",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Quote: first impressions of autistic individuals made from thin slices of real-world social behavior \"are not only far less favorable across a range of trait judgments compared to controls, but also are associated with reduced intentions to pursue social interaction.\" (abstract).",
+      "Quote: these patterns \"occur within seconds, do not change with increased exposure, and persist across both child and adult age groups.\" (abstract).",
+      "Quote: \"these biases disappear when impressions are based on conversational content lacking audio-visual cues, suggesting that style, not substance, drives negative impressions of ASD.\" (abstract).",
+      "Paraphrase (Methods): Study 1 used video clips of 20 autistic and 20 typically developing adults (mean IQ about 106 versus 110) rated by 214 undergraduates; Study 3 used clips of 14 boys with mean age about 12 (7 autistic, mean IQ about 105) rated by 98 adults and 33 adolescents aged 10-16."
+    ],
+    "notes": "Sasson NJ, Faso DJ, Nugent J, Lovell S, Kennedy DP, Grossman RB (2017), Sci Rep 7:40700, DOI 10.1038/srep40700. Full text read via Europe PMC (PMC5286449, open access). Design: three controlled lab studies of rater judgments of short video or audio clips; no classroom, no intervention. Population: autistic stimulus participants were intellectually able (IQ roughly average; ADOS-confirmed), the closest match to this brain's target profile among the school-peer sources, but the child sample is seven autistic boys. It shows how fast peers' impressions form, and that the problem is partly in observers' reactions to style (relevant to the double empathy framing, t02-canon-001); it does not show that teaching peers about autism changes those impressions or friendships. A related study (Sasson & Morrison 2019, Autism 23(1)) found that diagnostic disclosure and autism knowledge improved adult raters' impressions of adults with autism (abstract seen, not ledgered). Confidence practitioner (single paper, three lab studies, replicated within paper). VERIFIER (2026-12-08): checked via Europe PMC full text (PMC5286449). doi.org resolves (200); bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-x-12",
+    "team": "t02",
+    "title": "Prevalence of School Bullying Among Youth with Autism Spectrum Disorders: A Systematic Review and Meta-Analysis, Maïano, Normand, Salvas, Moullec & Aimé, Autism Research 9(6), 601-615, 2016",
+    "url": "https://doi.org/10.1002/aur.1568",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Paraphrase: A systematic review and meta-analysis of 17 studies of school-aged youth with ASD estimated the share involved in bullying as perpetrators, victims or both.",
+      "Quote: \"The resulting pooled prevalence estimate for general school bullying perpetration, victimization and both was 10%, 44%, and 16%, respectively.\"",
+      "Quote: pooled prevalence for physical, verbal and relational victimization \"was 33%, 50%, and 31%,\" and \"school-aged youth with ASD were found to be at greater risk of school victimization in general, as well as verbal bullying, than their TD peers.\"",
+      "Authors' caveat: \"significant variations in the pooled prevalence by geographic location, school setting, information source, type of measures, assessment time frame, and bullying frequency criterion.\""
+    ],
+    "notes": "Maïano C, Normand CL, Salvas M-C, Moullec G, Aimé A (2016), Autism Research 9(6):601-615, DOI 10.1002/aur.1568 (PMID 26451871). ABSTRACT ONLY (Wiley paywalled; read via Europe PMC). Design: meta-analysis of prevalence studies; pooled numbers hide wide heterogeneity (the authors report subgroup variation by setting, informant and measure); data are from before 2016. Population: school-aged youth with ASD across settings and support levels, not specific to high-ability students in K-8 inclusion; no ADHD. It supports the claim that peer victimization is common enough to treat as a routine inclusion risk; it does not show which anti-bullying or peer-education practices work. Used for the belonging and peer-acceptance topic. VERIFIER (2026-12-08): checked via Europe PMC/PubMed abstract (PMID 26451871). doi.org resolves to the publisher, which returns 403 to scripted access; bibliographic data matched the Crossref record.",
+    "verified": true
+  },
+  {
+    "id": "t02-v-01",
+    "canon_index": 35,
+    "team": "t02",
+    "title": "National guideline for supporting the learning, participation, and wellbeing of autistic children and their families in Australia, Trembath, Varcin, Waddington, Sulek, Pillar, Allen, Annear, Eapen, Feary, Goodall, Pilbeam, Rose, Sadka, Silove & Whitehouse, Autism CRC (Brisbane), December 2022",
+    "url": "https://www.autismcrc.com.au/access/sites/default/files/resources/Supporting_Autistic_Children_Guideline.pdf",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Recommendation 14: \"Supports should be neurodiversity-affirming, embracing each child’s unique understanding of other people and the world around them, without seeking to ‘cure’ autism.\" Recommendation 21: \"Goals should be neurodiversity-affirming.\"",
+      "Recommendation 11 (Assent): \"Each child has the right to say no to supports and their assent (expression of approval) should be sought and respected, whether they communicate using words or in other ways.\"",
+      "Good Practice Point 27.6 says supports focusing on why a child communicates should not \"Force the child to interact with others in ways that are common in neurotypical children but may be non-preferred, challenging, and potentially harmful for the child.\" and that \"attempting to modify the child’s social-communication to reflect a neurotypical profile may lead to ‘masking’ – the suppressing of certain natural behaviours – which can have significant implications for the child’s wellbeing.\"",
+      "Good Practice Point 29.2 says supports for cognition should not \"Attempt to reduce or eliminate a child’s passionate interest(s).\" Good Practice Point 28.2 says supports for sensory needs should not \"Attempt to modify the child’s sensory seeking or avoiding behaviours, where they serve a functional purpose in meeting their needs or are individually meaningful.\"",
+      "Scope (Introduction): \"Pharmacological supports and supports specifically designed to be delivered by teachers and educators were beyond the scope of the Guideline.\" Table 1 also lists supports specifically designed for delivery in education settings, and outcomes related to co-occurring conditions such as ADHD, as out of scope."
+    ],
+    "notes": "Autism CRC (Brisbane), Dec 2022, ISBN 978-1-922365-46-0; 15-member Guideline Development Group that included autistic adults, family members, clinicians and researchers; recommendations approved by the NHMRC CEO on 6 December 2022 under s14A of the NHMRC Act, approval valid five years. Full PDF opened and text extracted; every quote and recommendation/good-practice-point number above checked against that text (the t12 team posted this source to t02; it is ledgered there as t12-canon-004). Design: 84 'Consensus-Based Recommendations' with Good Practice Points, so tagged practitioner rather than evidence-based; the document labels them consensus-based. Population: autistic children aged 0-12 and their families, delivered by practitioners in clinical or community settings, not limited to high-ability students and NOT written for teachers, general education or ADHD (the guideline says teachers were out of scope, so any classroom use is a transfer check; it does not forbid teachers from using it). Why it is here: it is the most explicit neurodiversity-affirming practice guideline found, developed with autistic adults, and it applies the same ideas as Leadbitter et al. (t02-canon-010) to goals and supports, including masking, eye contact and passionate interests. It is a values-and-consensus position that sits in tension with compliance-oriented behavioural goals; it does not rank named interventions or test outcomes. Refresh because guidelines are revised. VERIFIER (2026-12-08): opened the live PDF (200).",
+    "verified": true
+  },
+  {
+    "id": "t02-v-02",
+    "canon_index": 34,
+    "team": "t02",
+    "title": "What I Wish You Knew: Insights on Burnout, Inertia, Meltdown, and Shutdown From Autistic Youth, Phung, Penner, Pirlot & Welch, Frontiers in Psychology 12, 741421, 2021",
+    "url": "https://doi.org/10.3389/fpsyg.2021.741421",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: One-to-one interviews with eight autistic children and youth aged 8-18 (median 14), who had a formal autism diagnosis and could communicate in English verbally or with a non-verbal system, were analysed with reflexive inductive thematic analysis; interviews were flexible and allowed images or augmentative communication (abstract; Methods, Participants).",
+      "Abstract: \"these youth describe BIMS as a multi-faceted experience involving emotional, cognitive and physical components\" (BIMS means burnout, inertia, meltdown and shutdown) and \"these multifaceted experiences are often misunderstood by neurotypical adults, which contributes to inadequate support in managing BIMS.\" The abstract adds that the youth identified meltdowns as the most common of the four.",
+      "Discussion: \"The children and youth in this study placed very high value on compassionate support and understanding from the adults around them.\"",
+      "Paraphrase (Results): the authors report that participants associated feelings of embarrassment and shame with being isolated, or with a space being evacuated, during a meltdown, and that they wished teachers and other supportive adults knew how to support them."
+    ],
+    "notes": "Phung J, Penner M, Pirlot C, Welch C (2021), Front Psychol 12:741421, DOI 10.3389/fpsyg.2021.741421 (PMID 34803822; PMC8595127, open access; full text read via Europe PMC). Design: qualitative, N = 8, reflexive thematic analysis; authors at Holland Bloorview Kids Rehabilitation Hospital and the University of Toronto. Population: autistic children and youth 8-18 (median 14); 5 male and 3 female; every participant also had at least one additional diagnosis (ADHD, anxiety disorder and/or an unspecified learning disability, breakdown not given); families of middle to high socioeconomic status and of Caucasian or European descent per the parent-completed form; none used alternative communication methods, so these are verbal youth, closer to this brain's profile than the adult-only burnout sources, but the sample is not specific to high-ability students in general education and cannot be generalised. It describes experiences and does not test what supports work. School-age second source for t02-canon-008 and t02-canon-009, which are adults only. Lived-experience annotation: centres autistic youth voices; builds on adult and community accounts (Higgins 2021, Buckle 2021). The t09 team posted this source to t02; it is ledgered there as t09-x-05.",
+    "verified": true
+  },
+  {
+    "id": "t02-v-03",
+    "team": "t02",
+    "title": "Situating emotion regulation in autism and ADHD through neurodivergent adolescents' perspectives, Pavlopoulou et al. (RE-STAR team), Scientific Reports 15, 37464, 2025",
+    "url": "https://doi.org/10.1038/s41598-025-21208-x",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: Semi-structured interviews with 57 adolescents aged 11-15 (19 female), all enrolled in mainstream secondary schools in the UK with a formal diagnosis from an NHS provider of ADHD (n = 24), autism (n = 21) or both (n = 12), used an interview schedule co-designed with ten young researchers aged 18-25 with ADHD and/or autism; reflexive thematic analysis produced three themes (abstract; Methods).",
+      "Abstract: \"Participants highlighted the importance of consistent, neurodivergent-affirming environments, flexible supports, and being genuinely accepted.\" and \"Autonomy in choosing self-regulation strategies, co-regulation and expressing distress without stigma were key to emotional wellbeing.\"",
+      "Theme 1: \"Helpful accommodations included: fidget toys, flexible seating, less attention on mistakes, personal space, and clear explanations.\"",
+      "Paraphrase (introduction): the authors argue that tools built on neurotypical emotional frameworks misread autistic and ADHD emotional expression, and that widely used programs such as PATHS and Zones of Regulation \"exemplify this deficit-based model\". This is the authors' position, not a finding; the study did not test either program."
+    ],
+    "notes": "Pavlopoulou G, Chandler S, Lukito S, Kakoulidou M, Matejko M, et al. (RE-STAR team), Sci Rep 15:37464 (2025), DOI 10.1038/s41598-025-21208-x (PMID 41145627; PMC12559169, open access; full text read via Europe PMC). Design: qualitative interviews, reflexive thematic analysis, self-report only, so it shows what these adolescents say helps, not that any approach works. Population: adolescents aged 11-15 (mean about 13) with ADHD, autism or both, recruited via NHS clinics and charity networks; the paper says participants did not report co-occurring mental health diagnoses; 67% male, 75% white; cognitive range not summarised in what I read. It is the only entry in this team's ledger with ADHD participants and with diagnostic subgroups reported side by side (the abstract says the themes carry 'diagnostic nuances'), but it does not isolate high-ability students. The Zones of Regulation is itself a contested practice (see the brief); this paper's critique of it is an author position. The t09 team posted this source to t02; it is ledgered there as t09-canon-014.",
+    "verified": true
+  },
+  {
+    "id": "t02-v-04",
+    "team": "t02",
+    "title": "What are we targeting when we support inclusive education for autistic students? A systematic review of 233 empirical studies and call for community partnerships, Perrelet, Veyre, Chawki, Margot & Cappe, Autism 29(12), 2927-2940, 2025",
+    "url": "https://doi.org/10.1177/13623613251352223",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: A PRISMA systematic review of 233 experimental studies (published 2006-2023) of inclusive-education interventions for autistic students in mainstream compulsory schools (target ages 3-18; most studies targeted ages 5-11) found social interactions and social skills the most frequently targeted outcomes and cognitive-behavioral interventions the predominant intervention type.",
+      "Paraphrase (Results): the studies included 15,535 autistic participants (samples may overlap); the median sample size was six, 52% of studies had fewer than 10 autistic participants, and female participants averaged 18.2% of samples; 46% of studies were rated low reporting quality, 41% fair and 13% good.",
+      "Abstract: \"Approximately half of the studies failed to measure implementation considerations.\" The authors also report \"a lack of consensus on how to measure school inclusion and participation\".",
+      "Lay abstract: \"Overall, empirical research supporting the inclusion of autistic students aligns more closely with the concept of integration, which requires students to adapt to the school context.\" This interpretation came from two consultation sessions with a convenience group of 18 people (Methods)."
+    ],
+    "notes": "Perrelet V, Veyre A, Chawki L, Margot C, Cappe E (2025), Autism 29(12):2927-2940, DOI 10.1177/13623613251352223 (PMID 40757974; PMC12618732, open access; full text read via Europe PMC; doi.org resolves to SAGE, which returns 403 to scripted access). Design: systematic review (PRISMA) of intervention studies with a participatory interpretation step; no effect sizes and no quality weighting, so it describes what research has targeted and does not show any intervention works; tagged practitioner because the integration-versus-inclusion reading rests on the consultation, not on pooled evidence. The 18 consultants were described as lived-experience experts: four young autistic adults, three parents of autistic children, leaders and policymakers in special education, autism-service professionals and mainstream school staff, so only a minority were autistic. Population: autistic students in mainstream schools (ages 1-20 in the data, mostly 5-11); ADHD not addressed. Relevance: it fits ASAN's 'inclusion is not just being in the same room' (t02-canon-018) and Leadbitter's goodness-of-fit principle (t02-canon-010). The t08 team posted this source to t02; it is ledgered there as t08-x-10 (which describes the consultants as including young autistic adults; the paper shows they were a mixed group). VERIFIER (2026-12-08): checked via Europe PMC full text.",
+    "verified": true
+  },
+  {
+    "id": "t02-v-05",
+    "team": "t02",
+    "title": "Social Stories 10.4 Criteria, Carol Gray, Catherine Faherty, Siobhan Timmins & Aaron Lanou, 2023 (developers' criteria document)",
+    "url": "https://carolgraysocialstories.com/wp-content/uploads/2023/11/2023-Social-Stories-10.4-Criteria.pdf",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "1st Criterion (Philosophy): the Social Stories philosophy, Social Humility, has five elements that include \"social impairments are always shared\" and \"each person’s perception is valid and deserving of respect\".",
+      "Overview: the 10.4 Criteria include \"A celebrating 7th Criterion that requires that at least half of all Stories for any Audience must applaud achievements or celebrate established talents, abilities, and positive qualities\".",
+      "Overview: \"An 8th Criterion that requires more description and less direction, with a Story Rating of 4 and a limit of one Sentence that Coaches the Audience per Story.\""
+    ],
+    "notes": "Gray C, Faherty C, Timmins S, Lanou A (2023), Social Stories 10.4 Criteria, PDF on carolgraysocialstories.com (copyright 2023; the URL path dates it to November 2023); the whole document (about 10,500 characters of text) was read. Design: a practice standard written by the approach's developers; it is not a study and contains no outcome data. Population: Stories are written by 'Authors' for an 'Audience' of a child, adolescent or adult; not specific to high-ability students, general education or ADHD. Why it is here: the 'social impairments are always shared' premise parallels the double empathy framing (Milton 2012, t02-canon-001), but this is the developers' philosophy and does not test that idea. Whether Social Stories improve outcomes is another team's evidence question (t08-canon-010); a Story still aims to teach a social expectation, so read it beside Leadbitter (t02-canon-010) and Autism CRC (t02-v-01) on goals that teach neurotypical social behaviour. The t08 team posted this source to t02 and t02 had not opened it. Refresh because the Criteria are revised periodically. VERIFIER (2026-12-08): opened the live PDF (200).",
+    "verified": true
+  }
+]

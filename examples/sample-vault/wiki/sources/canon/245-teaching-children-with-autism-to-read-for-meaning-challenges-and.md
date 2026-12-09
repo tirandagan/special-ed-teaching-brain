@@ -1,0 +1,37 @@
+---
+generated_by: "brainstein"
+type: "canon"
+title: "245. Teaching children with autism to read for meaning Challenges and possibilities,"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/canon"
+  - "confidence/practitioner"
+confidence: "practitioner"
+related:
+  - "[[Teaching children with autism to read for meaning Challenges and possibilities,]]"
+source_urls:
+  - "https://doi.org/10.1007/s10803-010-0938-6"
+---
+
+# 245. Teaching children with autism to read for meaning Challenges and possibilities,
+
+Ledger: 245 | source: Teaching children with autism to read for meaning Challenges and possibilities, | confidence: practitioner | fold: [[Teaching children with autism to read for meaning Challenges and possibilities,]] | status: captured.
+
+## What It Says
+
+- This literature review examines what makes reading for understanding especially challenging for children on the autism spectrum, 'most of whom are skilled at decoding and less skilled at comprehension' (abstract).
+- The review concludes that these children can especially benefit from interventions addressing particular cognitive processes, such as "locating antecedent events, generating and answering questions, locating referents, and rereading to repair understanding" (abstract).
+
+## Source
+
+Source: [Teaching children with autism to read for meaning Challenges and possibilities,](https://doi.org/10.1007/s10803-010-0938-6); type primary; retrieved 2026-12-08.
+
+## Brain Hooks
+
+- Folded concept: [[Teaching children with autism to read for meaning Challenges and possibilities,]]
+- Source ledger: `references/source-ledger.json`
+- Verification path: [[Claim Verification Flow]]

@@ -1,0 +1,353 @@
+[
+  {
+    "id": "t04-canon-001",
+    "canon_index": 6,
+    "team": "t04",
+    "title": "Enhancing the effectiveness of special education programming for children with ADHD using a daily report card, Fabiano, Vujnovic, Pelham et al., School Psychology Review 39(2), 2010",
+    "url": "https://doi.org/10.1080/02796015.2010.12087775",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "In a randomized trial, 33 children with ADHD in special education placements got a daily report card (DRC) built by behavioral consultants working with the teacher and parent, and were compared with 30 children receiving business-as-usual services (abstract).",
+      "The DRC targets were based on each child's IEP goals and objectives, so the card doubled as a way to track IEP goal progress (abstract).",
+      "The DRC group improved on classroom-functioning observations, IEP goal attainment, and teacher ratings of academic productivity and disruptive behavior, and a greater percentage of DRC children were normalized on measures of disruptive behavior and impairment (abstract).",
+      "The DRC did not add improvement in academic achievement, teacher-rated ADHD symptoms or impairment, or the student-teacher relationship (abstract); the WWC page lists null results on the Woodcock-Johnson III reading and math achievement tests (55 students), so a teacher should expect better in-class behavior and productivity, not higher achievement scores, from the card alone.",
+      "The What Works Clearinghouse reviewed this trial and rated it as meeting standards without reservations (randomized controlled trial with low attrition); its page describes first- through sixth-grade classrooms in public elementary schools, 60 students (32 intervention, 28 comparison), average age about 8, each with a single teacher implementing the intervention (WWC study page 71976, Setting and Study sample)."
+    ],
+    "notes": "Fabiano GA, Vujnovic RK, Pelham WE, Waschbusch DA, Massetti GM, Pariseau ME, Naylor J, Yu J, Robins M, Carnefix T, Greiner AR, Volker M. School Psychology Review 39(2):219-239, 2010. DOI 10.1080/02796015.2010.12087775 (verified in Crossref; ERIC EJ891850). POPULATION: children with ADHD in special education placements (not gen ed-only), grades 1-6, average age about 8. SETTING: public elementary schools. DESIGN: randomized controlled trial, IES-funded; abstract counts 33 vs 30 children while the WWC page counts 60 students (32 vs 28); neither source explains the difference, so quote the abstract counts as the randomized sample. I saw the abstract (via ERIC API and a Penn State repository page) and the WWC study page; I did not read the full text, so teacher/parent completion rates and card components are not claimed. BOUNDARY: ADHD only, not autism or co-occurring autism plus ADHD; teachers had behavioral-consultant support; outcomes beyond classroom behavior (achievement, ADHD symptom ratings) were null. The publisher DOI redirects (302) but the publisher page is not scripted-accessible; metadata confirmed in Crossref and ERIC. VERIFIER 2026-12-08: Opened ERIC EJ891850 abstract, Crossref record and the WWC study page (ies.ed.gov/ncee/wwc/Study/71976, WWC practice-guide review dated February 2026, earlier single-study review June 2012). All claims match; WWC sample and setting statements confirmed. Population is special-education placements with consultant support, so it does not show what an unsupported gen ed teacher gets.",
+    "verified": true
+  },
+  {
+    "id": "t04-canon-002",
+    "canon_index": 6,
+    "team": "t04",
+    "title": "Summer treatment programs for youth with ADHD, Fabiano, Schatz & Pelham, Child and Adolescent Psychiatric Clinics of North America 23(4), 2014",
+    "url": "https://doi.org/10.1016/j.chc.2014.05.012",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The Summer Treatment Program (STP) combines a reward and response-cost point system, time-out, antecedent control (clear commands, rules and routines), and liberal praise and rewards for appropriate behavior, with parent management training so parents can use similar procedures at home (abstract).",
+      "In the STP token economy, children earn points for appropriate behaviors and lose points for negative behaviors, and the points are exchanged for privileges, social honors and home-based rewards (Contingency Management section).",
+      "The authors say the point system is supported by an individualized daily report card, \"a best practice for youth with ADHD\", with idiographic target behaviors and specific criteria such as \"Interrupts group discussions 2 or fewer times\" (Contingency Management section).",
+      "The STP classroom uses a simple reward (points for work completion and accuracy) plus response-cost (points lost for rule violations) system that is \"designed to be implemented by a single teacher and a classroom aide\", which the authors call consistent with most inclusive and special education settings (classroom section)."
+    ],
+    "notes": "Fabiano GA, Schatz NK, Pelham WE Jr. Child Adolesc Psychiatr Clin N Am 23(4):757-773, 2014. DOI 10.1016/j.chc.2014.05.012; PMID 25220085; PMC4788789 (free full text, which I read through NCBI efetch). POPULATION: youth with ADHD, mainly elementary-aged, with modified versions for preschoolers and adolescents; SETTING: an intensive summer day program with recreational and classroom components, not a gen ed classroom. DESIGN: narrative review by authors from the program developer's research group (Pelham), so treat the efficacy language ('strong evidence base') as developer-authored; the controlled evidence is in t04-canon-003 and t04-canon-015. BOUNDARY: this is the clearest source I found on how a response-cost point system plus DRC is built, but it describes a staffed research program; a teacher borrowing it for a gen ed room is an extrapolation. The review also discusses medication combinations; no medication claim is made here. Not autism. VERIFIER 2026-12-08: Re-read PMC4788789 full text: the three quotes (\"a best practice for youth with ADHD\", \"Interrupts group discussions 2 or fewer times\", \"designed to be implemented by a single teacher and a classroom aide\") are verbatim in the Contingency Management and classroom passages; STP ages 5-16 with preschool and adolescent versions confirmed. Abstract confirmed in PubMed.",
+    "verified": true
+  },
+  {
+    "id": "t04-canon-003",
+    "canon_index": 6,
+    "team": "t04",
+    "title": "Evidence-based psychosocial treatments for attention-deficit/hyperactivity disorder, Pelham & Fabiano, Journal of Clinical Child and Adolescent Psychology 37(1), 2008",
+    "url": "https://doi.org/10.1080/15374410701818681",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "This systematic update of the Pelham, Wheeler and Chronis (1998) review reinforced the earlier conclusion that behavioral parent training and behavioral classroom management are well-established treatments for children with ADHD (abstract).",
+      "The review also concluded that intensive peer-focused behavioral interventions delivered in recreational settings such as summer programs are well-established (abstract).",
+      "Studies since 1998 were coded using standard criteria and effect sizes were calculated where appropriate (abstract)."
+    ],
+    "notes": "Pelham WE Jr, Fabiano GA. J Clin Child Adolesc Psychol 37(1):184-214, 2008. DOI 10.1080/15374410701818681; PMID 18444058. POPULATION: children and adolescents with ADHD, predominantly clinic, home and summer-program studies plus school studies; not autism-specific. DESIGN: systematic literature review with evidence-level criteria not a meta-analysis of a single effect size. I saw the abstract (PubMed) only; the abstract does not name the daily report card, so the DRC is not claimed from this source. BOUNDARY: 'behavioral classroom management' here includes teacher-run contingency programs in research classrooms; the intensive summer-program peer interventions are not something a gen ed teacher can replicate. The Summer Treatment Program itself is described in t04-canon-002. VERIFIER 2026-12-08: PubMed abstract and Crossref match all three claims; abstract-only, as noted.",
+    "verified": true
+  },
+  {
+    "id": "t04-canon-004",
+    "canon_index": 6,
+    "team": "t04",
+    "title": "Daily report card intervention and attention deficit hyperactivity disorder: A meta-analysis of single-case studies, Pyle & Fabiano, Exceptional Children 83(4), 2017",
+    "url": "https://doi.org/10.1177/0014402917706370",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Much of the research support for the DRC comes from single-case studies, which this meta-analysis pooled: 14 articles with data on 40 single-subject cases (abstract).",
+      "Effect sizes generally showed improvement with the DRC, with some differences depending on how the effect size was estimated (abstract).",
+      "Study quality and class type moderated outcomes (abstract); the abstract does not say which class types produced larger effects."
+    ],
+    "notes": "Pyle K, Fabiano GA. Exceptional Children 83(4):378-395, July 2017. DOI 10.1177/0014402917706370 (Crossref verified; ERIC EJ1151257 / ED583708). POPULATION: students with ADHD, mostly elementary; DESIGN: meta-analysis of single-case design studies with hierarchical linear modeling; small evidence base (40 cases). I saw the abstract only; the abstract does not say which class types (general vs special education) produced larger effects, so no gen-ed claim is made. BOUNDARY: ADHD only. A separate ERIC record (ED585581) describes a 2018 dissertation by Pyle testing the DRC with four high-functioning autistic students (multiple baseline, positive effects, teachers rated it acceptable); that is a dissertation with n=4 and is listed in the dossier as a lead, not as a ledger entry. VERIFIER 2026-12-08: ERIC EJ1151257 abstract and Crossref match; ERIC ED583708 is the grantee-submission copy of the same paper. The abstract also concludes the study supports DRC use with students who have ADHD.",
+    "verified": true
+  },
+  {
+    "id": "t04-canon-005",
+    "canon_index": 7,
+    "team": "t04",
+    "title": "All About ADHD: The Complete Practical Guide for Classroom Teachers (2nd ed., revised and updated), Linda J. Pfiffner, Scholastic, 2011",
+    "url": "https://books.google.com/books?vid=ISBN9780545109208",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The publisher describes the 2011 second edition as Pfiffner's revised and updated guide to teaching students with ADHD in the mainstream classroom, written for grades K-8 (Google Books publisher description).",
+      "The description lists topics including an ADHD-friendly classroom, routines, lessons designed to maximize attention, peer acceptance, social and organizational skills, rules, individualized behavior programs, working with parents, and documenting progress (Google Books publisher description).",
+      "The description says the book shares \"research-based, classroom-tested strategies\" (Google Books publisher description); this entry makes no claim about specific token-economy or response-cost procedures because the book text was not accessible."
+    ],
+    "notes": "Pfiffner LJ. All About ADHD: The Complete Practical Guide for Classroom Teachers, 2nd ed. New York: Scholastic, 2011. ISBN 978-0-545-10920-8, 176 pages (Google Books; Open Library OL29596821M; Barnes & Noble listing). A separate first edition (Scholastic Professional Books, 1996, 173 pages) exists (Open Library OL552698M). I could NOT open the book text, so only the publisher description and bibliographic data were checked; do not treat this entry as evidence for any specific procedure. AUTHOR: Pfiffner is affiliated with the University of California, San Francisco (per her 2014 paper's author line); her own peer-reviewed work on classroom contingencies, daily report cards and parent-teacher programs is entered separately (t04-canon-006, -007, -008). POPULATION: students with ADHD (presumably including inattentive presentation), K-8 gen ed classrooms; practitioner book, not a controlled study. Autism and co-occurring autism plus ADHD are not addressed by the description. A copy of the book should be obtained before the concept note 'Token Economies, Points, and Response Cost for ADHD' cites page-level content. VERIFIER 2026-12-08: Re-opened the Google Books page (publisher description, K-8 label, 176 pages, ISBN 0545109205 / 9780545109208, Scholastic 2011, edition 2 revised, no preview or eBook) and Open Library OL29596821M (title, publisher, ISBN-13, 176 pages, 2011). Verification covers ONLY the publisher description and catalog data; neither agent has read the book text, so this entry supports no claim about token economies, points, or response cost. Concept note 007 rests on t04-canon-006 to -010.",
+    "verified": true
+  },
+  {
+    "id": "t04-canon-006",
+    "canon_index": 7,
+    "team": "t04",
+    "title": "The efficacy of an all-positive approach to classroom management, Pfiffner, Rosen & O'Leary, Journal of Applied Behavior Analysis 18(3), 1985",
+    "url": "https://doi.org/10.1901/jaba.1985.18-257",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "In a classroom study of eight second- and third-grade children with behavior problems, an all-positive approach that relied primarily on praise was not effective at keeping on-task behavior up (abstract).",
+      "When an individualized reward system was added, on-task rates were high and stable and academic productivity showed similar effects (abstract).",
+      "The authors concluded a classroom can be managed with positive consequences only, but that this \"may require a considerable amount of teacher time and effort\" plus potent, varied, individual rewards and high rates of appropriate behavior previously established using both positive and negative consequences (abstract, final sentence)."
+    ],
+    "notes": "Pfiffner LJ, Rosen LA, O'Leary SG. J Appl Behav Anal 18(3):257-261, 1985. DOI 10.1901/jaba.1985.18-257; PMID 4044459; PMC1308016. POPULATION: eight 2nd-3rd graders with behavior problems (the abstract does not say they had ADHD); SETTING: regular classroom; DESIGN: small single-case style behavioral experiment from the O'Leary group. I saw the abstract on PubMed. BOUNDARY: n=8, 1985, no autism or ADHD-specific sample; useful as a teacher-time and potency caution about praise-only and all-positive systems, not as proof about intrinsic motivation. Relevant to owner question 4 (carrot vs intrinsic motivation) mainly as a practical limit on praise-only classrooms. VERIFIER 2026-12-08: PubMed abstract matches, including the quoted final sentence; PMC1308016 and Crossref confirmed.",
+    "verified": true
+  },
+  {
+    "id": "t04-canon-007",
+    "canon_index": 7,
+    "team": "t04",
+    "title": "The efficacy of all-positive management as a function of the prior use of negative consequences, Pfiffner & O'Leary, Journal of Applied Behavior Analysis 20(3), 1987",
+    "url": "https://doi.org/10.1901/jaba.1987.20-265",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "In eight first- through third-graders with academic and/or behavioral problems who had no history of negative consequences, enhanced positive consequences alone were not sufficient to keep on-task rates or academic accuracy at acceptable levels (abstract).",
+      "Adding negative consequences produced an immediate increase in on-task behavior and academic accuracy (abstract).",
+      "A primarily positive approach appeared able to maintain these gains after the negative consequences were removed gradually rather than abruptly (abstract); the abstract says \"negative consequences\" without naming response cost, so this is evidence for gradual removal of negatives, not specifically of point loss."
+    ],
+    "notes": "Pfiffner LJ, O'Leary SG. J Appl Behav Anal 20(3):265-271, 1987. DOI 10.1901/jaba.1987.20-265; PMID 16795701; PMC1286017. POPULATION: eight children (grades 1-3) with academic and/or behavioral problems, not diagnosed with ADHD per the abstract. SETTING: classroom. DESIGN: small single-case style experiment. I saw the abstract (PubMed) only; the abstract says 'negative consequences' without naming response cost, so do not read it as proof of point loss specifically. BOUNDARY: tiny sample, 1987, no autism or ADHD focus. Tension with the all-positive and intrinsic-motivation literature (t05); this is a practical-effectiveness finding about maintenance, not an argument about long-run motivation. VERIFIER 2026-12-08: PubMed abstract and Crossref match; PMC1286017 confirmed.",
+    "verified": true
+  },
+  {
+    "id": "t04-canon-008",
+    "canon_index": 7,
+    "team": "t04",
+    "title": "Behavior management for school-aged children with ADHD, Pfiffner & Haack, Child and Adolescent Psychiatric Clinics of North America 23(4), 2014",
+    "url": "https://doi.org/10.1016/j.chc.2014.05.014",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "This narrative review states: \"Behavior management treatments are well-established, evidence-based treatments for school age children with ADHD\" (Key Points).",
+      "Behavioral parent training programs commonly teach response cost, described as loss of a desired activity or tokens, alongside time out and planned ignoring for attention-seeking behavior (section on BPT components).",
+      "A daily report card is described as individually designed, with teacher ratings of target behaviors sent home daily and home-based rewards based on those ratings, giving the child \"frequent and immediate feedback on his or her classroom behavior\" and facilitating \"regular communication between the parents and teachers\" (section on teacher involvement).",
+      "The authors state that generalization of gains from home-based parent training to school should not be expected without direct intervention in the school, which is why home-school tools such as the DRC are recommended when both settings are impaired (Summary: Recommendations for Clinicians)."
+    ],
+    "notes": "Pfiffner LJ, Haack LM. Child Adolesc Psychiatr Clin N Am 23(4):731-746, 2014. DOI 10.1016/j.chc.2014.05.014; PMID 25220083; PMC4167345 (free full text, which I read via NCBI efetch). POPULATION: school-age children with ADHD; the review's main focus is home-based behavioral parent training with add-ons for school. DESIGN: narrative expert review (not a systematic review, not a meta-analysis), so tagged practitioner even though it summarizes well-established evidence. BOUNDARY: this is clinician-facing; its statements on response cost are descriptions of what parent-training programs teach, not a classroom effectiveness test. The paper also discusses medication combinations; those are outside this ledger's scope and no medication claim is made here. Not about autism. VERIFIER 2026-12-08: Re-read PMC4167345: the Key Points quote, both DRC quotes, response-cost description and the \"generalization of child gains from BPT to school settings should not be expected without direct intervention in the school\" recommendation are all present. The PubMed abstract does not contain the Key Points quote; it comes from the full text.",
+    "verified": true
+  },
+  {
+    "id": "t04-canon-009",
+    "canon_index": 7,
+    "team": "t04",
+    "title": "A systematic evaluation of token economies as a classroom management tool for students with challenging behavior, Maggin, Chafouleas, Goddard & Johnson, Journal of School Psychology 49(5), 2011",
+    "url": "https://doi.org/10.1016/j.jsp.2011.05.001",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "This two-part systematic review applied What Works Clearinghouse single-subject standards to token-economy studies and also pooled results with four different effect-size types (abstract).",
+      "It concluded that \"the extant research on token economies does not provide sufficient evidence to be deemed best-practice based on the WWC criteria\" (abstract, final sentence).",
+      "The authors systematically examined methodological strengths and weaknesses across the studies (abstract). The abstract's conclusion concerns whether the evidence meets WWC best-practice criteria; it does not report that token economies were ineffective."
+    ],
+    "notes": "Maggin DM, Chafouleas SM, Goddard KM, Johnson AH. J Sch Psychol 49(5):529-554, 2011. DOI 10.1016/j.jsp.2011.05.001; PMID 21930008. POPULATION: students with challenging behavior in school settings, not ADHD-specific. DESIGN: systematic review of single-subject studies plus meta-analysis. I saw the abstract only (PubMed), so effect sizes are not quoted. TENSION: Kim et al. 2022 (t04-x-07) later pooled 24 K-5 token-economy studies and reported large effects in both general and special education, so the dispute is about evidence quality under WWC rules, not about direction of effect. Do not cite as 'token economies do not work'. VERIFIER 2026-12-08: PubMed abstract and Crossref match; the quoted sentence is verbatim and is the abstract's last sentence.",
+    "verified": true
+  },
+  {
+    "id": "t04-canon-010",
+    "canon_index": 7,
+    "team": "t04",
+    "title": "Responsiveness of children with attention deficit-hyperactivity disorder to reward and response cost: Differential impact on performance and motivation, Carlson & Tamm, Journal of Consulting and Clinical Psychology 68(1), 2000",
+    "url": "https://doi.org/10.1037/0022-006X.68.1.73",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "In a within-subject study of 22 children with ADHD and 22 comparison children, both reward and response cost benefited some aspects of the ADHD children's task performance (abstract).",
+      "Relative to reward, response cost showed stronger effects but at the expense of decreased self-rated motivation on the low-interest task (abstract).",
+      "Neither contingency decreased the motivation measures relative to no contingency for either group (abstract), so this study found no undermining (overjustification) of those measures."
+    ],
+    "notes": "Carlson CL, Tamm L. J Consult Clin Psychol 68(1):73-83, 2000. DOI 10.1037/0022-006X.68.1.73; PMID 10710842. POPULATION: 22 children with ADHD and 22 controls (ages not stated in the abstract). SETTING: laboratory-style tasks, high- and low-interest, not a classroom. DESIGN: within-subject experiment with a behavioral motivation measure (2-minute post-contingency task). I saw the abstract (PubMed) only. CONFIDENCE contested because overjustification and response-cost effects on ADHD motivation are under active dispute and this is one analog study; the behavioral-motivation null and the self-rated-motivation cost of response cost point in different directions. Relevant to owner question 4; hand to t05. VERIFIER 2026-12-08: PubMed abstract matches; PubMed lists the design as a within-subject randomized trial. Removed the unsupported statement that the study was \"designed to look for\" overjustification (abstract says it examined performance and motivation).",
+    "verified": true
+  },
+  {
+    "id": "t04-canon-011",
+    "canon_index": 64,
+    "team": "t04",
+    "title": "Teaching Children with Attention Deficit Hyperactivity Disorder: Instructional Strategies and Practices, US Department of Education, Office of Special Education Programs, 2008 reprint (first printed 2004)",
+    "url": "https://purl.fdlp.gov/GPO/LPS104892",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "The guide organizes successful programs for children with ADHD around three components, academic instruction, behavioral interventions, and classroom accommodations, and says no single program, practice, or setting suits every child with ADHD (pp. 4-5).",
+      "On behavior, it says \"Effective teachers praise children with ADHD frequently and look for a behavior to praise before, and not after, a child gets off task\" and that behavioral interventions should be viewed \"as an opportunity for teaching in the most effective and efficient manner, rather than as an opportunity for punishment\" (p. 20).",
+      "It lists tangible rewards, behavioral contracts, token economy systems (points earned, with students in some cases also losing points for late assignments), and self-management systems whose teacher involvement is faded over time as practices for students with ADHD, and says \"Children should be involved in the selection of the reward\" (pp. 25-26).",
+      "Accommodations named include seating near the teacher or a student role model, a low-distraction work area to which students should be directed \"privately and discreetly in order to avoid the appearance of punishment\", calming manipulatives, and correctly sized desks and chairs (pp. 22, 26-27)."
+    ],
+    "notes": "US Department of Education, OSERS, Office of Special Education Programs (contract with American Institutes for Research). First printed Feb 2004, reprinted 2005, 2006, Aug 2008. I read the full 2008 PDF through the Federal Depository Library Program permanent link (purl.fdlp.gov/GPO/LPS104892 redirects to permanent.fdlp.gov/LPS104892/.../adhd-teaching-2008.pdf); the original ed.gov address returned 403 to scripts. POPULATION: children with ADHD, DSM-IV era; guide says practices were used mostly with elementary pupils and are useful for older students. SETTING: general and special education classrooms. DESIGN: federal practitioner guide that cites research and practitioner books but is not a systematic review; it assigns no evidence ratings. It endorses praise over punishment and notes token economies can include point loss, but it does not discuss response cost by name or intrinsic motivation. BOUNDARY: ADHD only, 2004-era prevalence figures and DSM-IV language are dated; not autism. Federal guidance, so refresh date follows the federal-guidance rule. VERIFIER 2026-12-08: Downloaded the FDLP PDF (40 pages). Every quote is verbatim at the printed page cited: praise sentence and \"opportunity for teaching\" p. 20; reward selection, token economy with point loss and self-monitoring fade p. 25-26; low-distraction area \"privately and discreetly... appearance of punishment\" and seating near teacher or role model p. 26; calming manipulatives p. 22; correctly sized desk and chair p. 27; \"no single educational program, practice, or setting will be best for all children\" p. 4; three components p. 4-5; elementary-to-older-students statement p. 5. Front matter confirms first printed February 2004, reprinted September 2005, September 2006, August 2008, AIR contract HS97017002.",
+    "verified": true
+  },
+  {
+    "id": "t04-canon-012",
+    "canon_index": 67,
+    "team": "t04",
+    "title": "Evaluation of the Homework, Organization, and Planning Skills (HOPS) intervention for middle school students with ADHD as implemented by school mental health providers, Langberg, Epstein, Becker, Girio-Herrera & Vaughn, School Psychology Review 41(3), 2012",
+    "url": "https://doi.org/10.1080/02796015.2012.12087514",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "In a randomized trial, 47 middle school students with ADHD (grades 6-8) received HOPS from 17 school mental health providers across five districts or were placed on a waitlist (abstract).",
+      "Parent ratings improved significantly versus waitlist on organized action (d = .88), materials management (d = .63), planning (d = 1.05) and homework completion (d = .85), but teacher ratings showed no significant improvement (abstract).",
+      "Providers implemented HOPS with fidelity even though no formal ongoing consultation was provided (abstract).",
+      "The authors cautioned that group differences in school grades must be interpreted carefully because baseline equivalence could not be established, and that providers were volunteers who helped select students (Limitations section)."
+    ],
+    "notes": "Langberg JM, Epstein JN, Becker SP, Girio-Herrera E, Vaughn AJ. School Psychol Rev 41(3):342-364, 2012. DOI 10.1080/02796015.2012.12087514 (found by Crossref bibliographic search and matched on title, volume, issue and pages); PMID 25355991; PMC4209597 (free full text, which I read through NCBI efetch). POPULATION: middle school students (grades 6-8) with ADHD; SETTING: school, delivered by school mental health providers (counselors/psychologists), not by gen ed teachers; DESIGN: small RCT versus waitlist (47 students), outcomes mostly parent-rated and unblinded. The discussion notes that the HOPS manual encourages providers to add monitoring of organization and time-management skills, using the checklists, to students' IEP and 504 plans (the paper says this hypothesis could not be tested). BOUNDARY: teacher-rated null result and grade-comparability caveat mean gen ed teachers should not assume visible classroom change. Tagged practitioner because this is a small single trial; replication is in t04-canon-013 and t04-canon-014. Not autism. VERIFIER 2026-12-08: Switched the URL from the PMC page to the Crossref-confirmed DOI. PubMed abstract and PMC full text match every claim, including the Limitations text (baseline equivalence for grades, volunteer providers, provider involvement in selecting students) and the HOPS-manual IEP/504 monitoring sentence.",
+    "verified": true
+  },
+  {
+    "id": "t04-canon-013",
+    "canon_index": 67,
+    "team": "t04",
+    "title": "Overcoming the research-to-practice gap: A randomized trial with two brief homework and organization interventions for students with ADHD as implemented by school mental health providers, Langberg et al., Journal of Consulting and Clinical Psychology 86(1), 2018",
+    "url": "https://doi.org/10.1037/ccp0000265",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "In a randomized trial, 280 middle school students with ADHD were assigned to the HOPS intervention, the CHIEF (Completing Homework by Improving Efficiency and Focus) intervention, or a waitlist, with parent and teacher ratings collected before, after and at six months (abstract).",
+      "School mental health providers delivered both interventions with fidelity; students were pulled from elective periods and sessions averaged less than 20 minutes (abstract).",
+      "Both HOPS and CHIEF beat waitlist on parent-rated homework problems and organizational skills with large effect sizes; HOPS also showed moderate teacher-rated gains in materials management and organized action (abstract).",
+      "HOPS beat CHIEF on parent- and teacher-rated organized actions but not on homework problems, and students with more severe psychopathology and behavioral dysregulation did better with HOPS than CHIEF (abstract)."
+    ],
+    "notes": "Langberg JM, Dvorsky MR, Molitor SJ, Bourchtein E, Eddy LD, Smith ZR, Oddo LE, Eadeh HM. J Consult Clin Psychol 86(1):39-55, 2018. DOI 10.1037/ccp0000265; PMID 29172596. POPULATION: middle school students with ADHD; SETTING: school day, delivered by school mental health providers; DESIGN: three-arm RCT (n=280) with a 6-month follow-up; outcomes are parent and teacher ratings, which are not blinded. I saw the abstract only (PubMed); the abstract does not report grades. BOUNDARY: pull-out intervention by non-teachers; the ratings improved but the abstract does not show academic grades or achievement. ADHD only, not autism. Replicates and extends t04-canon-012 (hence the evidence-based tag despite being one trial). VERIFIER 2026-12-08: PubMed structured abstract matches every claim (280 students, elective-period pull-out, sessions under 20 minutes, large parent-rated effects, HOPS vs CHIEF contrasts).",
+    "verified": true
+  },
+  {
+    "id": "t04-canon-014",
+    "canon_index": 67,
+    "team": "t04",
+    "title": "Remediating organizational functioning in children with ADHD: Immediate and long-term effects from a randomized controlled trial, Abikoff et al., Journal of Consulting and Clinical Psychology 81(1), 2013",
+    "url": "https://doi.org/10.1037/a0029648",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "In a dual-site randomized trial, 158 third- to fifth-grade children with ADHD were assigned to organizational skills training (OST, 64), PATHKO (61), or a wait-list (33), each delivered as 20 individual clinic-based sessions over 10-12 weeks (abstract).",
+      "OST beat the wait-list on parent- and teacher-rated organizational skills (COSS-P d = 2.77, COSS-T d = 1.18) and also on academic performance and proficiency, homework and family functioning (abstract).",
+      "PATHKO, which trained parents and teachers to reinforce children contingently for meeting end-point target goals instead of teaching skills, beat the wait-list on most outcomes but not academic proficiency (abstract).",
+      "Sixty percent of OST and PATHKO children versus 3% of controls no longer met the organization, time-management and planning impairment criteria, and effects were maintained at follow-up (abstract)."
+    ],
+    "notes": "Abikoff H, Gallagher R, Wells KC, Murray DW, Huang L, Lu F, Petkova E. J Consult Clin Psychol 81(1):113-128, 2013. DOI 10.1037/a0029648; PMID 22889336; PMC3549033. POPULATION: grades 3-5 (elementary, upper), ADHD with organizational impairment; SETTING: clinic sessions, with teacher and parent involvement; DESIGN: dual-site RCT with maintenance follow-ups across the next school year. I saw the abstract only. BOUNDARY: this is the main second source for organizational-skills claims in the HOPS bundle but it is clinic-delivered and elementary, so it does not show that a gen ed teacher can run it. ADHD only, not autism. Pairs with the Bikic 2017 meta-analysis (t04-x-09). VERIFIER 2026-12-08: PubMed structured abstract matches every number (158 children, 64/61/33, COSS-P d 2.77, COSS-T d 1.18, 60% vs 3%). Evidence-based tag rests on inclusion in the Bikic 2017 RCT meta-analysis (t04-x-09).",
+    "verified": true
+  },
+  {
+    "id": "t04-canon-015",
+    "canon_index": 74,
+    "team": "t04",
+    "title": "A meta-analysis of behavioral treatments for attention-deficit/hyperactivity disorder, Fabiano, Pelham, Coles, Gnagy, Chronis-Tuscano & O'Connor, Clinical Psychology Review 29(2), 2009",
+    "url": "https://doi.org/10.1016/j.cpr.2008.11.001",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The meta-analysis pooled 174 behavioral-treatment studies identified from 114 individual papers (abstract).",
+      "Effect sizes varied by study design, not generally by other study characteristics such as participant demographics; overall unweighted effect sizes were .83 for between-group studies, .70 for pre-post studies, 2.64 for within-group studies and 3.78 for single-subject studies (abstract).",
+      "The authors concluded: \"there is strong and consistent evidence that behavioral treatments are effective for treating ADHD\" (abstract, final sentence)."
+    ],
+    "notes": "Fabiano GA, Pelham WE Jr, Coles EK, Gnagy EM, Chronis-Tuscano A, O'Connor BC. Clin Psychol Rev 29(2):129-140, 2009. DOI 10.1016/j.cpr.2008.11.001; PMID 19131150. POPULATION: children and adolescents with ADHD across home, clinic, summer-program and school studies; not autism; SETTING: mixed, not gen ed only. DESIGN: meta-analysis with unweighted mean effect sizes. I saw the abstract on PubMed and the DOI landing page resolved; I did not see the full text, so no school-only effect size is claimed (the abstract does not break out classroom studies). BOUNDARY: published 2009, so it predates the 2012 school-based meta-analysis (t04-canon-018) and the RCT-only classroom meta-analyses (t04-x-02, t04-x-04); the unweighted, design-heterogeneous effect sizes should not be quoted as an expected classroom effect, and within-group and single-subject designs lack independent control groups, so the between-group figure (.83) is the most conservative number. VERIFIER 2026-12-08: PubMed abstract matches, including the verbatim final sentence and all four effect sizes.",
+    "verified": true
+  },
+  {
+    "id": "t04-canon-016",
+    "canon_index": 74,
+    "team": "t04",
+    "title": "Evidence-based psychosocial treatments for children and adolescents with attention-deficit/hyperactivity disorder, Evans, Owens & Bunford, Journal of Clinical Child and Adolescent Psychology 43(4), 2014",
+    "url": "https://doi.org/10.1080/15374416.2013.850700",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "This systematic review of 2007-2013 literature concluded that behavioral parent training, behavioral classroom management and behavioral peer interventions are well-established treatments for children and adolescents with ADHD (abstract).",
+      "Organization training also met the criteria for a well-established treatment, while combined training programs met Level 2 (Probably Efficacious), neurofeedback Level 3 (Possibly Efficacious) and cognitive training Level 4 (Experimental Treatments) (abstract).",
+      "The authors differentiate training interventions (such as organization training) from behavior management, and review the growing literature on training interventions (abstract)."
+    ],
+    "notes": "Evans SW, Owens JS, Bunford N. J Clin Child Adolesc Psychol 43(4):527-551, 2014 (online Nov 2013). DOI 10.1080/15374416.2013.850700; PMID 24245813; PMC4025987. POPULATION: children and adolescents with ADHD; DESIGN: systematic review using Society of Clinical Child and Adolescent Psychology evidence criteria. I saw the abstract only. It extends Pelham & Fabiano 2008 (t04-canon-003). BOUNDARY: well-established labels are about group-level evidence in research programs, not a guarantee for a particular student; not autism. VERIFIER 2026-12-08: PubMed abstract matches; PMC4025987 confirmed via ID converter.",
+    "verified": true
+  },
+  {
+    "id": "t04-canon-017",
+    "canon_index": 74,
+    "team": "t04",
+    "title": "Evidence-based psychosocial treatments for children and adolescents with attention deficit/hyperactivity disorder (2018 update), Evans, Owens, Wymbs & Ray, Journal of Clinical Child and Adolescent Psychology 47(2), 2018",
+    "url": "https://doi.org/10.1080/15374416.2017.1390757",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "This update reviewed literature published 2012-2016 and found that findings are becoming increasingly nuanced, with levels of evidence varying by the age of the children and by characteristics of the specific treatment (abstract).",
+      "The authors say they focused their critique on generalization of treatment effects across settings and time, and on sample diversity (abstract); the abstract does not report how large the generalization problem is.",
+      "They also report that children of parents with higher-than-average education levels appear overrepresented in the treatment literature (abstract)."
+    ],
+    "notes": "Evans SW, Owens JS, Wymbs BT, Ray AR. J Clin Child Adolesc Psychol 47(2):157-198, 2018 (online Dec 2017). DOI 10.1080/15374416.2017.1390757; PMID 29257898. POPULATION: children and adolescents with ADHD; DESIGN: systematic review. I saw the abstract only, which does not state the specific evidence levels, so use the 2014 entry (t04-canon-016) for the level labels. BOUNDARY: the sample-diversity critique means classroom findings may transfer unevenly; not autism. VERIFIER 2026-12-08: PubMed abstract matches claims 1 and 3; claim 2 originally said \"limited generalization\", which the abstract does not state.",
+    "verified": true
+  },
+  {
+    "id": "t04-canon-018",
+    "canon_index": 75,
+    "team": "t04",
+    "title": "The effects of school-based interventions for attention deficit hyperactivity disorder: A meta-analysis 1996-2010, DuPaul, Eckert & Vilardo, School Psychology Review 41(4), 2012",
+    "url": "https://doi.org/10.1080/02796015.2012.12087496",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The meta-analysis covered 60 outcome studies from 1996 to 2010 that yielded 85 effect sizes, analyzed separately for between-subjects, within-subjects and single-subject designs (abstract).",
+      "Mean effect sizes on behavior were positive and significant for within-subjects (0.72) and single-subject (2.20) designs but not for between-subjects (0.18) designs (abstract).",
+      "Academic effects were positive but not significant for between-subjects (0.43) and within-subjects (0.42) designs and significant for single-subject (3.48) designs (abstract).",
+      "Contingency management, academic intervention and cognitive-behavioral intervention strategies were all associated with positive effects for academic and behavioral outcomes (abstract)."
+    ],
+    "notes": "DuPaul GJ, Eckert TL, Vilardo B. School Psychol Rev 41(4):387-412, 2012. DOI 10.1080/02796015.2012.12087496 (Crossref verified; ERIC EJ1001907). POPULATION: students with ADHD, school settings; DESIGN: meta-analysis split by design. I saw the abstract (ERIC API) only; moderator details (school setting, publication status) are named in the abstract but not reported here. CONFIDENCE contested: the controlled between-subjects behavior effect (0.18) was not significant while single-subject effects were very large, and a 2025 school-based RCT meta-analysis (t04-x-04) and an RCT-only classroom meta-analysis (t04-x-02) disagree in size. Do not quote the 2.20 or 3.48 single-subject numbers as expected classroom effects. Not autism. VERIFIER 2026-12-08: ERIC EJ1001907 abstract matches every number; Crossref confirms bibliographic data.",
+    "verified": true
+  },
+  {
+    "id": "t04-canon-019",
+    "canon_index": 75,
+    "team": "t04",
+    "title": "The effects of school-based interventions for attention deficit hyperactivity disorder: A meta-analysis, DuPaul & Eckert, School Psychology Review 26(1), 1997",
+    "url": "https://doi.org/10.1080/02796015.1997.12085845",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The earlier meta-analysis examined 63 outcome studies of school-based interventions for children and adolescents with ADHD, with separate analyses for between-subject, within-subject and single-subject experimental designs (ERIC abstract).",
+      "It reported positive and significant overall mean effect sizes for behavioral dependent measures across all three experimental designs (ERIC abstract)."
+    ],
+    "notes": "DuPaul GJ, Eckert TL. School Psychol Rev 26(1):5-27, 1997. DOI 10.1080/02796015.1997.12085845 (Crossref verified; ERIC EJ590916). Second source for canon 075: the 2012 update (t04-canon-018) is the stronger source, but the 1997 review shows the earlier, more optimistic pattern in which all three designs, including between-subject, showed significant behavior effects. I saw only the ERIC abstract (author/JDM), which does not report effect-size numbers. POPULATION: children and adolescents with ADHD; school settings; not autism. VERIFIER 2026-12-08: ERIC EJ590916 abstract matches (63 studies, positive and significant behavior effects in all three designs).",
+    "verified": true
+  }
+]

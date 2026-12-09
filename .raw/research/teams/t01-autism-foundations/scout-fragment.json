@@ -1,0 +1,489 @@
+[
+  {
+    "id": "t01-canon-001",
+    "canon_index": 2,
+    "team": "t01",
+    "title": "Evidence-Based Practices for Children, Youth, and Young Adults with Autism, Steinbrenner, Hume, Odom, Morin, Nowell, Tomaszewski, Szendrey, McIntyre, Yücesoy-Özkan & Savage, UNC Frank Porter Graham Child Development Institute, National Clearinghouse on Autism Evidence and Practice (NCAEP) Review Team, 2020",
+    "url": "https://ncaep.fpg.unc.edu/wp-content/uploads/EBP-Report-2020.pdf",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "The NCAEP team synthesized 972 acceptable intervention articles published 1990-2017 (427 from the earlier review period and 545 from 2012-2017) and concluded that 28 focused intervention practices met its criteria for evidence-based practice; the list includes antecedent-based interventions, visual supports, self-management, peer-based instruction and intervention, video modeling, social narratives, prompting, reinforcement, modeling, social skills training, technology-aided instruction, exercise and movement, direct instruction, and cognitive behavioral/instructional strategies (Chapter 4 Discussion, p. 41; Table 3.1).",
+      "To count as evidence-based, a practice needed (a) two high-quality group-design studies from two different research groups, or (b) five high-quality single-case studies from three research groups with at least 20 participants in total, or (c) one high-quality group study plus three high-quality single-case studies with the combination from two independent research groups (Chapter 2 Methods, p. 24; Figure 2.2, p. 23).",
+      "The authors say learning every listed practice is not the goal: \"The assumption that a practitioner should learn all 28 practices is not correct.\" (Chapter 4, p. 50). They advise choosing practices from the learner's goals, characteristics, family priorities, and the practitioner's capacity and context.",
+      "Participants described as Asperger or high-functioning autism appear in 97 of 972 studies (10.0%) and ADHD in 50 (5.1%); over 55% of studies reported no information about co-occurring conditions (Table 3.3 and text, p. 33). The evidence base therefore says little that is specific to autistic students without intellectual disability or to autism plus ADHD.",
+      "In the 2012-2017 studies the researchers themselves were the interventionists in 52.1% of studies (284 of 545), educators of any kind delivered the intervention in 109 studies (20.0%; special education teachers 57, teachers not specified 30), and general education teachers delivered it in 5 studies (0.9%) (Table 3.6, p. 38), so general-education-teacher delivery is thinly studied."
+    ],
+    "notes": "Third-generation NCAEP systematic review (successor to Wong et al. 2015); a systematic review, not a meta-analysis (authors' Limitations, p. 52: peer-reviewed English-language journals only, null findings excluded, literature search ended 2017). Participants birth to 22 years; single-case designs were 83% of all included articles and group designs 17% (p. 32); academic/pre-academic outcomes appear in 151 of 972 studies, mental health in 17, self-determination in 2 (Table 3.5, p. 37). Settings: nearly half of 2012-2017 studies were in education settings per the companion journal article (t01-canon-002), but most delivery was one-to-one by research staff. The independence criteria (claim 2) were also confirmed by team t08's board post. Population: autistic children and youth of all ability levels; ID is the most frequently reported co-occurring condition (about 20% of studies) and the authors note under-reporting. Practice list is heavily behavioral/ABA-aligned and social validity and side effects are rarely assessed (see t01-x-12 Schuck 2024); critiques of the report exist (Leaf et al. 2021, Behavioral Interventions 36:457-472, doi 10.1002/bin.1771; I could not open its abstract or text and rely on nothing from it). Read the full PDF text; the age-by-outcome matrix (Table 3.7) is a graphic and was not extracted. Verifier (2026-12-08): re-read the 143-page PDF; the 97 of 972 (10.0%), 50 (5.1%), over-55% unreported (Table 3.3 'Not reported' 56.6%), 5 of 545 (0.9%) and 284 (52.1%) figures match, and the printed page numbers cited are correct.",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-002",
+    "canon_index": 2,
+    "team": "t01",
+    "title": "Evidence-Based Practices for Children, Youth, and Young Adults with Autism: Third Generation Review, Hume, Steinbrenner, Odom, Morin, Nowell, Tomaszewski, Szendrey, McIntyre, Yücesoy-Özkan & Savage, Journal of Autism and Developmental Disorders 51(11), 4013-4032, 2021",
+    "url": "https://doi.org/10.1007/s10803-020-04844-2",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A search that first yielded 31,779 articles ended with 567 included studies (545 primary studies); combined with the previous review this gave 972 articles and 28 focused intervention practices meeting evidence-based criteria (Abstract; Methods).",
+      "Five categories are new in this review: augmentative and alternative communication, behavioral momentum intervention, direct instruction, music-mediated intervention, and sensory integration, where the review refers explicitly to the classical Ayres model and not to sensory interventions generally (Results, Table 2 text).",
+      "Eligible participants were between birth and 22 years old and could have co-occurring conditions; the most frequent reported co-occurring condition was intellectual disability (21%), and many studies reported none, which limits what can be said about students without intellectual disability (Methods, Results: Participants).",
+      "Nearly half of 2012-2017 research took place in education settings, yet the authors write that \"the majority of the research was still being conducted in individual sessions by research staff members\" (Discussion), and they call for testing practices when teachers and other practitioners implement them in authentic school settings.",
+      "Single-case designs remained the main method (reported as 83% of studies in the Results and 85% in the Discussion of this article), with a large increase in randomized controlled trials between the two review periods (Discussion)."
+    ],
+    "notes": "Peer-reviewed journal version of the NCAEP 2020 review (open access via PMC8510990, which I read in full text; the article carries a later correction notice). The 83% vs 85% single-case figure differs inside the article and the report (report p. 32 says 83%). Same population/setting limits as t01-canon-001: autistic children and youth birth-22, mostly research-led delivery, intervention-focused, no neurodiversity-affirming social validity assessment. Authors note that classification of Manualized Interventions Meeting Criteria (PECS, PRT and similar) does not mean those interventions are weaker.",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-003",
+    "canon_index": 2,
+    "team": "t01",
+    "title": "Frequently Asked Questions About the NCAEP Report, National Clearinghouse on Autism Evidence and Practice, UNC Frank Porter Graham Child Development Institute (web page, last updated May 16, 2020; retrieved 2026-12-08)",
+    "url": "https://ncaep.fpg.unc.edu/frequently-asked-questions-about-the-ncaep-report/",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "NCAEP states that it did not include null findings in its evidence base: \"In our report, we did not include studies that reported the absence of an effect, which are called null findings.\" (FAQ, answer on null findings). It says it tracked such studies and plans a companion summary for 1990-2017.",
+      "Ayres Sensory Integration met the evidence-based requirement (two or more group-design studies by two or more research groups), but NCAEP says other sensory interventions that are not that specific therapy, including sensory diet and weighted-vest interventions, do not meet its criteria (FAQ, answer on Sensory Integration).",
+      "PECS and Pivotal Response Training were not dropped: they are classified as Manualized Interventions Meeting Criteria inside the Augmentative and Alternative Communication and Naturalistic Intervention categories, giving 28 EBP categories plus 10 such interventions (FAQ, answer on PECS and PRT).",
+      "Quality appraisals were done by two independent trained reviewers; studies meeting design and procedure criteria were then checked for positive effects before counting toward a practice (FAQ, answer on study quality)."
+    ],
+    "notes": "FAQ page from the clearinghouse itself, updated as questions arrive; the page states 'Last updated: May 16, 2020' (the earlier address ?p=780 redirects to the URL now given). Useful as the authors' own statement of method limits and of the sensory-intervention boundary (relevant to weighted-vest and sensory-diet claims for t08/t12). It does not address social validity, harms, or specific age/outcome matching. Population is the NCAEP review population (autistic children/youth 0-22, all ability levels).",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-004",
+    "canon_index": 3,
+    "team": "t01",
+    "title": "Autism Spectrum Disorder fact sheet (DSM-5-TR), American Psychiatric Association, 2022",
+    "url": "https://psychiatry.org/getContentAsset/d48f7fa6-b6c8-4f6c-888b-b0adfeb9f5b6/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/APA-DSM5TR-AutismSpectrumDisorder?language=en",
+    "source_type": "standards-body",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "The APA fact sheet on the upcoming DSM-5-TR (2022) says the autism spectrum disorder diagnosis is revised from DSM-5 mainly in Criterion A, where the phrase \"as manifested by the following\" was revised to read \"as manifested by all of the following\" (fact sheet, first paragraph and Rationale for Change).",
+      "APA says the revision was made \"to improve the intent and clarity of the wording\" and was consistent with the DSM-5 work group's intent \"to maintain a high diagnostic threshold\" by requiring \"all of the following\" and not \"any of the following\" (fact sheet, Rationale for Change).",
+      "The fact sheet says the text revision also updated the descriptive text of the disorder to reflect updated literature and advances in knowledge (fact sheet, first paragraph)."
+    ],
+    "notes": "One-page APA fact sheet read in full (two paragraphs). I did not open the DSM-5-TR manual itself (APA Publishing, 2022, doi 10.1176/appi.books.9780890425787; publisher site blocked my fetch and the text is paywalled), so the full criteria set, severity-level table and specifier wording are not captured here; see t01-canon-006 (CDC page reproducing the DSM-5 criteria) and the 2013 fact sheet t01-canon-005. Expert-consensus classification, not outcome evidence. Population: all autistic people; the classification does not say what works in classrooms. Verifier: the APA server returns HTTP 403 to curl; the PDF was opened through the WebFetch tool and read with pdftotext (1 page, 'APA will publish DSM-5-TR in 2022', so it is a pre-publication notice). Claims were narrowed to what the sheet says: it does not itself state that DSM-5-TR kept a single umbrella diagnosis.",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-005",
+    "canon_index": 3,
+    "team": "t01",
+    "title": "Autism Spectrum Disorder fact sheet (DSM-5), American Psychiatric Association, 2013",
+    "url": "https://www.psychiatry.org/getContentAsset/350e1438-9075-4c4d-898c-ee25ecd5eeb8/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/APA-DSM5-Autism-Spectrum-Disorder.pdf?language=en",
+    "source_type": "standards-body",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "DSM-IV allowed four separate diagnoses (autistic disorder, Asperger's disorder, childhood disintegrative disorder, and pervasive developmental disorder not otherwise specified) (fact sheet, paragraph 2); the DSM-5 work group \"believes a single umbrella disorder will improve the diagnosis of ASD without limiting the sensitivity of the criteria\" (paragraph 3), so Asperger's disorder is no longer a separate DSM diagnosis (inference from the umbrella wording; the CDC criteria page in t01-canon-006 states it directly).",
+      "APA gives the rationale: \"Researchers found that these separate diagnoses were not consistently applied across different clinics and treatment centers.\" (fact sheet, paragraph 2).",
+      "APA states that \"Anyone diagnosed with one of the four pervasive developmental disorders (PDD) from DSM-IV should still meet the criteria for ASD in DSM-5 or another, more accurate DSM-5 diagnosis.\" (fact sheet, paragraph 2). It cites Huerta et al. (2012), which found DSM-5 criteria identified 91 percent of children with clinical DSM-IV PDD diagnoses, while noting other studies \"have been inconsistent in their findings\" (last paragraph).",
+      "The fact sheet says people with ASD \"must show symptoms from early childhood, even if those symptoms are not recognized until later\", and that people whose symptoms \"may not be fully recognized until social demands exceed their capacity\" can still receive the diagnosis (fact sheet, paragraph 5)."
+    ],
+    "notes": "Pre-publication APA fact sheet for DSM-5 (read in full, 2 pages). Expert-consensus classification; the 91% retention figure is one study the fact sheet cites (Huerta et al. 2012, Am J Psychiatry), and the sheet itself admits other studies disagreed. Language is deficit-framed (\"intensely focused on inappropriate items\", \"overly dependent on routines\"); neurodiversity-affirming critiques of such wording are in t01-x-06 (Bottema-Beutel 2021). Older fact sheet; pair with the 2022 DSM-5-TR fact sheet for what changed afterward. Population: all autistic people, including those previously labeled Asperger's. Verifier: the APA server returns HTTP 403 to curl; the PDF was opened through the WebFetch tool and read with pdftotext (2 pages, copyright 2013). The earlier claim that this explains why some students are identified in school was removed because the fact sheet does not say it.",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-006",
+    "canon_index": 3,
+    "team": "t01",
+    "title": "Clinical Testing and Diagnosis for Autism Spectrum Disorder (page reproducing DSM-5 diagnostic criteria with support levels), Centers for Disease Control and Prevention, last reviewed 2026-12-03",
+    "url": "https://www.cdc.gov/autism/hcp/diagnosis/index.html",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "The CDC page lists DSM-5 severity ratings for both the social communication domain and the restricted, repetitive behavior domain: \"Level 1 – requires support\", \"Level 2 – Requires substantial support\", and \"Level 3 – requires very substantial support\" (criteria section).",
+      "The page reproduces the DSM-5 note that \"Individuals with a well-established DSM-IV diagnosis of autistic disorder, Asperger's disorder, or pervasive developmental disorder not otherwise specified should be given the diagnosis of autism spectrum disorder.\" (note under the criteria).",
+      "Criterion C as shown: \"Symptoms must be present in the early developmental period (but may not become fully manifest until social demands exceed limited capacities, or may be masked by learned strategies in later life).\" (criteria section), which is why students who mask can be identified late."
+    ],
+    "notes": "Read via WebFetch; at verification a plain curl request also returned HTTP 200. Page info: published May 15, 2024, updated May 16, 2024, reviewed December 3, 2026; its source list cites DSM-5 (2013). The page cites DSM-5 (2013), not DSM-5-TR; the 2022 revision changed Criterion A wording (see t01-canon-004). The page is a clinician-facing summary, not a school eligibility standard: IDEA eligibility for \"autism\" is a separate legal category (route to t10). Level labels are support-need ratings and are not equivalent to the old Asperger's label, although some clinicians use them that way (see t01-canon-016).",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-007",
+    "canon_index": 3,
+    "team": "t01",
+    "title": "What Is ADHD?, American Psychiatric Association Patients & Families page (web page; the physician-review block was not captured verbatim, a fetch summary gave October 2025; retrieved 2026-12-08)",
+    "url": "https://www.psychiatry.org/patients-families/adhd/what-is-adhd",
+    "source_type": "standards-body",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "APA describes three ADHD presentations: predominantly inattentive, predominantly hyperactive/impulsive, and combined (page section on subtypes).",
+      "Many children without ADHD fidget, wait poorly or lose focus; what differs in ADHD is that symptoms are \"noticeably greater than expected for their age or developmental level\" and cause impairment at home, school or in relationships (section on symptoms and diagnosis).",
+      "ADHD is diagnosed from persistent symptoms noticeable over at least the past six months; it begins in childhood, and when the diagnosis is considered in adolescents or adults the symptoms \"must be present before the individual is 12 years old and must have caused difficulties in more than one setting\" (section on symptoms and diagnosis).",
+      "APA says ADHD is diagnosed more often in boys because boys tend to show hyperactivity and other externalizing symptoms while girls more often show less obvious inattention (daydreaming, disorganization, forgetfulness), and that this does not mean boys are more likely to have ADHD (page intro).",
+      "APA notes several conditions can mimic ADHD and that ADHD may co-exist with other conditions including developmental disorders and learning disorders, so a full evaluation is needed (section on diagnosis)."
+    ],
+    "notes": "Patient-facing APA page that summarizes the DSM-5/DSM-5-TR ADHD criteria; its reference list (as summarized by the fetch tool, not read verbatim) includes DSM-5 and Wolraich 2019 (the AAP guideline), and the page does not quote the DSM-5-TR text. The review date is unconfirmed; a teacher should not use it for diagnosis. It says an estimated 8.4% of children have ADHD (citing Danielson 2018). It does not mention autism plus ADHD co-occurrence in any detail; for the DSM-5 allowance of co-diagnosis and the WHO view see t01-canon-008. Population: children and adults with ADHD; no school intervention evidence. Verifier: the APA server returns HTTP 403 to curl; the body text was read through the WebFetch tool (verbatim body, truncated before the review block). The page also says school staff cannot diagnose ADHD, decide treatment or require medication.",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-008",
+    "canon_index": 3,
+    "team": "t01",
+    "title": "Clinical descriptions and diagnostic requirements for ICD-11 mental, behavioural and neurodevelopmental disorders (CDDR), World Health Organization, Geneva, 2024 (ISBN 978-92-4-007726-3)",
+    "url": "https://www.who.int/publications/i/item/9789240077263",
+    "source_type": "standards-body",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "ICD-11 6A02 requires persistent deficits in initiating and sustaining social communication and reciprocal social interaction plus \"Persistent restricted, repetitive and inflexible patterns of behaviour, interests or activities\", with onset in the developmental period though symptoms may not fully show \"when social demands exceed limited capacities\" (CDDR p. 124).",
+      "ICD-11 explicitly says masked presentations still count: \"Some individuals with autism spectrum disorder are able to function adequately in many contexts through exceptional effort, such that their deficits may not be apparent to others. A diagnosis of autism spectrum disorder is still appropriate in such cases.\" (CDDR p. 125).",
+      "ICD-11 does not keep Asperger syndrome as a separate category: intellectual development and functional language are coded as specifiers, and 6A02.0 (without disorder of intellectual development and with mild or no impairment of functional language) corresponds to ICD-10 F84.5 Asperger syndrome in WHO's ICD-11-to-ICD-10 crosswalk (CDDR Table 6.5, p. 126; crosswalk annex, p. 755).",
+      "For ADHD (6A05) the WHO manual notes \"inattention may not be evident when the individual is engaged in activities that provide intense stimulation and frequent rewards\" (CDDR p. 143), which matters for reading a student who attends well to preferred tasks.",
+      "In differentiating ADHD from autism the manual says attention abnormalities, impulsivity and hyperactivity are often seen in autism, ADHD alone lacks autism's social-communication and restricted-pattern features, and \"co-occurrence of these disorders is common\" (CDDR p. 147)."
+    ],
+    "notes": "Official WHO clinical manual (English PDF read from the WHO publication page's IRIS download; printed page numbers cited; CC BY-NC-ND 3.0 IGO). It is clinician guidance, so classroom claims are out of scope. The ICD-11 browser (icd.who.int) is JavaScript-only and the API needs a token, so I did not use it; ICD-11 codes (6A02, 6A05) come from this manual. The manual reports male:female diagnosis at 4:1 for autism (p. 130), which later evidence revises downward (see t01-canon-022 Loomes 2017, t01-canon-024 CDC 2022 data, and t01-x-01). Expert-consensus classification: confidence practitioner. Population: all ages; ICD-11 is used by many countries outside the US, while US schools and clinics use DSM-5-TR and IDEA categories.",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-009",
+    "canon_index": 3,
+    "team": "t01",
+    "title": "What Is Autism Spectrum Disorder?, American Psychiatric Association Patients & Families page (web page; physician review January 2024; retrieved 2026-12-08)",
+    "url": "https://www.psychiatry.org/patients-families/autism/what-is-autism-spectrum-disorder",
+    "source_type": "standards-body",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "APA describes autism as a developmental condition involving persistent challenges with social communication, restricted interests and repetitive behavior, considered lifelong, with a need for services that varies among individuals (page opening paragraph).",
+      "APA says autism-related problems \"may be mild and not apparent until the child starts school, after which their deficits may be pronounced when amongst their peers\" (section on diagnosis), which is consistent with late identification of students without intellectual disability.",
+      "The page lists features such as decreased sharing of interests, stilted or scripted speech, interpreting abstract ideas literally, difficulty tolerating routine changes, sensory hypersensitivity, and stereotypical movements such as hand flapping or rocking, and recommends special education services under an IEP among interventions (section on diagnosis and treatment).",
+      "APA warns that special diets, supplements and \"natural treatment\" interventions mostly lack scientific evidence and advises caution toward claims to \"cure\" autism (section on treatment)."
+    ],
+    "notes": "Patient-facing page; the Physician Review block is dated January 2024 and reference 1 is DSM-5-TR (2022). It quotes CDC's 1 in 36 figure, which is outdated now that the CDC lists 1 in 31 for 2022 (t01-canon-024, t01-canon-025). The feature list is deficit-framed and includes items such as aversion to eye contact; a teacher should not treat such behaviors as targets to remove unless they block learning or wellbeing (see hard rules and t01-x-06). Expert-consensus: practitioner. Not school-specific. Verifier: the APA server returns HTTP 403 to curl; the body text was read verbatim through the WebFetch tool. The treatment list on the page includes applied behavioral analysis, which is contested (see t08 and t12).",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-010",
+    "canon_index": 28,
+    "team": "t01",
+    "title": "Attention, monotropism and the diagnostic criteria for autism, Murray, Lesser & Lawson, Autism 9(2), 139-156, 2005",
+    "url": "https://monotropism.org/murray-lesser-lawson/",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The authors propose that the autistic/non-autistic difference is a difference in how scarce attention is distributed: \"it is the difference between having few interests highly aroused, the monotropic tendency, and having many interests less highly aroused, the polytropic tendency\" (section: Hypothesis).",
+      "They argue that the DSM-IV and ICD-10 diagnostic criteria follow from this attention pattern, and that social interaction, language use and shifting attention are tasks needing broadly distributed attention, so they are inhibited when attention is channeled into a few highly aroused interests (Abstract; Introduction; Hypothesis).",
+      "They reject deficit wording: \"we do not think it is appropriate when discussing the potential of individuals on the autism spectrum to suggest that they have ‘an inability to’ do this or that\" and prefer speaking of difficulties (section: Monotropism and other attempts to explain autism).",
+      "Their practice heuristics, said to apply \"irrespective of the level of functioning\", include: \"Start where the child is.\", \"Reduce task demands in complexity, time pressure and irrelevant stimuli.\", and \"Make tasks meaningful: if tasks and ideas are conveyed in small portions, ensure that the overall relatedness of the parts is understood.\" (section: Conclusion: implications for practice).",
+      "On motivation they write that skills acquired \"through the pursuit of the individual’s own interests tend to endure and be valued by them\" and that \"endogenously motivated links will be stronger and more stable\" (section: Conclusion: implications for practice); this is a theoretical claim, not a tested intervention result."
+    ],
+    "notes": "Conceptual/theoretical paper (peer-reviewed, Autism, doi 10.1177/1362361305051398; PubMed 15857859 record confirms authorship and abstract). I read the full text as hosted on monotropism.org (community-maintained HTML copy; page numbers are not shown, so quotes are located by section, and I did not compare the copy with the SAGE PDF). The authors state they are \"not attempting to establish new facts about autism but trying to interpret what is already known\" (section: Approach); no school-age intervention trial and no ADHD data. Lived experience: the abstract says the paper draws on the personal experiences of individuals with autism, including one of the authors, and the NAS page (t01-canon-011) describes the theory's developers as autistic researchers. Written in the DSM-IV/ICD-10 era; the authors ask for \"more research into monotropism\". Evidence for the construct is still emerging (see t01-canon-012, -013, -014 for the 2023 questionnaire and 2025 counter-evidence). It is a plausible mechanism for why interest-based entry points and transition warnings help; it is not proof.",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-011",
+    "canon_index": 28,
+    "team": "t01",
+    "title": "What is monotropism? Understanding a neuroaffirming theory of autism, Helen Edgar & Tanya Adkin, National Autistic Society (UK), published 2025-09-04",
+    "url": "https://www.autism.org.uk/learn/knowledge-hub/professional-practice/what-is-monotropism",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "NAS defines monotropism as \"a tendency for a person’s attention to concentrate deeply on a small number of interests at a time, rather than distributing attention across many things\", which can bring depth of expertise but may make it harder to switch tasks, process multiple inputs, or cope with interruptions (page, What is monotropism?).",
+      "NAS links the theory to flow states, difficulty with transitions and sensory overload, and recommends respecting deep interests, reducing unnecessary sensory input, avoiding forced multitasking, and allowing time for transitions (page, sections on flow, transitions and the neuroaffirming lens).",
+      "NAS says: \"Special interests and passions are not obsessions to be redirected but can be vital sources of joy, learning and motivation.\" (page, A neuroaffirming lens).",
+      "NAS reports the 47-item Monotropism Questionnaire (Garau et al. 2023) is \"not intended to be a diagnostic tool for autism\" and that people scoring highest identified as both autistic and ADHD, which suggests monotropism is not exclusive to autism (page, section on the questionnaire)."
+    ],
+    "notes": "UK advocacy/charity practice page, 2025; it presents monotropism as a growing framework for advocacy and self-understanding rather than a consensus diagnostic model, and its own references are Murray et al. 2005, the 2023 questionnaire preprint and a 2024 conceptual flow paper. Recommendations are practitioner-level, not tested in controlled classroom studies. UK source; terminology (\"special interests\") is the NAS's own, which some autistic scholars criticize (see t01-x-06). Verifier: the earlier address under /advice-and-guidance/ redirects to the URL now given; all three quoted passages were found verbatim, and the page is by Helen Edgar and Tanya Adkin, published 04 September 2025.",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-012",
+    "canon_index": 28,
+    "team": "t01",
+    "title": "Development and Validation of a Novel Self-Report Measure of Monotropism in Autistic and Non-Autistic People: The Monotropism Questionnaire, Garau, Murray, Woods, Chown, Hallett, Murray, Wood & Fletcher-Watson, OSF Preprints, 2023",
+    "url": "https://doi.org/10.31219/osf.io/ft73y",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "A 47-item Monotropism Questionnaire written by a group of autistic adults was completed online by 1,110 people (756 autistic, 354 non-autistic) together with two short autism measures (Abstract).",
+      "Exploratory factor analyses suggested an 8-dimensional structure and the subscales had high internal consistency; the measure correlated well with the RAADS-14 and AQ-10 (all r above .61) (Abstract).",
+      "\"Attention-deficit/hyperactivity disorder (ADHD) and autism status were both significantly associated with higher mean monotropism scores\" (Abstract), which supports the idea that monotropism may help explain the autism-ADHD overlap.",
+      "The authors say monotropism has strong subjective validity to autistic people but \"has been little investigated formally\" (Abstract), and call for tests across demographic and diagnostic groups."
+    ],
+    "notes": "Preprint (not peer reviewed as far as I could confirm; I did not find a journal version). I saw the abstract through the DOI's Crossref record; the OSF page is JavaScript-rendered, so I did not read the full text or the methods. Self-report adult/online sample; not a diagnostic tool; not a school sample; says nothing about teaching methods. Autistic-led item generation counts as lived-experience input. Refresh when a peer-reviewed version appears.",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-013",
+    "canon_index": 28,
+    "team": "t01",
+    "title": "Investigating Autistic Hyper-Focus and Monotropism: Limited Convergence of Event-Related Potentials, Laboratory Tasks, and Questionnaire Responses, Dwyer, Sillas, Saron & Rivera, PsyArXiv preprint, posted 2025-09-19",
+    "url": "https://doi.org/10.31234/osf.io/4k9bg",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "contested",
+    "claims": [
+      "Eighteen autistic and 22 comparison adolescents completed self-report hyper-focus, anxiety and sensory measures plus laboratory attention tasks including an ERP hyper-focus paradigm; caregivers completed proxy questionnaires (Abstract, Methods).",
+      "Autistic participants had higher hyper-focus on self- and caregiver-report questionnaires and less visual working memory capacity, but the groups did not differ on event-related potentials indexing hyper-focus or on behavioural cross-modal attention capture (Abstract, Results).",
+      "Different types of attention measures were generally not related to one another, and the authors conclude lab paradigms may fail to capture real-world autistic attentional experience and that autistic perceptual capacities \"are not globally enhanced\" (Abstract, Conclusions).",
+      "Participants and caregivers overall viewed hyper-focus as having a modestly positive impact, with individual opinions differing (Abstract, Results)."
+    ],
+    "notes": "Preprint on PsyArXiv, small sample (n = 40), adolescents, lab study; I read the abstract via the DOI's Crossref record and did not read the full paper. It is the most direct counter-signal I found to treating monotropism/hyper-focus as an established, lab-measurable mechanism: questionnaires agree with the theory, the brain-and-task measures did not. Not a test of monotropism-based teaching. Tagged contested because evidence points both ways (questionnaire support vs null lab findings). Verifier: Crossref lists a journal version of this study, Research in Autism 127 (2025), doi 10.1016/j.reia.2025.202683 (same authors and title wording); the claims here were checked against the preprint abstract only, so re-check them against the journal version at refresh.",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-014",
+    "canon_index": 28,
+    "team": "t01",
+    "title": "Monotropism, Hyperfocus, or Autotelic Personality? Attention Styles and Autism, Dwyer, Dakakni, Faris & Unwin, PsyArXiv preprint, posted 2025-09-23",
+    "url": "https://doi.org/10.31234/osf.io/myufx_v1",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "In an online survey of 111 autistic and 39 non-autistic adults, autistic people reported more monotropism, hyperfocus and ADHD-type inattention than non-autistic people (Abstract, Results).",
+      "Principal components analysis found one dimension that looked like intense, enjoyable focus (related to sensory hyperresponsiveness and, indirectly, anxiety) and another that looked like inattention and attentional-control difficulty (directly related to anxiety); each explained relatively little variance (Abstract, Results).",
+      "The authors conclude attention in autism has both positive aspects (enjoyment) and negative ones (propensity to sensory distress), that there seem to be many dimensions of attention, and that further research is needed on how monotropism, hyperfocus and autotelic personality relate (Abstract, Conclusion)."
+    ],
+    "notes": "Preprint; adults recruited through Prolific, self-report; abstract read via Crossref DOI metadata, full text not read. Adult survey data, not students. Relevant to the teacher question of why an autistic or autistic-ADHD student can be both deeply absorbed and easily pulled off task: both profiles appear in the same population. Verifier: the DOI cited is version 1 (posted 2025-09-23); Crossref lists a version 2 (myufx_v2, posted 2025-11-21) whose abstract matches the claims; still a preprint with no journal version found in Crossref.",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-015",
+    "canon_index": 47,
+    "team": "t01",
+    "title": "The Complete Guide to Asperger's Syndrome, Tony Attwood, Jessica Kingsley Publishers (Hachette UK listing, paperback ISBN 9781843106692)",
+    "url": "https://www.hachette.co.uk/titles/dr-anthony-attwood/the-complete-guide-to-aspergers-syndrome/9781843106692/",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The publisher presents the book as a comprehensive guide for people of all ages with Asperger's syndrome, intended for families, individuals, teachers, professionals and employers, drawing on case studies and personal accounts (publisher description).",
+      "Topics listed include causes and indications, diagnosis and its effect on the individual, theory of mind, perceiving emotions, social interaction and friendships, teasing, bullying and mental health, effects on language, cognitive abilities, sensory sensitivity and movement and coordination, plus career development, an FAQ chapter and resources (publisher chapter list).",
+      "This edition adds a new introduction explaining how DSM-5 affects diagnosis, which means the book's Asperger framing predates the 2013 merger into autism spectrum disorder (publisher description)."
+    ],
+    "notes": "I could not read the book; every claim above comes from the publisher's page, which I opened. The page shows an on-sale date of 15 May 2008 although it mentions a DSM-5 introduction, so the listing mixes editions; Open Library lists a Jessica Kingsley record dated 2008 for this ISBN and a separate record for ISBN 9781843104957; I did not confirm the first-edition year, so none is claimed. The page's structured data names the brand Jessica Kingsley Publishers and the publisher Hachette UK. Attwood is a clinical psychologist; the book rests on clinical experience and autobiographical accounts, not controlled studies. Terminology caveats: the Asperger label is no longer a DSM or ICD-11 diagnosis and the historical record on Hans Asperger is troubling (t01-x-07). Population: autistic people of average or high intellectual ability as seen in Attwood's clinic; not a K-8 classroom study. Use alongside the more current sources in this ledger.",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-016",
+    "canon_index": 47,
+    "team": "t01",
+    "title": "What is Asperger's Syndrome/ASD - Level 1?, Dr Tony Attwood, tonyattwood.com.au (web page, undated, retrieved 2026-12-08)",
+    "url": "https://tonyattwood.com.au/about-aspergers-asd-level-1/what-is-aspergers-asd-level-1/",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Attwood says that DSM-5 \"replaced the term Asperger’s syndrome\" with ASD Level 1 and that in his reports he writes \"ASD – Level 1, formerly known as Asperger’s syndrome\" so parents, teachers and therapists can use a term the public still understands (page, opening section).",
+      "On cognition at school he writes: \"Some young children with Asperger’s syndrome start school with academic abilities above their grade level\" and that teachers recognize \"a distinctive learning style, being talented in understanding the logical and physical world, noticing details and remembering and arranging facts in a systematic fashion\" (page, Profile of cognitive abilities).",
+      "He adds that \"Children with Asperger’s syndrome can be easily distracted by social and sensory experiences, especially in the classroom\" and that as grades progress \"teachers identify problems with organizational abilities, especially regarding homework assignments and essays\" (page, Profile of cognitive abilities).",
+      "On masking he writes that coping strategies \"may mask the characteristics of Asperger’s syndrome for some time, such that the child tends to slip through the diagnostic net during the primary or elementary school years\", with a cost that may appear in adolescence: \"It is emotionally exhausting to be constantly observing and analysing social behaviour, trying not to make a social error or be perceived as different.\" (page, section C on early developmental period).",
+      "He describes intense interests as having functions: they \"may be a ‘thought blocker’ for anxiety, an energy restorative after the exhaustion of socializing, or an extremely enjoyable activity that is an antidote to depression\" (page, section B3)."
+    ],
+    "notes": "Attwood's own site; clinical-experience source, no citations to trials. The apostrophes in quotes are the page's curly characters. Cautions: (0) Attwood's \"Level 1 = Asperger's\" equation is his clinical shorthand: DSM-5 levels are support-need ratings, not a renamed Asperger's category (see t01-canon-006); (1) the page says repetitive motor movements \"are not usually observed\" at Level 1, which conflicts with the APA patient page and ICD-11, which list stereotyped movements without restricting them to higher support needs (t01-canon-008, t01-canon-009); (2) it states that 86 percent of adults with Asperger's have daily anxiety and 76 percent cyclical depression without a citation, so I do not use those numbers; (3) it uses \"special interests\" and \"Asperger's\", terms criticized by some autistic scholars (t01-x-06, t01-x-07). Population: clinic-referred children and adults with average or higher ability; not tested in gen ed classrooms. The \"gifted plus autism\" link is asserted, not shown here.",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-017",
+    "canon_index": 48,
+    "team": "t01",
+    "title": "Thinking in Pictures: Autism and Visual Thought (Chapter 1, with 2006 updates from the Expanded Edition), Temple Grandin, grandin.com; book: Thinking in Pictures, Expanded Edition, Vintage/Penguin Random House 2006 (ISBN 9780307275653; first edition Doubleday 1995)",
+    "url": "https://www.grandin.com/inc/visual.thinking.html",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Grandin opens with a first-person account: \"I THINK IN PICTURES. Words are like a second language to me.\" She says she translates spoken and written words into pictures and that visual thinking is a tremendous advantage in her work as an equipment designer (Chapter 1, first paragraph).",
+      "She states plainly that this is not universal: \"However, not all people with autism are highly visual thinkers, nor do they all process information this way.\" and describes a continuum of visualization from next to none to very specific pictures (Chapter 1, section Different Ways of Thinking).",
+      "She writes that \"Teachers who work with autistic children need to understand associative thought patterns.\" and gives an example of a child using the word \"dog\" for going outside because the word is associated with that event (Chapter 1).",
+      "As a teen she needed concrete symbols for abstract ideas: \"I had to use concrete symbols to understand abstract concepts such as getting along with people and moving on to the next steps of my life\" (Chapter 1, the door-symbol passage)."
+    ],
+    "notes": "Single-person autobiographical account by an autistic professor of animal science (lived-experience source). Chapter 1 text as posted on Grandin's own site, with page numbers not shown. Edition details (Vintage expanded edition, January 10, 2006, ISBN 9780307275653) were confirmed through Open Library; I did not read the rest of the book. Not a controlled study; Grandin's visual-thinker experience should not be generalized to all autistic students. For research evidence on visual versus verbal thinking see t01-canon-021 (Kunda & Goel 2011) and t01-x-10 (Muth et al. 2014). Terminology note: in a 2013 interview she calls strong interests \"obsessions\" (t01-canon-020), language autistic scholars discourage (t01-x-06).",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-018",
+    "canon_index": 48,
+    "team": "t01",
+    "title": "How does visual thinking work in the mind of a person with autism? A personal account, Temple Grandin, Philosophical Transactions of the Royal Society B 364(1522), 1437-1442, 2009",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2677580/",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Grandin reports three specialized autistic/Asperger cognitive types: visual thinkers (like her, \"often poor at algebra\"), pattern thinkers (excel at math and music but may have problems with reading or writing composition), and verbal specialists (good at talking and writing but lacking visual skills) (Abstract; Section 9, Autistic thinking is specialized).",
+      "She writes \"I do not have true abstract thinking\" and says she forms concepts by sorting pictures into categories, for example seeing many different orange objects to form the concept of orange (Section 5 Door symbols; Abstract).",
+      "She gives a teacher-facing example: a child who suddenly switches from butterflies to chicken may be following a visual association (a \"butterfly cut of chicken\" looks like a butterfly), so an apparent topic jump can have a logic (Section 1, Introduction).",
+      "She states her weakness in algebra is \"because there is no way to visualize it\" and that visual thinkers can do geometry and trigonometry (Section 9, Autistic thinking is specialized)."
+    ],
+    "notes": "Peer-reviewed personal account (Phil Trans R Soc B theme issue on autism; doi 10.1098/rstb.2008.0297), free to read on PMC (PMC marks it as not open access). Introspective single-case evidence plus Grandin's informal interviews with other people about how they think; the three-type scheme is her observation and not a validated taxonomy. Population: one autistic adult describing her own childhood and adult cognition. Do not use to claim all high-ability autistic students are visual thinkers (she says they are not). Verifier: NCBI's API returns only the abstract and the PMC page blocks scripted fetches, so the full-text passages (Sections 1, 5 and 9) were checked through the WebFetch tool; the original claim that she answers abstract questions by sorting pictures was not found in the passages read and was replaced.",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-019",
+    "canon_index": 48,
+    "team": "t01",
+    "title": "The Autistic Brain: Thinking Across the Spectrum, Temple Grandin & Richard Panek, Houghton Mifflin Harcourt 2013 (US hardback ISBN 9780547636450); UK paperback Rider/Penguin 2014 (ISBN 9781846044496)",
+    "url": "https://www.penguin.co.uk/books/420484/the-autistic-brain-by-panek-temple-grandin-and-richard/9781846044496",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The UK publisher describes the book as combining scientific research with lived experience, with Grandin arguing that autism should be treated symptom by symptom rather than under an umbrella diagnosis (publisher description).",
+      "The publisher says Grandin argues that raising and educating autistic children should focus less on weaknesses and more on fostering their unique contributions (publisher description)."
+    ],
+    "notes": "I did not read the book. Claims come only from the Penguin UK publisher page for the 2014 Rider paperback. The Penguin page shows the Rider paperback published 27/03/2014, 256 pages; the US hardback (Houghton Mifflin Harcourt, April 30, 2013, ISBN 9780547636450) was confirmed through Open Library. Grandin's own explanation of the object-visualizer/spatial-visualizer distinction in her words is in t01-canon-020. The book blends neuroimaging and genetics summaries with her opinions; in the 2013 Scientific American interview (t01-canon-020) Grandin says some readers feel she placed too much emphasis on innate deficits and abilities. Population: autistic people across the spectrum; no classroom trial data.",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-020",
+    "canon_index": 48,
+    "team": "t01",
+    "title": "Q & A with Temple Grandin on The Autistic Brain, interview by Scott Barry Kaufman, Scientific American (Beautiful Minds blog), 2013-06-26",
+    "url": "https://www.scientificamerican.com/blog/beautiful-minds/q-a-with-temple-grandin-on-the-autistic-brain/",
+    "source_type": "market",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Grandin describes herself as an object visualizer who thinks \"in specific photo realistic pictures\", contrasts spatial visualizers who think in patterns and spatial location and often are good at math, and says \"Many people have mixtures of object and spatial visualization.\" (answer on visualizers).",
+      "She says \"Algebra is difficult for many object visualizers\" and that spatial visualizers excel in math, engineering and computer programming; she says she observed \"by talking to many people\" that object visualizers like her \"are often really good at art/design\", and that The Autistic Brain \"has numerous scientific references on the two types of visualizers\" (answer on visualizers).",
+      "On teaching she says: \"I tell parents and teachers to tap into child's obsessions and special interests and use them to motivate.\" and gives the example of using Ford cars in math problems and reading about the company's history (answer on obsessions as motivators).",
+      "On challenge she says: \"If a child has ability in math, he/she should be allowed to do more difficult math. A child will turn into a behavior problem if he/she is not challenged.\" (answer on obsessions as motivators)."
+    ],
+    "notes": "Magazine interview (SciAm blog, now legacy). Quotes carry the original punctuation. The second source for Grandin's ideas in her words after the book; practitioner/lived-experience opinion, not controlled evidence, and she calls interests \"obsessions\" (language that autistic scholars and NAS discourage; see t01-canon-011 and t01-x-06). The advice to use a student's interests as motivation fits Murray et al. 2005's \"endogenously motivated\" claim (t01-canon-010) but neither tested it against external reward; hand to t05 for the intrinsic/extrinsic question. She notes that therapy and practice can increase activity in weak brain circuits, and that critics think she overweights innate differences. Verifier: the original claim that the algebra observation came from 'talking to many people, not a formal study' was corrected; that phrase attaches to the art/design observation, and Grandin points to scientific references in the book for the two visualizer types.",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-021",
+    "canon_index": 48,
+    "team": "t01",
+    "title": "Thinking in Pictures as a Cognitive Account of Autism, Kunda & Goel, Journal of Autism and Developmental Disorders 41(9), 1157-1177, 2011",
+    "url": "https://doi.org/10.1007/s10803-010-1137-1",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The authors formalize a hypothesis that \"A subset of individuals on the autism spectrum\" is disposed to use visual mental representations and is biased against verbal ones, and review data from tasks including n-back, serial recall, dual-task studies, Raven's Progressive Matrices, semantic processing, false-belief tasks, visual search, spatial recall and visual recall (Abstract; Introduction, p. 1157).",
+      "They report that \"the results of this analysis are mixed\": several task domains fit the hypothesis (n-back, serial recall, dual tasking, Raven's, semantic processing, false-belief tasks), one is neutral (visual search) and two seem to contradict it (spatial recall, visual recall) (Discussion, p. 1166).",
+      "They conclude the idea that certain individuals with autism may think visually \"should be taken seriously as a cognitive model\" and that how to identify the subset is still unanswered: \"At present, we do not have answers to these questions.\" (Final Thoughts, p. 1167)."
+    ],
+    "notes": "Peer-reviewed theoretical review (read the full text from the author PDF on a Vanderbilt-hosted copy; DOI resolves to Springer). It reviews other people's experiments, not a classroom study, and the hypothesis explicitly covers only a subset of autistic people. Grandin's introspection (Thinking in Pictures) is the motivating example, so this is a supportive but cautious second source. Population: lab studies of autistic participants reviewed by the authors (I did not check ability levels across the reviewed studies); the authors note most reviewed studies did not explicitly use a visual/verbal hypothesis in their design. Tagged contested because the evidence for visual-thinking is mixed and competing accounts exist (weak central coherence, enhanced perceptual functioning).",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-022",
+    "canon_index": 49,
+    "team": "t01",
+    "title": "What Is the Male-to-Female Ratio in Autism Spectrum Disorder? A Systematic Review and Meta-Analysis, Loomes, Hull & Mandy, Journal of the American Academy of Child and Adolescent Psychiatry 56(6), 466-474, 2017",
+    "url": "https://doi.org/10.1016/j.jaac.2017.03.013",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A PRISMA systematic review and random-effects meta-analysis of 54 prevalence studies (13,784,284 participants, 53,712 with ASD: 43,972 boys and 9,740 girls) found a pooled male-to-female odds ratio of 4.20 (95% CI 3.84-4.60) with very large between-study variability (I2 = 90.9%) (Abstract).",
+      "Higher-quality studies gave a lower ratio (3.32; 95% CI 2.88-3.84), and studies that screened the general population regardless of existing diagnosis gave 3.25 (95% CI 2.93-3.62) versus 4.56 (95% CI 4.10-5.07) when only previously diagnosed participants were ascertained (Abstract).",
+      "The authors conclude: \"Of children meeting criteria for ASD, the true male-to-female ratio is not 4:1, as is often assumed; rather, it is closer to 3:1. There appears to be a diagnostic gender bias, meaning that girls who meet criteria for ASD are at disproportionate risk of not receiving a clinical diagnosis.\" (Abstract, Conclusion)."
+    ],
+    "notes": "Peer-reviewed meta-analysis, abstract and metadata verified through PubMed (PMID 28545751); I could not open the publisher full text or the UCL accepted-manuscript PDF (HTTP 403), so I have not seen moderator analyses such as IQ or age. Published 2017, so it does not include the 2020-2026 prevalence and cohort data: the CDC ADDM ratio fell to 3.4 in 2022 (t01-canon-024) and a 2026 Swedish cohort estimates a cumulative ratio near 1.2 by age 20 (t01-x-01). Population: prevalence studies of children and adults meeting ASD criteria; not school-based; the ratio is about who is diagnosed, not about whether girls have fewer or different needs.",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-023",
+    "canon_index": 49,
+    "team": "t01",
+    "title": "Sex/Gender Differences in Camouflaging in Children and Adolescents with Autism, Wood-Downie, Wong, Kovshoff, Mandy, Hull & Hadwin, Journal of Autism and Developmental Disorders 51(4), 1353-1364, 2021",
+    "url": "https://doi.org/10.1007/s10803-020-04615-z",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The study included 84 children and adolescents aged 8-14 from mainstream UK schools (22 boys and 18 girls with autism or high autistic traits, 22 neurotypical boys and 22 neurotypical girls) (Method, Participants).",
+      "Autistic girls showed social reciprocity similar to neurotypical girls whereas autistic boys had lower reciprocity than neurotypical boys, and autistic females had higher reciprocity than autistic males despite similar levels of autistic traits (Abstract, behavioural camouflaging).",
+      "Autistic boys and girls had similar theory-of-mind scores even though girls showed more reciprocity, which the authors read as compensatory camouflaging; they say this \"may contribute to delay in the recognition of difficulties and provision of support\" (Abstract)."
+    ],
+    "notes": "Single peer-reviewed study (N = 84), UK mainstream primary and secondary schools, ages 8-14, so roughly grades 3-9; group defined by an autism diagnosis OR a parent-reported high autistic-traits score, so not all participants were diagnosed. Verbal IQ was lower in the autism/high-trait group. Measures were a drawing task and a theory-of-mind test, not classroom observation. Abstract and methods read on PMC (PMC7985051). Population: school-age children and adolescents without intellectual disability (IQ comparable across groups apart from verbal IQ). The finding is group-level; individual students vary, and no teacher-usable screener is validated here.",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-024",
+    "canon_index": 73,
+    "team": "t01",
+    "title": "Prevalence and Early Identification of Autism Spectrum Disorder Among Children Aged 4 and 8 Years: Autism and Developmental Disabilities Monitoring Network, 16 Sites, United States, 2022, Shaw et al., MMWR Surveillance Summaries 74(SS-2), 1-22, published 2025-04-17",
+    "url": "https://www.cdc.gov/mmwr/volumes/74/ss/ss7402a1.htm",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "Among children aged 8 years in 2022, ASD prevalence was 32.2 per 1,000 (one in 31) across 16 ADDM sites, ranging from 9.7 in Laredo, Texas to 53.1 in California; prevalence was 49.2 per 1,000 in boys and 14.3 in girls (male-to-female ratio 3.4) (Abstract; Table 2).",
+      "The authors warn that the narrowing ratio (4.2 in 2018, 3.8 in 2020, 3.4 in 2022) \"could be deceiving if interpreted as improvement in identification of girls with ASD\" because the absolute boy-girl gap per 1,000 widened from 27.7 to 31.7 to 34.9 (Discussion).",
+      "Prevalence was lower among White children (27.7 per 1,000) than among multiracial (31.9), Hispanic (33.0), Black (36.6), American Indian/Alaska Native (37.5) and Asian/Pacific Islander (38.2) children, and the authors link the reversal of older SES and race patterns to \"increased access to and provision of identification services among previously underserved groups\" (Abstract; Discussion).",
+      "Among 5,292 children with cognitive data (61.4% of those with ASD), 39.6% met the surveillance definition of intellectual disability, 24.2% were in the borderline range and 36.1% scored above 85; intellectual disability was more common among Black (52.8%) and American Indian/Alaska Native (50.0%) children than White children (32.7%) (Abstract; Results).",
+      "A child counted as having ASD if they ever had an ASD diagnostic statement in a comprehensive evaluation, autism special education eligibility, or an ASD ICD code; only 34.6% had all three, and 68.4% had a documented diagnostic statement (Abstract; Results)."
+    ],
+    "notes": "CDC MMWR Surveillance Summary on 2022 surveillance-year data; doi 10.15585/mmwr.ss7402a1; I read the CDC page and the same text in PMC12011386 (a plain curl request also returned HTTP 200 at verification). Authors note limits: the sites are not nationally representative, private schools and primary care are generally not reviewed, and the intellectual disability measure is a surveillance definition rather than a clinical diagnosis. Counts identified children (school eligibility counts toward the case definition), not all autistic children; 34.6% had all three identification elements. The CDC does not break out prevalence for students without ID; the cognitive-ability share is the nearest proxy and it was missing for 38.6% of children. ADDM estimates come from even-numbered surveillance years (2018, 2020, 2022), so a report on 2024 data would be the next one; I found no release date, so check at refresh. Population: 8-year-olds in 16 US communities (and 4-year-olds in the same report).",
+    "verified": true
+  },
+  {
+    "id": "t01-canon-025",
+    "canon_index": 73,
+    "team": "t01",
+    "title": "Data and Statistics on Autism Spectrum Disorder, Centers for Disease Control and Prevention (web page, updated 2025-04-15, last reviewed 2026-12-03)",
+    "url": "https://www.cdc.gov/autism/data-research/index.html",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "CDC states that about 1 in 31 (3.2%) children aged 8 years has been identified with ASD according to the ADDM Network estimates for the 2022 surveillance year (16 sites, 32.2 per 1,000, range 9.7-53.1).",
+      "The CDC table shows ADDM estimates rising from 6.7 per 1,000 (about 1 in 150) in 2000 to 27.6 (1 in 36) in 2020 and 32.2 (1 in 31) in 2022, with the number of sites changing between years (11 sites in 2020, 16 in 2022).",
+      "CDC says \"ASD is over 3 times more common among boys than among girls.\" and that ASD \"is reported to occur in all racial, ethnic, and socioeconomic groups.\" (page, sections on sex and race/ethnicity)."
+    ],
+    "notes": "Read via WebFetch; at verification a plain curl request also returned HTTP 200 (page published May 15, 2024, updated April 15, 2025, reviewed December 3, 2026). As of this review date (2026-12-08) the page still gives 2022 data as the latest, and its review stamp is 2026-12-03. Page captions are internally inconsistent (table caption says 2000-2020, heading says 2000-2022). Team t12 reports CDC changed other autism-related pages in 2026 (vaccine content); this data page's figures matched the MMWR on 2026-12-08, but re-open it at refresh time. Year-to-year increases mix real changes in occurrence with changes in identification, site mix and case definition; CDC and the MMWR authors say differences can reflect evaluation practices and access to services. Population: ADDM surveillance sites, children aged 8, not a national sample.",
+    "verified": true
+  }
+]

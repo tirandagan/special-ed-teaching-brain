@@ -1,0 +1,366 @@
+[
+  {
+    "id": "t12-x-01",
+    "team": "t12",
+    "title": "Vaccines are not associated with autism: an evidence-based meta-analysis of case-control and cohort studies, Taylor LE, Swerdfeger AL, Eslick GD, Vaccine 32(29):3623-3629, 2014",
+    "url": "https://doi.org/10.1016/j.vaccine.2014.04.085",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "folklore",
+    "claims": [
+      "A meta-analysis (searches to April 2014) pooled five cohort studies covering 1,256,407 children and five case-control studies covering 9,920 children that assessed vaccine exposure and later autism or autism spectrum disorder (Abstract).",
+      "The cohort data showed no relationship between vaccination and autism (OR 0.99, 95% CI 0.92 to 1.06) or ASD (OR 0.91, 0.68 to 1.20), and none for MMR (OR 0.84, 0.70 to 1.01), thimerosal (OR 1.00, 0.77 to 1.31) or mercury (OR 1.00, 0.93 to 1.07) (Abstract).",
+      "The case-control data likewise found no evidence of increased autism or ASD risk after MMR, mercury or thimerosal exposure (Abstract).",
+      "The authors conclude that \"vaccinations are not associated with the development of autism or autism spectrum disorder\" and that vaccine components and multiple vaccines (MMR) are not associated with it either (Abstract)."
+    ],
+    "notes": "Taylor, Swerdfeger & Eslick, Vaccine 2014 Jun 17;32(29):3623-9, PMID 24814559, doi:10.1016/j.vaccine.2014.04.085. CONFIDENCE NOTE: 'folklore' is the status of the MYTH (vaccines or their components cause autism); this meta-analysis is the debunking source. I read the full abstract through the NCBI PubMed record; the Elsevier page is behind a redirect that I could not open, so I did not see the full text. DESIGN: meta-analysis of observational (cohort and case-control) studies; vaccines cannot ethically be randomised against no vaccine. POPULATION: children in the included studies, not specific to autism subtypes, ADHD or high-ability students; no school-setting content. BOUNDARY CONDITIONS: searched to April 2014; a later nationwide Danish cohort of 657,461 children (Hviid et al. 2019, Annals of Internal Medicine 170:513-520, doi:10.7326/M18-2101; abstract read through PubMed) reports an MMR autism hazard ratio of 0.93 (95% CI 0.85 to 1.02) and is now ledgered as t12-v-01. Vaccine decisions belong to families and pediatricians; teachers should not give medical advice. See t12-x-04 for a current US federal page that disagrees. VERIFIER 2026-12-08 (fresh-context t12 verifier): Re-read the PubMed record (PMID 24814559): authors, title, Vaccine 32(29):3623-9, 2014 and every number in claims 1 to 4 match the abstract; the quote in claim 4 is verbatim. Crossref shows no retraction or correction as of 2026-12-08 (PubMed lists three later comment items in Vaccine, 2015-2016, which I did not read). doi.org resolves to the Elsevier linkinghub redirect page, which gives no full text to scripts, so support is abstract-only. Case-control odds ratios in the abstract (0.90 and 0.85, both below 1) are consistent with claim 3 but are not a protective effect claim. Verdict: verified.",
+    "verified": true
+  },
+  {
+    "id": "t12-x-02",
+    "team": "t12",
+    "title": "Retraction: Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children, The Lancet 375(9713):445, 6 February 2010 (retracting Wakefield AJ et al., The Lancet 351(9103):637-641, 1998)",
+    "url": "https://doi.org/10.1016/S0140-6736(10)60175-4",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "folklore",
+    "claims": [
+      "The Lancet published a retraction notice dated 6 February 2010 (Lancet 375(9713):445) that retracts the 1998 paper by Wakefield and colleagues, 'Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children' (Lancet 351(9103):637-641).",
+      "The notice is recorded in the scholarly record as a retraction of the 1998 paper (Crossref update-to field, source retraction-watch, dated 2010-02-06; the PubMed entry for the 1998 paper is flagged \"Retracted Publication\" and lists this notice as its retraction), so the 1998 12-child case series should not be cited as evidence for a vaccine-autism link.",
+      "CMAJ's news report quotes the Lancet statement as saying that \"several elements\" of the 1998 paper \"are incorrect, contrary to the findings of an earlier investigation\", and reports that Britain's General Medical Council had ruled in January 2010 that the lead author acted unethically in the research (CMAJ 182(4):E199-E200, news report; this is CMAJ quoting the Lancet, not the notice text itself)."
+    ],
+    "notes": "The Lancet, retraction notice doi:10.1016/S0140-6736(10)60175-4, PubMed PMID 20137807; original paper PMID 9500320, doi:10.1016/s0140-6736(97)11096-0. CONFIDENCE NOTE: 'folklore' is the status of the MYTH that the MMR vaccine causes autism; the retraction notice is the formal correction of the paper that started it. I could NOT open the notice text (thelancet.com, ScienceDirect and BMJ all return 403 to automated access), so claims are limited to metadata confirmed through Crossref and the NCBI PubMed records. Reasons and context come from a CMAJ news report I did open (Eggertson L, 'Lancet retracts 12-year-old article linking autism to MMR vaccines', CMAJ 182(4):E199-E200, PMC2831678): it says the Lancet statement followed a ruling by Britain's General Medical Council and that several elements of the paper were incorrect. That report gives the statement date as 2 February (online) while the print issue is dated 6 February 2010. The 1998 paper was a 12-child case series; its own abstract says the parents associated onset with MMR vaccination in eight of 12 children and described the temporal association with 'possible environmental triggers', which is not evidence of cause. POPULATION: n/a (retraction notice). BOUNDARY CONDITIONS: the retraction does not itself prove vaccines do not cause autism; that rests on controlled studies such as t12-x-01. Not medical advice. VERIFIER 2026-12-08 (fresh-context t12 verifier): FIXED claim 2 (removed the unsupported \"no longer valid evidence\" inference, now stated as how the paper should be cited) and ADDED claim 3, which rests on the CMAJ news report I opened in full on PMC (PMC2831678; Eggertson L, CMAJ 2010 Feb 4;182(4):E199-E200). Confirmed through Crossref and PubMed: notice title \"Retraction-Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children\", The Lancet 375(9713):445, issued Feb 2010, author \"The Editors of The Lancet\", PMID 20137807 (type Retraction Notice, RetractionOf PMID 9500320). PubMed also lists an earlier 2004 retraction of an interpretation (Lancet 363(9411):750, PMID 15016483) that I did not open. The notice text itself was not opened: the DOI resolves to the Elsevier linkinghub redirect, which does not give the text to scripts, so claims 1 and 2 rest on metadata only. Verdict: fixed.",
+    "verified": true
+  },
+  {
+    "id": "t12-x-03",
+    "team": "t12",
+    "title": "Statement by AAP President Susan J. Kressly, MD, FAAP on Changes to CDC's Website on Autism, American Academy of Pediatrics news release, 20 November 2025",
+    "url": "https://www.aap.org/en/news-room/news-releases/aap/2025/statement-by-aap-president-susan-j.-kressly-md-faap-on-changes-to-cdcs-website-on-autism",
+    "source_type": "standards-body",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "confidence": "folklore",
+    "claims": [
+      "The AAP president said the CDC website \"has been changed to promote false information suggesting vaccines cause autism\" (statement, 20 November 2025).",
+      "The statement says that since 1998 independent researchers across seven countries have conducted \"more than 40 high-quality studies involving over 5.6 million people\" and that the conclusion is that there is no link between vaccines and autism.",
+      "The AAP called on the CDC to stop amplifying false claims that sow doubt about routine immunizations."
+    ],
+    "notes": "American Academy of Pediatrics news release dated 11/20/2025; statement by AAP President Susan J. Kressly. Opened the page (HTML) and read the full statement. CONFIDENCE NOTE: 'folklore' is the status of the MYTH (vaccines cause autism); the AAP is a debunking source and a counterweight to the CDC page in t12-x-04. DESIGN: press statement from a standards body; it states a count of studies but does not list them, so the underlying evidence is t12-x-01 (meta-analysis) and the large cohort studies cited there. POPULATION: children generally. BOUNDARY CONDITIONS: a position statement, not a systematic review; it is also a reaction to a political event, so it should be read alongside the primary evidence. Vaccine questions go to pediatricians and families, not teachers. VERIFIER 2026-12-08 (fresh-context t12 verifier): Opened the AAP page (HTTP 200) and compared the full statement: the \"has been changed to promote false information suggesting vaccines cause autism\" line, \"more than 40 high-quality studies involving over 5.6 million people\" and the call on the CDC are verbatim or fair paraphrase; release date 11/20/2025. The statement does not list the studies, so the 40-studies count is the AAP's assertion, not something I verified; the primary evidence is t12-v-01 and t12-x-01. Verdict: verified, no changes.",
+    "verified": true,
+    "refresh_due": "2027-01-07"
+  },
+  {
+    "id": "t12-x-04",
+    "team": "t12",
+    "title": "Autism and Vaccines (Vaccine Safety), Centers for Disease Control and Prevention web page, date shown on page July 22, 2026",
+    "url": "https://www.cdc.gov/vaccine-safety/about/autism.html",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "confidence": "contested",
+    "claims": [
+      "The page, which displays the date July 22, 2026, says in its key points that the claim that vaccines do not cause autism \"is not an evidence-based claim because studies have not ruled out the possibility that infant vaccines cause autism\" (Key points).",
+      "For the MMR vaccine the same page says the reviews from the Institute of Medicine (IOM) and the Agency for Healthcare Research and Quality (AHRQ) \"maintain with a high strength of evidence that there is no association with autism spectrum disorders based on observational evidence only\", and then argues that the MMR studies have methodological limitations and cannot prove causation (section \"State of the Evidence: MMR Vaccine\"). Its MMR argument criticizes existing studies; it does not report a new MMR study.",
+      "For DTaP, HepB, Hib, IPV and PCV, the page cites IOM reports (1991, 2012) and AHRQ reports (2014, 2021) that found the evidence insufficient, for example the 2012 IOM finding that the evidence \"is inadequate to accept or reject a causal relationship\" for DTaP-containing vaccines and autism (section \"State of the Evidence: Infant Vaccines\").",
+      "This page is a statement of current US federal health-agency communication, not new research: it does not change the findings of the Danish cohort of 657,461 children (t12-v-01) or the meta-analysis of cohort and case-control studies (t12-x-01), neither of which has a recorded retraction or correction, and the American Academy of Pediatrics publicly disputed the revision (t12-x-03). Teachers do not adjudicate this and refer vaccine questions to families' pediatricians."
+    ],
+    "notes": "CDC \"Autism and Vaccines\" page, cdc.gov/vaccine-safety/about/autism.html, shows the date July 22, 2026, under Vaccine Safety, source National Center for Emerging and Zoonotic Infectious Diseases. Opened with curl on 2026-12-08 (HTTP 200, 66 kB of HTML) and read the full text, so the quotes above are verbatim from that copy; the earlier note that curl returned 403 did not reproduce, but the page can change, so re-open it before quoting. The page frames its change as an update under the Data Quality Act and says HHS has launched a comprehensive assessment of the causes of autism; the AAP statement (t12-x-03, 20 Nov 2025) says the CDC site had already been changed by then, so the July 22, 2026 date may reflect a later revision or review (I did not open earlier versions).CONFIDENCE NOTE: tagged \"contested\" at the brain owner's direction for this separate entry about current US government communication only. It is NOT a research source. The weight of controlled evidence stays with t12-v-01 (Hviid et al. 2019) and t12-x-01 (Taylor et al. 2014), and the vaccines-cause-autism myth in the dossier registry rests on those primary studies, not on this page. The page itself concedes that the IOM and AHRQ reviews find no MMR association with high strength of evidence; its dispute is about study methods and about infant vaccines other than MMR. The page also discusses aluminum adjuvants and a Danish aluminum-exposure study; I have not evaluated those arguments and no claim above relies on them. DESIGN: government web page, not a study. POPULATION: n/a. BOUNDARY CONDITIONS: tied to the current federal administration, so freshness is 2027-01-07 and the page may change again. Neutral classroom position: teachers do not counsel families on vaccines; they refer to pediatricians. VERIFIER 2026-12-08 (fresh-context t12 verifier): FIXED. Replaced paraphrase-only claims with verbatim quotes and locations now that the page opened, added the page's own MMR concession, and added claim 4 (does not change the research findings), as the brain owner required. Verdict: fixed.",
+    "verified": true,
+    "refresh_due": "2027-01-07"
+  },
+  {
+    "id": "t12-x-05",
+    "team": "t12",
+    "title": "Early Infantile Autism and the Refrigerator Mother Theory (1943-1970), Cohmer S, Embryo Project Encyclopedia (Arizona State University), 19 August 2014",
+    "url": "https://embryo.asu.edu/pages/early-infantile-autism-and-refrigerator-mother-theory-1943-1970",
+    "source_type": "supporting",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "folklore",
+    "claims": [
+      "The article describes Leo Kanner's 1943 account of autistic children and their parents as encouraging psychiatrists to investigate parents described as emotionally cold, or 'refrigerator mothers', and says Bruno Bettelheim later built on psychogenic ideas and advocated removing autistic children from their parents' care.",
+      "It says Bernard Rimland's 1964 book Infantile Autism argued that psychogenic explanations were inadequately supported and that autism's cause lay in neurological development, and that Rimland called Kanner and Eisenberg's psychogenic conclusion a post hoc fallacy.",
+      "It reports that Kanner reversed his position at a 1969 National Society for Autistic Children meeting, acquitting parents and insisting that autism was innate.",
+      "It describes Rimland's book as having reoriented psychiatric and psychological research toward biology."
+    ],
+    "notes": "Sean Cohmer, Embryo Project Encyclopedia, Arizona State University, published 2014-08-19. Opened the HTML page. CONFIDENCE NOTE: 'folklore' is the status of the MYTH (cold parenting causes autism); this historical entry documents how the theory arose and was abandoned. DESIGN: historical encyclopedia article (secondary source), not a study; evidence for the 'what to say instead' (autism is strongly heritable) is in Tick et al. 2016, a meta-analysis of twin studies with heritability estimates of 64 to 91% (J Child Psychol Psychiatry 57(5):585-595, doi:10.1111/jcpp.12499, abstract and PMC copy opened; now ledgered as t12-v-02). The article does not give a single end date for the theory and says psychoanalytic views lingered in clinics. POPULATION: n/a (history of ideas, US and Europe 1943-1970). BOUNDARY CONDITIONS: the extent of Kanner's own endorsement is described here as a reversal; other historians read it differently and I did not open those sources. Neurodiversity-affirming note: the myth blamed mothers and still shapes how some families are treated by schools. VERIFIER 2026-12-08 (fresh-context t12 verifier): Opened the article (HTTP 200) and confirmed all four claims: Kanner 1943 and \"refrigerator mothers\", Bettelheim's advocacy of removing children from parental care (\"parent-ectomies\"), Rimland's 1964 book Infantile Autism and the \"post hoc ergo propter hoc\" criticism, Kanner's 1969 speech to the National Society for Autistic Children, and the statement that the book \"reoriented research in psychiatry and psychology toward biology\". Secondary source (encyclopedia) so the registry row also cites the primary heritability meta-analysis t12-v-02. Verdict: verified, no changes.",
+    "verified": true
+  },
+  {
+    "id": "t12-x-06",
+    "team": "t12",
+    "title": "Be Aware of Potentially Dangerous Products and Therapies that Claim to Treat Autism, U.S. Food and Drug Administration consumer update, content current as of 17 April 2019 (archived copy; live page removed)",
+    "url": "https://web.archive.org/web/20251218065045/https://www.fda.gov/consumers/consumer-updates/be-aware-potentially-dangerous-products-and-therapies-claim-treat-autism",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "confidence": "folklore",
+    "claims": [
+      "The FDA page states: \"Products or treatments claiming to cure autism are deceptive and misleading, because there is no cure for autism.\"",
+      "On chelation, it says FDA-approved chelating agents are approved for specific uses that do not include autism, such as lead poisoning and iron overload, are prescription-only, and that \"Chelating important minerals needed by the body can lead to serious and life-threatening outcomes.\"",
+      "It says hyperbaric oxygen therapy \"has been cleared by FDA only for certain medical uses, such as treating decompression sickness suffered by divers\", that detoxifying clay baths are improperly advertised as offering \"dramatic improvement\" for autism symptoms, and that raw camel milk, MMS (chlorine dioxide) and essential oils have been marketed for autism but \"have not been proven safe and effective for these advertised uses\".",
+      "Its tips for spotting false claims include that personal testimonials are no substitute for scientific evidence and that so-called miracle cures are likely a hoax."
+    ],
+    "notes": "FDA consumer update, footer 'Content current as of: 04/17/2019'. I read the archived Internet Archive copy (snapshot 2025-12-18) with curl; the live fda.gov URL (https://www.fda.gov/consumers/consumer-updates/be-aware-potentially-dangerous-products-and-therapies-claim-treat-autism) returned HTTP 404 on 2026-12-08, so the agency page appears to have been removed. Re-check on 2026-12-08: the live fda.gov URL still returns HTTP 404, and the Wayback Machine availability API lists the 2025-12-18 snapshot (HTTP 200) used here. Disability Scoop (20 January 2026, opened) reports the page was taken down in late December 2025, quotes an HHS spokesperson saying it was \"retired\" at the end of 2025 as part of a \"routine clean up of dated content\", and says the notice originated in 2017 and was last updated in 2019; I found no FDA statement of its own. CONFIDENCE NOTE: 'folklore' is the status of the MYTH that chelation and similar products treat or cure autism; this government warning is the debunking source, and NICE CG170 rec 1.6.4 (t12-canon-001) independently advises against chelation and hyperbaric oxygen. The page's prevalence and drug statements are from 2019 and are not used. DESIGN: federal consumer warning, not a study. POPULATION: autistic children and families as consumers. BOUNDARY CONDITIONS: tied to current federal administration, so freshness 2027-01-07; the archived text is cited as it stood in 2019 and December 2025. Not medical advice; questions about any treatment go to the child's clinician. VERIFIER 2026-12-08 (fresh-context t12 verifier): FIXED claim 3: the original said the page lists hyperbaric oxygen, clay baths, camel milk, MMS and essential oils as all marketed \"without proof of safety and effectiveness\"; the page says that only of camel milk, MMS and essential oils, says HBOT is cleared only for certain medical uses, and calls the clay-bath advertising improper. Read the archived copy in full: claims 1, 2 and 4 are verbatim or fair paraphrase (\"Content current as of: 04/17/2019\"). The archived page's 2019 prevalence and drug statements are not used. Verdict: fixed.",
+    "verified": true,
+    "refresh_due": "2027-01-07"
+  },
+  {
+    "id": "t12-x-07",
+    "team": "t12",
+    "title": "Cognitive training for attention-deficit/hyperactivity disorder: Meta-analysis of clinical and neuropsychological outcomes from randomized controlled trials, Cortese S, Ferrin M, Brandeis D, Buitelaar J, Daley D, Dittmann RW, Holtmann M, Santosh P, Stevenson J, Stringaris A, Zuddas A, Sonuga-Barke EJS, European ADHD Guidelines Group, Journal of the American Academy of Child and Adolescent Psychiatry 54(3):164-174, 2015",
+    "url": "https://doi.org/10.1016/j.jaac.2014.12.010",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "A meta-analysis of 16 randomized trials (759 children and adolescents with ADHD) found that cognitive training improved ADHD symptom ratings by raters closest to the treatment (total ADHD SMD 0.37, 95% CI 0.09 to 0.66), but the effect fell to SMD 0.20 (95% CI 0.01 to 0.40) when probably blinded raters were used, and effects on hyperactivity/impulsivity were not significant (Abstract).",
+      "There were significant effects on laboratory tests of working memory (verbal SMD 0.52, visual SMD 0.47) and on parent ratings of executive function (SMD 0.35), but \"Effects on academic performance were not statistically significant\" (Abstract).",
+      "The authors report \"There were no effects of working memory training, specifically on ADHD symptoms\" (Abstract).",
+      "The authors conclude that \"cognitive training had limited effects on ADHD symptoms according to assessments based on blinded measures\" (Abstract, Conclusion)."
+    ],
+    "notes": "Cortese et al., JAACAP 2015;54(3):164-74, PMID 25721181, PMC4382075, doi:10.1016/j.jaac.2014.12.010; an erratum was published (JAACAP 2015;54(5):433), so re-check figures against the corrected text. Opened the PMC full text. CONFIDENCE NOTE: 'contested' for the claim that computerized brain training such as working-memory programs treats ADHD; the claim has some positive unblinded results and mostly null blinded and academic results. Cogmed is not a headline subject: the review names it only in Table 1 (one trial using Cogmed RoboMemo) and the reference list, so this does not isolate a Cogmed effect. DESIGN: random-effects meta-analysis of RCTs, Cochrane risk-of-bias tool, searches to 18 May 2014, from the European ADHD Guidelines Group. POPULATION: children and adolescents with ADHD; autism and co-occurring autism-ADHD were not analysed separately; mostly clinic, lab or home delivery rather than general-education classrooms. BOUNDARY CONDITIONS: 2015 evidence; newer trials exist and were not checked. Does not address classroom instruction or behavioural interventions. VERIFIER 2026-12-08 (fresh-context t12 verifier): Re-read the PubMed record (PMID 25721181) and the PMC full text: authors, title, JAACAP 54(3):164-74, 2015, 16 of 695 records, 759 children, SMD values and the three verbatim quotes all match; the erratum (JAACAP 2015;54(5):433) is listed in PubMed. Confirmed Cogmed appears only in the Table 1 row for Van Dongen-Boomsma 2014 (Cogmed RoboMemo) and in a reference title. Verdict: verified, no changes.",
+    "verified": true
+  },
+  {
+    "id": "t12-x-08",
+    "team": "t12",
+    "title": "Nonpharmacological interventions for ADHD: Systematic review and meta-analyses of randomized controlled trials of dietary and psychological treatments, Sonuga-Barke EJS, Brandeis D, Cortese S, et al., European ADHD Guidelines Group, American Journal of Psychiatry 170(3):275-289, 2013",
+    "url": "https://doi.org/10.1176/appi.ajp.2012.12070991",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The authors meta-analysed randomized trials of dietary treatments (restricted elimination diets, artificial food colour exclusion, free fatty acid supplementation) and psychological treatments (cognitive training, neurofeedback, behavioural interventions) for ADHD; 54 of 2,904 screened records were included (Abstract).",
+      "When ADHD was rated by the raters closest to the treatment (typically unblinded), all dietary (SMD 0.21 to 0.48) and psychological (SMD 0.40 to 0.64) treatments produced significant effects (Abstract).",
+      "With the best probably blinded assessment, effects stayed significant only for free fatty acid supplementation (SMD 0.16) and artificial food colour exclusion (SMD 0.42) and fell to nonsignificant for the other treatments, including restricted elimination diets (Abstract).",
+      "The authors say artificial food colour exclusion produced larger effects but often in individuals selected for food sensitivities, and that better blinded evidence is needed for behavioural interventions, neurofeedback, cognitive training and restricted elimination diets before they can be supported as treatments for core ADHD symptoms (Abstract, Conclusions)."
+    ],
+    "notes": "Sonuga-Barke et al., Am J Psychiatry 2013;170(3):275-89, PMID 23360949, doi:10.1176/appi.ajp.2012.12070991. I read the full abstract through the NCBI PubMed record; the psychiatryonline.org page returned 403, so no full text. CONFIDENCE NOTE: 'contested' for 'diet cures ADHD': small blinded effects for food-colour exclusion and fatty acids sit against NICE NG87 recs 1.6.2 and 1.6.4 (t12-canon-003), which advise against both as generally applicable treatments, and the 2021 consensus statement (Faraone et al., t12-x-11, statement 37) reports artificial food dyes were associated with a small increase in hyperactivity, with a cited meta-analysis (Nigg et al. 2012) finding a very small increase in ADHD symptoms only when rated by parents, not by teachers or other observers. DESIGN: meta-analysis of RCTs. POPULATION: children and young people with ADHD (or meeting a validated rating-scale cutoff); not autism-specific. BOUNDARY CONDITIONS: blinding is hard for behavioural interventions, so a null blinded result there reflects measurement difficulty as much as inefficacy and should not be read as 'classroom behavioural approaches do not work'; classroom behavioural evidence belongs to t04. Teachers should not prescribe diets; that belongs to families and clinicians. VERIFIER 2026-12-08 (fresh-context t12 verifier): Re-read the PubMed record (PMID 23360949): 22 authors, AJP 170(3):275-89, 54 of 2,904 records, SMD ranges and conclusions match the abstract. psychiatryonline.org returns HTTP 403 to scripts; Crossref confirms the DOI. The Faraone statement references in the notes check out (statement 37 is the food-dye item; see also statements 204 and 206 on omega-3 and food-colour restriction, t12-x-11). Verdict: verified, no changes.",
+    "verified": true
+  },
+  {
+    "id": "t12-x-09",
+    "team": "t12",
+    "title": "A systematic review of sensory processing interventions for children with autism spectrum disorders, Case-Smith J, Weaver LL, Fristad MA, Autism 19(2):133-148, 2015",
+    "url": "https://doi.org/10.1177/1362361313517762",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The review (studies 2000 to 2012) examined 19 studies of two forms of sensory intervention for children with ASD and sensory processing problems: 5 on sensory integration therapy (clinic-based, child-directed, sensory-rich activities) and 14 on sensory-based interventions (classroom-based single-sensory strategies such as weighted vests or therapy balls) (Abstract).",
+      "Two randomized controlled trials found positive effects of sensory integration therapy on child performance on Goal Attainment Scaling (effect sizes 0.72 to 1.62), and lower-level studies found positive effects on reducing behaviours linked to sensory problems (Abstract).",
+      "The authors report \"Few positive effects were found in sensory-based intervention studies\" and that such studies \"suggest that they may not be effective\", while noting those studies did not follow recommended protocols or target sensory processing problems (Abstract).",
+      "They conclude that additional rigorous trials using manualized protocols for sensory integration therapy are needed (Abstract)."
+    ],
+    "notes": "Case-Smith, Weaver & Fristad, Autism 2015 Feb;19(2):133-48, PMID 24477447, doi:10.1177/1362361313517762. I read the full abstract through the NCBI PubMed record; the SAGE page blocks automated access, so no full text. CONFIDENCE NOTE: 'contested' because clinic-based sensory integration therapy and classroom sensory tools (weighted vests, therapy balls) have different and mixed evidence; a separate systematic review found Ayres Sensory Integration met Council for Exceptional Children criteria as an evidence-based practice for ages 4 to 12 (Schoen et al. 2019, Autism Research 12(1):6-19, doi:10.1002/aur.2046; abstract read via PubMed, posted to the board but not ledgered because of the cap). DESIGN: systematic review, mostly small studies (Levels III-IV beyond the two RCTs). POPULATION: children with ASD and concurrent sensory processing problems; not ADHD, not specific to high-ability autistic students. SETTING: clinic (sensory integration therapy) and classroom (sensory-based tools). BOUNDARY CONDITIONS: weighted-vest evidence is a subset here; a narrower review (Stephenson & Carter 2009, J Autism Dev Disord 39:105-114, abstract read via PubMed, not ledgered) concluded on balance that weighted vests are ineffective, based on seven studies. Autism CRC GPP 28.1 to 28.2 (t12-canon-004) says to meet sensory needs and not to suppress functional sensory behaviour, which is a separate question from whether any specific device works. VERIFIER 2026-12-08 (fresh-context t12 verifier): Re-read the PubMed record (PMID 24477447): 19 studies, 5 sensory integration therapy and 14 sensory-based, effect sizes 0.72 to 1.62 and both quotes match the abstract word for word. Also checked the two papers named in the notes: Stephenson & Carter 2009 (PMID 18592366: seven weighted-vest studies, \"on balance, indications are that weighted vests are ineffective\") and Schoen et al. 2019 (PMID 30548827: three studies rated, ASI \"can be considered an evidence-based practice for children with autism ages 4-12\"). The same review is ledgered by t09 as t09-canon-032; merge. Verdict: verified, no changes.",
+    "verified": true
+  },
+  {
+    "id": "t12-x-10",
+    "team": "t12",
+    "title": "Systematic review of the effectiveness of the Wilbarger protocol with children, Weeks S, Boshoff K, Stewart H, Pediatric Health, Medicine and Therapeutics 3:79-89, 2012",
+    "url": "https://doi.org/10.2147/PHMT.S37173",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The review searched peer-reviewed English-language literature up to April 2012 on the Wilbarger protocol, which the abstract calls the most prescriptive program used to treat sensory overresponsivity in children aged 2 to 12 years, and appraised the evidence for children aged 0 to 18; of 341 studies found, four level IV case series with pretest and posttest designs were reviewed in depth (Abstract).",
+      "All four studies had very small samples, low methodological quality, different outcome measures and inconsistent samples and treatment fidelity (Abstract).",
+      "The authors conclude: \"A lack of high quality evidence currently exists to support or refute the use of the Wilbarger protocol with children.\" (Conclusion)",
+      "Using the Australian NHMRC grading, they say the protocol should be applied with caution, and advise clinicians to use clear outcome measures when using it (Conclusion)."
+    ],
+    "notes": "Weeks, Boshoff & Stewart (University of South Australia), Pediatric Health Med Ther 2012;3:79-89, published 3 Dec 2012, doi:10.2147/PHMT.S37173. Opened the Dove Press article page (open access). CONFIDENCE NOTE: 'contested' for brushing protocols: the evidence is insufficient in both directions, not proven harmful or proven useless. DESIGN: systematic review of four low-level case series. POPULATION: the search covered children aged 0 to 18 (the abstract says the protocol itself is used for ages 2 to 12) with sensory overresponsivity or defensiveness; not autism- or ADHD-specific. SETTING: occupational-therapy protocol, not designed for general-education classrooms. BOUNDARY CONDITIONS: searches ended in 2012; I found no newer systematic review dedicated to this protocol in my searches, but I did not exhaustively check. A brushing protocol is a clinician-prescribed procedure involving touch, so it is not something a gen-ed teacher should start without the family, an occupational therapist and the IEP or 504 team; assent matters (Autism CRC Recommendation 11, t12-canon-004). VERIFIER 2026-12-08 (fresh-context t12 verifier): FIXED claim 1: the original wrote that the protocol is used to treat children \"aged 0 to 18\"; the abstract says the protocol is used for ages 2 to 12 and the review searched evidence for ages 0 to 18. Re-opened the Dove Press page (HTTP 200): the page shows the abstract, the authors, dates (received 19 Aug 2012, published 3 Dec 2012) and DOI; I did not open the PDF, so support is abstract-only. Quote in claim 3 and the NHMRC wording in claim 4 are verbatim. Crossref confirms the DOI. Verdict: fixed.",
+    "verified": true
+  },
+  {
+    "id": "t12-x-11",
+    "team": "t12",
+    "title": "The World Federation of ADHD International Consensus Statement: 208 evidence-based conclusions about the disorder, Faraone SV, Banaschewski T, Coghill D, et al. (80 authors), Neuroscience and Biobehavioral Reviews 128:789-818, 2021",
+    "url": "https://doi.org/10.1016/j.neubiorev.2021.01.022",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "On whether ADHD is a real disorder: \"The diagnosis of ADHD has been criticized as being subjective because it is not based on a biological test. This criticism is unfounded.\" (section 'How is ADHD diagnosed?')",
+      "On whether it is becoming more common: ADHD \"has not become more common over the past three decades although due to increased recognition by clinicians, the disorder is more likely to be diagnosed today than in prior decades\" (section 'How Common is ADHD?'); statement 20 reports 5.9% of youth meet criteria and statement 22 reports 2.5% of adults.",
+      "Statement 19 reports a meta-analysis of 25 studies with over eight million participants finding that children who are relatively younger than their classmates are more likely to have been diagnosed with ADHD, which is the statement's evidence that diagnosis can be influenced by a child's age within the class.",
+      "Statement 16 says ADHD impairs the functioning of highly intelligent people, so the disorder can be diagnosed in this group, and cites a population-based birth cohort of over 5,700 children that found no significant differences among high, average and low IQ groups in median age at which ADHD criteria were met, rates of learning disorders, psychiatric disorders and substance abuse.",
+      "Statement 45 reports a meta-analysis of seven studies with over 25,000 participants from six countries that found no evidence of an association between sugar consumption and ADHD in youth."
+    ],
+    "notes": "Faraone et al., Neurosci Biobehav Rev 2021;128:789-818, PMID 33549739, PMC8328933, doi:10.1016/j.neubiorev.2021.01.022. Opened the PMC author manuscript and searched its full text. DESIGN: consensus statement built on studies with more than 2,000 participants and on meta-analyses, giving 208 empirically supported statements approved by 80 authors from 27 countries and endorsed by 366 people, with the stated aim of challenging misconceptions that stigmatise people with ADHD, reduce providers' credibility and delay treatment (Abstract); not itself a new meta-analysis, and several authors report industry ties in the disclosures. POPULATION: children, adolescents and adults with ADHD worldwide; autism co-occurrence is noted (statement 18) but the statement does not analyse autism-ADHD jointly. USE: second source for the sugar claim in Wolraich 1995 (t12-canon-006), the counter-source for 'ADHD is made up', 'ADHD is overdiagnosed' and 'ADHD is bad parenting', and a source for twice-exceptional learners (statement 16). CAUSES: the 'What causes ADHD?' text says most cases arise from many genetic and environmental risks accumulating, that environmental risks act very early in life (fetal or early postnatal period), and statement 26 reports twin studies showing a substantial genetic role; it does not name parenting style as a cause. BOUNDARY CONDITIONS: the document does not use the words overdiagnosis or bad parenting and does not test parenting style, so I treat those myths as undercut indirectly (valid disorder, genetic and early-life risks, stable prevalence); the relative-age finding is real evidence that diagnosis at the margins can be affected by age within the class, which is why 'overdiagnosed' is tagged contested and not folklore in the dossier registry. Statement 37 (food dyes, small effect, parent ratings only) is relevant to t12-x-08. NICE NG87 rec 1.4.11 (t12-canon-003) explicitly says parent training does not imply bad parenting. VERIFIER 2026-12-08 (fresh-context t12 verifier): Re-read the PubMed record (PMID 33549739; 80 authors, abstract) and the PMC author manuscript (NCBI efetch, PMC8328933). Counted the 208 numbered statements in the manuscript and confirmed statements 16, 18, 19, 20, 22, 26, 37 and 45 say what the claims and notes say; both quotes are verbatim and sit under the headings \"How is ADHD diagnosed?\" and \"How Common is ADHD?\". The published abstract says the content is \"endorsed by 366 people\" while the PMC author manuscript says 403, so cite the abstract figure. Statements 204 (omega-3, small-to-medium improvements in three meta-analyses) and 206 (restricting synthetic food colors, small reduction in ADHD symptoms, Nigg 2012) are the diet statements that bear on t12-x-08 and on the \"diet\" registry row. Crossref confirms 80 authors, Neurosci Biobehav Rev 128:789-818, 2021. Verdict: verified, no changes to claims.",
+    "verified": true
+  },
+  {
+    "id": "t12-x-12",
+    "team": "t12",
+    "title": "Autistic peer-to-peer information transfer is highly effective, Crompton CJ, Ropar D, Evans-Williams CV, Flynn EG, Fletcher-Watson S, Autism 24(7):1704-1712, 2020",
+    "url": "https://doi.org/10.1177/1362361320919286",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "In a diffusion-chain study, 72 adults (36 autistic and 36 non-autistic, with the three chain types matched on age, gender, years of education and IQ) passed a story along nine chains of eight people: three all-autistic, three all-non-autistic and three mixed chains alternating four autistic and four non-autistic participants; autistic chains did not differ significantly from non-autistic chains in detail retained, while mixed chains showed a significantly steeper decline in detail (Abstract; Results).",
+      "Self-rated rapport was also lower in mixed chains than in same-neurotype chains, although the strength of evidence varied by comparison (Results).",
+      "The authors argue the results challenge traditional assumptions of autistic social impairment and are consistent with the 'double empathy' idea that communication difficulty is a mismatch between neurotypes and not a deficit located in autistic people alone (Discussion).",
+      "The authors acknowledge the sample was modest, participants had typical-range IQ, communicated verbally and were mostly diagnosed in adulthood, and gender was not evenly distributed across groups, so results may not generalise to children or to autistic people with intellectual disability (Limitations)."
+    ],
+    "notes": "Crompton et al., Autism 2020 Oct;24(7):1704-1712, PMID 32431157, PMC7545656, doi:10.1177/1362361320919286. Opened the PMC full text. CONFIDENCE NOTE: 'contested' because the double empathy account is a theory with growing but limited empirical support and live debate, while the older claim that autistic people simply lack empathy is also contested by other research (Fletcher-Watson & Bird, Autism 2020;24(1):3-6, doi:10.1177/1362361319883506, editorial 'Autism and empathy: What are the real links?', PMID 31674189, not opened beyond PubMed metadata and so not ledgered). The term 'double empathy problem' originates with Milton (2012, Disability & Society 27(6):883-887, doi:10.1080/09687599.2012.710008); I confirmed the bibliographic data via Crossref and an abstract via the Semantic Scholar API but could not open the article, so it is not ledgered. DESIGN: experimental diffusion chains, Bayes factors. POPULATION: autistic and non-autistic ADULTS, verbal, typical-range IQ; NOT children, not K-8, not ADHD, not gen-ed classrooms. BOUNDARY CONDITIONS: findings concern information transfer and rapport between adults in a lab task, so classroom implications (peer matching, teacher adaptation of communication) are inference and not tested here. Tension: contrasts with deficit-framed social-skills training (see the Gates et al. 2017 meta-analysis on the board). VERIFIER 2026-12-08 (fresh-context t12 verifier): FIXED claim 1: the original said \"24 autistic, 24 non-autistic, 24 in mixed groups\", which describes the chain sets, not participants (36 autistic and 36 non-autistic took part, 33 clinically diagnosed and 3 self-diagnosed with high RAADS-R and AQ scores), and left out that gender was also a matching variable. Read the PMC full text: the Limitations paragraph supports claim 4 (modest sample, typical-range IQ, verbal, likely diagnosed in adulthood with mean age of diagnosis about 31, chains not equally divided by gender, Bayes factors for rapport not especially high for autistic versus mixed chains), and the Bayes factors support claim 2 (BF10 = 5.86 for autistic versus mixed precede rapport, but no evidence of a difference for succeed rapport). Counter-source for the double empathy account: t12-v-03 (Livingston, Hargitai & Shah 2025). The same paper is ledgered by t02 as t02-canon-002 (same DOI); merge. Verdict: fixed.",
+    "verified": true
+  },
+  {
+    "id": "t12-x-13",
+    "team": "t12",
+    "title": "What is the male-to-female ratio in autism spectrum disorder? A systematic review and meta-analysis, Loomes R, Hull L, Mandy WPL, Journal of the American Academy of Child and Adolescent Psychiatry 56(6):466-474, 2017",
+    "url": "https://doi.org/10.1016/j.jaac.2017.03.013",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "folklore",
+    "claims": [
+      "A PRISMA-guided meta-analysis of 54 prevalence studies (13,784,284 participants, of whom 53,712 had ASD: 43,972 boys and 9,740 girls) found a pooled male-to-female odds ratio of 4.20 (95% CI 3.84 to 4.60), with very substantial between-study variability (I2 = 90.9%) (Abstract).",
+      "Higher-quality studies had a lower ratio (3.32, 95% CI 2.88 to 3.84), and studies that screened the general population regardless of existing diagnosis had a lower ratio (3.25, 2.93 to 3.62) than studies that only counted pre-existing diagnoses (4.56, 4.10 to 5.07) (Abstract).",
+      "The authors conclude the true male-to-female ratio among children meeting ASD criteria is not 4:1 as often assumed but closer to 3:1, and that \"There appears to be a diagnostic gender bias\" meaning girls who meet criteria are at disproportionate risk of not receiving a clinical diagnosis (Abstract, Conclusion)."
+    ],
+    "notes": "Loomes, Hull & Mandy, JAACAP 2017 Jun;56(6):466-474, PMID 28545751, doi:10.1016/j.jaac.2017.03.013. I read the full abstract through the NCBI PubMed record; the publisher page was not opened, so no full text. CONFIDENCE NOTE: 'folklore' is the status of the MYTH (girls cannot be autistic, or autism is a boys' condition); this meta-analysis is the debunking source. DESIGN: systematic review and random-effects meta-analysis of prevalence studies since DSM-IV/ICD-10, risk-of-bias rated. POPULATION: children and young people with ASD in prevalence studies across settings; the abstract does not stratify by intellectual ability, so it does not show whether the gap is larger for high-ability autistic girls. BOUNDARY CONDITIONS: ratios describe identified or screened prevalence; they do not tell a teacher whether a given girl is autistic. NICE CG128 rec 1.2.5 (t12-canon-002) separately says autism may be under-recognised in girls and may be missed in verbally able children. Camouflaging in girls is discussed in the literature (Hull, Petrides & Mandy 2020) but I did not open it. VERIFIER 2026-12-08 (fresh-context t12 verifier): Re-read the PubMed record (PMID 28545751): 54 studies, 13,784,284 participants, 53,712 with ASD (43,972 boys, 9,740 girls), MFOR 4.20 (3.84-4.60), I2 90.9%, 3.32, 3.25, 4.56, and the verbatim quote \"There appears to be a diagnostic gender bias\" all match. Elsevier page not opened (linkinghub redirect). Verdict: verified, no changes.",
+    "verified": true
+  },
+  {
+    "id": "t12-x-14",
+    "team": "t12",
+    "title": "Special educational needs and disability code of practice: 0 to 25 years, Department for Education and Department of Health and Social Care, statutory guidance for England (first published 11 June 2014, January 2015 version in force from 1 April 2015, GOV.UK page last updated 12 September 2024)",
+    "url": "https://www.gov.uk/government/publications/send-code-of-practice-0-to-25",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "confidence": "practitioner",
+    "claims": [
+      "Paragraph 6.36 says \"Teachers are responsible and accountable for the progress and development of the pupils in their class, including where pupils access support from teaching assistants or specialist staff.\"",
+      "Paragraph 6.37 says \"High quality teaching, differentiated for individual pupils, is the first step in responding to pupils who have or may have SEN. Additional intervention and support cannot compensate for a lack of good quality teaching.\"",
+      "Paragraphs 6.44 to 6.55 describe SEN support as a four-part graduated approach (assess, plan, do, review) in which the class or subject teacher works with the SENCO, parents and pupil, agrees outcomes and a review date, and revises support in light of progress.",
+      "Paragraph 6.50 says the support and intervention provided should be selected to meet the outcomes identified for the pupil, \"based on reliable evidence of effectiveness\", and delivered by staff with sufficient skills and knowledge.",
+      "The GOV.UK page lists the Code as statutory guidance that applies to England, with a 292-page PDF, first published 11 June 2014 and last updated 12 September 2024 (a link to SENCO mandatory qualification guidance was added)."
+    ],
+    "notes": "DfE and DHSC; PDF 'SEND_Code_of_Practice_January_2015.pdf' downloaded from the GOV.UK page and searched; paragraph numbers are from that PDF. CURRENT STATUS (opened GOV.UK pages on 2026-12-08): the Code remains the statutory guidance. The Schools White Paper 'Every child achieving and thriving' and the DfE consultation 'SEND reform: putting children and young people first' were both published 23 February 2026 (page last updated 27 April 2026 with a correction slip); the consultation ran to 18 May 2026 and the consultation page said the department was analysing feedback and had not yet published a response. The white paper page describes SEND measures as proposals open for consultation, so I treat the 2015 Code as still in force; I did not read the 132-page consultation document, and press summaries I saw (not opened) mention individual support plans, national inclusion standards and an updated Code, which I do not rely on. DESIGN: statutory guidance, not an evidence review; confidence 'practitioner' for that reason. POPULATION: all pupils with SEN in England, 0 to 25; autism and ADHD are not separate chapters, and para 6.29 still uses the dated phrase 'Asperger's Syndrome'. TRANSFER CHECK: England's teacher-responsibility language (6.36) is broadly parallel to the US expectation that gen-ed teachers implement IEP and 504 plans, but the legal frameworks differ (EHC plans and SEN support versus IDEA and Section 504), so this is a comparison, not US law. Freshness 2027-01-07 because the reform is in flux. VERIFIER 2026-12-08 (fresh-context t12 verifier): Downloaded the 292-page PDF and confirmed paragraphs 6.29, 6.36, 6.37, 6.44 and 6.50 word for word. The GOV.UK landing page (HTTP 200) is labelled \"Statutory guidance\", \"Applies to England\", published 11 June 2014, last updated 12 September 2024, 292 pages; the 29 January 2015 revision came into effect 1 April 2015. Re-checked the reform status: the white paper \"Every child achieving and thriving\" and the consultation \"SEND reform: putting children and young people first\" were published 23 February 2026 (both last updated 27 April 2026); the consultation page is marked \"Closed consultation\", ran to 18 May 2026 and says \"We are analysing your feedback\". No government response was published at retrieval. Verdict: verified, no changes.",
+    "verified": true,
+    "refresh_due": "2027-01-07"
+  },
+  {
+    "id": "t12-x-15",
+    "team": "t12",
+    "title": "Special Educational Needs in Mainstream Schools: Guidance Report, Education Endowment Foundation (authors Kath Davies and Peter Henderson), 2020",
+    "url": "https://dera.ioe.ac.uk/37846/1/EEF_Special_Educational_Needs_in_Mainstream_Schools_Guidance_Report.pdf",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "confidence": "evidence-based",
+    "claims": [
+      "The report makes five recommendations: create a positive and supportive environment for all pupils without exception; build an ongoing, holistic understanding of pupils and their needs; ensure all pupils have access to high quality teaching; complement high quality teaching with carefully selected small-group and one-to-one interventions; and work effectively with teaching assistants (Contents).",
+      "It states that \"To a great extent, good teaching for pupils with SEND is good teaching for all\" and warns that searching for a 'magic bullet' can distract teachers from the powerful strategies they already have (Summary of recommendations, Recommendation 3).",
+      "It identifies five teaching strategies with relatively strong evidence for pupils with SEND: flexible grouping, cognitive and metacognitive strategies, explicit instruction, using technology to support pupils, and scaffolding (Summary of recommendations, Recommendation 3).",
+      "It says teaching assistants \"should supplement, not replace, teaching from the classroom teacher\" and that assessment should be regular, purposeful and use the assess-plan-do-review graduated approach with input from parents and the pupil (Summary of recommendations, Recommendations 2 and 5).",
+      "On diagnostic labels, the report says diagnostic categories are not discrete and that \"diagnoses provide general, not specific, indicators for teaching and learning\" because a diagnosis does not give the whole picture, for example the severity or types of challenge a pupil faces (Recommendation 2, section 'Needs and diagnosis')."
+    ],
+    "notes": "EEF, 2020; authors per the PDF: Kath Davies and Peter Henderson, with an Advisory Panel and Evidence Review Group (incl. Geoff Lindsay, Richard Hastings); peer reviewers listed. Opened the Digital Education Resource Archive (DERA) PDF copy and read the summary and recommendations pages; the EEF's own page returned 403 (Cloudflare) and the EEF-hosted PDF URL I tried returned 404, so cite the EEF landing page for users but note I verified through DERA. I did not verify the exact 2020 publication month from the document. The same report URL is also ledgered by t07 as t07-canon-012; dedupe at merge. DESIGN: guidance report compiled from a SEND evidence review plus consultation with teachers and experts; the five recommendations are guidance, not trial results. POPULATION: pupils with SEND in mainstream (primary and secondary) schools in England across all need types; autism and ADHD are discussed only as examples, and the report's own case study asks whether there is a 'special pedagogy' for SEN and whether what works for one pupil with an identified need applies to others with the same need. BOUNDARY CONDITIONS: UK context, a few strategies per recommendation, no effect sizes in the summary. TENSION: its message that good teaching for SEND is largely good teaching for all, with no 'magic bullet', conflicts with condition-specific intervention claims such as sensory protocols (t12-x-09, t12-x-10) and learning styles (t12-canon-007). VERIFIER 2026-12-08 (fresh-context t12 verifier): Downloaded the DERA PDF and confirmed the quotes (\"To a great extent, good teaching for pupils with SEND is good teaching for all\", the \"magic bullet\" line, \"TAs should supplement, not replace, teaching from the classroom teacher\", \"diagnoses provide general, not specific, indicators for teaching and learning\"), the five recommendation titles, the five strategies and the sentence that they \"were identified as having relatively strong evidence for their effectiveness for supporting pupils with SEND\". DERA's record dates the report 2020 (authors Kath Davies and Peter Henderson, EEF as corporate creator) and the PDF metadata shows creation on 15 October 2020. Same report as t07-canon-012; merge at consolidation. Verdict: verified, no changes.",
+    "verified": true,
+    "refresh_due": "2027-03-08"
+  },
+  {
+    "id": "t12-x-16",
+    "team": "t12",
+    "title": "Dispelling the myth: Training in education or neuroscience decreases but does not eliminate beliefs in neuromyths, Macdonald K, Germine L, Anderson A, Christodoulou J, McGrath LM, Frontiers in Psychology 8:1314, 2017",
+    "url": "https://doi.org/10.3389/fpsyg.2017.01314",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "In a US online survey of educators (N = 598), a high-neuroscience-exposure group (N = 234) and the general public (N = 3,045), average neuromyth endorsement was 56% among educators, 68% in the general public and 46% in the high-exposure group (Abstract).",
+      "The most commonly endorsed neuromyth was 'individuals learn better when they receive information in their preferred learning style' (general public 93%, educators 76%, high neuroscience exposure 78%), followed by 'children have learning styles that are dominated by particular senses' (88%, 71% and 68%) (Results, neuromyth items).",
+      "The item 'children are less attentive after consuming sugary drinks and/or snacks' was endorsed by 59% of the general public, 50% of educators and 39% of the high-exposure group (Table of items).",
+      "The authors conclude that training in education and neuroscience can help reduce but does not eliminate belief in neuromyths; more accurate performance was predicted by younger age, a graduate degree, neuroscience courses and exposure to peer-reviewed science (Abstract).",
+      "They caution that dispelling the learning-styles myth without distinguishing it from multimodal instruction could discourage teachers from presenting material through several modalities (Discussion)."
+    ],
+    "notes": "Macdonald et al., Frontiers in Psychology 2017;8:1314, published 10 Aug 2017, doi:10.3389/fpsyg.2017.01314. Opened the full text on frontiersin.org. DESIGN: cross-sectional online survey (TestMyBrain.org) using a modified Dekker et al. (2012) instrument; final regression sample N = 3,877 after exclusions. POPULATION: US adults with at least some college; volunteers over-selected for advanced education and interest in neuroscience, so rates may understate misbeliefs in teachers generally. SETTING: general educators, not special-education teachers, and no autism or ADHD content. Replicates Dekker et al. (t12-canon-005) in the US. A later systematic review of 24 teacher neuromyth surveys exists (Torrijos-Muelas et al. 2020, Frontiers in Psychology 11:591923, PMC7835631; abstract read via PubMed, posted to the board but not ledgered because of the cap) and says data on predictors and protectors are inconsistent. BOUNDARY CONDITIONS: measures belief, not classroom practice or harm; the authors note that an educator 'learning styles' belief can coexist with sound multimodal teaching. VERIFIER 2026-12-08 (fresh-context t12 verifier): Opened the Frontiers full text: confirmed N = 598 educators, 234 high neuroscience exposure, 3,045 general public (final N = 3,877), average endorsement 56/46/68%, Table 5 items (learning styles 93/76/78, \"dominated by particular senses\" 88/71/68, sugar 59/50/39) and the Discussion caution that dispelling the learning-styles myth \"might inadvertently discourage diversity in instructional approaches\" without a distinction from multimodal instruction. The paper does describe Pashler et al. 2008 as a \"meta-analysis\". Crossref confirms the DOI and 10 Aug 2017 date. Verdict: verified, no changes.",
+    "verified": true
+  },
+  {
+    "id": "t12-v-01",
+    "team": "t12",
+    "title": "Measles, Mumps, Rubella Vaccination and Autism: A Nationwide Cohort Study, Hviid A, Hansen JV, Frisch M, Melbye M, Annals of Internal Medicine 170(8):513-520, 2019",
+    "url": "https://doi.org/10.7326/M18-2101",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "folklore",
+    "claims": [
+      "A Danish nationwide registry cohort followed 657,461 children born from 1999 through 31 December 2010 from age 1 year through 31 August 2013 (5,025,754 person-years), during which 6,517 children were diagnosed with autism (Abstract, Participants and Results).",
+      "Comparing MMR-vaccinated with MMR-unvaccinated children gave a fully adjusted autism hazard ratio of 0.93 (95% CI 0.85 to 1.02), that is, no increased risk of autism after MMR vaccination (Abstract, Results).",
+      "No increased risk was consistently observed in subgroups defined by sibling history of autism, by autism risk factors (a disease risk score) or by other childhood vaccinations, or during specified time periods after vaccination (Abstract, Results).",
+      "The authors conclude that the study \"strongly supports that MMR vaccination does not increase the risk for autism, does not trigger autism in susceptible children, and is not associated with clustering of autism cases after vaccination\" (Abstract, Conclusion)."
+    ],
+    "notes": "Hviid A, Hansen JV, Frisch M, Melbye M. Ann Intern Med 2019;170(8):513-520, PMID 30831578, doi:10.7326/M18-2101 (Crossref: four authors, issued 16 April 2019, no retraction or correction recorded as of 2026-12-08). I read the abstract through the NCBI PubMed record; the DOI resolves to acpjournals.org, which returns HTTP 403 to scripted access, so I did not see the full text, tables or supplement and support is abstract-only. DESIGN: nationwide register-based cohort in Denmark, Cox proportional hazards models adjusted for age, birth year, sex, other childhood vaccines, sibling history of autism and autism risk factors. The abstract states one limitation, \"No individual medical charts were reviewed\", and the funding (Novo Nordisk Foundation and Danish Ministry of Health). POPULATION: Danish children in the general population, registry-recorded autism diagnoses; not an autism or ADHD sample, no school setting; follow-up runs from age 1 year to at most about age 14. BOUNDARY CONDITIONS: tests the MMR vaccine (not other vaccines or thimerosal), Danish schedule, observational because vaccines cannot ethically be randomised against none. PubMed lists later comments and letters (an Annals editorial and letters in 2019, a BMJ Evidence-Based Medicine comment) that I did not read. CONFIDENCE NOTE: \"folklore\" is the status of the MYTH that vaccines cause autism; this cohort is a debunking source and strong evidence. ROLE: one of the two primary studies the vaccines-and-autism registry row rests on (with t12-x-01, Taylor et al. 2014), required by the brain owner so the myth does not rest on a web page. The CDC page (t12-x-04) criticizes Danish registry studies in general (it names a 2002 New England Journal of Medicine study, not this one) but is a web page, not a new analysis, and does not change this paper's findings. Vaccine questions belong to families and pediatricians, not teachers. Added by the t12 verifier; the t12 team had read the abstract and posted it to the board but did not ledger it.",
+    "verified": true
+  },
+  {
+    "id": "t12-v-02",
+    "team": "t12",
+    "title": "Heritability of autism spectrum disorders: a meta-analysis of twin studies, Tick B, Bolton P, Happe F, Rutter M, Rijsdijk F, Journal of Child Psychology and Psychiatry 57(5):585-595, 2016",
+    "url": "https://doi.org/10.1111/jcpp.12499",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "folklore",
+    "claims": [
+      "A systematic review and meta-analysis of twin studies of autism spectrum disorder identified 13 primary twin studies and meta-analysed the 7 that met a systematic-recruitment criterion, with an additional quantile (DeFries-Fulker) extremes analysis in a population sample of 6,413 twin pairs (Abstract, Methods).",
+      "The meta-analytic twin correlations were .98 for identical (monozygotic) twins (95% CI .96 to .99) and .53 (95% CI .44 to .60) for non-identical (dizygotic) twins when ASD prevalence was set at 5%, rising to .67 (95% CI .61 to .72) at 1% prevalence (Abstract, Results).",
+      "The authors report that \"The meta-analytic heritability estimates were substantial: 64-91%\", and that shared environmental effects became significant as the assumed prevalence fell from 5% to 1% (7 to 35%) (Abstract, Results).",
+      "They conclude that ASD \"is due to strong genetic effects\" and that previously reported significant shared environmental influences are \"likely a statistical artefact of overinclusion of concordant DZ twins\" (Abstract, Conclusions)."
+    ],
+    "notes": "Tick B, Bolton P, Happe F, Rutter M, Rijsdijk F. J Child Psychol Psychiatry 2016;57(5):585-595 (online 27 Dec 2015), PMID 26709141, doi:10.1111/jcpp.12499. I read the abstract through the NCBI PubMed record and confirmed authors, title, venue and date through Crossref; the DOI resolves to the Wiley page, which returns HTTP 403 to scripted access, so I did not see the full text and support is abstract-only. DESIGN: meta-analysis of twin studies (seven in the pooled estimate) plus an extremes analysis in a twin population sample. POPULATION: twins with ASD or ASD-like traits (including the broad phenotype); not school-based, not specific to high-ability autistic students, no ADHD analysis. BOUNDARY CONDITIONS: the paper does not mention or test the refrigerator-mother theory or parenting style; heritability is a population statistic, not a statement about what causes any one child's autism or what supports can change, and the estimates depend on the assumed prevalence. CONFIDENCE NOTE: \"folklore\" is the status of the MYTH that cold parenting causes autism; this meta-analysis is the primary-research counterweight, used with the history article t12-x-05, which documents how the theory arose and was dropped. Added by the t12 verifier; the t12 team had posted this to the board but did not ledger it.",
+    "verified": true
+  },
+  {
+    "id": "t12-v-03",
+    "team": "t12",
+    "title": "The double empathy problem: A derivation chain analysis and cautionary note, Livingston LA, Hargitai LD, Shah P, Psychological Review 132(3):744-757, 2025",
+    "url": "https://doi.org/10.1037/rev0000468",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The authors say work on the \"double empathy problem\" (DEP) is growing rapidly in academic and applied settings and argue that it \"represents a striking example of a weak derivation chain in psychological science\" (Abstract).",
+      "They write that \"The DEP is poorly conceptualized\" and is being conflated with many other constructs (the \"jingle-jangle\" fallacy), which causes problems in turning theoretical claims into empirical predictions and evidence (Abstract).",
+      "They conclude that \"we caution against the translation of DEP research into applied settings\" until the derivation chain is strengthened (Abstract)."
+    ],
+    "notes": "Livingston LA, Hargitai LD, Shah P. Psychol Rev 2025;132(3):744-757, PMID 38829337, doi:10.1037/rev0000468 (Crossref: three authors, issued April 2025). I read the abstract through the NCBI PubMed record; doi.org returns HTTP 403 to scripted access, so the full text was not opened and I cannot say which examples the paper uses or whether it discusses Crompton et al. 2020. DESIGN: conceptual and critical review (a \"derivation chain analysis\"), not an empirical test. POPULATION: not applicable (a critique of the double empathy literature on autism and other conditions). BOUNDARY CONDITIONS: it criticizes how the double empathy idea is conceptualised and applied; it does not show that autistic people lack empathy and does not say the Crompton et al. findings (t12-x-12, adults, information-transfer task) are wrong. Together the two support the \"contested\" tag on the \"autistic children lack empathy\" registry row: the deficit claim and the double empathy account are both under dispute, and neither has K-8 classroom evidence here. Added by the t12 verifier from a t02 board post; t02 ledgers the same paper as t02-canon-003 (same DOI; merge).",
+    "verified": true
+  },
+  {
+    "id": "t12-v-04",
+    "team": "t12",
+    "title": "Global processing takes time: A meta-analysis on local-global visual processing in ASD, Van der Hallen R, Evers K, Brewaeys K, Van den Noortgate W, Wagemans J, Psychological Bulletin 141(3):549-573, 2015",
+    "url": "https://doi.org/10.1037/bul0000004",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "A formal meta-analysis combined 56 articles that tested about 1,000 participants with autism spectrum disorder on a wide range of local-global visual processing stimuli and tasks (Abstract).",
+      "The authors report that \"no enhanced local visual processing nor a deficit in global visual processing\" was found overall in ASD (Abstract).",
+      "They report a difference in timing, \"slow global processing in individuals with ASD\", and that the gender, age and IQ of either participant group seem to have no direct influence on performance (Abstract)."
+    ],
+    "notes": "Van der Hallen R, Evers K, Brewaeys K, Van den Noortgate W, Wagemans J. Psychol Bull 2015;141(3):549-573, PMID 25420221, doi:10.1037/bul0000004 (Crossref confirms authors, title, volume, pages, issued May 2015). I read the abstract through the NCBI PubMed record; the full text was not opened, so support is abstract-only. DESIGN: formal meta-analysis of laboratory visual-perception studies. POPULATION: participants with ASD across the included studies, with no age or ability breakdown in the abstract; laboratory tasks, not classrooms. BOUNDARY CONDITIONS: it tests perception of local versus global visual stimuli, not whether a student understands the main point of a lesson, text or social situation, and it does not test timed classroom work. CONFIDENCE NOTE: \"contested\" for the claim that autistic people \"cannot see the big picture\" (weak central coherence): the meta-analysis does not support a global-processing deficit overall, but it finds slower global processing and the theoretical accounts remain debated. Added by the t12 verifier from a t01 board post (t01 cited it for the \"big picture\" myth check; I confirmed it through PubMed and Crossref). The same paper is ledgered by t01 as t01-x-11 (verified there); merge.",
+    "verified": true
+  }
+]

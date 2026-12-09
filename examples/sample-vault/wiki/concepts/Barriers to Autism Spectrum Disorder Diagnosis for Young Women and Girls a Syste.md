@@ -1,0 +1,46 @@
+---
+generated_by: "brainstein"
+type: "concept"
+title: "Barriers to Autism Spectrum Disorder Diagnosis for Young Women and Girls a Syste"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/concept"
+  - "confidence/evidence-based"
+confidence: "evidence-based"
+related:
+  - "[[wiki/concepts/_index|Concepts Hub]]"
+  - "[[Claim Verification Flow]]"
+source_urls:
+  - "https://pmc.ncbi.nlm.nih.gov/articles/PMC8604819/"
+---
+
+# Barriers to Autism Spectrum Disorder Diagnosis for Young Women and Girls a Syste
+
+## What It Says
+
+- This mixed-methods systematic review (PROSPERO CRD42018087235) screened 795 papers and included 20 (13 quantitative, six qualitative, one mixed methods) on obtaining an ASD diagnosis in girls and young women under 21 (Methods).
+- It identified six themes about perceived gendered symptoms (behavioural problems, social and communication abilities, language, relationships, additional diagnoses/difficulties, restricted and repetitive behaviours and interests) and five themes about perceived barriers: compensatory behaviours, parental concerns, others' perceptions, lack of information/resources and clinician bias (Abstract).
+- The authors identify ASD being perceived as a male disorder as one overarching concept highlighted as a barrier at all levels of identification and diagnosis in females (Discussion).
+- In the additional-diagnoses theme, one interview study found that 10 of 13 girls with ASD received a co-occurring diagnosis before ASD, parents in another study reported misdiagnosis as a cause of delay, and a third found boys with an additional diagnosis were diagnosed significantly later; for girls that model was not significant, although a trend in the same direction was seen (Results, Additional Diagnoses/Difficulties).
+- Across the included papers it was mostly parents' concerns that were reported, even though the review searched for perspectives of clinicians, health workers and teachers, so teacher views are largely missing (Discussion).
+
+## Source
+
+Source: [Barriers to Autism Spectrum Disorder Diagnosis for Young Women and Girls a Syste](https://pmc.ncbi.nlm.nih.gov/articles/PMC8604819/); type primary; retrieved 2026-12-08.
+
+
+
+## Canon Backlink
+
+- Canon ledger entry: [[wiki/sources/canon/003-barriers-to-autism-spectrum-disorder-diagnosis-for-young-women-a|003. Barriers to Autism Spectrum Disorder Diagnosis for Young Women and Girls a Syste]]
+- Source ledger: `references/source-ledger.json`
+
+## Related
+
+- [[Claim Verification Flow]]
+- [[Source Intake Workflow]]
+- [[Research Refresh Workflow]]

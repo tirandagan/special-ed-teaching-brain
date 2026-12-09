@@ -1,0 +1,46 @@
+---
+generated_by: "brainstein"
+type: "concept"
+title: "UDL Guidelines 3.0 Research Evidence page, CAST, 2024"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/concept"
+  - "confidence/contested"
+confidence: "contested"
+related:
+  - "[[wiki/concepts/_index|Concepts Hub]]"
+  - "[[Claim Verification Flow]]"
+source_urls:
+  - "https://udlguidelines.cast.org/more/research-evidence/"
+---
+
+# UDL Guidelines 3.0 Research Evidence page, CAST, 2024
+
+## What It Says
+
+- CAST says the research supporting UDL falls into three categories: foundational research on UDL, research on the three UDL principles, and research used to develop the guidelines and considerations.
+- CAST states "The research basis for the general principles of UDL is grounded in modern neuroscience" and "UDL is based upon the most widely replicated finding in educational research: learners are highly variable."
+- For Guidelines 3.0 CAST says it expanded the foundational research to include disability studies, inclusive education and asset-based pedagogies, and that earlier versions drew on literature that "was primarily quantitative research and focused in K-12 environments".
+- Paraphrase: the overview page directs readers to the Research link on each individual Consideration's page for the specific evidence behind it.
+
+## Source
+
+Source: [UDL Guidelines 3.0 Research Evidence page, CAST, 2024](https://udlguidelines.cast.org/more/research-evidence/); type authority; retrieved 2026-12-08; refresh_due 2027-03-08.
+
+> [!contradiction]
+> Ledger confidence is low/contested. Keep disagreement or weak support visible before using this in a deliverable.
+
+## Canon Backlink
+
+- Canon ledger entry: [[wiki/sources/canon/264-udl-guidelines-3-0-research-evidence-page-cast-2024|264. UDL Guidelines 3.0 Research Evidence page, CAST, 2024]]
+- Source ledger: `references/source-ledger.json`
+
+## Related
+
+- [[Claim Verification Flow]]
+- [[Source Intake Workflow]]
+- [[Research Refresh Workflow]]

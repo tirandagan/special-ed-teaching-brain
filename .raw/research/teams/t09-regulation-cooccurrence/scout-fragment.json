@@ -1,0 +1,596 @@
+[
+  {
+    "id": "t09-canon-001",
+    "canon_index": 41,
+    "team": "t09",
+    "title": "Sensory Integration Therapies for Children With Developmental and Behavioral Disorders, AAP Section on Complementary and Integrative Medicine and Council on Children With Disabilities (lead authors Zimmer and Desch), Pediatrics 129(6), 2012",
+    "url": "https://doi.org/10.1542/peds.2012-0876",
+    "source_type": "standards-body",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "contested",
+    "claims": [
+      "The AAP states: \"Because there is no universally accepted framework for diagnosis, sensory processing disorder generally should not be diagnosed.\" (Abstract.)",
+      "Paraphrase: The statement says difficulty tolerating or processing sensory information is a characteristic seen across many developmental and behavioral conditions, including autism, ADHD, developmental coordination disorders and childhood anxiety disorders, so clinicians should evaluate those conditions rather than assume a separate sensory disorder (Abstract; Recommendation 1).",
+      "The AAP says occupational therapy using sensory-based therapies \"may be acceptable as one of the components of a comprehensive treatment plan,\" but parents should be told that \"the amount of research regarding the effectiveness of sensory integration therapy is limited and inconclusive.\" (Abstract.)",
+      "Paraphrase: The statement lists sensory 'diets' among sensory-based therapies built on classic sensory integration theory, and advises clinicians to help families judge whether a therapy is working with simple monitoring such as behavior diaries and pre/post behavior ratings (Statement of the Problem; Recommendation 3a)."
+    ],
+    "notes": "Pediatrics 2012;129(6):1186-1189, online 28 May 2012; DOI 10.1542/peds.2012-0876; PubMed PMID 22641765 lists lead authors Zimmer M and Desch L. WHAT I OPENED: the PubMed record (abstract, authors, citation) and a full-text copy of the printed statement hosted by the Brazilian Society of Pediatrics (sbp.com.br PDF). The DOI redirects to publications.aap.org, which blocks automated fetching (HTTP 403). SCOPE: pediatric clinical guidance about occupational and sensory-based therapies for children with developmental and behavioral disorders; it does not evaluate classroom fidgets, movement breaks, sensory rooms or teacher-run sensory diets, so applying it to general education classrooms is an extrapolation. The document states that AAP policy statements automatically expire 5 years after publication unless reaffirmed, revised or retired; I could not confirm a reaffirmation, revision or retirement (publications.aap.org blocks automated access; the AAP Council on Children with Disabilities policy list at aap.org, last updated 10/26/2026, still lists the statement), so treat currency as unconfirmed. It predates the Schaaf et al. 2018 review (t09-canon-004), which reached a more favorable view of one specific method. Tagged contested because the statement itself acknowledges some positive case series while calling the evidence limited.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-002",
+    "canon_index": 41,
+    "team": "t09",
+    "title": "The use of weighted vests with children with autism spectrum disorders and other disabilities, Stephenson & Carter, Journal of Autism and Developmental Disorders 39(1), 2009",
+    "url": "https://doi.org/10.1007/s10803-008-0605-3",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The review covers seven studies of weighted vests and states: \"While there is only a limited body of research and a number of methodological weaknesses, on balance, indications are that weighted vests are ineffective.\" (Abstract.)",
+      "The authors conclude that \"weighted vests cannot be recommended for clinical application at this point,\" while allowing that there \"may be an arguable case for continued research.\" (Abstract.)",
+      "Paraphrase: Weighted vests are described as a strategy that therapists using sensory integration therapy may recommend for inattentiveness, hyperactivity, stereotypic behaviors and clumsiness (Abstract)."
+    ],
+    "notes": "Stephenson J, Carter M. J Autism Dev Disord 39(1):105-114, 2009 (online 2008); DOI 10.1007/s10803-008-0605-3; PubMed PMID 18592366. I read the PubMed abstract only; the Springer page redirects to a sign-in. POPULATION: children with autism and other disabilities (per title); the abstract gives no ages or settings. DESIGN: literature review of seven studies available by about 2008 (the abstract does not describe search or appraisal methods), so later vest studies are not covered. It does not address fidgets, chair bands, movement breaks or sensory diets. Weighted vests are one of the practices the BRIEF lists as contested.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-003",
+    "canon_index": 41,
+    "team": "t09",
+    "title": "Sensory integration therapy for autism spectrum disorders: A systematic review, Lang, O'Reilly, Healy and colleagues, Research in Autism Spectrum Disorders 6(3), 2012",
+    "url": "https://doi.org/10.1016/j.rasd.2012.01.006",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: The review analyzed 25 intervention studies of sensory integration therapy (SIT) for children with autism; 3 reported that SIT was effective, 8 reported mixed results, and 14 reported no benefit.",
+      "Paraphrase: The authors report serious methodological flaws in many of the studies, including the three with positive results.",
+      "Paraphrase: The authors conclude that the evidence base does not support using SIT in the education and treatment of children with autism, and that practitioners should not use it outside carefully controlled research."
+    ],
+    "notes": "Lang R, O'Reilly M, Healy O, Rispoli M, Lydon H, Streusand W, Davis T, Kang S, Sigafoos J, Lancioni G, Didden R, Giesbers S. Res Autism Spectr Disord 6(3):1004-1018, 2012; DOI 10.1016/j.rasd.2012.01.006. WHAT I OPENED: the University of Galway research-portal record (scout) and the ERIC record EJ967256 (verifier), whose abstract matches the study counts, flaws statement and conclusion paraphrased here; ScienceDirect blocks automated access, so the full text was not read. POPULATION: children with autism; interventions called SIT (delivery settings are not stated in the abstract). TENSION: Schaaf et al. 2018 (t09-canon-004) reviewed Ayres Sensory Integration specifically and judged evidence strong for individualized goal attainment, so the two systematic reviews point in different directions; hence contested.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-004",
+    "canon_index": 41,
+    "team": "t09",
+    "title": "Efficacy of Occupational Therapy Using Ayres Sensory Integration: A Systematic Review, Schaaf, Dumont, Arbesman & May-Benson, American Journal of Occupational Therapy 72(1), 2018",
+    "url": "https://doi.org/10.5014/ajot.2018.028431",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: The review found five eligible studies (three randomized controlled trials, one retrospective analysis and one single-subject design, published 2007 to 2015), all of which studied children with autism.",
+      "The authors state: \"The evidence is strong that ASI intervention demonstrates positive outcomes for improving individually generated goals of functioning and participation as measured by Goal Attainment Scaling for children with autism.\" (Abstract.)",
+      "Paraphrase: Evidence was rated moderate for improvement in autistic behaviors and for reduced caregiver assistance with self-care, and outcomes in play, sensory-motor and language skills had \"emerging but insufficient\" evidence (Abstract)."
+    ],
+    "notes": "Am J Occup Ther 72(1):7201190010p1-10, 2018; DOI 10.5014/ajot.2018.028431; PubMed PMID 29280711. Abstract only. BOUNDARY: this evaluates occupational therapy using the Ayres Sensory Integration (ASI) approach with individualized goals (the abstract does not state settings or therapist training); it is not weighted vests, fidgets, sensory breaks or teacher-run sensory diets, and only five studies qualified. It is the main counterweight to AAP 2012 (t09-canon-001) and Lang 2012 (t09-canon-003); the three do not evaluate identical interventions, so teachers should not read this as an endorsement of classroom sensory tools.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-005",
+    "canon_index": 41,
+    "team": "t09",
+    "title": "To Fidget or Not to Fidget, That Is the Question: A Systematic Classroom Evaluation of Fidget Spinners Among Young Children With ADHD, Graziano, Garcia & Landis, Journal of Attention Disorders 24(1), 2020",
+    "url": "https://doi.org/10.1177/1087054718770009",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: Using an A-B-A-B design, 60 children with ADHD (mean age 4.86 years) took part in classrooms running an intensive evidence-based behavioral treatment; four random children per classroom were given fidget spinners across three days.",
+      "Paraphrase: Spinner use was associated with lower activity levels during the initial phase of treatment but not the final phase, and with poorer attention in both phases.",
+      "The authors conclude: \"Fidget spinners negatively influence young children with ADHD's attentional functioning, even in the context of an evidence-based classroom intervention.\" (Abstract.)"
+    ],
+    "notes": "J Atten Disord 24(1):163-171, 2020; DOI 10.1177/1087054718770009; PubMed PMID 29676193 (PMC13520153). Abstract read. POPULATION: preschool-age children with ADHD (mean 4.86 years, 83% Hispanic); one device (fidget spinners) in one classroom program. Do not generalize to K-8, to autistic students, or to quiet tools such as putty, bands or flexible seating. A broader fidget meta-analysis is logged by t04 (t04-x-12, Schoenen et al. 2025); this entry is a single-study counterweight and is tagged practitioner for that reason.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-006",
+    "canon_index": 43,
+    "team": "t09",
+    "title": "The Zones of Regulation (program overview and developer's evidence claims), Leah M. Kuypers, The Zones of Regulation, Inc.; companion book The Zones of Regulation, Think Social Publishing, 2011",
+    "url": "https://zonesofregulation.com/",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: The Zones of Regulation was created by Leah Kuypers (an occupational therapist) and is sold by The Zones of Regulation, Inc. through training, books, posters, games and apps, so the developer has a commercial interest in how the evidence is presented.",
+      "Paraphrase: The developer's research-and-evidence page describes the framework as grounded in research and supported by a growing body of evidence, and notes a CASEL designation as a recommended social and emotional learning program, but gives no sample sizes, designs or effect sizes on that page.",
+      "Paraphrase: Pairing the program site with independent reviews matters because the developer both authors and sells the curriculum; see t09-canon-009, t09-canon-010 and t09-canon-011 for reviews that say efficacy is not yet established."
+    ],
+    "notes": "Sources opened: https://zonesofregulation.com/ and https://zonesofregulation.com/research-and-evidence/ (both retrieved 2026-12-08; the text was summarized by the fetch tool, so wording is paraphrased, not quoted). I did not open the book itself; the Nowell et al. 2019 trial (t09-canon-012) cites it as Kuypers L. (2011), The zones of regulation, Santa Clara, CA: Think Social Publishing. Authors' own marketing page, so treat evidence statements as claims by the developer. Contested construct per the BRIEF: independent reviews (Mason et al. 2023, t09-canon-009; Romanowycz et al. 2021, t09-canon-010; Aspect 2023, t09-canon-011) say efficacy is not established. No age range was stated on the overview page I read; the Aspect report says the curriculum was designed for ages 4 through adulthood. Verifier: re-read the raw pages; the site footer on every page reads 'Designated by CASEL as a recommended program for social and emotional learning.' and names The Zones of Regulation, Inc. (Minneapolis, MN); the home page offers the curriculum, training and companion tools (books, posters, games, apps); no 'consulting' offering was found, so it was removed from the claim.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-007",
+    "canon_index": 43,
+    "team": "t09",
+    "title": "Some Essentials: Teaching the Zones of Regulation With Integrity, Leah Kuypers, zonesofregulation.com blog, 23 February 2022",
+    "url": "https://zonesofregulation.com/blog/teaching-the-zones-of-regulation-with-integrity/",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "contested",
+    "claims": [
+      "The developer writes: \"The Zones of Regulation is not a compliance-based model.\" (Blog post, paragraph on the framework's purpose.)",
+      "The developer writes that \"Any model in which learners are rewarded or praised for being in the Green Zone, or shamed for being in the Red, Yellow, or Blue Zone is a misrepresentation of The Zones of Regulation.\" (Same post.)",
+      "The developer writes: \"The Green Zone is not the goal.\" and that adults can support learners \"free of expectations or contingencies for being in, or returning to, the Green Zone.\" (Same post.)"
+    ],
+    "notes": "Developer guidance, not research. I read the page text with curl and checked the quotes against it. Why it matters for the motivation question: it shows the author's intended use is not reward-and-punish for being in a zone; the critique in the literature (e.g., Pavlopoulou et al. 2025, t09-canon-014) concerns how such programs are used in practice and the 'regulate toward a neurotypical standard' framing. Nothing here tests whether schools actually follow this guidance. Written 2022 by the author, so it may be refined; refresh with the program site.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-008",
+    "canon_index": 43,
+    "team": "t09",
+    "title": "Research Studies & Publications on The Zones of Regulation (developer's research grid, 2025 upload), zonesofregulation.com",
+    "url": "https://zonesofregulation.com/wp-content/uploads/2025/12/Website-Research-Article-Grid-2025.pdf",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: The one-page grid lists 12 items (my count): 6 labelled Peer-Reviewed Journal Article and 6 labelled Thesis/Dissertation.",
+      "Paraphrase: The grid's listed journal articles include a teacher self-efficacy training study (Öhlböck et al. 2023, grades 5-7 teachers), a feasibility study of occupational therapy using Zones concepts (Peters et al. 2024, ages 6-13), a parent-assisted blended-intervention randomized trial (Nowell et al. 2019, grades 1-2), a preschool peer-mediated intervention paper (Lee et al. 2024) and a foster-care transition paper (Walker et al. 2022, age 3).",
+      "Paraphrase: The grid gives publication type, age or grade and delivery format only; it does not say which entries are controlled trials of the Zones curriculum on its own."
+    ],
+    "notes": "I extracted the PDF text with pdftotext and counted rows by hand. I did not open the individual studies other than Nowell et al. 2019. Developer-curated list, so it shows what the developer counts as research, not a systematic search. Compare with independent reviews (t09-canon-009, t09-canon-010).",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-009",
+    "canon_index": 43,
+    "team": "t09",
+    "title": "A Research Review of the Zones of Regulation Program, Mason, Leaf & Gerhardt, The Journal of Special Education 57(4), online 2023 (print issue dated 2024)",
+    "url": "https://doi.org/10.1177/00224669231170202",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The authors state: \"To date, there is very little empirical evidence to show efficacy for the Zones of Regulation.\" (Abstract.)",
+      "The authors state that, by APA, National Standards Project and NCAEP standards, \"the Zones of Regulation does not meet the standards for an evidence-based practice.\" (Abstract.)",
+      "Paraphrase: The authors describe the program as widely implemented for social-emotional regulation, including for students with autism, and offer suggestions for further empirical study (Abstract)."
+    ],
+    "notes": "J Spec Educ 57(4):219-229; online 9 May 2023, print issue dated 2024 (Crossref published-print Feb 2024; ASAT cites it as 2024); DOI 10.1177/00224669231170202. I saw the abstract via OpenAlex/Crossref. The ASAT (Association for Science in Autism Treatment) synopsis of this paper (Radzilowicz & Weiss 2024, Science in Autism Treatment 21(4), asatonline.org; opened by the verifier) says the review kept 3 of 37 unique studies found (2011-2021, English, peer reviewed): two experimental group designs (Ochocki et al. 2020, N=63, no statistically significant gains on the Student Risk Screening Scale; Conklin & Jairam 2021, N=56, general-education students only, difference not statistically significant) and one literature review, which is Romanowycz et al. 2021 (t09-canon-010), so the two reviews are not independent. These counts come from the synopsis, not from the paper's full text, which was not read; the synopsis also says it should not be called an evidence-based practice at this time. 'Not evidence-based' means 'not yet shown to work under strict standards', not 'shown not to work.' Tagged contested because the construct is disputed and more studies are in progress (see t09-canon-013).",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-010",
+    "canon_index": 43,
+    "team": "t09",
+    "title": "The effectiveness of the Zones of Regulation curriculum in improving self-regulation and/or behaviour in students, Romanowycz, Azar, Dang & Fan, The Allied Health Scholar 2(2), 2021 (undergraduate evidence summary)",
+    "url": "https://ojs.adelaide.edu.au/index.php/tahs/article/view/1595",
+    "source_type": "supporting",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: The authors report that their peer-reviewed database search found no studies meeting inclusion criteria, so the review used six theses (four from a theses database search, two from reference lists).",
+      "The authors report that four of the six theses found Zones improved primary school students' self-regulation, the others were inconclusive, and \"Aside from one thesis, all had a moderate to high risk of bias.\" (Abstract.)",
+      "The authors conclude: \"the current best evidence is inconclusive related to the use of the Zones of Regulation.\" (Abstract, Conclusions.)"
+    ],
+    "notes": "I read the full PDF (34 pages). The front page states it was prepared by undergraduate students in the University of South Australia course HLTH 3057 Advanced Evidence Based Practice, limited to a maximum of 8 evidence sources, with provisional conclusions; the abstract lists location bias, language bias and a non-standardized risk-of-bias scoring system as limitations. Treat as low-weight, supporting evidence; useful mainly because it shows the available evidence was unpublished theses with high risk of bias. Population: primary-school students in general (not specifically autistic or ADHD).",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-011",
+    "canon_index": 43,
+    "team": "t09",
+    "title": "Exploring The Zones of Regulation in Aspect classrooms: understanding implementation and teacher perspectives, Cai, Gibbs, Love, Roxburgh & Dorn, Aspect Research Centre for Autism Practice (ARCAP), Autism Spectrum Australia, 2023",
+    "url": "https://www.aspect.org.au/uploads/documents/Research/Zones-of-Regulation-report.pdf",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "The report states: \"There are no peer-reviewed studies that have examined the feasibility or efficacy of The Zones for supporting Autistic children.\" (Section 'Does teaching The Zones lead to better student outcomes?')",
+      "Paraphrase: The report cites an unpublished 2015 study of 46 US preschool children that found no significant benefit from a modified Zones program (citing Kuypers, 2020).",
+      "Paraphrase: Across 14 classrooms in five autism-specific schools (96 students aged 5-12; 27% with intellectual disability), four teachers stopped delivering Zones, citing student disengagement, increased emotional reactivity, challenging behaviours, or logistics; all but one teacher modified lessons (30% to 100% of lessons), for example breaking lessons up, replacing worksheets with tactile or movement activities, and adding visual supports and AAC.",
+      "Paraphrase: Teacher survey ratings of acceptability, feasibility and appropriateness were high and 92% of 12 surveyed teachers rated Zones moderately to extremely effective for emotion regulation, but this is teacher opinion without student outcome measures."
+    ],
+    "notes": "I downloaded and read the full 2023 report (PDF). Produced by an autism service provider's research centre with an Autistic-researcher advisory review; not peer reviewed. SETTING/POPULATION: autism-specific classrooms in New South Wales, Preschool to Year 6, including students with intellectual disability and limited speech, so it is not a sample of high-ability autistic students in general education. The report does not cite Nowell et al. 2019 (t09-canon-012), a blended trial that embedded Zones components, and a 2024 feasibility study appears on the developer's grid (t09-canon-008), so read its 'no peer-reviewed studies' statement as 'no controlled test of Zones alone'. The report also says staff reported no standard implementation across its schools.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-012",
+    "canon_index": 43,
+    "team": "t09",
+    "title": "Efficacy Study of a Social Communication and Self-Regulation Intervention for School-Age Children With Autism Spectrum Disorder: A Randomized Controlled Trial, Nowell, Watson, Boyd & Klinger, Language, Speech, and Hearing Services in Schools 50(3), 2019",
+    "url": "https://doi.org/10.1044/2019_LSHSS-18-0093",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: In a randomized delayed-treatment trial of 17 first and second graders with autism (included 80-100% of the school day in regular education and reading at or above first-grade level), a 12-week parent-assisted group blending Structured TEACCHing, Social Thinking and Zones of Regulation components raised the combined child concept-knowledge score (total COP) compared with a delayed-treatment control group; among child subscales only Social Thinking reached significance (the Self-Regulation subscale p = .06), while the parent measure's Self-Regulation subscale was significant (Results; Discussion).",
+      "Paraphrase: The effects did not extend to parent-child interactions coded from video, and child gains were maintained at 3- and 6-month follow-up (Abstract).",
+      "The authors state that Social Thinking components, including the Zones of Regulation, \"are popular and widely used for children with ASD but do not have an established evidence base.\" (Introduction.)",
+      "Paraphrase: The authors note the sample was small and underpowered and that all children \"were mainstreamed in their school setting and reading on grade level\" (Limitations)."
+    ],
+    "notes": "Lang Speech Hear Serv Sch 50(3):416-433, 2019; DOI 10.1044/2019_LSHSS-18-0093; PubMed PMID 31287766; PMC7838961 (I read the PMC full text). DESIGN: RCT with delayed-treatment control, community TEACCH-center setting, not a school classroom; the intervention is a blend, so effects cannot be attributed to Zones alone, and the outcome measured was concept knowledge, not classroom behavior or regulation in daily life. This is the best-controlled item I found that includes Zones components, and the population (mainstreamed, on-grade-level readers) is closer to the owner's target than most other Zones studies, but N=17. VERIFIER ADDITIONS (read the PMC web-page full text): the Zones element is the self-regulation vocabulary and strategies from Kuypers (2011); the child and parent measures were created by the program's own clinicians without established psychometrics; over half of the children had prior or current exposure to Social Thinking or Zones; assessors of the child measure were blind to group; the TEACCH program that runs the group is directed by the last author (Disclosure).",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-013",
+    "canon_index": 43,
+    "team": "t09",
+    "title": "A cluster randomized controlled trial comparing the effectiveness of two school-based interventions for autistic youth with anxiety (study protocol: Facing Your Fears-School Based vs Zones of Regulation), Pickard, Maddox, Boles & Reaven, BMC Psychiatry 24, 2024",
+    "url": "https://doi.org/10.1186/s12888-023-05441-0",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: This protocol paper describes a planned cluster randomized trial comparing Facing Your Fears-School Based (a cognitive behavioral therapy program for anxiety) with the Zones of Regulation in elementary and middle schools.",
+      "Paraphrase: Up to 100 schools are to be randomized; at least two interdisciplinary school providers per school are trained; groups of 2-5 autistic students aged 8-14 meet over 12 weeks; about 200 students in total.",
+      "Paraphrase: The primary outcome is child anxiety rated by masked evaluators, caregivers and students at baseline, post-treatment and 6-month follow-up; the trial is registered as NCT05863520."
+    ],
+    "notes": "BMC Psychiatry 24(1):6, 2024; DOI 10.1186/s12888-023-05441-0; PubMed PMID 38166851; PMC10763300. PROTOCOL ONLY: I found no published results as of 2026-12-08, so this supplies no evidence about whether Zones works. It does show that Zones is being tested head-to-head against an anxiety-specific CBT program in schools; check the registry and the authors' publications for results. The primary outcome is anxiety, so a null or positive result would not settle Zones as a general self-regulation curriculum. Refresh when results appear. VERIFIER: ClinicalTrials.gov (API, 2026-12-08) lists NCT05863520 as RECRUITING (status verified 2025-04), estimated primary completion 2025-12-31, with no results posted. The protocol's conflict-of-interest statement says Reaven receives royalties from sales of the clinic version of Facing Your Fears.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-014",
+    "canon_index": 43,
+    "team": "t09",
+    "title": "Situating emotion regulation in autism and ADHD through neurodivergent adolescents' perspectives, Pavlopoulou et al. (RE-STAR team), Scientific Reports 15, 37464, 2025",
+    "url": "https://doi.org/10.1038/s41598-025-21208-x",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: Researchers interviewed 57 adolescents aged 11-15 (19 female) with diagnoses of ADHD (n=24), autism (n=21) or both (n=12) about upsetting events, using a codesigned interview schedule and reflexive thematic analysis (Abstract).",
+      "Paraphrase: Participants emphasized consistent, neurodivergent-affirming environments, flexible supports and being genuinely accepted; autonomy in choosing self-regulation strategies, co-regulation, and expressing distress without stigma were described as key to emotional wellbeing (Abstract).",
+      "The paper lists accommodations participants found helpful: \"fidget toys, flexible seating, less attention on mistakes, personal space, and clear explanations.\" (Theme 1.)",
+      "Paraphrase: Participants with ADHD, including those with both diagnoses, stressed being allowed to act independently when distressed (for example, removing themselves from triggers or changing seats), while autistic participants and those with both diagnoses emphasized being acknowledged and checked in on without judgment, and being told in advance what will happen (Themes 1 and 2).",
+      "Paraphrase: In its introduction the paper names the Zones of Regulation and PATHS as examples of widely used programs built on neurotypical emotional frameworks, a deficit-based model; the study does not test either program."
+    ],
+    "notes": "Sci Rep 15:37464, 2025; DOI 10.1038/s41598-025-21208-x; PMC12559169 (I read the PMC full text). DESIGN: qualitative, adolescents 11-15 (middle-school range) with ADHD, autism or both; self-reported experience, so it supports what teachers can try and ask, not that any approach works. SETTING (verified in the PMC full text): UK; enrolled in mainstream secondary schools; diagnoses from NHS providers; recruited through NHS clinics and national charity networks; participants did not report co-occurring mental health diagnoses; 67% male, 75% white. The cohort's cognitive range is not stated in the passages the verifier read. It is also the only study I found that reports ADHD, autism and dual-diagnosis participants side by side. The critique of Zones is an author position in the introduction, not a finding.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-015",
+    "canon_index": 44,
+    "team": "t09",
+    "title": "Pathological demand avoidance in children and adolescents: A systematic review, Kildahl, Helverschou, Rysstad, Wigaard, Hellerud, Ludvigsen & Howlin, Autism 25(8), 2021",
+    "url": "https://doi.org/10.1177/13623613211034382",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: The review identified 13 studies of pathological demand avoidance (PDA) in children and adolescents; all based identification, directly or indirectly, on descriptions by Newson and colleagues, and the authors say the methods used to develop those criteria were not clearly described (Abstract).",
+      "Paraphrase: Most studies relied exclusively on parent report, generally did not take account of alternative explanations for the behaviours, and no study explored the views of individuals with PDA themselves (Abstract).",
+      "The authors state that problems of definition and measurement \"currently limit any conclusions regarding the uniformity or stability of the behaviours described, or the characteristics of individuals displaying them.\" (Abstract.)",
+      "Paraphrase: The abstract notes that the PDA concept has been criticised for undermining the self-advocacy of autistic people and neglecting anxiety as a possible underlying or contributing cause (Abstract)."
+    ],
+    "notes": "Autism 25(8):2162-2176, 2021; DOI 10.1177/13623613211034382; PubMed PMID 34320869. Abstract only. DESIGN: systematic review with quality appraisal; most studies relied exclusively on parent report. It does not evaluate classroom approaches for PDA. PDA is not a DSM-5-TR or ICD-11 diagnosis (I did not source that here; check with t01). Contested construct per BRIEF: some UK clinicians and parents use it; others argue it is not a valid independent syndrome (see t09-canon-018).",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-016",
+    "canon_index": 44,
+    "team": "t09",
+    "title": "Development of the 'Extreme Demand Avoidance Questionnaire' (EDA-Q): preliminary observations on a trait measure for Pathological Demand Avoidance, O'Nions, Christie, Gould, Viding & Happe, Journal of Child Psychology and Psychiatry 55(7), 2014",
+    "url": "https://doi.org/10.1111/jcpp.12149",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: The study developed a 'parent-report' questionnaire to quantify PDA traits and tested it on parent reports for 326 children aged 5-17 in six groups (typically developing; autistic with and without disruptive behaviour; parent-suspected PDA; professionally identified PDA per parents; disruptive behaviour without autism or PDA).",
+      "Paraphrase: EDA-Q scores were significantly higher in the PDA group than in all comparison groups, with sensitivity .80 and specificity .85, while the general Strengths and Difficulties Questionnaire did not separate PDA from autism with disruptive behaviour (Abstract).",
+      "Paraphrase: Females scored higher than males across case groups and separate cut-offs were suggested for older and younger children; the authors call the findings preliminary and for research use (Abstract)."
+    ],
+    "notes": "J Child Psychol Psychiatry 55(7):758-768, 2014; DOI 10.1111/jcpp.12149; PubMed PMID 24117718. Abstract only. LIMITS: groups were formed from parent-reported diagnoses and parent suspicion, and the measure relies on parent report, so the 'PDA' label is partly circular; it shows that a cluster of parent-described behaviours can be measured, not that it is a distinct condition or what to do about it in class.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-017",
+    "canon_index": 44,
+    "team": "t09",
+    "title": "Identifying features of 'pathological demand avoidance' using the Diagnostic Interview for Social and Communication Disorders (DISCO), O'Nions, Gould, Christie, Gillberg, Viding & Happe, European Child & Adolescent Psychiatry 25(4), 2016",
+    "url": "https://doi.org/10.1007/s00787-015-0740-2",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: From a sample of 153 individuals assessed for possible autism with the DISCO, the authors selected 11 items thought most specific to PDA and identified 27 individuals with a high number of those features (Abstract).",
+      "Paraphrase: The high-scoring group was characterised by lack of co-operation, apparently manipulative behaviour, socially shocking behaviour, difficulties with other people, anxiety and sudden changes from loving to aggression, and all but one met criteria for an autism spectrum disorder (Abstract).",
+      "Paraphrase: The abstract says educational and management approaches effective for PDA 'reportedly' differ from those for typical autism and include novelty, humour and flexibility; this is presented as a report from the field, not a tested result (Abstract)."
+    ],
+    "notes": "Eur Child Adolesc Psychiatry 25(4):407-419, 2016; DOI 10.1007/s00787-015-0740-2; PubMed PMID 26224583; PMC4820467 (abstract read). The 153 individuals were assessed for possible autism with the DISCO (the abstract does not describe the setting); the 11 items were selected from an existing interview rather than developed from scratch. The teaching suggestions (novelty, humour, flexibility) are reported practice lore. Note that Gillberg is a co-author, and the 2018 Lancet viewpoint (t09-canon-018) was written by a different group and disputes PDA as a syndrome.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-018",
+    "canon_index": 44,
+    "team": "t09",
+    "title": "Pathological Demand Avoidance: symptoms but not a syndrome, Green, Absoud, Grahame, Malik, Simonoff, Le Couteur & Baird, The Lancet Child & Adolescent Health 2(6), 2018",
+    "url": "https://doi.org/10.1016/S2352-4642(18)30044-0",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The authors write that, having reviewed the literature, \"the evidence does not support the validity of pathological demand avoidance as an independent syndrome.\" (Abstract, Viewpoint.)",
+      "Paraphrase: They add that the term highlights a known range of co-occurring difficulties for many autistic children that can substantially affect families, and that these can be understood through social, sensory and cognitive sensitivities, comorbid conditions and how the problems interact within the child's social environment (Abstract).",
+      "Paraphrase: They say such understanding should inform individualised management in settings such as education, and that professionals and families need a shared understanding (Abstract)."
+    ],
+    "notes": "Lancet Child Adolesc Health 2(6):455-464, 2018; DOI 10.1016/S2352-4642(18)30044-0; PubMed PMID 30169286. Abstract only. It is a Viewpoint (literature-based opinion by UK clinicians and researchers), not a new study; a 2024 exchange of letters in the same journal (Green, Woods, Gillberg; PMIDs 39299750, 39299751, 39299752) shows the dispute continued. It argues against a diagnostic label but not against taking the behaviours seriously.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-019",
+    "canon_index": 44,
+    "team": "t09",
+    "title": "Intolerance of uncertainty and anxiety as explanatory frameworks for extreme demand avoidance in children and adolescents, Stuart, Grahame, Honey & Freeston, Child and Adolescent Mental Health 25(2), 2020",
+    "url": "https://doi.org/10.1111/camh.12336",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: In an online survey of 214 parents (69 with a clinical PDA diagnosis, 151 with parent-identified PDA features but no diagnosis) plus 11 follow-up telephone interviews, demand avoidant behaviour was in part explained as an attempt to increase certainty and predictability to relieve anxiety (Abstract).",
+      "Paraphrase: Intolerance of uncertainty predicted three behaviour features (control behaviour, withdrawal to fantasy, and meltdown), and only meltdown was mediated by anxiety (Abstract).",
+      "Paraphrase: Children with a PDA diagnosis scored higher on a parent-report intolerance-of-uncertainty scale but did not differ on other measures (Abstract)."
+    ],
+    "notes": "Child Adolesc Ment Health 25(2):59-67, 2020; DOI 10.1111/camh.12336; PubMed PMID 32307839. Abstract only. Parent-report, self-selected online sample; correlational, so it does not show that reducing uncertainty reduces avoidance in class. Included because it offers an anxiety-based explanation that is testable by school supports such as predictability and advance notice; adolescents in Pavlopoulou et al. 2025 (t09-canon-014) describe advance notice as reducing stress, but no classroom trial of this idea for demand avoidance was found. A response article by Grahame appears in the same issue (PMID 32307840), which I did not read.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-020",
+    "canon_index": 45,
+    "team": "t09",
+    "title": "Autism Spectrum Disorders and ADHD: Overlapping Phenomenology, Diagnostic Issues, and Treatment Considerations, Antshel & Russo, Current Psychiatry Reports 21(5), 2019",
+    "url": "https://doi.org/10.1007/s11920-019-1020-5",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: The review reports that autism and ADHD share genetic heritability and shared impairments in social and executive functioning, but with quantitative and qualitative differences in how those impairments present (Abstract).",
+      "The authors state: \"For ASD interventions to be maximally efficacious, comorbid ADHD needs to be considered (and vice versa).\" (Abstract.)",
+      "Paraphrase: They conclude the two conditions overlap but differ enough to warrant separate diagnostic categories (Abstract)."
+    ],
+    "notes": "Antshel KM, Russo N. Curr Psychiatry Rep 21(5):34, 2019; DOI 10.1007/s11920-019-1020-5; PubMed PMID 30903299. I could read only the abstract (Springer paywall; no open full text found), so I cannot summarize the review's medication or behavioral treatment sections; do not infer them from this entry. A narrative clinical review for clinicians, not a classroom study; no school-based or K-8 specifics in the abstract.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-021",
+    "canon_index": 45,
+    "team": "t09",
+    "title": "Diagnosis and treatment of children and adolescents with autism and ADHD, Hatch, Kadlaskar & Miller, Psychology in the Schools 60(2), 2023",
+    "url": "https://doi.org/10.1002/pits.22808",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The authors write: \"To our knowledge, no study has specifically evaluated the effectiveness of behavioral interventions on school functioning for children with co-occurring ADHD and ASD.\" (Section 3.4.2, School-based behavioral interventions.)",
+      "Paraphrase: Behavioral parent training can reduce disruptive or noncompliant behavior and hyperactivity/impulsivity in autistic children aged 3-15, but it is unclear whether the effects hold when teachers who did not know the treatment rate behavior, and some elements, such as time-out, may reduce disruptive behavior for children with ADHD but reinforce it for children with autism (Section 3.4.1, Home-based behavioral management, citing Tarver et al., 2019).",
+      "Paraphrase: Classroom contingency management for ADHD (daily report cards, token economies, time out from reinforcement) has consistent positive effects on behavior and academics for elementary and middle school students, and the authors extrapolate from the single-diagnosis literatures for co-occurring autism and ADHD (Section 3.4.2).",
+      "Paraphrase: Organizational skills training has positive effects for children with ADHD and some feasibility support for autistic adolescents, so the authors suggest it may help co-occurring cases, which is an inference (Section 3.4.3).",
+      "Paraphrase: Social difficulties in ADHD are described as largely a problem of performing known skills (impulsivity), whereas in autism they are described as more about knowledge gaps (Section 3.4.4, citing Mikami et al., 2019)."
+    ],
+    "notes": "Psychol Sch 60(2):295-311, 2023 (online Oct 2022); DOI 10.1002/pits.22808; PMC10092654 (read full text). A narrative review written for school psychologists and clinicians, citing the quality of evidence at each step. Population: children and adolescents with autism and ADHD; most behavioral evidence is from single-diagnosis samples, so every classroom suggestion is an extrapolation, as the authors say. Medication is discussed in the paper and is not summarized here. Tagged practitioner because the authors synthesize rather than test.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-022",
+    "canon_index": 45,
+    "team": "t09",
+    "title": "Autistic spectrum disorder symptoms in children and adolescents with attention-deficit/hyperactivity disorder: a meta-analytical review, Hollingdale, Woodhouse, Young, Fridman & Mandy, Psychological Medicine 50(13), 2020",
+    "url": "https://doi.org/10.1017/S0033291719002368",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Paraphrase: A random-effects meta-analysis of 22 publications (total N = 61,985) found that 21% of children and adolescents with ADHD met the threshold for autism spectrum disorder, with no significant difference between community samples (19%) and clinical samples (24%).",
+      "Paraphrase: Children and adolescents with ADHD had substantially more dimensionally measured autism traits than those without ADHD (d = 1.23)."
+    ],
+    "notes": "Psychol Med 50(13):2240-2253, 2020 (online 2019); DOI 10.1017/S0033291719002368; PubMed PMID 31530292. Abstract read. This is the ADHD-to-autism direction; it complements the autism-to-ADHD direction in t09-x-07 (Rong et al. 2021) and t09-x-08 (Eaton et al. 2023). 'Met threshold for ASD' means screening-or-assessment thresholds in the included studies, not necessarily a confirmed diagnosis; search ended January 2018.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-023",
+    "canon_index": 45,
+    "team": "t09",
+    "title": "Timing of the Diagnosis of Attention-Deficit/Hyperactivity Disorder and Autism Spectrum Disorder, Miodovnik, Harstad, Sideridis & Huntington, Pediatrics 136(4), 2015",
+    "url": "https://doi.org/10.1542/peds.2015-1502",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: Using the 2011-2012 US National Survey of Children's Health, the study looked at 1,496 children aged 2-17 with parent-reported autism; about 20% had initially been diagnosed with ADHD.",
+      "Paraphrase: Children diagnosed with ADHD before autism were diagnosed with autism about 3 years later than those diagnosed at the same time or after (95% CI 2.3-3.5) and were nearly 30 times more likely to receive the autism diagnosis after age 6; the delay was independent of autism severity.",
+      "The authors conclude: \"To avoid potential delays in ASD diagnosis, clinicians should consider ASD in young children presenting with ADHD symptoms.\" (Abstract.)"
+    ],
+    "notes": "Pediatrics 136(4):e830-837, 2015; DOI 10.1542/peds.2015-1502; PubMed PMID 26371198. Abstract read. DESIGN: cross-sectional parent-report survey (ages at diagnosis reported by parents), so it supports 'ADHD first, autism later' as a documented pattern, not a cause. Relevant for teachers because a student carrying only an ADHD label may have autistic needs the school has not yet assessed; teachers should share observations with the IEP/504 team and family and leave diagnosis to clinicians.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-024",
+    "canon_index": 46,
+    "team": "t09",
+    "title": "An Operational Definition of Twice-Exceptional Learners: Implications and Applications, Reis, Baum & Burke, Gifted Child Quarterly 58(3), 2014",
+    "url": "https://doi.org/10.1177/0016986214534976",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: The article proposes a new definition of twice-exceptional (2e) learners, a research-based rationale for it, a profile of 2e youth, and a summary of programs and practices intended to let them develop their gifts while compensating for their disabilities (Abstract).",
+      "As reproduced in Gierczyk and Hornby (2021, Section 1 Introduction, citing this article), the definition reads: \"Twice-exceptional learners are students who demonstrate the potential for high achievement or creative productivity in one or more domains such as math, science, technology, the social arts, the visual, spatial, or performing arts, or other areas of human productivity and who manifest one or more disabilities as defined by federal or state eligibility criteria.\"",
+      "Paraphrase: Under this definition giftedness is framed as potential for high achievement or creative productivity across several domains, not only as high test scores, and the disability side is tied to federal or state eligibility criteria."
+    ],
+    "notes": "Gift Child Q 58(3):217-230, 2014; DOI 10.1177/0016986214534976. I saw only the abstract (OpenAlex/Crossref); SAGE blocks automated access. The definition wording was NOT read in the original; I verified it as quoted in Gierczyk & Hornby 2021 (t09-canon-025), whose reference 2 is this article. Secondary descriptions (University of Iowa Belin-Blank page, a CUNY dissertation) say the full definition lists specific learning disabilities, speech-language disorders, emotional/behavioral disorders, physical disabilities, autism spectrum disorders and other health impairments such as ADHD as qualifying disabilities, but I did not read that list in the original. A definition and rationale, not a controlled study; US-centered, tied to US federal/state disability criteria. Verifier: a second read of the Gierczyk & Hornby text found the same wording, printed as an unquoted paragraph cited to Reis et al. 2014; the original article's page was not opened.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-025",
+    "canon_index": 46,
+    "team": "t09",
+    "title": "Twice-Exceptional Students: Review of Implications for Special and Inclusive Education, Gierczyk & Hornby, Education Sciences 11(2), 85, 2021",
+    "url": "https://doi.org/10.3390/educsci11020085",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: The review covers 15 peer-reviewed English-language articles published 2000-2020 on teachers' experiences and perceptions and on 2e students' school experiences.",
+      "The authors conclude that \"twice-exceptional students can be taught effectively in inclusive education settings as long as they are able to access appropriate strategies and programs from the fields of special education and gifted education.\" (Abstract.)",
+      "Paraphrase: Implications named are teacher preparation, a continuum of special education interventions, collaboration with parents and specialists, and teachers focusing on developing strengths as much as remediating difficulties (Abstract).",
+      "Paraphrase: Some of the reviewed studies showed that teachers had only passing familiarity with, or were unaware of, twice-exceptionality, and two studies reported that teachers focus more often on students' weaknesses than on their strengths, while a third reported the opposite (Section 3.2).",
+      "The authors caution that the reviewed articles were mainly qualitative with purposive sampling, \"suggesting that implications from their findings must be regarded as tentative until confirmed by further research.\" (Section 3.4, Limitations.)"
+    ],
+    "notes": "Educ Sci 11(2):85, 22 Feb 2021 (open access, CC BY); DOI 10.3390/educsci11020085. I read the full text (PDF). It contains the quoted Reis et al. 2014 definition. Review of mostly qualitative studies, not a test of programs; it is not specific to autism or ADHD. Useful for the 'what changes for 2e' question because it centers strengths-based teaching and collaboration between gifted and special education staff.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-026",
+    "canon_index": 46,
+    "team": "t09",
+    "title": "Empirical Investigation of Twice-Exceptionality: Where Have We Been and Where Are We Going?, Foley-Nicpon, Allmon, Sieck & Stinson, Gifted Child Quarterly 55(1), 2011",
+    "url": "https://doi.org/10.1177/0016986210382575",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: The article is a 20-year review of the empirical literature on gifted students with specific learning disabilities, ADHD, or autism spectrum disorder (Abstract).",
+      "The authors state: \"Research strongly suggests that gifted students can have a coexisting disability and that comprehensive, individualized approaches toward diagnosis are necessary.\" (Abstract.)",
+      "The authors state: \"Less is known about effective treatments and interventions that simultaneously highlight strengths and accommodate for areas of growth.\" (Abstract.)"
+    ],
+    "notes": "Gift Child Q 55(1):3-17 (online Oct 2010; print Jan 2011 per Crossref); DOI 10.1177/0016986210382575. Abstract only (OpenAlex). Pre-DSM-5 literature; useful as an earlier baseline for the 2026 intervention review (t09-x-11). Does not give effect sizes.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-027",
+    "canon_index": 46,
+    "team": "t09",
+    "title": "Cognitive and Academic Distinctions Between Gifted Students With Autism and Asperger Syndrome, Foley-Nicpon, Assouline & Stinson, Gifted Child Quarterly 56(2), 2012",
+    "url": "https://doi.org/10.1177/0016986211433199",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: The study examined cognitive and academic profiles of high-ability students with a diagnosis of autism (high functioning) or Asperger syndrome, with inclusion requiring at least one ability or achievement index standard score of 120 or above (Abstract).",
+      "The authors report that, despite the restricted range of cognitive abilities, students with Asperger syndrome had significantly higher Verbal Comprehension Index scores than students with autism, whereas students with autism had significantly higher scores on math fluency and written expression (Abstract)."
+    ],
+    "notes": "Gift Child Q 56(2):77-89, 2012; DOI 10.1177/0016986211433199. Abstract only (OpenAlex); sample size, ages and setting were not in the abstract, so I cannot state them. Diagnoses reflect DSM-IV labels (autism vs Asperger syndrome) that DSM-5 merged into autism spectrum disorder. Shows that gifted autistic students can have uneven profiles; relevant to the claim that a strong verbal score can hide weak written output. A single study, so tagged practitioner.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-028",
+    "canon_index": 46,
+    "team": "t09",
+    "title": "Letter to Delisle (twice-exceptional students and IDEA), U.S. Department of Education, Office of Special Education and Rehabilitative Services, December 20, 2013",
+    "url": "https://www.wrightslaw.com/law/osep/elig.2e.12.2013.pdf",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: The letter says the IDEA does not specifically address 'twice exceptional' or '2E' students, but the Department's position is that students who have high cognition, have disabilities and require special education and related services are protected under the IDEA (page 1).",
+      "Paraphrase: Eligibility turns on a two-prong test at 34 CFR 300.8: the child has a specified impairment and, because of it, needs special education and related services (page 1).",
+      "Paraphrase: The letter says it would be inconsistent with the IDEA for a child, regardless of whether the child is gifted, to be found ineligible under the specific learning disability category solely because the child scored above a cut score set by State policy, and that the IDEA bars using any single measure as the sole criterion for eligibility (page 2).",
+      "Paraphrase: The letter says its response is informal guidance that is not legally binding and represents the Department's interpretation of the IDEA in the context of the specific facts presented (page 2, closing paragraph)."
+    ],
+    "notes": "Government interpretation, not research; not legal advice. I read the letter's text through a copy hosted by Wrightslaw because the official ED page (sites.ed.gov/idea/files/policy_speced_guid_idea_memosdcltrs_13-008520r-sc-delisle-twiceexceptional.pdf) blocked automated access, so the official posting was not opened. The letter concerns specific learning disability criteria; it does not discuss autism or ADHD eligibility. CURRENCY: I searched the pre-publication Federal Register notice of 2026-12-04 that rescinds 118 Department guidance documents (public-inspection.federalregister.gov/2026-24677.pdf) for 'Delisle', 'twice' and '13-008520' and found no match, but I could not confirm the letter's live status; t10 should verify. Eligibility decisions belong to the IEP team. Refresh window follows BRIEF for OSEP guidance. VERIFIER: the official posting (sites.ed.gov/idea/files/policy_speced_guid_idea_memosdcltrs_13-008520r-sc-delisle-twiceexceptional.pdf and the sites.ed.gov/idea/idea-files/policy-letter-december-20-2013-to-dr-jim-delisle/ page) returned HTTP 403 'The request is blocked' to automated access on 2026-12-08, so the official copy was NOT opened; the full three-page text was read from the Wrightslaw mirror and agrees with all claims (signed by Melody Musgrove, OSEP Director). The 2026-12-04 pre-publication Federal Register rescission notice (118 documents; public-inspection.federalregister.gov/2026-24677.pdf) was opened and has no entry for this letter or for OSEP Memo 15-08 (t09-v-01). refresh_due corrected to 2027-01-07 because the BRIEF sets that date for OSEP guidance.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-029",
+    "canon_index": 78,
+    "team": "t09",
+    "title": "The primary-to-secondary school transition for children on the autism spectrum: A multi-informant mixed-methods study, Makin, Hill & Pellicano, Autism & Developmental Language Impairments 2, 2017",
+    "url": "https://doi.org/10.1177/2396941516684834",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: Fifteen autistic children in one English local authority were seen in the final term of mainstream primary school and again in the first term of secondary school, with parents and teachers interviewed at both time points (Abstract).",
+      "The authors report that \"None of the child-level factors measured during the pre-transition phase, including verbal ability, autistic symptomatology, sensory responsiveness and anxiety, predicted children’s transition success four months later.\" (Abstract.)",
+      "Paraphrase: Transition success was related mainly to school- and system-level factors: tensions over school choice, delays in placement decisions, lack of primary-school preparation, and poor communication between schools; identity-related issues were also a key concern (Abstract).",
+      "Paraphrase: Overall, participants reported negative experiences of the transition regardless of whether children moved to mainstream or specialist secondary provision (Abstract)."
+    ],
+    "notes": "Autism Dev Lang Impair 2, article 2396941516684834, 2017 (Crossref; open access); DOI 10.1177/2396941516684834. VERIFIED AGAINST: the abstract (Crossref). The publisher (SAGE) and UCL Discovery copies returned HTTP 403 to automated access, so the full text could not be re-read. POPULATION per abstract: 15 autistic children in one English local authority, seen in the final term of mainstream primary school and again in the first term of secondary school (four months apart), with parents and teachers interviewed at both time points. Participant-table details the scout reported from the full text (sex split, age range, IQ criterion, co-occurring ADHD counts, and the mainstream versus specialist placement split) and the Discussion passage on preparation visits were not re-verified and have been removed from the claims; re-check before quoting. Small N and short follow-up, so the finding about child-level factors is suggestive, not conclusive. The age band corresponds roughly to the US elementary-to-middle move, but English school structures differ.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-030",
+    "canon_index": 78,
+    "team": "t09",
+    "title": "Broken bridges: new school transitions for students with autism spectrum disorder: A systematic review on difficulties and strategies for success, Nuske et al., Autism 23(2), 2019",
+    "url": "https://doi.org/10.1177/1362361318754529",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: The review included 27 studies (10 on the transition to primary school, 17 on the transition to secondary school) with data from 443 students with autism, 453 parents and 546 teachers across four continents (Abstract).",
+      "Paraphrase: Studies reported that students struggled with anxiety and increased social pressure, parents felt overwhelmed by complex placement decisions, and teachers tried to support students with often inadequate resources (Abstract).",
+      "Paraphrase: The strategies reported as most useful were helping the student adjust to the new school setting, individualizing transition supports, clarifying the transition process for parents, and fostering communication both between sending and receiving schools and between school and home (Abstract)."
+    ],
+    "notes": "Autism 23(2):306-325, 2019; DOI 10.1177/1362361318754529; PubMed PMID 29458258. Abstract only. The abstract itself says few studies have examined the benefits of specific supports, so 'most useful' reflects what informants and authors reported, not controlled comparisons. Not limited to students without intellectual disability, and mixes transition to primary school (younger children) with transition to secondary. Complements Makin et al. 2017 (t09-canon-029).",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-031",
+    "canon_index": 41,
+    "team": "t09",
+    "title": "A systematic review of Ayres Sensory Integration intervention for children with autism, Schoen, Lane, Mailloux, May-Benson, Parham, Smith Roley & Schaaf, Autism Research 12(1), 2019",
+    "url": "https://doi.org/10.1002/aur.2046",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: Using Council for Exceptional Children (CEC) standards, the review searched 2006-2017 literature; 19 studies were evaluated, six met inclusion criteria, three were excluded because their intervention was not consistent with Ayres Sensory Integration (ASI) principles or had major flaws, and three were rated.",
+      "Paraphrase: Two randomized controlled trials met 100% and 85% of the CEC criteria items and a third study met more than 50%.",
+      "The authors conclude: \"Based on CEC criteria, ASI can be considered an evidence-based practice for children with autism ages 4-12 years old.\" (Abstract.)",
+      "Paraphrase: The lay summary stresses that ASI has specific requirements for therapist qualifications and for the process of therapy (Abstract, Lay Summary)."
+    ],
+    "notes": "Autism Res 12(1):6-19, 2019; DOI 10.1002/aur.2046; PubMed PMID 30548827; PMC6590432. Abstract read; found via a t12 board post. Only three studies were rated, and Schaaf RC is an author here and on Schaaf et al. 2018 (t09-canon-004), so the two ASI reviews are not independent of each other. Applies to therapist-delivered ASI for autistic children aged 4-12; it does not cover weighted vests, fidgets or teacher-run sensory activities, and it sits against Lang et al. 2012 (t09-canon-003) and AAP 2012 (t09-canon-001). Tagged contested for that reason. Several authors work for Ayres Sensory Integration-focused organizations (STAR Institute, SPIRAL Foundation, Collaborative for Leadership in Ayres Sensory Integration), although the paper's conflict-of-interest statement reports none.",
+    "verified": true
+  },
+  {
+    "id": "t09-canon-032",
+    "canon_index": 41,
+    "team": "t09",
+    "title": "A systematic review of sensory processing interventions for children with autism spectrum disorders, Case-Smith, Weaver & Fristad, Autism 19(2), 2015",
+    "url": "https://doi.org/10.1177/1362361313517762",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: The review of 19 studies (2000-2012) separated 5 studies of sensory integration therapy, defined as clinic-based, child-directed, sensory-rich activities, from 14 studies of sensory-based intervention, defined as classroom-based single-sensory strategies such as weighted vests or therapy balls used to influence arousal.",
+      "Paraphrase: Two randomized controlled trials found positive effects of sensory integration therapy on Goal Attainment Scaling (effect sizes .72 to 1.62), though the authors call them small and say more rigorous trials are needed.",
+      "The authors report: \"Few positive effects were found in sensory-based intervention studies.\" and that the studies \"suggest that they may not be effective; however, they did not follow recommended protocols or target sensory processing problems.\" (Abstract.)"
+    ],
+    "notes": "Autism 19(2):133-148, 2015; DOI 10.1177/1362361313517762; PubMed PMID 24477447. Abstract read; found via a t12 board post (t12-x-09). POPULATION: children with autism and concurrent sensory processing problems. This is the one source I found that separates therapist-delivered sensory integration therapy from classroom tools like weighted vests and therapy balls, which is the distinction teachers need. Teachers should read 'may not be effective' as 'poorly tested', since the authors say those studies did not use recommended protocols or target sensory problems. Tagged contested.",
+    "verified": true
+  }
+]

@@ -1,0 +1,228 @@
+[
+  {
+    "id": "t09-x-01",
+    "team": "t09",
+    "title": "Anxiety disorders in children and adolescents with autistic spectrum disorders: a meta-analysis, van Steensel, Boegels & Perrin, Clinical Child and Family Psychology Review 14(3), 2011",
+    "url": "https://doi.org/10.1007/s10567-011-0097-0",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Paraphrase: A systematic review identified 31 studies involving 2,121 young people under 18 with autism spectrum disorders in which anxiety disorders were assessed with standardized questionnaires or diagnostic interviews.",
+      "Paraphrase: Across studies, 39.6% of young people with autism had at least one comorbid DSM-IV anxiety disorder; the most frequent were specific phobia (29.8%), obsessive-compulsive disorder (17.4%) and social anxiety disorder (16.6%).",
+      "Paraphrase: Rates were associated with autism subtype, age, IQ and assessment method (questionnaire versus interview)."
+    ],
+    "notes": "Clin Child Fam Psychol Rev 14(3):302-317, 2011; DOI 10.1007/s10567-011-0097-0; PubMed PMID 21735077; PMC3162631. Abstract read. DESIGN: meta-analysis under DSM-IV-era criteria; ages under 18, so it covers K-8 but not separately. TENSION: Lai et al. 2019 (t09-x-02) pooled all ages and counted only confirmed clinical diagnoses and found 20% for anxiety disorders, so prevalence figures vary a lot with method; teachers should hear 'common' rather than one number.",
+    "verified": true
+  },
+  {
+    "id": "t09-x-02",
+    "team": "t09",
+    "title": "Prevalence of co-occurring mental health diagnoses in the autism population: a systematic review and meta-analysis, Lai, Kassee, Besney et al., The Lancet Psychiatry 6(10), 2019",
+    "url": "https://doi.org/10.1016/S2215-0366(19)30289-5",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Paraphrase: The meta-analysis (100 studies in the qualitative synthesis, 96 in the meta-analyses) of studies reporting confirmed clinical diagnoses estimated pooled prevalence among autistic people of 28% for ADHD, 20% for anxiety disorders, 13% for sleep-wake disorders, 12% for disruptive, impulse-control and conduct disorders, 11% for depressive disorders, and 9% for obsessive-compulsive disorder.",
+      "Paraphrase: Estimates from clinical samples were higher than from population-based and registry-based studies, and age, gender, intellectual functioning and country were associated with differences, but heterogeneity remained very large (all I2 above 95%).",
+      "The authors conclude: \"Careful assessment of mental health is an essential component of care for all people on the autism spectrum and should be integrated into clinical practice.\" (Abstract, Interpretation.)"
+    ],
+    "notes": "Lancet Psychiatry 6(10):819-829, 2019; DOI 10.1016/S2215-0366(19)30289-5; PubMed PMID 31447415. Abstract read. POPULATION: autistic people of all ages and intellectual levels, so not specific to autism without intellectual disability or to K-8. The 28% ADHD figure is lower than the 38-40% in Rong et al. 2021 (t09-x-07) because of different inclusion rules (confirmed clinical diagnoses here), so the two should be quoted as ranges.",
+    "verified": true
+  },
+  {
+    "id": "t09-x-03",
+    "team": "t09",
+    "title": "Effects of Cognitive Behavioral Therapy for Reducing Anxiety in Children with High Functioning ASD: A Systematic Review and Meta-Analysis, Perihan, Burke, Bowman-Perrott et al., Journal of Autism and Developmental Disorders 50(6), 2020",
+    "url": "https://doi.org/10.1007/s10803-019-03949-7",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Paraphrase: The meta-analysis of 23 studies found a moderate effect of cognitive behavioral therapy (CBT) on anxiety symptoms in children with high-functioning autism (g = -0.66).",
+      "Paraphrase: Effects were larger when parents were involved (g = -0.85) than for child-only treatment (g = -0.34).",
+      "Paraphrase: Short-term interventions had a smaller effect (g = -0.37) than standard-length (g = -1.02) or long-term (g = -0.69) interventions."
+    ],
+    "notes": "J Autism Dev Disord 50(6):1958-1972, 2020; DOI 10.1007/s10803-019-03949-7; PubMed PMID 30810842. Abstract read. POPULATION: children with high-functioning autism, the closest match to the owner's target group; settings and ages are not in the abstract, and I cannot say how many trials were in schools. The finding supports CBT-based anxiety treatment delivered by trained providers with parent involvement, which is a clinical or school-mental-health service rather than something a general education teacher delivers. Pair with t09-x-04 (school-based trial).",
+    "verified": true
+  },
+  {
+    "id": "t09-x-04",
+    "team": "t09",
+    "title": "Implementing school-based cognitive behavior therapy for anxiety in students with autism or suspected autism via a train-the-trainer approach: Results from a clustered randomized trial, Reaven, Pickard, Meyer et al., Autism 28(2), 2024",
+    "url": "https://doi.org/10.1177/13623613231175951",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: Seventy-seven interdisciplinary school providers across 25 elementary and middle schools were trained to deliver school-based Facing Your Fears (FYF-SB), a CBT program for anxiety in autistic youth.",
+      "Paraphrase: Eighty-one students aged 8-14 with autism or suspected autism were randomly assigned to FYF-SB or usual care, and students in FYF-SB showed significantly greater reductions in anxiety by caregiver and student report.",
+      "Paraphrase: Providers' CBT knowledge improved after training and they delivered most FYF-SB activities with good quality (Abstract)."
+    ],
+    "notes": "Autism 28(2):484-497, 2024; DOI 10.1177/13623613231175951; PubMed PMID 37208894. Abstract read. DESIGN: clustered randomized trial in public elementary and middle schools, ages 8-14, which matches the K-8 band. The abstract names 'interdisciplinary school providers' (not general education teachers), so general educators would be collaborators and reinforcers, not the people delivering it. 'Suspected autism' students were included, so not every participant had a confirmed diagnosis; the outcomes are caregiver and student report (the abstract does not mention masked clinician ratings for this trial). It is the first school-based test I found; replication and the head-to-head trial against Zones (t09-canon-013) are pending. VERIFIER: confidence changed from evidence-based to practitioner because this is a single, not-yet-replicated cluster RCT (N=81) against usual care with caregiver- and student-report outcomes; two authors (Reaven, Blakeley-Smith) disclose royalties from the Facing Your Fears manual. The wider CBT-for-autistic-anxiety evidence is in t09-x-03.",
+    "verified": true
+  },
+  {
+    "id": "t09-x-05",
+    "team": "t09",
+    "title": "What I Wish You Knew: Insights on Burnout, Inertia, Meltdown, and Shutdown From Autistic Youth, Phung, Penner, Pirlot & Welch, Frontiers in Psychology 12, 2021",
+    "url": "https://doi.org/10.3389/fpsyg.2021.741421",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: Interviews with eight autistic children and youth aged 8-18 (median 14), all of whom also had an ADHD, anxiety disorder and/or learning disability diagnosis, described burnout, inertia, meltdown and shutdown as multi-faceted experiences with emotional, cognitive and physical components, with meltdowns the most common (Abstract; Participants).",
+      "Paraphrase: The youth said these experiences are often misunderstood by neurotypical adults, which contributes to inadequate support (Abstract).",
+      "The authors write: \"The children and youth in this study placed very high value on compassionate support and understanding from the adults around them.\" (Discussion.)",
+      "Paraphrase: Participants described embarrassment and isolation when a teacher cleared the room or sent them to the principal during a meltdown at school, and wished teachers knew how to support them (Results, participant accounts)."
+    ],
+    "notes": "Front Psychol 12:741421, 2021; DOI 10.3389/fpsyg.2021.741421; PubMed PMID 34803822; PMC8595127 (read full text). DESIGN: qualitative interviews (reflexive thematic analysis), N=8, families of middle to high socioeconomic status and of European descent per the demographic data, interviews could be adapted with images and augmentative communication, but the authors report that no participant used alternative communication methods and that non-speaking youth were not included (Participants; Limitations); participants were recruited through the authors' hospital research database (Holland Bloorview, Toronto) and a community partner, were diagnosed young, and were connected to support services. It gives the youth's own definitions of meltdown and shutdown but does not compare them with tantrums, does not measure what works, and cannot be generalized; each participant had at least one additional diagnosis (ADHD, anxiety disorder and/or learning disability) but the breakdown by diagnosis is not given in the text I read. Lived-experience annotation: this source centers autistic youth voices. The 'compassionate support' sentence is in the Discussion; the room-clearing and principal accounts are in Results, Theme 2 (Subtheme 3).",
+    "verified": true
+  },
+  {
+    "id": "t09-x-06",
+    "team": "t09",
+    "title": "Meltdowns - a guide for all audiences, National Autistic Society (UK), last reviewed 14 August 2020",
+    "url": "https://www.autism.org.uk/advice-and-guidance/topics/behaviour/meltdowns/all-audiences",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "The guide states: \"A meltdown is not the same as a temper tantrum. It is not bad or naughty behaviour.\" (Section 'What is a meltdown?')",
+      "The guide describes a meltdown as \"an intense response to an overwhelming situation\" in which a person becomes completely overwhelmed and temporarily loses control of their behaviour, which can show up verbally (for example shouting or crying), physically (for example kicking or biting) or both.",
+      "Paraphrase: It says many autistic people show signs of distress before a meltdown (the 'rumble stage', such as pacing, repetitive questioning, rocking or becoming very still), when distraction or other strategies may prevent it, and recommends keeping a diary of what happened before, during and after to find patterns and triggers."
+    ],
+    "notes": "Charity practice guidance (UK National Autistic Society), page text read with curl on 2026-12-08; the page does not use the word 'shutdown'. Not a research study: the tantrum/meltdown distinction here rests on practitioner and community experience, and I did not find a validated classroom tool or controlled study that separates the two. Useful because it gives the common-sense line teachers hear (loss of control from overload versus goal-driven behavior), but teachers should confirm each student's pattern with family and the support team and not assume every outburst is a meltdown. Written for family members and supporters in general, not specifically for school staff or ADHD.",
+    "verified": true
+  },
+  {
+    "id": "t09-x-07",
+    "team": "t09",
+    "title": "Prevalence of attention-deficit/hyperactivity disorder in individuals with autism spectrum disorder: A meta-analysis, Rong, Yang, Jin & Wang, Research in Autism Spectrum Disorders 83, 2021",
+    "url": "https://doi.org/10.1016/j.rasd.2021.101759",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Paraphrase: The meta-analysis pooled 63 studies (56 reporting current prevalence, 13 lifetime prevalence) and estimated that about 38.5% of people with autism have ADHD currently and about 40.2% over their lifetime.",
+      "Paraphrase: Age, intellectual functioning, recruitment setting and diagnostic criteria affected the current prevalence estimates.",
+      "Paraphrase: The authors advise clinicians to watch for ADHD in school-age children and adolescents with autism."
+    ],
+    "notes": "Res Autism Spectr Disord 83:101759, May 2021; DOI 10.1016/j.rasd.2021.101759 (OpenAlex/Crossref confirm title, authors and article number). Verifier: the figures above match the abstract text served by Semantic Scholar (63 articles; 56 current and 13 lifetime; 38.5% [95% CI 34.0-43.2] and 40.2% [34.9-45.7]; age, intellectual disability, recruitment setting and diagnostic criteria influenced current prevalence), and Crossref confirms authors Rong, Yang, Jin, Wang and article number 101759 (May 2021); the ScienceDirect page was not opened. Pooled across ages and intellectual levels, so not specific to autism without intellectual disability. Eaton et al. 2023 (t09-x-08, which I read in full) says Rong et al. included people with intellectual disability, reported current prevalence of 47.8% for both the 6-11 and 12-17 age groups, and kept the parent-report estimate when a study gave both parent and teacher figures, and that parent reports tend to give higher estimates than teacher reports; Lai et al. 2019 (t09-x-02) found 28%.",
+    "verified": true
+  },
+  {
+    "id": "t09-x-08",
+    "team": "t09",
+    "title": "The Prevalence of Attention Deficit/Hyperactivity Disorder Symptoms in Children and Adolescents With Autism Spectrum Disorder Without Intellectual Disability: A Systematic Review, Eaton, Roarty, Doval, Shetty, Goodall & Rhodes, Journal of Attention Disorders 27(12), 2023",
+    "url": "https://doi.org/10.1177/10870547231177466",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Paraphrase: The review searched six databases (9,050 articles identified) and included 23 studies of ADHD symptoms in young people with autism without intellectual disability.",
+      "Paraphrase: Reported ADHD symptom prevalence ranged from 2.6% to 95.5%, varying with the ADHD assessment measure, informant, diagnostic criteria, risk-of-bias rating and recruitment pool.",
+      "The authors conclude: \"ADHD symptoms are common in young people with ASD without ID, but there is substantial variance in study reporting.\" (Abstract.)",
+      "Paraphrase: They recommend future studies recruit from community sources and assess ADHD with standardized criteria using both parent/carer and teacher report (Abstract)."
+    ],
+    "notes": "J Atten Disord 27(12):1360-1376, 2023; DOI 10.1177/10870547231177466; PubMed PMID 37287320; PMC10498659. Abstract read. This is the review whose population (autism without intellectual disability, children and adolescents) most closely matches the owner's target group. It gives a range, not a pooled figure, and the range is too wide to quote as one prevalence. A dual diagnosis was not permitted before DSM-5, which the abstract gives as a reason older estimates are hard to trust.",
+    "verified": true
+  },
+  {
+    "id": "t09-x-09",
+    "team": "t09",
+    "title": "ASD and ADHD Comorbidity: What Are We Talking About?, Hours, Recasens & Baleyte, Frontiers in Psychiatry 13, 2022",
+    "url": "https://doi.org/10.3389/fpsyt.2022.837424",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: The authors state that the literature reports 50 to 70% of individuals with autism also have comorbid ADHD, a higher range than the pooled estimates in t09-x-02 and t09-x-07.",
+      "Paraphrase: They ask whether attention problems in autistic patients might reflect impaired joint attention rather than an ADHD attention deficit, and whether agitation might come from that impairment or from physical restlessness different from ADHD-type agitation.",
+      "The authors write: \"The neurobiological reality of ASD-ADHD comorbidity is a subject of debate.\" (Abstract.)"
+    ],
+    "notes": "Front Psychiatry 13:837424, 2022; DOI 10.3389/fpsyt.2022.837424; PubMed PMID 35295773. Abstract read. A clinical discussion paper, not a systematic review or data analysis, written by clinicians; it raises a diagnostic-validity question rather than answering it. The abstract also discusses medication responses; that is outside this brain's scope (no medication advice) and is not summarized. Useful counter-evidence to 'two diagnoses, two sets of strategies': it argues a dual label may blur what drives the student's difficulty. Contested because most other sources here treat ADHD in autism as a real, separable co-occurrence.",
+    "verified": true
+  },
+  {
+    "id": "t09-x-10",
+    "team": "t09",
+    "title": "Characterizing Interoceptive Differences in Autism: A Systematic Review and Meta-analysis of Case-control Studies, Williams, Suzman, Bordman et al., Journal of Autism and Developmental Disorders 53(3), 2023",
+    "url": "https://doi.org/10.1007/s10803-022-05656-2",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: A three-level Bayesian meta-analysis of 15 case-control studies (467 autistic and 478 non-autistic participants) compared heartbeat counting, heartbeat discrimination, heartbeat-counting confidence and self-reported interoceptive attention.",
+      "Paraphrase: Autistic participants showed significantly reduced heartbeat counting performance (g = -0.333) and higher confidence in their counting (g = 0.430), but groups were equivalent on the other meta-analyzed outcomes (Abstract).",
+      "Paraphrase: The authors describe the results of earlier empirical studies as inconsistent and discuss implications for future interoception research in autism (Abstract)."
+    ],
+    "notes": "J Autism Dev Disord 53(3):947-962, 2023; DOI 10.1007/s10803-022-05656-2; PubMed PMID 35819587; PMC9832174. Abstract read. EMERGING EVIDENCE: laboratory measures of heartbeat perception, not hunger, thirst, toileting or emotion cues in a classroom, and not an intervention study. The ages of included participants are not in the abstract. I found no controlled evidence in this review that teaching interoception improves classroom regulation; programs for that are practitioner-developed. Tagged contested because results differ by measure and across reviews (see t09-x-11).",
+    "verified": true
+  },
+  {
+    "id": "t09-x-11",
+    "team": "t09",
+    "title": "Interoception in individuals with autism spectrum disorder: a systematic literature review and meta-analysis, Klein, Witthoeft & Jungmann, Frontiers in Psychiatry 16, 2025",
+    "url": "https://doi.org/10.3389/fpsyt.2025.1573263",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Paraphrase: The review synthesized 31 studies of cardiac interoceptive accuracy, interoceptive sensibility and interoceptive awareness in children, adolescents and adults with autism.",
+      "Paraphrase: A meta-analysis of five adult studies using comparable tools found no significant difference in cardiac interoceptive accuracy between autistic and non-autistic adults, while findings for children and adolescents and for the other interoception dimensions were inconsistent (reduced, increased or similar).",
+      "The authors write: \"Overall, the evidence indicates that ASD is not systematically associated with altered cIA, and the relationship between ASD and other interoceptive dimensions remains unclear.\" (Abstract.)"
+    ],
+    "notes": "Front Psychiatry 16:1573263, 2025; DOI 10.3389/fpsyt.2025.1573263; PubMed PMID 40909407; PMC12406136. Abstract read. EMERGING EVIDENCE with methodological diversity across studies. The only pooled analysis was in adults, so it says little about K-8 students. Combined with t09-x-10 it supports 'interoception differences in autism are possible but not established', which argues for asking individual students about body-signal awareness rather than assuming a deficit.",
+    "verified": true
+  },
+  {
+    "id": "t09-x-12",
+    "team": "t09",
+    "title": "Systematic Review of Interventions for Twice-Exceptional Autistic Learners, Radhakrishnan, Buckley, O'Reilly, Pagkratidou, Stack & Boran, Education Sciences 16(6), 941, 2026",
+    "url": "https://doi.org/10.3390/educsci16060941",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: The PRISMA-guided review (2000-2025) found 51 eligible studies of interventions involving twice-exceptional autistic learners aged 4-18; 48 were broader autism studies that included such learners and only three were designed specifically for them.",
+      "Paraphrase: In the broader studies, 2e autistic learners were rarely analyzed separately and were usually grouped under broad labels, with IQ ranges often spanning 50 or more points within one sample.",
+      "Paraphrase: Most interventions targeted social (about 43%) or emotional (about 45%) outcomes, while behavioural (about 14%) and academic (about 6%) outcomes were addressed far less often, and about 57% were delivered in clinical or university settings versus about 35% in schools.",
+      "The authors report that effective programmes were \"consistently structured, explicit, and scaffolded, using visual supports, modelling, guided practice, and opportunities for rehearsed generalisation,\" and that the three 2e-specific interventions were strength-based and interest-aligned and linked to gains in engagement, motivation and behavioural regulation (Abstract)."
+    ],
+    "notes": "Educ Sci 16(6):941, published 14 June 2026 (open access, CC BY per Crossref); DOI 10.3390/educsci16060941. Verifier confirmed title, authors, date and the full abstract via Crossref; MDPI returned HTTP 403 and 500 to automated full-text fetches, so details found only in the full text could not be re-checked and are not included. The paper's Crossref reference list contains three studies matching the 2e-specific interventions the scout named: Kahveci & Güneyli 2023 (conjoint behavioral consultation, preschool twice-exceptional students with autism), Gaber 2022 (training program on attitude toward creativity in gifted children with autism) and Aldawsari 2023 (SCAMPER strategy for productive thinking in artistic works, twice-exceptional students); which three studies the review counts as 2e-specific was not re-verified. Because 2e autistic learners were rarely separated analytically, the review mostly tells teachers which autism practices have been studied in samples that include high-ability students, not that high-ability autistic students respond better to any one method. Tagged practitioner because the review's own conclusion is that the evidence base is fragmented. Very recent; refresh if replications appear.",
+    "verified": true
+  },
+  {
+    "id": "t09-v-01",
+    "team": "t09",
+    "title": "OSEP Memo 15-08, Letter to Delisle: Children with disabilities with high cognition, U.S. Department of Education, Office of Special Education and Rehabilitative Services (Melody Musgrove, Director, OSEP), April 17, 2015",
+    "url": "https://www.wrightslaw.com/law/osep/elig.2e.04.2015.pdf",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: The memo, addressed to State Directors of Special Education, draws attention to OSEP's 20 December 2013 Letter to Delisle on determining eligibility under the IDEA for children with disabilities who have high cognition, the students that letter calls 'twice exceptional' (page 1).",
+      "Paraphrase: The memo says OSEP continues to receive letters from people working with children with high cognition, particularly those with emotional disturbance or mental illness, expressing concern that some local educational agencies are hesitant to conduct initial evaluations to determine eligibility (page 1).",
+      "Paraphrase: It asks each State to distribute the Letter to Delisle widely to its local educational agencies and to remind each one of its obligation to evaluate all children, regardless of cognitive skills, who are suspected of having one of the 13 disabilities listed in 34 CFR 300.8 (page 2)."
+    ],
+    "notes": "Two-page OSEP memorandum dated April 17, 2015 (OSEP 15-08), signed by Melody Musgrove, Ed.D., Director, OSEP; contact person Rebecca Walawender. Read in full from the Wrightslaw copy; the official ed.gov postings returned HTTP 403 'The request is blocked' to automated access on 2026-12-08, so no official copy was opened. Federal guidance, not research and not legal advice; it concerns evaluation and eligibility under the IDEA for children with high cognition and does not mention autism or ADHD specifically. It shows OSEP reaffirmed the 2013 letter in 2015; the 2026-12-04 pre-publication Federal Register notice of rescinded guidance documents (public-inspection.federalregister.gov/2026-24677.pdf) was searched and has no entry for this memo or for the 2013 letter, but the current legal status should be confirmed by t10 and the IEP team. Found by the verifier through a web search for the Letter to Delisle, not from a board post.",
+    "verified": true
+  }
+]

@@ -1,0 +1,41 @@
+---
+generated_by: "brainstein"
+type: "canon"
+title: "087. Evaluating cognitive and motivational accounts of greater reinforcement effects"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/canon"
+  - "confidence/practitioner"
+confidence: "practitioner"
+related:
+  - "[[Evaluating cognitive and motivational accounts of greater reinforcement effects]]"
+source_urls:
+  - "https://doi.org/10.1186/s12993-015-0065-9"
+---
+
+# 087. Evaluating cognitive and motivational accounts of greater reinforcement effects
+
+Ledger: 087 | source: Evaluating cognitive and motivational accounts of greater reinforcement effects | confidence: practitioner | fold: [[Evaluating cognitive and motivational accounts of greater reinforcement effects]] | status: captured.
+
+## What It Says
+
+- In 58 children aged 9-12 (25 with ADHD, 33 controls), inhibitory control (Stop Signal Task), working memory (n-back), and sustained attention (Continuous Performance Task) were measured at baseline and one week later under reinforcement and no-reinforcement conditions, alongside parent- and child-reported trait sensitivity to reward (abstract).
+- In separate analyses, diagnostic group, baseline cognition, and trait reward sensitivity each moderated the effect of reinforcement on cognition (abstract).
+- The authors conclude that both baseline cognition and trait reward sensitivity predict reinforcement effects on cognition but only reward sensitivity shares significant variance with diagnostic group, suggesting that the greater response to reinforcement among children with ADHD is strongly related to heightened trait sensitivity to rewarding stimuli, "consistent with motivational models of ADHD" (abstract, Conclusions).
+- Paraphrase: 58 children aged 9 to 12 (25 with ADHD, 33 controls) did inhibitory control, working memory and sustained attention tasks under reinforcement and no-reinforcement conditions a week apart.
+- Paraphrase: tested separately, diagnostic group, baseline cognition and trait reward sensitivity each moderated how much reinforcement improved cognitive performance; tested together, the diagnostic-group and baseline-cognition effects both remained, but neither diagnostic group nor reward sensitivity explained unique variance once the other was in the model (abstract).
+- "ADHD children’s greater response to reinforcement on cognition is strongly related to their heightened trait sensitivity to rewarding stimuli, consistent with motivational models of ADHD" (abstract, Conclusions).
+
+## Source
+
+Source: [Evaluating cognitive and motivational accounts of greater reinforcement effects](https://doi.org/10.1186/s12993-015-0065-9); type primary; retrieved 2026-12-08.
+
+## Brain Hooks
+
+- Folded concept: [[Evaluating cognitive and motivational accounts of greater reinforcement effects]]
+- Source ledger: `references/source-ledger.json`
+- Verification path: [[Claim Verification Flow]]

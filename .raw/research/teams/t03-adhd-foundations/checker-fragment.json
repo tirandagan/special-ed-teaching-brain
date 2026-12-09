@@ -1,0 +1,318 @@
+[
+  {
+    "id": "t03-x-01",
+    "team": "t03",
+    "title": "The World Federation of ADHD International Consensus Statement: 208 Evidence-based conclusions about the disorder, Faraone et al., Neuroscience and Biobehavioral Reviews 128, 2021",
+    "url": "https://doi.org/10.1016/j.neubiorev.2021.01.022",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "Statement 65: two meta-analyses found people with ADHD have \"a moderate tendency to favor small immediate rewards over large delayed rewards\"; statement 66 adds that a meta-analysis of 22 studies (3,850 children and adolescents) found moderately greater impulsive decision-making on delay discounting and delay-of-gratification tasks.",
+      "Statement 15: meta-analyses indicate inattention is more strongly associated with academic impairment, low self-esteem, and lower overall adaptive functioning, while hyperactive-impulsive symptoms are associated with peer rejection, aggression, risky driving, and accidental injuries.",
+      "Statement 16: ADHD impairs the functioning of highly intelligent people, so it can be diagnosed in this group; a birth-cohort study of over 5,700 children found no significant differences by high, average, or low IQ in the age ADHD criteria were met or in rates of learning and psychiatric disorders. Statement 18: ADHD often co-occurs with autism spectrum disorders and other conditions, and \"Their presence does not rule out a diagnosis of ADHD.\"",
+      "Statement 199: a meta-analysis found social skills training for youth with ADHD did not improve teacher-assessed social skills, general behavior, or school performance and grades; statement 202: probably blinded cognitive-training studies with active controls reported no significant reduction in ADHD symptoms (though moderate improvement in verbal working memory) and no significant effects on academic outcomes in math and reading.",
+      "Statement 195: a meta-analysis of parent training for preschool children with ADHD found moderate reductions in parent-reported ADHD symptoms but no significant results for independently assessed ADHD symptoms."
+    ],
+    "notes": "Faraone, S. V., Banaschewski, T., Coghill, D., Zheng, Y., et al. (2021), Neurosci Biobehav Rev 128, 789-818. DOI 10.1016/j.neubiorev.2021.01.022; PMID 33549739; PMC8328933 (full text read there). Design: consensus statement; the authors reviewed studies with more than 2,000 participants or meta-analyses of five or more studies or 2,000 or more participants (abstract); treatment studies with waiting-list or treatment-as-usual controls were excluded; endorsed by 80 authors and 366 signatories. Population: ADHD across ages; the school-age findings used here are meta-analytic. Boundary conditions: it is a curated summary, not a new analysis; it is not about autistic students, though it records co-occurrence. Also in the text: statement 25 (roughly 2:1 male/female ratio in youth, from parent and teacher rating meta-analyses), statement 69 (no significant sex differences in symptom levels among youths with ADHD), statement 45 (no association between sugar consumption and ADHD in youth), and statements 56-61 describing family adversity as correlates rather than causes. Consistency check: statement 17 says hyperactivity and impulsivity often fall by adolescence while inattention persists, which sits uneasily with the lack of an age effect on measured activity in Kofler et al. 2016 (t03-canon-014). Verifier (t03-v, 2026-12-08): DOI resolves (ScienceDirect); Crossref and Europe PMC confirm authors, venue, pages, and the abstract's methods; statements 15, 16, 17, 18, 25, 37, 45, 56-61, 65, 66, 69, 195, 199, 200, 202, and 203 checked in the PMC full text (PMC8328933, fetched directly) and all quotes are verbatim. Claim 4 changed to say 'probably blinded' and to include the working-memory gain the statement reports.",
+    "verified": true
+  },
+  {
+    "id": "t03-x-02",
+    "team": "t03",
+    "title": "Attention deficit hyperactivity disorder: diagnosis and management (NICE guideline NG87), National Institute for Health and Care Excellence, 2018 (last updated November 2026)",
+    "url": "https://www.nice.org.uk/guidance/ng87/chapter/Recommendations",
+    "source_type": "standards-body",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "Recommendation 1.2.2: clinicians should \"Be aware that ADHD is thought to be under-recognised in girls and women\", who are less likely to be referred, more likely to have undiagnosed ADHD, and more likely to receive an incorrect diagnosis of another condition.",
+      "Recommendation 1.2.3: \"Universal screening for ADHD should not be undertaken in nursery, primary and secondary schools.\"",
+      "Recommendation 1.4.12: when ADHD is diagnosed, when symptoms change, and at school transitions, clinicians (with consent) should contact the school to explain the diagnosis, other coexisting conditions, and the treatment plan and identified special educational needs, \"including advice for reasonable adjustments and environmental modifications within the educational placement\".",
+      "Recommendation 1.1.3: local multi-agency groups should coordinate \"the provision of training and information for teachers about the characteristics of ADHD and its basic behavioural management\".",
+      "Recommendation 1.3.3 says that for an ADHD diagnosis, \"exclusion based on a pervasive developmental disorder\" is not recommended, so autism does not by itself rule out ADHD."
+    ],
+    "notes": "NICE (2018; page header shows 'Last updated: 24 November 2026'; the Update information page says the November 2026 change clarified that dose-titration recommendation 1.7.26 covers adults and added detail on who may record information on the person's behalf; the school-related recommendations above carry 2008 or 2018 dates, not 2026). Read at nice.org.uk/guidance/ng87/chapter/Recommendations (direct download worked; the fetch tool was blocked). Design: UK national clinical guideline built on evidence reviews. Population: children, young people, and adults with ADHD; England and Wales health-system framing (SENCO, CAMHS), so it is context for a US teacher, not law. Teachers appear as recipients of information and as part of environmental modifications; the guideline gives teachers no diagnostic role. The two clinical bodies also differ on how medication is sequenced relative to behavioral and environmental changes (NICE 1.5.13; AAP KAS 5b); those recommendations are not summarized in these claims, and the difference is not advice. Coordinate with t12 on international comparison. Verifier (t03-v, 2026-12-08): read the NICE page directly (200 OK); every quoted recommendation (1.1.3, 1.2.2, 1.2.3, 1.3.3, 1.4.12) is verbatim, and 'Published 14 March 2018, Last updated 24 November 2026' and the Update information entry match. The medication clause of claim 5 (recommendation 1.5.13) was removed so no medication guidance sits in a claim. NICE 1.6.2 and 1.6.4 on diet are used in t03-v-05.",
+    "verified": true
+  },
+  {
+    "id": "t03-x-03",
+    "team": "t03",
+    "title": "Validity of the executive function theory of attention-deficit/hyperactivity disorder: a meta-analytic review, Willcutt, Doyle, Nigg, Faraone & Pennington, Biological Psychiatry 57(11), 2005",
+    "url": "https://doi.org/10.1016/j.biopsych.2005.02.006",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A meta-analysis of 83 studies (ADHD N = 3,734; comparison N = 2,969) found groups with ADHD showed significant impairment on all executive-function tasks, with effect sizes in the medium range (.46-.69) (abstract).",
+      "The strongest and most consistent effects were on response inhibition, vigilance, working memory, and planning, and the weaknesses were present in clinic-referred and community samples and not explained by IQ, achievement, or other-disorder symptoms (abstract).",
+      "The authors conclude that moderate effect sizes and lack of universality suggest executive-function weaknesses are \"neither necessary nor sufficient to cause all cases of ADHD\" (abstract)."
+    ],
+    "notes": "Willcutt, E. G., Doyle, A. E., Nigg, J. T., Faraone, S. V., & Pennington, B. F. (2005), Biol Psychiatry 57(11), 1336-1346. DOI 10.1016/j.biopsych.2005.02.006; PMID 15950006. Abstract only (Europe PMC). Design: meta-analysis of case-control studies, mostly children, using lab executive-function tests; no intervention data. This is the standard counter-evidence to Barkley-style single-core-deficit models (t03-canon-002, -003): executive-function weakness is real and consistent but not present in every child, so teachers should not assume every student with ADHD has the same profile. Autism not examined. Pair with Sonuga-Barke et al. 2008 (t03-canon-011). Verifier (t03-v, 2026-12-08): DOI resolves (ScienceDirect); confirmed in Crossref and the Europe PMC abstract (PMID 15950006); all figures and the quotation match.",
+    "verified": true
+  },
+  {
+    "id": "t03-x-04",
+    "team": "t03",
+    "title": "Why are females less likely to be diagnosed with ADHD in childhood than males?, Joanna Martin, The Lancet Psychiatry 11(4), 2024",
+    "url": "https://doi.org/10.1016/s2215-0366(24)00010-5",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Per the abstract, ADHD is less likely to be diagnosed in females than males, especially in childhood; females also typically receive the diagnosis later and are less likely to be prescribed ADHD medication.",
+      "The review considers biological explanations (such as genetic factors), diagnostic practices (criteria suitability, diagnostic overshadowing, and sex-specific diagnostic thresholds), and sociocultural explanations (sex differences in presentation and compensatory behaviours) for these differences.",
+      "The author outlines future research directions for improving recognition and diagnosis in females (abstract)."
+    ],
+    "notes": "Martin, J. (2024), Lancet Psychiatry 11(4), 303-310. DOI 10.1016/s2215-0366(24)00010-5; PMID 38340761. Abstract only (Europe PMC). Design: 'Personal View' conceptual review, not a systematic review or meta-analysis, so tagged practitioner. Population: children and adolescents referred for ADHD, mostly clinical and registry data; the abstract does not say which explanations are best supported. Teacher relevance is an inference: the abstract names compensatory behaviors and presentation differences but does not study teacher referral. Pair with t03-x-05 and t03-x-06. Verifier (t03-v, 2026-12-08): DOI resolves (ScienceDirect); confirmed in Crossref and the Europe PMC abstract (PMID 38340761); the abstract itself calls the paper a 'Personal View' that is a conceptual review, so practitioner is the right tag.",
+    "verified": true
+  },
+  {
+    "id": "t03-x-05",
+    "team": "t03",
+    "title": "Sex differences in predicting ADHD clinical diagnosis and pharmacological treatment, Mowlem, Rosenqvist, Martin, Lichtenstein, Asherson & Larsson, European Child and Adolescent Psychiatry 28(4), 2019",
+    "url": "https://doi.org/10.1007/s00787-018-1211-3",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "In a Swedish population sample of 19,804 twins whose parents rated ADHD symptoms at age 9, males scored higher than females on all symptom domains overall, but \"similar severity was seen in clinically diagnosed males and females\" (abstract).",
+      "In females, hyperactivity/impulsivity and conduct problems were stronger predictors of receiving a clinical ADHD diagnosis (odds ratios 1.08 and 1.43) and of medication prescription (1.24 and 2.20) than in males (abstract).",
+      "The authors conclude that \"Females with ADHD may be more easily missed in the ADHD diagnostic process and less likely to be prescribed medication unless they have prominent externalising problems\" (abstract)."
+    ],
+    "notes": "Mowlem, F. D., Rosenqvist, M. A., Martin, J., Lichtenstein, P., Asherson, P., & Larsson, H. (2019), Eur Child Adolesc Psychiatry 28(4), 481-489; online 2018. DOI 10.1007/s00787-018-1211-3; PMID 30097723; PMC6445815. Abstract only (Europe PMC). Design: population-based twin cohort linked to national patient registers; single study, so tagged practitioner. Ratings were by parents, not teachers; the setting is Sweden; the abstract says nothing about autism. Boundary condition: it shows who gets diagnosed in registers, not whether girls are under-identified in classrooms. Supports the NICE statement on under-recognition (t03-x-02, rec 1.2.2). Verifier (t03-v, 2026-12-08): DOI resolves (Springer); confirmed in Crossref (online 2018-08-10, print 2019) and the Europe PMC abstract (PMID 30097723); both quotations and the odds ratios match.",
+    "verified": true
+  },
+  {
+    "id": "t03-x-06",
+    "team": "t03",
+    "title": "Teachers' recognition of children with ADHD: role of subtype and gender, Moldavsky, Groenewald, Owen & Sayal, Child and Adolescent Mental Health 18(1), 2013",
+    "url": "https://doi.org/10.1111/j.1475-3588.2012.00653.x",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "In a vignette study, 496 primary school teachers each read one of four descriptions of a 9-year-old (a boy or a girl, with the inattentive or the combined presentation of ADHD) and answered questions about their concerns and referral (abstract).",
+      "99% of the teachers identified that a problem was present, and the combined presentation influenced teachers' recognition of ADHD (abstract).",
+      "The authors conclude there is a need for better teacher awareness of the inattentive presentation (abstract)."
+    ],
+    "notes": "Moldavsky, M., Groenewald, C., Owen, V., & Sayal, K. (2013; Crossref lists 2012 online), Child Adolesc Ment Health 18(1), 18-23. DOI 10.1111/j.1475-3588.2012.00653.x. Abstract only (Europe PMC; DOI registered in Crossref). Design: vignette survey, not observation of real classrooms. Population: primary school teachers (the abstract does not state the country); the vignette child was 9 years old. The abstract does not report a gender effect even though gender is in the title, so I make no claim about it. Boundary condition: recognizing a problem is not the same as correctly attributing it to ADHD, and the study does not test any training. Verifier (t03-v, 2026-12-08): the Wiley page returns 403 to scripts; confirmed in Crossref (online 2012-03-09, print 2013, 18(1), 18-23) and the Europe PMC abstract. Claim 2 had also reported teachers' opinions on medication (13%); that statistic was removed because it is outside a teacher's role and could be read as medication guidance. The abstract does not state the country or report a gender effect, as the scout noted.",
+    "verified": true
+  },
+  {
+    "id": "t03-x-07",
+    "team": "t03",
+    "title": "The role of working memory and organizational skills in academic functioning for children with attention-deficit/hyperactivity disorder, Cole, Chan, Gaye, Harmon & Kofler, Neuropsychology 38(6), 2024",
+    "url": "https://doi.org/10.1037/neu0000960",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "In 309 clinically evaluated children (mean age 10.34; 123 girls), with and without ADHD, working memory and organizational skills together accounted for 100% of the academic achievement difference (d = -1.09) and 80.6% of the academic performance difference (d = -0.58) between the ADHD and non-ADHD groups (abstract).",
+      "Working memory (d = -0.95 to -0.26), organizational skills (d = -0.30 to -0.11), and their shared variance each independently predicted ADHD-related difficulties in both academic achievement and performance outcomes (abstract).",
+      "The authors say the pattern is consistent with models in which working memory has downstream consequences for functional impairment in ADHD (abstract)."
+    ],
+    "notes": "Cole, A. M., Chan, E. S. M., Gaye, F., Harmon, S. L., & Kofler, M. J. (2024), Neuropsychology 38(6), 487-500. DOI 10.1037/neu0000960; PMID 38990684; PMC11469574. Abstract only (Europe PMC). Design: cross-sectional latent path analysis; correlational, not an intervention study. Population: children in a clinical research sample (mean age 10.34, SD 1.42; 69.6% White non-Hispanic), lab and rating measures. Boundary condition: it does not show that building working memory or organization improves grades; Faraone et al. 2021 (t03-x-01) report in statement 202 no significant effects of probably blinded cognitive training on math and reading, and in statement 203 'no convincing evidence that even such near-transfer effects are durable' for working-memory training, so the teacher-facing implication is to reduce memory load through task design and external organizers, which this paper does not test. Same research group as t03-canon-012 to -014. Verifier (t03-v, 2026-12-08): the APA page returns 403 to scripts; confirmed in Crossref and the Europe PMC abstract (PMID 38990684); every figure matches. The note on Faraone statements 202-203 was corrected above (statement 203 is about durability of near-transfer, not about academic transfer).",
+    "verified": true
+  },
+  {
+    "id": "t03-x-08",
+    "team": "t03",
+    "title": "Time perception deficits in children and adolescents with ADHD: a meta-analysis, Zheng, Wang, Chiu & Shum, Journal of Attention Disorders 26(2), 2022",
+    "url": "https://doi.org/10.1177/1087054720978557",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A meta-analysis of 27 studies (1,620 participants with ADHD and 1,249 controls) found significant timing deficits in children and adolescents with ADHD (abstract).",
+      "Children and adolescents with ADHD perceived time less accurately (Hedges' g > 0.40) and less precisely (g = 0.66), and had a higher tendency to overestimate time than controls (abstract).",
+      "The group difference was not affected by the type of timing task or the modality of the stimuli, but was moderated by age and gender (abstract; the direction of those moderators is not stated in the abstract)."
+    ],
+    "notes": "Zheng, Q., Wang, X., Chiu, K. Y., & Shum, K. K. (2022; online 2020), J Atten Disord 26(2), 267-281. DOI 10.1177/1087054720978557; PMID 33302769. Abstract only (Europe PMC). Design: meta-analysis of lab timing tasks (English-language studies after 2000). Population: children and adolescents with ADHD; not autistic samples; no classroom task. A second meta-analysis, Nejati & Yazdani 2020 (Child Neuropsychology 26(7), doi 10.1080/09297049.2020.1712347; abstract seen on Europe PMC, not entered), pooled 12 studies and reported the difficulty was clearer in prospective tasks and longer durations. Boundary condition: lab timing accuracy is not the same as managing a 20-minute work block; using visual timers is an inference from these results, not something these studies tested. Supports, but does not prove, Barkley's 'time' framing (t03-canon-003). Verifier (t03-v, 2026-12-08): the SAGE page returns 403 to scripts; confirmed in Crossref (online 2020-12-10, print 2022 26(2) 267-281) and the Europe PMC abstract (PMID 33302769). The second meta-analysis named above is real: Nejati & Yazdani 2020, Child Neuropsychology 26(7), 900-916 (12 studies; difficulty clearer in prospective tasks and long durations).",
+    "verified": true
+  },
+  {
+    "id": "t03-x-09",
+    "team": "t03",
+    "title": "Choice-impulsivity in children and adolescents with attention-deficit/hyperactivity disorder (ADHD): a meta-analytic review, Patros, Alderson, Kasper, Tarle, Lea & Hudec, Clinical Psychology Review 43, 2016",
+    "url": "https://doi.org/10.1016/j.cpr.2015.11.001",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A meta-analysis of 28 tasks from 26 studies (4,320 children: 2,360 with ADHD and 1,960 typically developing) found a medium-sized overall difference in choice-impulsivity (g = .47): children and adolescents with ADHD showed moderately more impulsive decision-making (abstract).",
+      "The pattern was similar across delay-discounting and delay-of-gratification tasks (abstract).",
+      "Effects were larger when the diagnosis rested on a single informant than when multiple informants were used, and larger in samples that excluded females than in samples that included them (abstract)."
+    ],
+    "notes": "Patros, C. H. G., Alderson, R. M., Kasper, L. J., Tarle, S. J., Lea, S. E. G., & Hudec, K. L. (2016), Clin Psychol Rev 43, 162-174. DOI 10.1016/j.cpr.2015.11.001; PMID 26602954. Abstract only (Europe PMC). Design: meta-analysis of lab choice tasks (delay discounting and delay of gratification). Population: children and adolescents with ADHD versus typically developing; autistic samples not described. Supports the delay-aversion thread (t03-canon-008 to -010) with a pooled estimate, and is one of the studies Faraone et al. 2021 cite in statement 66 (t03-x-01). Boundary condition: preference for sooner rewards in a lab task does not, by itself, show that classroom feedback timing changes learning; that inference is behind the 'reinforce immediately' advice in t03-x-11. Verifier (t03-v, 2026-12-08): DOI resolves (ScienceDirect); confirmed in Crossref and the Europe PMC abstract (PMID 26602954); all figures match.",
+    "verified": true
+  },
+  {
+    "id": "t03-x-10",
+    "team": "t03",
+    "title": "To fidget or not to fidget, that is the question: a systematic classroom evaluation of fidget spinners among young children with ADHD, Graziano, Garcia & Landis, Journal of Attention Disorders 24(1), 2020",
+    "url": "https://doi.org/10.1177/1087054718770009",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "In an A-B-A-B classroom study, 60 children with ADHD (mean age 4.86 years; 83% Hispanic) were observed during an intensive evidence-based behavioral treatment, and four children per classroom were given fidget spinners across three separate days (n = 48), with accelerometers and videotaped attention coding (abstract).",
+      "Spinner use was associated with lower activity levels during the initial phase of treatment but not the final phase, and with poorer attention in both phases (abstract).",
+      "The authors conclude fidget spinners negatively affect young children with ADHD's attentional functioning even within an evidence-based classroom intervention (abstract)."
+    ],
+    "notes": "Graziano, P. A., Garcia, A. M., & Landis, T. D. (2020; online 2018), J Atten Disord 24(1), 163-171. DOI 10.1177/1087054718770009; PMID 29676193. Abstract only (Europe PMC). Design: A-B-A-B classroom comparison, not randomized. Population: preschool-age children (mean 4.86) with ADHD, 83% Hispanic, observed in class during an intensive behavioral treatment; not school-age elementary or middle school and not autistic children. Boundary condition: this tests the fidget spinner, a toy, not quiet fidget tools or movement breaks, and says nothing about whether allowing movement itself helps (see t03-canon-012 to -014). Contrast: Aspiranti & Hulac 2022 (Behavior Analysis in Practice 15(2), doi 10.1007/s40617-021-00588-2; abstract seen on Europe PMC, not entered) used a multiple-baseline design with three second-grade students with ADHD and reported large increases in on-task behavior with fidget spinners, so classroom evidence on fidget objects is thin and conflicting, which is why this is tagged contested. Adult evidence (Elahi et al. 2025, Res Dev Disabil, fidget ball, adults, null group differences) is a different population and is not entered. Verifier (t03-v, 2026-12-08): the SAGE page returns 403 to scripts; confirmed in Crossref (online 2018-04-20, print 2020 24(1) 163-171) and the Europe PMC abstract (PMID 29676193). The two contrast studies named above were checked: Aspiranti & Hulac 2022 (BAP 15(2), 454-465; three second graders, multiple baseline, large on-task increases) and Elahi et al. 2025 (Res Dev Disabil 158; adults, fidget ball, no significant group differences in heart rate, HRV, or intrinsic fidgeting).",
+    "verified": true
+  },
+  {
+    "id": "t03-x-11",
+    "team": "t03",
+    "title": "How to improve behavioral parent and teacher training for children with ADHD: integrating empirical research on learning and motivation into treatment, van der Oord & Tripp, Clinical Child and Family Psychology Review 23(4), 2020",
+    "url": "https://doi.org/10.1007/s10567-020-00327-z",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The review says behavioral parent and teacher training is the recommended psychosocial treatment and is \"moderately effective in reducing oppositional behavior and improving parenting practices; however, it does not reduce blinded ratings of ADHD symptoms\", and effects dissipate after training (abstract).",
+      "Its Table 2 rates the finding that children with ADHD prefer immediate over delayed reward as \"Very strong\" evidence and recommends reinforcing immediately where possible, linking rewards to actions, and teaching older children to manage delay and self-reward (Table 2).",
+      "Table 2 says mild punishment (response cost) improves on-task behavior and performance (evidence rated \"Strong/mixed (11/3)\") but its long-term effects are unclear, errors may rise under threat of punishment, and it recommends \"Use cautiously\" and \"Avoid extended use\" (Table 2).",
+      "The review recommends keeping reinforcement rates high while a skill is being learned and then gradually shifting from continuous to partial reinforcement (\"stretching the ratio\") to build persistence, with the evidence for partial-reinforcement effects rated limited (Table 2)."
+    ],
+    "notes": "van der Oord, S., & Tripp, G. (2020), Clin Child Fam Psychol Rev 23(4), 577-604. DOI 10.1007/s10567-020-00327-z; PMID 32968886; PMC7585566 (open access, full text read there). Design: self-described practitioner (narrative) review; the strength-of-evidence ratings in Table 2 are the authors' own. Population: children with ADHD, mostly parent training and some teacher training literature, many lab reward studies; not autistic samples. It does not discuss intrinsic motivation or overjustification (I searched the full text for those terms and found none), so it cannot settle whether tangible rewards erode interest; that belongs to t05. This is the review CHADD's rewards-and-punishment page cites (t03-canon-021). Tension with the AAP guideline (t03-canon-015), which calls behavioral classroom training well-established, versus this review's point that blinded ADHD-symptom ratings do not improve; both can be true because the benefits are mainly on behavior and functioning. Verifier (t03-v, 2026-12-08): DOI resolves (Springer); confirmed in Crossref and the Europe PMC abstract (PMID 32968886); the quotations and every Table 2 phrase cited in the claims ('Very strong', 'Strong/mixed' with '(11/3)', 'Use cautiously', 'Avoid extended use', 'stretching the ratio', 'Teach older children how they can manage delay and self-reward') confirmed in the PMC full text (PMC7585566); searched the full text for 'intrinsic', 'overjustification', and 'undermin' and found none.",
+    "verified": true
+  },
+  {
+    "id": "t03-x-12",
+    "team": "t03",
+    "title": "School-based randomized controlled trials for ADHD and accompanying impairments: a systematic review and meta-analysis, Yegencik, Bell & Deniz, Frontiers in Psychology 16:1611145, 2025",
+    "url": "https://doi.org/10.3389/fpsyg.2025.1611145",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The review pooled 22 of 26 school-based randomized trials (1980-2024; children aged 4-18; n = 1,962 in the meta-analyses) and found benefits for combined ADHD (d = -0.28), inattention (d = -0.33), academic performance (d = 0.37), social skills (d = 0.28), and externalising problems (d = -0.32) (abstract).",
+      "There was no significant effect on hyperactivity/impulsivity (d = -0.09, p = 0.22), and the authors write: \"We found no evidence that such interventions also improve hyperactivity/impulsivity\" (Conclusion).",
+      "The authors report stronger effects in primary than in secondary schools for inattention and academic outcomes (Conclusion), and 19 of the 26 studies were conducted in primary schools (Results, study characteristics).",
+      "In most studies (k = 20) assessors were aware of group assignment and only 9 studies shared follow-up results (Risk of bias); funnel-plot asymmetry and Egger's tests raised publication-bias concerns for the combined-ADHD and inattention outcomes, and the abstract also flags high heterogeneity and potential reporter bias (Results; abstract)."
+    ],
+    "notes": "Yegencik, B., Bell, B. T., & Deniz, E. (2025), Front Psychol 16:1611145. DOI 10.3389/fpsyg.2025.1611145; PMID 40761448; PMC12318974 (open access, full text read there). Design: systematic review and meta-analysis of RCTs only; effect sizes reported as Cohen's d. The abstract says the search covered 'three journals' while the methods describe three databases (ERIC, PsycINFO, PubMed), and a methods passage mentions 'since 2018'; these inconsistencies are in the paper, so treat the pooled numbers as provisional. Population: school-aged children (4-18) with a formal ADHD diagnosis or meeting cut-offs; 18 of 26 trials were in the USA; autistic participants not reported. The authors also note that unblinded outcome ratings may reflect masking behavior rather than change in core symptoms. Boundary condition: the 'no hyperactivity effect' result means school programs here mostly improved attention and achievement, not movement, which interacts with the movement-as-function evidence (t03-canon-012 to -014). Compare t03-canon-006 and -007. Verifier (t03-v, 2026-12-08): DOI resolves (Frontiers); confirmed in Crossref and the PMC full text (PMC12318974, via Europe PMC); all d values, the quoted Conclusion sentence, the 'three journals' versus 'ERIC, PsycINFO, and PubMed databases' and 'since 2018' inconsistencies, and 18 of 26 USA trials confirmed. Claims 3 and 4 changed to fix a wrong section label and to state the publication-bias finding the paper reports.",
+    "verified": true
+  },
+  {
+    "id": "t03-v-01",
+    "team": "t03",
+    "title": "Responsiveness of children with attention deficit-hyperactivity disorder to reward and response cost: Differential impact on performance and motivation, Carlson & Tamm, Journal of Consulting and Clinical Psychology 68(1), 2000",
+    "url": "https://doi.org/10.1037/0022-006X.68.1.73",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "In a within-subject laboratory study, 22 children with ADHD and 22 controls worked on high- and low-interest tasks under reward, response cost, and no contingency; outcomes were performance, self-rated performance and motivation, and a behavioral motivation measure based on a 2-minute postcontingency task (abstract).",
+      "Both contingencies benefited some aspects of the performance of children with ADHD; relative to reward, response cost showed stronger effects but at the expense of decreased self-rated motivation on the low-interest task (abstract).",
+      "Neither contingency decreased the motivation measures relative to no contingency for either group, and children with ADHD performed relatively better on the high-interest task while controls did not differ across tasks (abstract).",
+      "For children with ADHD, motivational effects appeared to be influenced by self-perceptions of performance (abstract)."
+    ],
+    "notes": "Carlson, C. L., & Tamm, L. (2000), J Consult Clin Psychol 68(1), 73-83. DOI 10.1037/0022-006X.68.1.73; PMID 10710842. Abstract only (Europe PMC; Crossref confirms authors, journal, volume, pages). Added by the t03 verifier from t04 and t05 board posts; the same paper is t04-canon-010 and t05-x-07. Design: within-subject laboratory experiment; population: 22 children with ADHD and 22 controls, ages not in the abstract; setting: lab tasks, not a classroom. Boundary conditions: the postcontingency measure is a short behavioral task, an analog of motivation, not a test of long-term interest; one small study, so tagged practitioner. Relevance: the t04 and t05 posts describe it as the only ADHD study they found that measures motivation after reward or response cost, so it bears on CHADD's 'payment' caution (t03-canon-021) without settling it; the overjustification question belongs to t05. Autistic participants not described. Verifier (t03-v, 2026-12-08): confirmed in Crossref and the Europe PMC abstract (PMID 10710842).",
+    "verified": true
+  },
+  {
+    "id": "t03-v-02",
+    "team": "t03",
+    "title": "Evaluating cognitive and motivational accounts of greater reinforcement effects among children with attention-deficit/hyperactivity disorder, Fosco, Hawk, Rosch & Bubnik, Behavioral and Brain Functions 11:20, 2015",
+    "url": "https://doi.org/10.1186/s12993-015-0065-9",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "In 58 children aged 9-12 (25 with ADHD, 33 controls), inhibitory control (Stop Signal Task), working memory (n-back), and sustained attention (Continuous Performance Task) were measured at baseline and one week later under reinforcement and no-reinforcement conditions, alongside parent- and child-reported trait sensitivity to reward (abstract).",
+      "In separate analyses, diagnostic group, baseline cognition, and trait reward sensitivity each moderated the effect of reinforcement on cognition (abstract).",
+      "The authors conclude that both baseline cognition and trait reward sensitivity predict reinforcement effects on cognition but only reward sensitivity shares significant variance with diagnostic group, suggesting that the greater response to reinforcement among children with ADHD is strongly related to heightened trait sensitivity to rewarding stimuli, \"consistent with motivational models of ADHD\" (abstract, Conclusions)."
+    ],
+    "notes": "Fosco, W. D., Hawk, L. W., Rosch, K. S., & Bubnik, M. G. (2015), Behav Brain Funct 11:20. DOI 10.1186/s12993-015-0065-9; PMID 25926127; PMC4438621. Abstract only (Europe PMC; Crossref confirms authors, journal, article number). Added by the t03 verifier from a t05 board post; the same paper is t05-x-08. Design: laboratory experiment with a one-week repeat; population: 25 children with ADHD and 33 controls, ages 9-12; setting: lab cognitive tasks. The abstract does not describe the reinforcer or any school setting. The outcome is task performance under reinforcement, not intrinsic motivation or classroom behavior; small single study, so tagged practitioner. Autistic participants not described. Supports the reward-sensitivity side of t03-canon-008 and the motivational pathway in t03-canon-010. Verifier (t03-v, 2026-12-08): confirmed in Crossref and the Europe PMC abstract (PMID 25926127).",
+    "verified": true
+  },
+  {
+    "id": "t03-v-03",
+    "team": "t03",
+    "title": "The Prevalence of Attention Deficit/Hyperactivity Disorder Symptoms in Children and Adolescents With Autism Spectrum Disorder Without Intellectual Disability: A Systematic Review, Eaton, Roarty, Doval, Shetty, Goodall & Rhodes, Journal of Attention Disorders 27(12), 2023",
+    "url": "https://doi.org/10.1177/10870547231177466",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A systematic review of 23 studies (from 9,050 articles found in six databases) of children and adolescents with autism and no intellectual disability found that the prevalence of ADHD symptoms varied from 2.6% to 95.5% (abstract).",
+      "The authors conclude that ADHD symptoms are common in young people with autism without intellectual disability but that study reporting varies substantially, and they discuss the variation by assessment measure, informant, diagnostic criteria, risk of bias rating, and recruitment pool (abstract).",
+      "The authors recommend that future studies recruit from community sources, report key sociodemographic characteristics, and assess ADHD with standardized diagnostic criteria using both parent/carer and teacher report (abstract)."
+    ],
+    "notes": "Eaton, C., Roarty, K., Doval, N., Shetty, S., Goodall, K., & Rhodes, S. M. (2023), J Atten Disord 27(12), 1360-1376. DOI 10.1177/10870547231177466; PMID 37287320; PMC10498659. Abstract only (Europe PMC; Crossref confirms authors, journal, volume, pages). Added by the t03 verifier from a t09 board post; the same paper is t09-x-08. Design: systematic review; the abstract gives no pooled estimate. Population: children and adolescents with autism and no intellectual disability; ages and settings vary by study and are not in the abstract. Boundary conditions: these are symptom rates, not diagnoses, and the 2.6%-95.5% range reflects different measures, informants, criteria, and recruitment (the abstract says a dual diagnosis was not permitted until DSM-5), so it supports 'common' but not any single rate. It describes prevalence, not classroom methods. Together with Hollingdale 2020 (t03-v-04) it is one of the two entries in this ledger that address the autism-ADHD overlap directly. Verifier (t03-v, 2026-12-08): confirmed in Crossref and the Europe PMC abstract (PMID 37287320).",
+    "verified": true
+  },
+  {
+    "id": "t03-v-04",
+    "team": "t03",
+    "title": "Autistic spectrum disorder symptoms in children and adolescents with attention-deficit/hyperactivity disorder: a meta-analytical review, Hollingdale, Woodhouse, Young, Fridman & Mandy, Psychological Medicine 50(13), 2020",
+    "url": "https://doi.org/10.1017/S0033291719002368",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A meta-analysis of 22 publications (total N = 61,985) found that 21% of children and adolescents with ADHD met the threshold for autism, with no significant difference between community samples (19%) and clinical samples (24%) or between US studies and those from other countries (abstract).",
+      "A second meta-analysis found that children and adolescents with ADHD had substantially more dimensionally measured autism traits than those without ADHD (d = 1.23) (abstract).",
+      "The authors conclude that the findings provide further evidence that ADHD and autism are associated in nature (abstract)."
+    ],
+    "notes": "Hollingdale, J., Woodhouse, E., Young, S., Fridman, A., & Mandy, W. (2020; online 2019), Psychol Med 50(13), 2240-2253. DOI 10.1017/S0033291719002368; PMID 31530292. Abstract only (Europe PMC; Crossref confirms authors, journal, volume, pages). Added by the t03 verifier from a t09 board post; the same paper is t09-canon-022. Design: two random-effects meta-analyses of studies searched through January 2018. Population: children and adolescents with ADHD in community and clinical samples; autism is defined by meeting a threshold or criteria on the study's measures (the abstract uses both phrases), not necessarily by clinical diagnosis. Boundary conditions: it describes overlap and tests no classroom method; 21% is a pooled rate under varied measures, not a rate for any school. Verifier (t03-v, 2026-12-08): confirmed in Crossref and the Europe PMC abstract (PMID 31530292).",
+    "verified": true
+  },
+  {
+    "id": "t03-v-05",
+    "team": "t03",
+    "title": "Nonpharmacological interventions for ADHD: systematic review and meta-analyses of randomized controlled trials of dietary and psychological treatments, Sonuga-Barke et al. (European ADHD Guidelines Group), American Journal of Psychiatry 170(3), 2013",
+    "url": "https://doi.org/10.1176/appi.ajp.2012.12070991",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Meta-analyses of 54 randomized controlled trials (from 2,904 non-duplicate records) tested dietary treatments (restricted elimination diets, artificial food color exclusion, free fatty acid supplementation) and psychological treatments (cognitive training, neurofeedback, behavioral interventions) for ADHD (abstract).",
+      "When ADHD was rated by raters closest to the therapeutic setting, all dietary (SMD 0.21-0.48) and psychological (SMD 0.40-0.64) treatments produced statistically significant effects; with the best probably blinded assessment, effects stayed significant only for free fatty acid supplementation (SMD 0.16) and artificial food color exclusion (SMD 0.42) and were attenuated to nonsignificant for the other treatments (abstract).",
+      "The authors conclude that artificial food color exclusion produced larger effects but often in individuals selected for food sensitivities, and that better evidence from blinded assessments is required for behavioral interventions, neurofeedback, cognitive training, and restricted elimination diets \"before they can be supported as treatments for core ADHD symptoms\" (abstract, Conclusions)."
+    ],
+    "notes": "Sonuga-Barke, E. J. S., Brandeis, D., Cortese, S., Daley, D., Ferrin, M., Holtmann, M., et al. (2013), Am J Psychiatry 170(3), 275-289. DOI 10.1176/appi.ajp.2012.12070991; PMID 23360949. Abstract only (Europe PMC; Crossref confirms authors, journal, volume, pages). Added by the t03 verifier from a t12 board post; the same paper is t12-x-08. Design: systematic review and meta-analyses of 54 randomized trials by the European ADHD Guidelines Group; population: people diagnosed with ADHD or above a validated rating-scale cutoff, ages and settings not in the abstract (mostly clinic and home treatments), so it is not a classroom study and does not separate teacher-delivered from parent-delivered behavioral interventions. Tagged contested because the effect sizes depend on who rates: unblinded raters near the treatment setting found effects for every treatment, probably blinded raters did not for most. Related checks: Faraone 2021 statement 37 says the artificial-colour effect appears in parent ratings only (t03-x-01); NICE NG87 recommendations 1.6.2 and 1.6.4 advise against eliminating artificial colourings and additives as a generally applicable treatment and against dietary fatty acid supplementation (t03-x-02, confirmed on the NICE page); the AAP guideline lists diet modification among treatments with too little evidence or little to no benefit (t03-canon-015). Dietary decisions belong to families and clinicians; no advice is given here. Verifier (t03-v, 2026-12-08): confirmed in Crossref and the Europe PMC abstract (PMID 23360949).",
+    "verified": true
+  },
+  {
+    "id": "t03-v-06",
+    "team": "t03",
+    "title": "Systematic Review: Educational Accommodations for Children and Adolescents With Attention-Deficit/Hyperactivity Disorder, Lovett & Nelson, Journal of the American Academy of Child and Adolescent Psychiatry 60(4), 2021",
+    "url": "https://doi.org/10.1016/j.jaac.2020.07.891",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A systematic search of MEDLINE, PsycINFO, and ERIC (last updated January 13, 2020) yielded 510 documents, of which 68 met criteria for topical relevance and age range; because of the wide range of document types the authors used a qualitative synthesis (abstract).",
+      "Accommodations are by far the most common response to ADHD in educational settings, with testing accommodations such as extended time particularly prevalent; however, most accommodations fail to show evidence of benefits specific to students with ADHD, and many of the more common accommodations have few or no experimental studies supporting them (abstract).",
+      "An exception is read-aloud accommodations, which have two randomized experiments finding specific benefits for younger students with ADHD (abstract).",
+      "Students and those who work with them often express ambivalence and dissatisfaction over the accommodations process, and the authors conclude that more empirical research is needed and that educational accommodations should be provided along with evidence-based interventions, or after interventions have failed, as the \"life course\" model suggests (abstract, Conclusion)."
+    ],
+    "notes": "Lovett, B. J., & Nelson, J. M. (2021), J Am Acad Child Adolesc Psychiatry 60(4), 448-457; online 2020. DOI 10.1016/j.jaac.2020.07.891; PMID 32745597. Abstract only (Europe PMC; Crossref confirms authors, journal, volume, pages). Added by the t03 verifier from a t04 board post; the same paper is t04-x-11. Design: systematic search with a qualitative (narrative) synthesis of 68 mixed-type documents, not a meta-analysis. Population: children and adolescents with ADHD in educational settings; ages and grade bands are not in the abstract; autism not addressed. Boundary conditions: 'fail to show evidence of benefits specific to students with ADHD' describes the evidence base, not proof that accommodations do not help; whether a plan-listed accommodation must be provided is a legal question for t10, and the AAP treats accommodations as access supports separate from skill-building interventions (t03-canon-015). This is a second source for the null accommodations result in t03-canon-024 and for CDC's 'limited information' statement in t03-canon-023. Verifier (t03-v, 2026-12-08): confirmed in Crossref and the Europe PMC abstract (PMID 32745597).",
+    "verified": true
+  }
+]

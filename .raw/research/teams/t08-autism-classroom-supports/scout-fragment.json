@@ -1,0 +1,361 @@
+[
+  {
+    "id": "t08-canon-001",
+    "canon_index": 26,
+    "team": "t08",
+    "title": "Visual Supports (VS) EBP Brief Packet, Sam, A., & AFIRM Team, 2024 update, UNC Frank Porter Graham Child Development Institute, Autism Focused Intervention Resources and Modules (AFIRM)",
+    "url": "https://afirm.fpg.unc.edu/wp-content/uploads/Visual-Supports-Brief-Packet.pdf",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "confidence": "evidence-based",
+    "claims": [
+      "AFIRM describes visual supports as concrete cues, paired with or used in place of a spoken cue, that tell a learner about a routine, activity, behavioral expectation, or skill; examples listed include pictures, written words, schedules, maps, labels, organization systems, timelines, and scripts (packet p. 4).",
+      "The packet sorts visual supports into three types: visual boundaries (for example room arrangement), visual cues (choice boards, graphic organizers, labels, scripts, visual instructions), and visual schedules (class schedule, first/then schedule, individual schedule) (p. 12).",
+      "Citing the 2020 NCAEP review, AFIRM says visual supports meet evidence-based-practice criteria and have positive outcomes reported for learners aged 0-22, including elementary (6-11) and middle school (12-14), across outcomes such as academic, behavior, communication, social, and school readiness (pp. 4-5).",
+      "AFIRM cautions that individual types differ in evidence strength: graphic organizers have a weaker evidence base than individual visual schedules (p. 4).",
+      "The packet includes ready-to-use templates, including a First/Then board and a Change Alert template meant to teach flexibility or prepare a learner for schedule changes (pp. 15-16); in its monitoring step (p. 23), one of the questions teams are told to ask when a learner is not making progress is \"Are the selected materials and activities intrinsically motivating for the learner?\""
+    ],
+    "notes": "Sam, A., & AFIRM Team (2024 update), 35-page PDF from the official AFIRM resource page https://afirm.fpg.unc.edu/resource/visual-supports-brief-packet/ ; the AFIRM module page is https://afirm.fpg.unc.edu/ebp-module/visual-supports-vs/ (the online module itself was not opened; the module page lists a 2-hour completion time). POPULATION: autistic learners aged 0-22 across the whole spectrum; the packet does not separate autistic students without intellectual disability, and NCAEP 2020 Table 3.3 reports intellectual disability in 20.8% of its 972 studies and no co-occurring-condition information in 56.6% (see t08-x-01). Not ADHD-specific. DESIGN: practitioner packet that summarizes NCAEP 2020 (mostly single-case studies); implementation checklists, planning checklist and monitoring checklist included. COUNT CONFLICT (checked by the verifier against both documents): the packet says VS meets criteria with '104 single case design and 2 group design studies' (pp. 4 and 5, 106 in total), but NCAEP 2020 Table 3.1 (pp. 28-29) lists 34 + 31 = 65 articles for Visual Supports and the Appendix 3 Visual Supports fact sheet carries 65 numbered references. The AFIRM ABI (47 + 2 = 49) and Prompting (133 + 7 = 140) counts do match Table 3.1, so only Visual Supports disagrees. Neither document explains the gap (106 happens to equal Table 3.1's Reinforcement count, which is an observation, not an explanation). Use NCAEP's 65 and do not repeat 104 + 2. The cover and footers read 'Updated 2024' while the PDF metadata gives a June 2025 creation date. BOUNDARY: the packet's wording of NCAEP criteria omits the requirement for independent research groups that the NCAEP report states. TEACHER TRANSLATION (practitioner inference, not stated in the packet): for high-ability students the likely fit is light-touch written or digital scaffolds (daily schedule, change alerts, task checklists) rather than picture cues.",
+    "verified": true,
+    "refresh_due": "2027-03-08"
+  },
+  {
+    "id": "t08-canon-002",
+    "canon_index": 26,
+    "team": "t08",
+    "title": "Antecedent-Based Interventions (ABI) EBP Brief Packet, Sam, A., & AFIRM Team, 2024 update, UNC Frank Porter Graham Child Development Institute (AFIRM)",
+    "url": "https://afirm.fpg.unc.edu/wp-content/uploads/ABI-Brief-Packet-ver-Sept-2026.pdf",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "confidence": "evidence-based",
+    "claims": [
+      "AFIRM defines antecedent-based interventions as environmental modifications that change the conditions in the setting that prompt an interfering behavior; the aim is to find what is reinforcing the behavior and change the environment or activity so those factors no longer set it off (packet p. 4).",
+      "The packet lists six ABI strategy families: using learner preference (for example monster trucks in math problems), changing schedules or routines (visual timer, labeled classroom areas, warning before a switch), pre-activity interventions (review assignment parts first), choice-making (where to sit, who to work with, which assignment first), altering how instruction is delivered (written instead of verbal directions), and enriching the environment with sensory stimuli such as a fidget toy during read-aloud (pp. 18-19, 30).",
+      "Citing NCAEP 2020, AFIRM says ABI meets evidence-based-practice criteria with 47 single-case and 2 group studies, with positive outcomes for ages 0-22 including elementary and middle school, for academic, adaptive/self-help, behavior that interferes with learning, communication, mental health, play, school readiness, and social outcomes (p. 4); the total of 49 matches NCAEP 2020 Table 3.1.",
+      "The packet tells teams to choose the ABI strategy that addresses the function of the behavior, based on the FBA and planning step (Step 2.1, p. 30)."
+    ],
+    "notes": "AFIRM ABI Brief Packet (43 pages) from https://afirm.fpg.unc.edu/resource/antecedent-based-interventions-brief-packet/ ; module page https://afirm.fpg.unc.edu/ebp-module/antecedent-based-interventions-abi/ (2-hour online module per the module page; the module itself was not opened). The PDF file name contains 'ver-Sept-2026' although the citation inside reads 2024 update. POPULATION: autistic learners 0-22, mixed ability; not specific to students without ID; not ADHD-specific. DESIGN: practitioner packet summarizing NCAEP single-case evidence. MOTIVATION NOTE: the strategies are proactive and autonomy-supportive (choice, interest-based tasks, predictability) rather than reward-based, so they fit a low-control classroom; they still sit inside a behavior-function framework. BOUNDARY: the packet's examples are mostly escape/avoid and get/obtain functions, and the packet does not rank the six families by evidence strength. ANNOTATION: Perrelet et al. 2025 (t08-x-10) found that few studies of inclusive-school interventions target the physical, social or sensory environment; several ABI strategies in the packet (labeled classroom areas, a visual timer, access to a fidget toy) do modify the setting, though Perrelet et al. do not discuss ABI by name (verifier's note). The 47 + 2 = 49 count was checked against NCAEP Table 3.1 (29 + 20).",
+    "verified": true,
+    "refresh_due": "2027-03-08"
+  },
+  {
+    "id": "t08-canon-003",
+    "canon_index": 26,
+    "team": "t08",
+    "title": "Prompting (PP) EBP Brief Packet, Sam, A., & AFIRM Team, 2024 update, UNC Frank Porter Graham Child Development Institute (AFIRM)",
+    "url": "https://afirm.fpg.unc.edu/wp-content/uploads/Prompting-Brief-Packet-Sam-AFIRM-Team-Updated-2024-1.pdf",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "confidence": "evidence-based",
+    "claims": [
+      "AFIRM defines prompting as any help given to a learner that assists them in using a specific skill or behavior, sometimes called an errorless learning method, and calls it a foundational practice used with other evidence-based practices (such as time delay and reinforcement) and within the protocols of others (such as discrete trial training, naturalistic interventions, and video modeling) (packet p. 4).",
+      "Citing NCAEP 2020, AFIRM says prompting meets evidence-based-practice criteria with 133 single-case and 7 group design studies (140 in total, matching NCAEP 2020 Table 3.1), with positive outcomes for ages 0-22 including 6-11 and 12-14 (p. 4).",
+      "In graduated guidance, prompts are removed as the learner begins to use the skill and quickly reinstated if the learner regresses; the packet warns that failure to fade prompts appropriately can make the learner prompt dependent (p. 18).",
+      "The packet describes least-to-most prompting as a hierarchy of at least three levels in which the learner first gets a chance to respond with no prompt and assistance then increases step by step (p. 18)."
+    ],
+    "notes": "AFIRM Prompting Brief Packet (53 pages) from https://afirm.fpg.unc.edu/resource/prompting-brief-packe/ (sic, the resource URL is spelled that way); module page https://afirm.fpg.unc.edu/ebp-module/prompting-pp/ . VERIFIER: 133 + 7 = 140 matches NCAEP Table 3.1 (55 + 85); the resource and module URLs resolve. POPULATION: autistic learners 0-22, mixed ability; the packet's examples are skill-acquisition tasks (naming pictures, reading words, dressing, washing hands), and NCAEP 2020 Table 3.3 reports intellectual disability in 20.8% of all 972 studies (about one-fifth of all studies, not of the subset that reported co-occurring conditions) and no co-occurring-condition information in 56.6% (see t08-x-01), so this is a weak fit as a headline strategy for high-ability autistic K-8 students. TEACHER TRANSLATION (practitioner inference, not stated in the packet): the transferable idea is the fading discipline, deciding in advance how a cue will be withdrawn, rather than physical or heavy verbal prompts. MOTIVATION NOTE: prompt dependence is the main risk the packet names; it connects to over-helping and to fading adult control over time.",
+    "verified": true,
+    "refresh_due": "2027-03-08"
+  },
+  {
+    "id": "t08-canon-004",
+    "canon_index": 29,
+    "team": "t08",
+    "title": "Randomized controlled effectiveness trial of executive function intervention for children on the autism spectrum, Kenworthy, Anthony, Naiman, Cannon, Wills, Luong-Tran, Werner, Alexander, Strang, Bal, Sokoloff & Wallace, Journal of Child Psychology and Psychiatry 55(4), 374-383, 2014 (online Nov 2013)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4532389",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Unstuck and On Target (UOT) is a cognitive-behavioral program that targets insistence on sameness, flexibility, goal-setting and planning, using self-regulatory scripts, guided and faded practice, and visual and verbal cueing, used at school and home (abstract).",
+      "In a school-randomized trial of 67 third-to-fifth graders with autism (mean IQ about 108, full-scale IQ above 70 required), 28 UOT lessons of 30-40 minutes over one school year, run by school staff in groups of 3-6, produced significantly greater gains than a dose-matched social skills program in problem-solving, flexibility, and planning/organizing (abstract).",
+      "Blind classroom observers found UOT students improved more than social-skills students on following rules, making transitions, and being flexible, while both groups improved equally on social skills (abstract).",
+      "Table 2 effect sizes (Cohen's d) for UOT versus the social skills program were roughly 0.45 to 0.9 in absolute value on most flexibility and planning measures (teacher-rated BRIEF Shift d = -0.89, parent-rated BRIEF Shift d = -0.66, blind-rated Challenge Task Flexibility d = -0.72; lower BRIEF scores mean fewer problems), but the blind-rated Challenge Task Plan score showed no significant UOT advantage (d = -0.27) and several confidence intervals on d are wide (Table 2).",
+      "The authors report limits and disclosures: only evaluators were blind (parents and teachers were not), no post-intervention follow-up was reported, the arms were unequal (47 UOT, 20 social skills), and several authors receive compensation for the UOT manuals and the BRIEF (Discussion and Acknowledgements); the authors also note small samples and recommend following participants longitudinally to see what is preserved."
+    ],
+    "notes": "Kenworthy et al. 2014, DOI 10.1111/jcpp.12161 (title and authors confirmed in Crossref; full text read from the PMC author manuscript). POPULATION: autistic children without intellectual disability (FSIQ above 70 and verbal mental age of at least 8; ADOS Module 3), grades 3-5, mainstream elementary schools (participating schools came from the Archdiocese of Washington and Fairfax County per the acknowledgements). ADHD is not mentioned in the text, so findings should not be generalized to ADHD or to co-occurring autism plus ADHD. DESIGN: cluster RCT, 14 schools randomized (10 UOT, 4 comparison). SETTING: delivered during the school day by school staff in small groups of 3-6, with classroom teachers trained in one session and parents in two to reinforce the lessons; both interventions were delivered in 28 lessons \"with games, visual supports, role-plays and positive reinforcement\" (Methods). VERIFIER CORRECTION: the sentence 'Most groups also included reward systems and less structured game time' sits in the paragraph that describes the social skills comparison intervention, so reward systems should not be attributed to the UOT groups on this text; the UOT paragraph says motivation was addressed through \"discussion/games regarding the advantages of flexibility and goal setting\". It was not a whole-class gen ed teacher program. BOUNDARY: one research group (developers), short-term, unblinded teacher/parent ratings, the Challenge Task was unpublished and unnormed. The NCAEP 2020 report cites this trial in its Cognitive Behavioral/Instructional Strategies evidence base (see t08-x-01). Tagged practitioner because it is a single trial; the later systematic review t08-x-03 judges overall EF training evidence inconclusive. MOTIVATION NOTE: positive reinforcement was part of the lessons in both arms, so the trial cannot be read as evidence for reward-free EF teaching; use of reward systems specifically in UOT groups is not established by the text. The board post to t05 that says UOT 'used reward systems in most groups' overstates this.",
+    "verified": true
+  },
+  {
+    "id": "t08-canon-005",
+    "canon_index": 30,
+    "team": "t08",
+    "title": "Executive Skills in Children and Adolescents: A Practical Guide to Assessment and Intervention, Third Edition, Peg Dawson & Richard Guare, Guilford Press, 2018",
+    "url": "https://www.guilford.com/books/Executive-Skills-in-Children-and-Adolescents/Dawson-Guare/9781462535316",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The third edition (Guilford Press, 2018, 332 pages, ISBN 9781462535316 paperback) is a school-practitioner guide to assessing students' executive skill strengths and weaknesses, building supportive instructional environments, and promoting skills such as organization, time management, sustained attention, and emotional control.",
+      "The publisher says this edition adds chapters on working with students who have ADHD and students with autism spectrum disorder, guidance and caveats for IEPs, 504 plans and MTSS, and a student-centered template for involving children in intervention decisions.",
+      "It includes individualized and classwide intervention strategies with sample scripts and 38 reproducible forms and handouts, which the publisher says purchasers can download."
+    ],
+    "notes": "Publisher page opened (title, authors, ISBN, page count, chapter topics); the book itself was not read, so chapter content beyond the publisher's description is not verified. AUTHORS (per the 'about the authors' text on the Guilford page): Peg Dawson, EdD, a psychologist and past president of the New Hampshire Association of School Psychologists; Richard Guare, PhD, BCBA-D, a neuropsychologist and board-certified behavior analyst. Edition, year, page count, ISBN, the two new ADHD and autism chapters, the 38 reproducibles and the download statement were all confirmed on the page. POPULATION: general K-12 practitioner guide with separate ADHD and ASD chapters; not an autism-specific or high-ability-specific program. DESIGN: practitioner book. The publisher description does not claim controlled outcome studies ('fully updated with the latest developments in the field' is the nearest wording). See t08-canon-007 for Dawson's own statement about the evidence for the companion rating scale. FORMS LICENSE: Guilford licenses the reproducibles to purchasers for personal use, so do not republish them in the brain.",
+    "verified": true
+  },
+  {
+    "id": "t08-canon-006",
+    "canon_index": 30,
+    "team": "t08",
+    "title": "Smart but Scattered: The Revolutionary Executive Skills Approach to Helping Kids Reach Their Potential, Second Edition, Peg Dawson, Richard Guare & Colin Guare, Guilford Press, 2024 (first edition Dawson & Guare, 2009)",
+    "url": "https://www.guilford.com/books/Smart-but-Scattered/Dawson-Guare-Guare/9781462554591",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Smart but Scattered is written for parents of children aged 4 to 13 and aims to help them identify a child's executive-skill strengths and weaknesses, build skills, fix daily routines, and reduce stress (publisher description).",
+      "The 2024 second edition (paperback ISBN 9781462554591, 328 pages) adds a chapter on technology, expands the school chapter, and adds new research and 'A Good Place to Start' suggestions for each skill (publisher description).",
+      "The publisher says the approach is grounded in research on brain-based executive skills, but the page does not cite specific intervention trials."
+    ],
+    "notes": "Publisher page for the second edition opened; the first edition year (2009) comes from the reference list of Dawson's ESQ-R overview (t08-canon-007), not from a Guilford page I opened. POPULATION: general population of children, parent-facing; no autism or ADHD-specific evidence on the page. Teachers can borrow the skill list and 'start small' framing but the book is not a classroom curriculum. DESIGN: practitioner book. BOUNDARY: executive-skill coaching is a widely used framework whose strength is practical, not controlled-trial evidence; see t08-canon-004 and t08-x-03 for the closest controlled evidence for autistic school-age students.",
+    "verified": true
+  },
+  {
+    "id": "t08-canon-007",
+    "canon_index": 30,
+    "team": "t08",
+    "title": "ESQ-R Overview, Peg Dawson, September 2019 (describes the Executive Skills Questionnaire-Revised and cites Strait, Dawson, Walther, Strait, Barton & McClain, Contemporary School Psychology 24(4), 378-388, online 2019, issue dated December 2020)",
+    "url": "https://www.smartbutscatteredkids.com/wp-content/uploads/ESQ-R-Overview.pdf",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "confidence": "practitioner",
+    "claims": [
+      "Dawson describes the ESQ-R as a 25-item student self-report that is a modified version of the ESQ from Dawson and Guare's books, to help students and teachers see executive-skill strengths and challenges (Background and Potential uses).",
+      "Dawson writes 'We do not have large-scale normative data on this instrument' and says its psychometric properties were examined in a sample of college students, where factor analysis identified five skill areas: plan management, time management, materials organization, emotional regulation, and behavioral regulation (Background).",
+      "Dawson says there is 'some evidence' that the ESQ-R is sensitive to intervention effects, without citing a study in this document (Background)."
+    ],
+    "notes": "Three-page developer document (PDF metadata author Peg Dawson, created 2019-09-19). The psychometric paper it cites, Strait et al. (2019), has Crossref-confirmed metadata (DOI 10.1007/s40688-018-00224-x) but I could not open the article, so its findings are described only as the overview reports them; note Dawson is a co-author of that paper. POPULATION: the psychometric sample was college students; I did not see psychometric data for child or teacher versions or for autistic students. DESIGN: developer description, not an independent evaluation. VERIFIER: the 3-page PDF's metadata (author Peg Dawson, created 19 Sep 2019) was confirmed, the document itself prints no date, and it contains promotional language ('many professional associations would be logical marketing targets'), which supports treating it as a developer's overview, not an evaluation. It cites the psychometric paper as 'Straight, ... (2019)' (sic); Crossref gives Strait et al., Contemporary School Psychology 24(4), 378-388, online January 2019. USE IN THE BRAIN: this is the best available statement of the evidence status of the Dawson-Guare questionnaire. In my searches I found no controlled classroom trial of the Dawson-Guare executive skills coaching approach for autistic students, so it should be framed as widely used practitioner guidance. ANNOTATION: do not use a self-report scale to label students; use it as a conversation tool with the student and the IEP/504 team.",
+    "verified": true,
+    "refresh_due": "2027-03-08"
+  },
+  {
+    "id": "t08-canon-008",
+    "canon_index": 37,
+    "team": "t08",
+    "title": "The Hidden Curriculum: Practical Solutions for Understanding Unstated Rules in Social Situations, Brenda Smith Myles, Melissa L. Trautman & Ronda L. Schelvan, Autism Asperger Publishing Company, 2004 (96 pages; 25th Anniversary Edition, Future Horizons, 2024)",
+    "url": "https://openlibrary.org/books/OL8802661M",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The original edition is a 96-page book published July 1, 2004 by Autism Asperger Publishing Company with the subtitle 'Practical Solutions for Understanding Unstated Rules in Social Situations' (Open Library edition record).",
+      "A 2024 edition titled 'Hidden Curriculum for Understanding Unstated Rules in Social Situations: For All Ages!' (Future Horizons, ISBN 9781957984698) is listed under the same three authors, and a retailer listing calls it the 25th Anniversary Edition with added evidence-based practice information.",
+      "The book is a practitioner collection of unstated social rules and teaching suggestions; it is not a tested intervention protocol."
+    ],
+    "notes": "Metadata verified from the Open Library edition JSON records (OL8802661M for 2004, OL50927965M for 2024) and a retailer description page for the 2024 edition; I did not read the book. Verifier check: the Open Library edition record OL8802661M (2004; 96 pages; ISBN-13 9781931282604) lists all three authors (Myles, Trautman, Schelvan), as does OL50927965M (2024); only the work-level record lists Myles alone. Two retailer listings (Past Forward and Allstora) describe the 2024 edition as the '25th Anniversary Edition' with added evidence-based-practice information and 168 pages; that is retailer marketing copy, not a publisher page. The publisher domain futurehorizons-autism.com returned unrelated gambling content when I fetched it on 2026-12-08, so do not link to it. POPULATION: written for autistic people with average or better language skills (the profile once called Asperger's); no empirical sample. DESIGN: practitioner book. EVIDENCE GAP: in my searches I found no controlled outcome study of the Myles materials; closest peer-reviewed work found only in search summaries (Scott 2019, Open Education Studies 1(1), 122-137, DOI 10.1515/edu-2019-0008, a multiple-baseline study in which four fifth graders with ASD used a structured reciprocal peer-tutoring protocol during group work; the verifier read the Crossref abstract only), so it is not cited as evidence for the Myles materials. ANNOTATION: the 'hidden curriculum' is a school-and-culture problem as much as a student deficit; the double-empathy literature (canon 032) suggests teachers should also make their own implicit expectations explicit rather than only coaching the student.",
+    "verified": true
+  },
+  {
+    "id": "t08-canon-009",
+    "canon_index": 37,
+    "team": "t08",
+    "title": "The hidden curriculum (video interview), Brenda Smith Myles, Reading Rockets 'Meet the Experts' series",
+    "url": "https://www.readingrockets.org/videos/meet-experts/hidden-curriculum",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "confidence": "practitioner",
+    "claims": [
+      "The Reading Rockets page describes Myles as explaining the hidden curriculum as the set of unwritten rules, assumptions, and expectations that almost everyone knows without being taught (page text, which is the site's summary of the video).",
+      "The page says individuals with autism need to be explicitly taught information about social contexts, communication, and daily living skills because they may struggle with the hidden curriculum throughout life (page text).",
+      "The page gives no step-by-step classroom strategy; it is a short expert introduction."
+    ],
+    "notes": "Reading Rockets is a public-media literacy site (not a regulator). Page text was fetched and summarized; I did not watch the video itself. POPULATION: autistic people in general; no study sample. DESIGN: expert interview. Use to cite the definition, not to support effectiveness claims.",
+    "verified": true,
+    "refresh_due": "2027-03-08"
+  },
+  {
+    "id": "t08-canon-010",
+    "canon_index": 38,
+    "team": "t08",
+    "title": "Social Stories 10.4 Criteria, Carol Gray, Catherine Faherty, Siobhan Timmins & Aaron Lanou, Gray Center / carolgraysocialstories.com, 2023",
+    "url": "https://carolgraysocialstories.com/wp-content/uploads/2023/11/2023-Social-Stories-10.4-Criteria.pdf",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "confidence": "contested",
+    "claims": [
+      "Under 10.4, a Social Story is defined as an accurate description of a personally relevant topic (often a context, skill, achievement, or concept) written according to ten defining criteria, and its goal is that the intended message stays intact from author to audience (1st Criterion).",
+      "The stated Social Story philosophy, 'Social Humility', lists five elements, including that 'social impairments are always shared', that each person's perception is valid, and 'never argue perception' (1st Criterion, Philosophy).",
+      "10.4 requires that at least half of all stories for any audience applaud achievements or celebrate established talents, abilities, and positive qualities, and limits each story to at most one sentence that coaches the audience (Overview and Introduction, 7th and 8th Criteria).",
+      "The criteria say they are reviewed periodically 'to keep pace with research and experience', but the Gray Center page 'What is a Social Story?' cites no outcome studies."
+    ],
+    "notes": "Developer-authored document (copyright 2023, copying not permitted without written permission), so only short phrases are quoted. The companion page https://carolgraysocialstories.com/social-stories/what-is-a-social-story/ was also opened: it says stories can be written for a child, adolescent or adult with autism and cites no studies. POPULATION: autistic children, adolescents and adults of any age; not limited to students without ID. DESIGN: practice standard written by the originator, not a study. ANNOTATION: 10.4's wording ('social impairments are always shared', strength-celebrating stories, descriptive rather than directive sentences) is closer to neurodiversity-affirming practice than earlier directive 'do this' stories; outcome studies in this ledger mostly predate 10.4 and tested earlier versions of the criteria, so their results may not transfer. VERIFIER: the 6-page PDF (created 8 Nov 2023) was read; all quoted phrases and the 7th and 8th Criteria wording are accurate. The 'What is a Social Story?' page links to a further page titled 'How the Social Story Criteria keep pace with experience and research' that was not opened, so 'cites no outcome studies' applies to the 'What is a Social Story?' page only. Marked non-evergreen with a refresh date because the criteria are a versioned practice standard that the developers revise (10.4 replaced earlier versions). TAGGED contested because the outcome evidence is mixed (t08-canon-011, t08-canon-013).",
+    "verified": true,
+    "refresh_due": "2027-03-08"
+  },
+  {
+    "id": "t08-canon-011",
+    "canon_index": 38,
+    "team": "t08",
+    "title": "Social Story Interventions for Students with Autism Spectrum Disorders: A Meta-Analysis, Anastasia Kokina & Lee Kern, Journal of Autism and Developmental Disorders 40(7), 812-826, 2010",
+    "url": "https://doi.org/10.1007/s10803-009-0931-0",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "This is a meta-analysis of single-subject research on Social Stories that also tested intervention and participant characteristics as moderators of outcome (abstract).",
+      "The authors report that Social Stories had 'low to questionable overall effectiveness' (abstract).",
+      "Social Stories were more effective for addressing inappropriate behaviors than for teaching social skills (abstract).",
+      "Outcomes seemed better when Social Stories were used in general education settings and when the target child acted as their own intervention agent (abstract)."
+    ],
+    "notes": "Title, authors, volume and pages confirmed in Crossref and PubMed (PMID 20054628); only the abstract was read because the publisher page was not retrievable. POPULATION: students with ASD in single-case studies; the abstract does not give ages, IQ range or number of studies, so applicability to autistic students without ID is not established by what I saw. DESIGN: meta-analysis of single-subject designs (the studies tested the 1990s-2000s versions of the Social Story criteria). BOUNDARY: pooled non-overlap effect sizes from single-case work are not comparable to group-design effect sizes. The 'children as their own intervention agents' finding is consistent with autonomy-supportive practice (student co-writes or reads the story) but is a moderator result, not a tested instruction.",
+    "verified": true
+  },
+  {
+    "id": "t08-canon-012",
+    "canon_index": 38,
+    "team": "t08",
+    "title": "A Meta-Analysis of Video Modeling and Video Self-Modeling Interventions for Children and Adolescents with Autism Spectrum Disorders, Scott Bellini & Jennifer Akullian, Exceptional Children 73(3), 264-287, 2007",
+    "url": "https://doi.org/10.1177/001440290707300301",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The meta-analysis pooled 23 published, peer-reviewed single-subject studies from 1980 to 2005 on video modeling (VM) and video self-modeling (VSM) with children and adolescents aged 3 to 21 on the autism spectrum.",
+      "The review examined effects on social-communication skills, functional skills, and behavioral functioning, and the authors concluded that VM and VSM meet their criteria for an evidence-based practice and are effective for targeting social-communication skills.",
+      "They report that VM and VSM promote skill acquisition, with effects maintained over time and transferred across people and settings, and that the interventions work across a wide range of children and adolescents."
+    ],
+    "notes": "Title, authors, volume and pages confirmed in Crossref; the SAGE page returned 403, so the claims rest on the ASHA Evidence Maps summary page (https://apps.asha.org/EvidenceMaps/Articles/ArticleSummary/2004a54f-5eb7-4f94-a9aa-0b3adcc23b64), which paraphrases the paper (ages 3-21, 23 studies, 1980-2005) and quotes pp. 281 and 285; the journal abstract itself was not seen and no effect sizes or participant totals were seen. POPULATION: autistic children 3-21 of mixed ability; not restricted to students without ID; not ADHD. DESIGN: meta-analysis of single-case studies, search ended 2005. CONTESTED POINT: a later re-examination (t08-canon-014) argues the evidence would not meet CEC 2014 standards; NCAEP 2020 still lists video modeling as an evidence-based practice (97 articles in Table 3.1). Tagged evidence-based because of the meta-analytic base plus NCAEP; the counter-evidence is carried in the next entry. MOTIVATION NOTE: video self-modeling shows the student succeeding, which fits a competence-building rather than a reward-based use.",
+    "verified": true
+  },
+  {
+    "id": "t08-canon-013",
+    "canon_index": 38,
+    "team": "t08",
+    "title": "A Systematic Review of Effects of Social Stories Interventions for Individuals With Autism Spectrum Disorder, Cathy H. Qi, Erin E. Barton, Margo Collier, Yi-Ling Lin & Charisse Montoya, Focus on Autism and Other Developmental Disabilities 33(1), 25-34 (online 2015, issue 2018)",
+    "url": "https://doi.org/10.1177/1088357615613516",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The review synthesized 22 single-case research design studies of Social Stories for individuals with ASD using What Works Clearinghouse single-case standards (abstract).",
+      "All 22 studies met WWC design standards with or without reservations, but only seven (32%) provided strong or moderate evidence of a causal relation (abstract).",
+      "By WWC's 5-3-20 rule judged with visual analysis, Social Stories would not be considered an evidence-based practice, but by nonoverlap indices they would be; the authors flag this discrepancy as a problem for the field (abstract)."
+    ],
+    "notes": "Title and authors confirmed in Crossref and the ERIC record (EJ1168996); only the abstract was read because the publisher page was not retrievable. POPULATION: individuals with ASD of all ages and abilities; the abstract does not isolate students without ID. DESIGN: systematic review of single-case studies. TENSION: NCAEP 2020 lists Social Stories (Gray) as a manualized intervention within the Social Narratives evidence-based practice (21 articles in Table 3.1), while Kokina and Kern (t08-canon-011) report low to questionable overall effectiveness; the Qi et al. result shows that the answer depends on the analysis rule. ANNOTATION: for a gen ed teacher this supports using social narratives as a low-cost, individualized, time-limited aid and checking with data, not as a program expected to change social behavior by itself.",
+    "verified": true
+  },
+  {
+    "id": "t08-canon-014",
+    "canon_index": 38,
+    "team": "t08",
+    "title": "Re-Examining Evidence Based Practice in Special Education: A Discussion, Robert L. Williamson, Andrea Jasper, Jeanne Novak, Clinton Smith, William Hunter, Laura Casey & Kay Reeves, Journal of International Special Needs Education 22(2), 54-65, December 2019",
+    "url": "https://eric.ed.gov/?id=EJ1234948",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "The authors re-examined Bellini and Akullian's (2007) frequently cited video-modeling meta-analysis against the Council for Exceptional Children's 2014 evidence-based-practice standards.",
+      "They report that if the review had applied the CEC 2014 standards, video modeling for individuals with ASD would not have been classified as an evidence-based practice.",
+      "The paper is an illustration that whether a practice counts as 'evidence-based' depends on which standard is applied to the same single-case studies."
+    ],
+    "notes": "ERIC record page opened (title, authors, journal, volume and pages, abstract). I read only the abstract; the full article was not seen, so I cannot say how many studies failed which CEC indicator. POPULATION: autistic individuals as covered by the 2007 meta-analysis (ages 3-21, mixed ability). DESIGN: standards re-analysis of an existing meta-analysis; the journal is small and this is a single re-analysis, so it is a counterweight to, not a refutation of, NCAEP 2020 (which applied its own criteria and counts 97 video-modeling articles).",
+    "verified": true
+  },
+  {
+    "id": "t08-canon-015",
+    "canon_index": 39,
+    "team": "t08",
+    "title": "A systematic review of peer-mediated interventions for children with autism spectrum disorder, Ya-Chih Chang & Jill Locke, Research in Autism Spectrum Disorders 27, 1-10, 2016",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5087797",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The review searched PsycInfo, ERIC and PubMed (June 2015), screened 1,343 records, and kept five group-design studies of peer-mediated interventions: four randomized controlled trials and one pre-post design; four were school-based and one was a two-week theatre camp.",
+      "The five studies enrolled 260 children from preschool to high school age (four of the five were mostly elementary-aged; one camp study covered ages 8-17 but was not designed for adolescents), most with at least average IQ; none specifically targeted middle or high school students, and children were expected to use at least 2-3 word phrases, so minimally verbal children were under-represented.",
+      "All five studies reported improved social skills, but outcomes were uneven: the one study without structured peer training found gains in social responses and not in social initiations, and generalization and maintenance were mixed (the playground interaction with two novel peers was not significant in one study, and teacher-rated social skills were not significant at the 12-week follow-up in another).",
+      "The authors conclude peer-mediated interventions meet Reichow's standard for an established evidence-based practice, with caveats: few group studies, limited fidelity data (especially for peers), short follow-ups, and no randomized trials with middle or high school students (Limitations and Conclusions)."
+    ],
+    "notes": "Chang & Locke (2016), DOI 10.1016/j.rasd.2016.03.010 (PMCID PMC5087797); full text read by the verifier through the NCBI BioC text-mining API (the PMC web page returned a reCAPTCHA to scripted requests, so it was not retried) and the abstract through Europe PMC; the review's own wording is 'established evidence base' under Reichow's protocol in the Conclusions and 'promising' in the abstract. POPULATION: school-age autistic children, mostly average or above-average IQ, preschool to elementary (one study ages 8-17); mostly neurotypical peers delivering the support. This is the closest match in the ledger to autistic students without ID, but it does not address ADHD. DESIGN: systematic review of group-design studies, quality rated with Reichow's protocol; single-case peer studies were excluded, so the NCAEP count (44 articles) is larger. BOUNDARY: authors state the 80% fidelity benchmark from expert-led trials may be unrealistic for school staff. ANNOTATION: the interventions teach peers to include the autistic child, which is closer to shared responsibility for belonging than skills-only training; I did not see autistic peer mentors or autistic perspectives on the supports discussed in the review.",
+    "verified": true
+  },
+  {
+    "id": "t08-canon-016",
+    "canon_index": 39,
+    "team": "t08",
+    "title": "Making the connection: randomized controlled trial of social skills at school for children with autism spectrum disorders, Connie Kasari, Erin Rotheram-Fuller, Jill Locke & Amanda Gulsrud, Journal of Child Psychology and Psychiatry 53(4), 431-439, 2012",
+    "url": "https://doi.org/10.1111/j.1469-7610.2011.02493.x",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "The trial compared a peer-mediated approach (PEER) and a child-assisted approach (CHILD) for high-functioning children with ASD in general education classrooms, crossed in a 2 x 2 design with a control condition; 60 children from 56 classrooms in 30 schools took part (abstract).",
+      "Each intervention was 12 sessions over 6 weeks, with a 3-month follow-up; outcomes included self, peer and teacher reports and independent playground observations (abstract).",
+      "Children who received the peer-mediated intervention improved significantly in social network salience, number of friendship nominations, teacher-rated classroom social skills, and playground isolation, and the changes persisted at the 3-month follow-up (abstract).",
+      "The authors state that 'significant improvements can be made in peer social connections for children with autism spectrum disorders in general education classrooms with a brief intervention' (abstract, final sentences)."
+    ],
+    "notes": "Title, authors, volume and pages confirmed in PubMed (PMID 22118062) and Crossref; only the abstract was read, so grade range, IQ cut-offs and effect sizes were not seen. POPULATION: 'high functioning children with ASD' in general education classrooms (US schools). ADHD not reported in the abstract. DESIGN: school-based RCT, N=60, single research group. RELATION TO CHANG & LOCKE: that review's description of a Kasari trial with a 12-week follow-up is consistent with this study, but I did not confirm the publication year of the study it counted. TAGGED practitioner because it is a single trial; the review (t08-canon-015) supplies the replicated-evidence tag. BOUNDARY: the abstract does not say who delivered the peer sessions or how many teacher hours were needed; a gen ed teacher should expect to need support from a specialist to set up peer training.",
+    "verified": true
+  },
+  {
+    "id": "t08-canon-017",
+    "canon_index": 40,
+    "team": "t08",
+    "title": "Self-Regulation Interventions for Children with Attention Deficit/Hyperactivity Disorder, Robert Reid, Alexandra L. Trout & Michalla Schartz, Exceptional Children 71(4), 361-377, Summer 2005",
+    "url": "https://eric.ed.gov/?id=EJ697216",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "This meta-analysis reviewed research on four self-regulation interventions for children with ADHD: self-monitoring, self-monitoring plus reinforcement, self-management, and self-reinforcement (abstract).",
+      "Combined effect sizes for the four treatments were 'greater than 1.0 for on-task behavior, inappropriate behavior, and academic accuracy and productivity', which the authors read as showing self-regulation interventions are effective for children with ADHD (abstract).",
+      "The authors frame self-regulation as one method within a multimodal approach to ADHD that also includes medication, behavior modification, school accommodations, and ancillary services (abstract)."
+    ],
+    "notes": "ERIC record EJ697216 opened (title, authors, journal, issue and abstract); I could not find a DOI for this article, so none is listed. The ERIC page number field reads 361 while other databases give 361-377. Only the abstract was read. POPULATION: children with ADHD (not autistic students and not co-occurring autism plus ADHD in the abstract); school-age; settings and number of studies not seen. DESIGN: meta-analysis, apparently of single-case and small-sample studies. BOUNDARY: effect sizes above 1.0 are likely from single-case or small studies and are not comparable to large-group effects; check the full text before quoting numbers. Two of the four interventions include reinforcement or self-reward, so this is not evidence for reward-free self-management. ANNOTATION: this is the ADHD half of canon target 040; the autism half is t08-canon-018 and t08-canon-019. Route ADHD-specific use to team t04.",
+    "verified": true
+  },
+  {
+    "id": "t08-canon-018",
+    "canon_index": 40,
+    "team": "t08",
+    "title": "Self-Management Interventions on Students With Autism: A Meta-Analysis of Single-Subject Research, Monica E. Carr, Dennis W. Moore & Angelika Anderson, Exceptional Children 81(1), 28-44, 2014",
+    "url": "https://eric.ed.gov/?id=EJ1049287",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The meta-analysis included 23 single-subject studies of self-management for students with autism, rated for quality with What Works Clearinghouse guidelines and analyzed with the percentage of nonoverlapping data (abstract).",
+      "Results were analyzed by age, setting, functional level, and target behavior, and self-management was effective for increasing both social and academic skills 'for students of all ages and levels of ability' (abstract).",
+      "Effects generalized to other settings and untreated behaviors and were maintained over time, and the authors concluded 'Sufficient evidence supports the conclusion that self-management is an evidence-based procedure for students diagnosed with autism spectrum disorders' (abstract)."
+    ],
+    "notes": "Title, authors and DOI (10.1177/0014402914532235) confirmed in Crossref and the ERIC record EJ1049287; only the abstract was read because the SAGE page was not retrievable. POPULATION: students with autism of all functional levels, so not specific to students without ID; ADHD not addressed. DESIGN: meta-analysis of single-subject research; PND is a crude non-overlap statistic. NCAEP 2020 also lists self-management as an evidence-based practice (26 articles in Table 3.1), defined to include self-reinforcement faded over time. MOTIVATION NOTE: self-management shifts monitoring from adult to student, which is autonomy-supportive; NCAEP's definition still includes students rewarding themselves, so fading the reward is a design choice, not a given.",
+    "verified": true
+  },
+  {
+    "id": "t08-canon-019",
+    "canon_index": 40,
+    "team": "t08",
+    "title": "Self-Monitoring Interventions for Students with ASD: A Meta-Analysis of School-Based Research, John L. Davis, Benjamin A. Mason, Heather S. Davis, Rose A. Mason & Stephen A. Crutchfield, Review Journal of Autism and Developmental Disorders 3(3), 196-208, 2016",
+    "url": "https://eric.ed.gov/?id=EJ1421471",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "The meta-analysis identified 16 single-subject studies with 28 unique participants who had ASD, in school settings (abstract).",
+      "It reports strong overall effects (Tau-U about 0.83) across a variety of behavioral targets and school settings (abstract).",
+      "Much of the effect was linked to four key implementation components: selecting a target behavior, defining it, self-assessment, and self-recording (abstract).",
+      "Preliminary evidence suggests that higher levels of student involvement lead to stronger effects (abstract)."
+    ],
+    "notes": "Title, authors and DOI (10.1007/s40489-016-0076-y) confirmed in Crossref and ERIC record EJ1421471 (page opened); only the abstract was read. POPULATION: students with ASD in school settings, small base (28 participants), IQ not stated in the abstract. DESIGN: meta-analysis of single-case research, second source for t08-canon-018. BOUNDARY: 'preliminary' student-involvement result is a moderator comparison across few cases. CLASSROOM TRANSLATION: the four components are cheap to run in gen ed (pick and define one behavior, let the student rate and record it).",
+    "verified": true
+  }
+]

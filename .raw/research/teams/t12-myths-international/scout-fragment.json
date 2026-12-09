@@ -1,0 +1,222 @@
+[
+  {
+    "id": "t12-canon-001",
+    "canon_index": 62,
+    "team": "t12",
+    "title": "Autism spectrum disorder in under 19s: support and management (NICE clinical guideline CG170), National Institute for Health and Care Excellence, published 28 August 2013, last updated 14 June 2021",
+    "url": "https://www.nice.org.uk/guidance/cg170",
+    "source_type": "standards-body",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "confidence": "evidence-based",
+    "claims": [
+      "Recommendation 1.6.4 says not to use secretin, chelation or hyperbaric oxygen therapy to manage autism in any context in children and young people; recs 1.6.1 to 1.6.3 also advise against neurofeedback and auditory integration training for speech and language problems, and against omega-3 fatty acids for sleep problems.",
+      "Recommendation 1.3.2 advises against exclusion diets (such as gluten- or casein-free diets) and against certain drug classes for the core features of autism in children and young people; any medication question belongs with the child's prescriber and family, not the teacher.",
+      "Recommendation 1.3.1 says to consider a social-communication intervention that uses play-based strategies with parents, carers and teachers to increase joint attention, engagement and reciprocal communication, delivered by a trained professional; for school-aged children it suggests considering peer mediation.",
+      "Recommendations 1.4.7 to 1.4.9 say that when no physical, mental health or environmental trigger explains behaviour that challenges, the first-line approach is a psychosocial intervention informed by a functional assessment, with a clearly identified target behaviour, a systematic measure of that behaviour before and after, consistent application at home and at school, and agreement among parents, carers and professionals.",
+      "Recommendation 1.4.1 lists factors that raise the risk of behaviour that challenges, including coexisting ADHD, the school social environment, noise and lighting, changes to routine, and \"the absence of predictability and structure\" (rec 1.4.1)."
+    ],
+    "notes": "National Institute for Health and Care Excellence (NICE), England. CG170 published 28 Aug 2013, last updated 14 Jun 2021 (terminology updated to 'autistic children and young people' and feeding/restricted-diet recs added in 1.7). Page at retrieval says 'Last reviewed: 23 July 2026' with no change to recommendations on adapted trauma-focused treatment, and 'Planned updates' to the psychosocial-intervention recommendations after a July 2024 evidence check. Opened the overview, Recommendations and Update-information chapters (HTML). POPULATION: autistic children and young people from birth to 19th birthday, 'across the full range of intellectual ability' (so includes but is not specific to high-ability autistic students). AGE: 0-19. SETTING: written for NHS health and social care professionals and local multi-agency autism teams, not a classroom guideline; teacher-relevant content is limited to the social-communication, behaviour and coordination recommendations quoted. DESIGN: national clinical practice guideline built on NICE evidence reviews plus committee judgement; not mandatory. BOUNDARY CONDITIONS: UK health-system framing; 'behaviour that challenges' and functional-assessment language is clinical and sits in tension with the neurodiversity-affirming stance of Autism CRC (t12-canon-004). The ADHD recommendations live in NG87 (t12-canon-003). No claim here is a diagnosis or medication recommendation; decisions go to clinicians and families. VERIFIER 2026-12-08 (fresh-context t12 verifier): Re-opened the CG170 overview, Recommendations and Update-information pages (HTTP 200). Confirmed recs 1.3.1, 1.3.2, 1.4.1, 1.4.7 to 1.4.9, 1.6.1 to 1.6.4 word for word, \"Published 28 August 2013\", \"Last updated 14 June 2021\", \"Last reviewed 23 July 2026\" and the planned psychosocial-intervention update. Verdict: verified, no changes.",
+    "verified": true,
+    "refresh_due": "2027-03-08"
+  },
+  {
+    "id": "t12-canon-002",
+    "canon_index": 62,
+    "team": "t12",
+    "title": "Autism spectrum disorder in under 19s: recognition, referral and diagnosis (NICE clinical guideline CG128), National Institute for Health and Care Excellence, published 28 September 2011, last updated 20 December 2017",
+    "url": "https://www.nice.org.uk/guidance/cg128",
+    "source_type": "standards-body",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "confidence": "evidence-based",
+    "claims": [
+      "Recommendation 1.2.5 tells professionals to be aware that autism may be under-recognised in girls, leading to underdiagnosis, and that autism may be missed in children and young people who are verbally able.",
+      "Recommendation 1.2.5 also notes that when older children first present, signs may previously have been masked by the child's coping mechanisms or a supportive environment.",
+      "Recommendation 1.2.7 says not to rule out autism because of good eye contact, smiling and showing affection to family members, reported pretend play or normal language milestones, or because difficulties appear to resolve after a needs-based intervention such as a supportive structured learning environment.",
+      "When the autism team has too little information to decide on assessment, it should, with parental (and, if appropriate, the child's) consent, seek information from schools (rec 1.4.5); if reported signs and clinic observations differ it should consider further autism-specific observation in other settings such as school or nursery (rec 1.5.9); and it should make the resulting profile available to education professionals, for example through a school visit, so it can contribute to the child's individual education plan (rec 1.8.7)."
+    ],
+    "notes": "NICE, England. CG128 published 28 Sep 2011, last updated 20 Dec 2017; page at retrieval says last reviewed 14 Jun 2021 with no new evidence affecting recommendations. Opened the overview and Recommendations chapters (HTML). POPULATION: children and young people from birth to 19 referred for possible autism. SETTING: NHS diagnostic pathway; this is a clinician guideline, so teachers should use it to understand what a diagnostic team looks for and what it asks of schools, not to screen. DESIGN: clinical guideline. BOUNDARY CONDITIONS: UK pathway; the recognition features in the appendix are for clinicians. These recommendations back the myth-registry rows 'girls can't be autistic' and 'good eye contact means not autistic'. Page footer notes the guideline was previously titled 'autism diagnosis in children and young people'. No diagnostic advice is given here. VERIFIER 2026-12-08 (fresh-context t12 verifier): FIXED claim 4: the original said the team should \"observe in different settings such as school\" as a routine step; rec 1.5.9 makes that conditional on discrepancies between reported signs and clinic findings, and school information-gathering is rec 1.4.5. Confirmed recs 1.2.5 (also says autism \"may be missed in children or young people who are verbally able\" and in those with a learning (intellectual) disability) and 1.2.7 word for word, and the dates (published 28 Sep 2011, last updated 20 Dec 2017, last reviewed 14 Jun 2021).",
+    "verified": true,
+    "refresh_due": "2027-03-08"
+  },
+  {
+    "id": "t12-canon-003",
+    "canon_index": 62,
+    "team": "t12",
+    "title": "Attention deficit hyperactivity disorder: diagnosis and management (NICE guideline NG87), National Institute for Health and Care Excellence, published 14 March 2018, last updated 24 November 2026",
+    "url": "https://www.nice.org.uk/guidance/ng87",
+    "source_type": "standards-body",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "confidence": "evidence-based",
+    "claims": [
+      "Recommendation 1.2.3 says universal screening for ADHD should not be undertaken in nursery, primary and secondary schools.",
+      "Recommendation 1.4.12 says that when ADHD is diagnosed, when symptoms change, and at school transitions, the clinician should (with consent) contact the school to explain how symptoms are likely to affect school life and to advise on reasonable adjustments and environmental modifications.",
+      "The guideline's 'Terms used' section defines environmental modifications as changes to minimise the impact of ADHD, with examples including changed seating, changes to lighting and noise, reducing distractions, shorter periods of focus with movement breaks (including 'I need a break' cards), reinforcing verbal requests with written instructions and, for children, appropriate use of teaching assistants.",
+      "Recommendation 1.6.2 says \"Do not advise elimination of artificial colouring and additives from the diet as a generally applicable treatment for children and young people with ADHD\", and rec 1.6.4 says \"Do not advise or offer dietary fatty acid supplementation for treating ADHD in children and young people\".",
+      "Recommendation 1.4.11 says to explain to parents that a recommendation of parent-training \"does not imply bad parenting\"."
+    ],
+    "notes": "NICE, England. NG87 published 14 Mar 2018; page at retrieval shows 'Last updated 24 November 2026' (clarified that dose-titration rec 1.7.26 covers adults and added detail on who can record information) and earlier minor changes (Jan 2023 recognised ADHD as a neurodevelopmental disorder; Sep 2019 ECG wording). Opened Overview, Recommendations and Update-information chapters (HTML). POPULATION: children (including under-5s), young people and adults with ADHD; autism co-occurrence is addressed only through cross-reference to the autism guidelines. SETTING: written for healthcare professionals; school-facing content is the liaison rec 1.4.12, the definition of environmental modifications, and the training of teachers in ADHD characteristics and basic behavioural management (rec 1.1.3). DESIGN: national guideline built on NICE evidence reviews plus committee judgement; not mandatory. BOUNDARY CONDITIONS: UK health-system framing. Reported here as what the guideline says, not as medication advice; the guideline also sequences medication after environmental modifications have been implemented and reviewed (rec 1.5.13) but treatment decisions belong to clinicians and families. ALSO: rec 1.2.2 says to be aware that ADHD is thought to be under-recognised in girls and women (flagged by t03; verified in the guideline text), which supports the 'girls' rows of the myth registry. TENSION: Sonuga-Barke et al. 2013 (t12-x-08) found a blinded-rater effect for artificial food colour exclusion in selected children, which NICE did not turn into a general recommendation; present diet as contested, not settled. VERIFIER 2026-12-08 (fresh-context t12 verifier): Re-opened the NG87 overview, Recommendations and Update-information pages (HTTP 200). Confirmed recs 1.1.3, 1.2.2, 1.2.3, 1.4.11, 1.4.12, 1.5.13, 1.6.2 to 1.6.4 and the \"Terms used\" definition of environmental modifications; update history (Nov 2026 dose-titration clarification, Jan 2023 neurodevelopmental wording, Sep 2019 ECG) matches. Verdict: verified, no changes.",
+    "verified": true,
+    "refresh_due": "2027-03-08"
+  },
+  {
+    "id": "t12-canon-004",
+    "canon_index": 63,
+    "team": "t12",
+    "title": "National guideline for supporting the learning, participation, and wellbeing of autistic children and their families in Australia, Trembath D, Varcin K, Waddington H, Sulek R, Pillar S, Allen G, Annear K, Eapen V, Feary J, Goodall E, Pilbeam T, Rose F, Sadka N, Silove N, Whitehouse A, Autism CRC (Brisbane), December 2022",
+    "url": "https://www.autismcrc.com.au/best-practice/sites/default/files/resources/Supporting_Autistic_Children_Guideline.pdf",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "confidence": "practitioner",
+    "claims": [
+      "The guideline covers non-pharmacological supports for autistic children aged 12 or younger delivered by practitioners in clinical or community settings; supports specifically designed for delivery in medical, early childhood, primary or secondary education settings, and outcomes related to co-occurring conditions such as ADHD, are out of scope (Introduction, Scope, Table 1).",
+      "Recommendation 14 says supports should be neurodiversity-affirming without seeking to 'cure' autism, and Recommendation 21 says goals should be neurodiversity-affirming.",
+      "Good Practice Points 27.6 and 27.7 say supports should not force children to interact in neurotypical ways (such as teaching neurotypical 'social skills' where this impinges on freedom of identity and expression), warn that this can lead to 'masking' with consequences for wellbeing, and note that goals like making eye contact may be read as seeking to reduce or 'cure' autism.",
+      "Good Practice Points 28.2 and 29.2 say supports should not attempt to modify sensory seeking or avoiding that serves a functional purpose, and should not attempt to reduce or eliminate a child's passionate interests.",
+      "Recommendation 11 says each child has the right to say no to supports and that their assent should be sought and respected, whether they communicate with words or in other ways."
+    ],
+    "notes": "Autism CRC (Australia), Dec 2022, ISBN 978-1-922365-46-0; co-chairs Prof Andrew Whitehouse and A/Prof David Trembath; 15-member development group including autistic adults. Recommendations approved by the NHMRC CEO on 6 Dec 2022 under s14A of the NHMRC Act, approval valid five years (to Dec 2027). Opened and read the full PDF (text extracted with pdftotext) and the Autism CRC guideline landing page. DESIGN: 84 'Consensus-Based Recommendations' with Good Practice Points, produced with GRADE and an Evidence-to-Decision framework from a scoping review of guidelines, a systematic review of experiences, an umbrella review of 48 systematic reviews, community consultation and a two-round Delphi practitioner survey; the guideline itself says its recommendations are consensus-based because the questions concerned aspects of professional practice rather than PICO questions about named interventions. POPULATION: autistic children 0-12 across the spectrum, not limited to high-ability or gen-ed settings. BOUNDARY CONDITIONS: explicitly NOT written for teachers or classrooms and does not cover ADHD, so any classroom use is a transfer check; the guideline says it does not prohibit teachers from adopting the recommendations, but they were not developed or consulted for education settings. It does not rank named interventions. The neurodiversity-affirming stance (no 'cure' goals, no suppression of passionate interests or functional sensory behaviours) is a values position that sits in tension with compliance-oriented behavioural goals in some clinical guidelines (see NICE CG170 behaviour recs, t12-canon-001). VERIFIER 2026-12-08 (fresh-context t12 verifier): FIXED url: the original /access/ path redirects to this /best-practice/ path (HTTP 200 after redirect), so the final URL is now recorded. Downloaded the PDF (6.7 MB) and re-extracted the text: confirmed the Table 1 scope (children aged 12 or younger; delivery \"Specifically designed for delivery in medical, early childhood, primary, and secondary education settings\" out of scope; co-occurring conditions such as ADHD out of scope), Recs 11, 14 and 21, GPP 27.6, 27.7, 28.2 and 29.2, \"84 Consensus-Based Recommendations\", the umbrella review of 48 systematic reviews, the Delphi survey, ISBN 978-1-922365-46-0, the 15 listed authors, and the NHMRC approval statement (6 December 2022, valid five years; NHMRC considers the recommendations meet its standard for clinical practice guidelines, which does not change the guideline's own description of its recommendations as consensus-based).",
+    "verified": true,
+    "refresh_due": "2027-03-08"
+  },
+  {
+    "id": "t12-canon-005",
+    "canon_index": 71,
+    "team": "t12",
+    "title": "Neuromyths in education: Prevalence and predictors of misconceptions among teachers, Dekker S, Lee NC, Howard-Jones P, Jolles J, Frontiers in Psychology 3:429, 2012",
+    "url": "https://doi.org/10.3389/fpsyg.2012.00429",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "In a survey of 242 primary and secondary teachers who were interested in the neuroscience of learning (137 in Dorset, UK; 105 near Amsterdam, Netherlands), teachers on average believed 49% of the neuromyth statements and answered about 70% of general brain-knowledge items correctly (Abstract; Results).",
+      "The 'learning styles' myth (individuals learn better when information matches their preferred style) was endorsed incorrectly by 93% of UK and 96% of Dutch teachers; the hemispheric-dominance myth by 91% and 86%; and the claim that short coordination exercises integrate left and right hemisphere function by 88% and 82% (Table 1, 'Incorrect' column).",
+      "The statement 'Children are less attentive after consuming sugary drinks and/or snacks' was one of the 15 neuromyth items; 57% of UK and 55% of Dutch teachers answered it incorrectly, that is, they believed it (Table 1).",
+      "More general brain knowledge predicted more neuromyth belief, and the authors conclude that greater general knowledge about the brain does not appear to protect teachers from believing neuromyths (Abstract).",
+      "In Table 2, 82% of UK teachers and 8% of Dutch teachers said they had encountered Brain Gym in their school, and 98% and 64% had encountered learning styles."
+    ],
+    "notes": "Dekker, Lee, Howard-Jones & Jolles, Frontiers in Psychology, 18 Oct 2012, doi:10.3389/fpsyg.2012.00429. Opened full text on frontiersin.org. DESIGN: cross-sectional online survey with 32 statements (15 neuromyths, 17 general brain facts) and answer options correct/incorrect/do not know. POPULATION: 242 mainstream primary (44%) and secondary (50%) teachers plus 6% other (including trainee teachers, special-education teachers, teaching assistants); mean age 43; self-selected for interest in neuroscience, so the authors caution that teachers in general may hold more myths. SETTING: UK and Netherlands only, 2012; no US sample, no autism or ADHD content, and no special-education sample. BOUNDARY CONDITIONS: it measures belief, not classroom harm; the sugar item is classified as a neuromyth by the survey's authors and the debunking evidence is Wolraich 1995 (t12-canon-006). Confidence 'practitioner' because it is a single survey; replications are in t12-x-16 (Macdonald 2017, US). VERIFIER 2026-12-08 (fresh-context t12 verifier): Opened the Frontiers full text and the PMC copy (for Table 2). Confirmed n = 242 (137 Dorset, 105 Netherlands), 44% primary, 50% secondary, 6% other, mean age 43, 49% neuromyth belief, about 70% general knowledge, Table 1 values (learning styles 93/96, hemispheric dominance 91/86, coordination exercises 88/82, sugar 57/55) and Table 2 (Brain Gym 82/8, learning styles 98/64). Verdict: verified, no changes.",
+    "verified": true
+  },
+  {
+    "id": "t12-canon-006",
+    "canon_index": 71,
+    "team": "t12",
+    "title": "The effect of sugar on behavior or cognition in children: A meta-analysis, Wolraich ML, Wilson DB, White JW, JAMA 274(20):1617-1621, 1995",
+    "url": "https://doi.org/10.1001/jama.1995.03530200053037",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "folklore",
+    "claims": [
+      "A meta-analysis of 16 reports (23 within-subject studies) that gave children a known quantity of sugar versus a blinded placebo (artificial sweetener) found that the 95% confidence interval for all 14 mean effect sizes included 0, with means ranging from -0.14 (direct observation) to +0.30 (academic tests) (Abstract, Data Synthesis).",
+      "The authors conclude that \"sugar does not affect the behavior or cognitive performance of children\" (Abstract, Conclusion), so 'sugar makes kids hyper or inattentive' is folklore as a general claim.",
+      "They suggest that \"The strong belief of parents may be due to expectancy and common association\" (Abstract, Conclusion).",
+      "They add that \"a small effect of sugar or effects on subsets of children cannot be ruled out\" (Abstract, Conclusion), so the finding is about average effects in short blinded challenge studies."
+    ],
+    "notes": "Wolraich, Wilson & White, JAMA 1995;274(20):1617-21 (Nov 22-29 1995), PMID 7474248, doi:10.1001/jama.1995.03530200053037. CONFIDENCE NOTE: 'folklore' is the status of the MYTH (sugar causes hyperactivity or inattention); this meta-analysis is the debunking source and is itself strong evidence. I read the full abstract through the NCBI PubMed record (efetch); the JAMA page (DOI redirects to jamanetwork.com) blocks automated access, so I did not see the full text. DESIGN: meta-analysis of double-blind placebo-controlled within-subject studies from MEDLINE and PsycINFO plus authors' files. POPULATION: children (search terms included attention deficit disorder, but I did not see a breakdown by ADHD status); AGE band and setting per abstract not stated beyond 'children'. BOUNDARY CONDITIONS: acute dietary challenges, 1995 literature, not about long-term diet quality or about food dyes. Second sources: Faraone et al. 2021 consensus statement item 45 (t12-x-11), which cites a 2020 meta-analysis of seven studies (over 25,000 participants) finding no association between sugar consumption and ADHD in youth; Dekker 2012 shows teachers still believe it (t12-canon-005). VERIFIER 2026-12-08 (fresh-context t12 verifier): Re-read the PubMed record (PMID 7474248): authors Wolraich ML, Wilson DB, White JW, JAMA 274(20):1617-21, all quoted sentences and numbers match the abstract. doi.org resolves to the JAMA page, which returns HTTP 403 to scripted access; Crossref confirms the DOI, volume, page and 22 Nov 1995 date (Crossref lists only the first author). Abstract-only support, as the notes already say. Verdict: verified, no changes.",
+    "verified": true
+  },
+  {
+    "id": "t12-canon-007",
+    "canon_index": 71,
+    "team": "t12",
+    "title": "Learning styles: Concepts and evidence, Pashler H, McDaniel M, Rohrer D, Bjork R, Psychological Science in the Public Interest 9(3):105-119, 2008",
+    "url": "https://doi.org/10.1111/j.1539-6053.2009.01038.x",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "folklore",
+    "claims": [
+      "The authors say that credible validation of learning-styles-based instruction needs an experiment in which students are grouped by learning style, randomly assigned to different instructional methods, given the same test, and shown to have a crossover interaction in which the best method differs by style (Abstract).",
+      "They report that \"we found virtually no evidence for the interaction pattern\" needed to validate learning-styles instruction, and that several adequately designed studies \"flatly contradict the popular meshing hypothesis\" (Abstract).",
+      "They conclude there is \"no adequate evidence base to justify incorporating learning-styles assessments into general educational practice\" and that limited resources are better spent on practices with strong evidence (Abstract).",
+      "They accept that children and adults will express preferences about how information is presented and differ in specific aptitudes; the finding concerns matching instruction to a diagnosed style, not whether preferences exist (Abstract)."
+    ],
+    "notes": "Pashler, McDaniel, Rohrer & Bjork, Psychological Science in the Public Interest 9(3):105-119, Dec 2008 (issue label 2009 on the DOI), PMID 26162104. Second source for the learning-styles item in Dekker 2012 (t12-canon-005). CONFIDENCE NOTE: 'folklore' is the status of the MYTH (matching teaching to a student's learning style improves learning); this review is the debunking source. I read the full abstract via the NCBI PubMed record; the SAGE page blocks automated access, so no full-text read. DESIGN: narrative evidence review commissioned by APS, not a quantitative meta-analysis (Macdonald et al. 2017 loosely call it a meta-analysis; it is a review). POPULATION: general education research from kindergarten to graduate school; nothing specific to autism, ADHD or twice-exceptional students. BOUNDARY CONDITIONS: the authors say many possible versions of learning styles have simply not been tested, and that further properly designed research may be warranted; the conclusion is about the absence of evidence for the meshing hypothesis, and the correct teacher message is to use multiple modalities because content calls for it and not to sort or label students by style. VERIFIER 2026-12-08 (fresh-context t12 verifier): Re-read the PubMed record (PMID 26162104) and Crossref (issued Dec 2008, vol 9 iss 3, pp 105-119; Crossref shortens the title to \"Learning Styles\", PubMed gives \"Learning Styles: Concepts and Evidence\"). All quotes match the abstract word for word. SAGE page returns HTTP 403 to scripts. Macdonald 2017 (t12-x-16) does call this paper a \"meta-analysis\", which the notes correctly flag as loose. Verdict: verified, no changes.",
+    "verified": true
+  },
+  {
+    "id": "t12-canon-008",
+    "canon_index": 72,
+    "team": "t12",
+    "title": "Facilitated Communication [Position Statement], American Speech-Language-Hearing Association (ASHA) Ad Hoc Committee on Facilitated Communication and the Rapid Prompting Method, 2018 (last reviewed April 2026)",
+    "url": "https://www.asha.org/policy/ps2018-00352/",
+    "source_type": "standards-body",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "confidence": "folklore",
+    "claims": [
+      "ASHA's official position is that facilitated communication (FC) \"is a discredited technique that should not be used\" (Position Statement paragraph).",
+      "ASHA says decades of controlled evaluations across several countries show that messages produced with FC are authored by the facilitator and not by the person with a disability, and that information obtained through FC should not be considered the communication of that person (Position Statement; Systematic Reviews of FC).",
+      "ASHA lists harms, including that FC does not provide access to communication, costs time and money, gives families false hope, may delay access to effective augmentative and alternative communication (AAC) and other interventions, and has been associated with false allegations of sexual abuse and other maltreatment (Background; Rationale).",
+      "ASHA says speech-language pathologists have a responsibility to inform and warn clients, family members, caregivers, teachers and administrators who use or consider FC about these findings, and to inform them of empirically supported communication treatments (Recommendations).",
+      "The statement does not apply to independent typing without facilitator influence (Rationale)."
+    ],
+    "notes": "ASHA position statement doi:10.1044/policy.PS2018-00352, developed by the Ad Hoc Committee on FC and RPM (chair Meher Banajee; members Hemsley, Lang, Schlosser, Shane, Paul), board approval August 2018; it updates and strengthens ASHA's 1995 FC statement; page at retrieval says 'Last reviewed April 2026'. CONFIDENCE NOTE: 'folklore' is the status of the MYTH (FC lets nonspeaking people communicate independently); this statement is the debunking source. Opened the full HTML statement and reference list. NOTE ON THE CANON TARGET: the target text names 'Facilitated Communication and Discredited Autism Interventions'; ASHA actually published two separate 2018 statements (FC, this entry; RPM, t12-canon-009) and I did not find a single combined document. DESIGN: professional-association position statement drawing on systematic reviews (Schlosser et al. 2014, t12-canon-010; Hemsley et al. 2018 update, which ASHA cites as submitted manuscript and which I did not locate). POPULATION: people with severe communication disabilities including autism, across ages; not specific to high-ability autistic students. BOUNDARY CONDITIONS: US speech-language-pathology practice; the harms evidence includes case reports. Teachers should treat any FC request as a matter for the IEP team and the school SLP (see t12-canon-011). VERIFIER 2026-12-08 (fresh-context t12 verifier): Opened the full ASHA page: confirmed the quoted position sentence, \"numerous controlled and objective evaluations\" (Rationale), the harms list including \"false hope\" and false allegations of sexual abuse, the independent-typing exclusion, \"Last reviewed April 2026\" and doi:10.1044/policy.PS2018-00352. The August 2018 board approval is stated on ASHA's FAQ page (t12-canon-011), not on this page. Verdict: verified, no changes.",
+    "verified": true,
+    "refresh_due": "2027-03-08"
+  },
+  {
+    "id": "t12-canon-009",
+    "canon_index": 72,
+    "team": "t12",
+    "title": "Rapid Prompting Method [Position Statement], American Speech-Language-Hearing Association (ASHA) Ad Hoc Committee on Facilitated Communication and the Rapid Prompting Method, 2018",
+    "url": "https://www.asha.org/policy/ps2018-00351/",
+    "source_type": "standards-body",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "confidence": "folklore",
+    "claims": [
+      "ASHA's position is that use of the Rapid Prompting Method (RPM) \"is not recommended because of prompt dependency and the lack of scientific validity\", and that information obtained through RPM should not be assumed to be the communication of the person with a disability (Position Statement paragraph).",
+      "ASHA summarises a systematic review (Schlosser et al. 2017a, 2017b, 2018) finding no experimental studies of sufficient rigor linking communication or education gains to RPM, no studies testing authorship of RPM messages, and no experimental studies of its effectiveness (Systematic Review of RPM).",
+      "ASHA says RPM \"bears considerable similarity to Facilitated Communication\" because both are facilitator-dependent, although in RPM the instructor usually holds the letter board and gives repeated verbal, auditory, visual or tactile prompts rather than physically guiding the hand (Rationale).",
+      "ASHA says there is \"emerging scientific evidence that messages produced using RPM reflect the communication of the instructor and not of the person with disability\" (Recommendations).",
+      "ASHA says the study often cited as support for RPM (Chen et al. 2012) was a descriptive, retrospective, correlational study that did not test authorship and whose authors deferred whether the messages are genuine (Systematic Review of RPM)."
+    ],
+    "notes": "ASHA position statement doi:10.1044/policy.PS2018-00351, same ad hoc committee and August 2018 board approval as the FC statement. CONFIDENCE NOTE: 'folklore' is the status of the MYTH (RPM unlocks hidden literacy and independent communication in nonspeaking autistic people); ASHA is the debunking source. Opened the full HTML statement. The page text I retrieved did not show a 'last reviewed' line (the FC page shows April 2026). DESIGN: position statement; the underlying review (Schlosser et al. 2019, Review Journal of Autism and Developmental Disorders 6:403-412) I confirmed only through Crossref metadata and did not open, so it is not in the ledger. POPULATION: people with autism and other disabilities who do not use reliable speech; not about high-ability verbal autistic students, who can type independently. ASHA states the position does not pertain to independent typing without instructor influence. BOUNDARY CONDITIONS: ASHA notes RPM is promoted for 'most any student' and that anecdotes of both benefit and harm exist but are not evidence of authorship. ASHA says the position is supported by speech-language bodies in Ireland, Canada and Australia. VERIFIER 2026-12-08 (fresh-context t12 verifier): Opened the full ASHA page: confirmed all five quotes and paraphrases (Position Statement paragraph, Systematic Review of RPM, Comparison of RPM With FC, Chen et al. 2012 discussion, \"most any student\"). The page carries a footnote that the statement was amended on 8/31/2018 because an \"in press\" article cited in the previous version was withdrawn by its authors, with the position unchanged. The August 2018 board approval is stated on the ASHA FAQ page (t12-canon-011). Verdict: verified, no changes.",
+    "verified": true,
+    "refresh_due": "2027-03-08"
+  },
+  {
+    "id": "t12-canon-010",
+    "canon_index": 72,
+    "team": "t12",
+    "title": "Facilitated communication and authorship: A systematic review, Schlosser RW, Balandin S, Hemsley B, Iacono T, Probst P, von Tetzchner S, Augmentative and Alternative Communication 30(4):359-368, 2014",
+    "url": "https://doi.org/10.3109/07434618.2014.971490",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "folklore",
+    "claims": [
+      "This systematic review by an International Society for Augmentative and Alternative Communication ad hoc committee examined only studies with quantitative experimental data on who authors FC messages and concluded there is \"unequivocal evidence for facilitator control\" (Abstract).",
+      "It states that messages generated through FC are authored by the facilitators rather than by the individuals with disabilities, and \"Hence, FC is a technique that has no validity\" (Abstract).",
+      "The authors say the validity of FC \"stands or falls on the question of who is authoring the typed messages\", which is why authorship tests, not testimonials, are the relevant evidence (Abstract)."
+    ],
+    "notes": "Schlosser et al., AAC 2014 Dec;30(4):359-68, PMID 25384895, doi:10.3109/07434618.2014.971490. Second source for the FC claims in ASHA 2018 (t12-canon-008), which cites it as one of two recent systematic reviews. CONFIDENCE NOTE: 'folklore' is the status of the MYTH (FC messages are authored by the disabled person); this review is the debunking source. I read the abstract through the NCBI PubMed record; the Taylor & Francis page was not opened, so I did not see the full text or the study-level tables. DESIGN: systematic review with a multi-faceted search (databases, ancestry searches, contacting authors); evidence sorted into quantitative experimental, quantitative descriptive, qualitative descriptive and anecdotal categories and only the experimental studies analysed for authorship. POPULATION: people with disabilities and communication impairments who were taught FC, including autism; not specific to high-ability autistic students. BOUNDARY CONDITIONS: speaks to authorship validity of facilitator-supported typing, not to independent typing or to well-designed AAC. VERIFIER 2026-12-08 (fresh-context t12 verifier): Re-read the PubMed record (PMID 25384895) and Crossref: six authors, AAC 30(4):359-368, 2014, and the three quotes match the abstract word for word. The Taylor & Francis page returns HTTP 403 to scripts. Verdict: verified, no changes.",
+    "verified": true
+  },
+  {
+    "id": "t12-canon-011",
+    "canon_index": 72,
+    "team": "t12",
+    "title": "FAQs: Practice Implications for ASHA's Position Statements on Facilitated Communication (FC) and the Rapid Prompting Method (RPM), American Speech-Language-Hearing Association, 2018 onward",
+    "url": "https://www.asha.org/slp/fc-and-rpm-faqs/",
+    "source_type": "standards-body",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "confidence": "practitioner",
+    "claims": [
+      "ASHA says school-based speech-language pathologists must implement an IEP as written and may not change a student's IEP without an IEP team meeting; if FC or RPM appears in an IEP, the SLP should bring evidence, the position statements, potential for harm and opportunity costs to the IEP team (FAQ: What should an SLP do if FC or RPM is already included on a student's IEP?).",
+      "ASHA contrasts AAC, whose goal is independent access to communication systems, with FC and RPM, which are characterised by prompt dependence; any prompting in AAC should aim at fading toward independent communication (FAQs on AAC and prompting).",
+      "ASHA says students, parents, teachers and administrators may not understand the opportunity costs of FC or RPM (lost time, money, energy and chances to practise independent communication), and lists what SLPs should share when asked to use them (FAQ on informing others)."
+    ],
+    "notes": "ASHA committee FAQ developed by the same Ad Hoc Committee (Aug 2017 to Aug 2018) to help clinicians apply the FC and RPM statements. Opened the full HTML page. Written for speech-language pathologists, not teachers; it is included so teachers know the process when FC or RPM shows up on an IEP. POPULATION: students with severe communication disabilities; not about high-ability verbal autistic students. BOUNDARY CONDITIONS: the page also quotes ADA Title II 'primary consideration' language and IDEA/FAPE duties; those are legal matters I have not assessed and they should be checked by the law team (t10) before any teacher-facing use. No legal advice is given here. Procedural detail applies to US public schools. US regulatory anchors for the 'implement the IEP as written' point were supplied by t10 (34 CFR 300.17(d) FAPE 'provided in conformity with' an IEP; 300.323(c)(2) services made available 'in accordance with the child's IEP'; 300.324(a)(4) and (a)(6) on changes and amendments); I confirmed the text of 300.17(d), 300.323(c)(2) and 300.324(a)(6) through the eCFR API (the eCFR website blocks scripted fetches). This is a description of the regulation text, not legal advice, and t10 owns its interpretation. VERIFIER 2026-12-08 (fresh-context t12 verifier): Opened the full ASHA FAQ page (HTTP 200): confirmed the IEP answer (\"School-based SLPs must implement the IEP as written and may not change a student's IEP without an IEP team meeting\"), the AAC versus prompt-dependence contrast, the prompt-fading guidance, the opportunity-costs paragraph, the committee dates (1 Aug 2017 to 31 Aug 2018) and the sentence that the Board approved the FC and RPM statements in August 2018. Re-checked 34 CFR 300.17(d), 300.323(c)(2), 300.324(a)(4) and (a)(6) through the eCFR API (title 34, issue date 2026-11-16): the text matches the notes. This is a description of regulation text, not legal advice. Verdict: verified, no changes.",
+    "verified": true,
+    "refresh_due": "2027-03-08"
+  }
+]

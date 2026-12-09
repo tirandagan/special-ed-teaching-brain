@@ -1,0 +1,40 @@
+---
+generated_by: "brainstein"
+type: "canon"
+title: "135. A systematic evaluation of token economies as a classroom management tool for st"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/canon"
+  - "confidence/contested"
+confidence: "contested"
+related:
+  - "[[A systematic evaluation of token economies as a classroom management tool for st]]"
+source_urls:
+  - "https://doi.org/10.1016/j.jsp.2011.05.001"
+---
+
+# 135. A systematic evaluation of token economies as a classroom management tool for st
+
+Ledger: 135 | source: A systematic evaluation of token economies as a classroom management tool for st | confidence: contested | fold: [[A systematic evaluation of token economies as a classroom management tool for st]] | status: captured.
+
+## What It Says
+
+- This two-part systematic review applied What Works Clearinghouse single-subject standards to token-economy studies and also pooled results with four different effect-size types (abstract).
+- It concluded that "the extant research on token economies does not provide sufficient evidence to be deemed best-practice based on the WWC criteria" (abstract, final sentence).
+- The authors systematically examined methodological strengths and weaknesses across the studies (abstract). The abstract's conclusion concerns whether the evidence meets WWC best-practice criteria; it does not report that token economies were ineffective.
+- Paraphrase: a two-part systematic review evaluated token economies for increasing appropriate classroom behavior of students with behavioral difficulties, first against What Works Clearinghouse single-case design standards and then with meta-analytic techniques across four types of effect size.
+- "the extant research on token economies does not provide sufficient evidence to be deemed best-practice based on the WWC criteria" (abstract)
+
+## Source
+
+Source: [A systematic evaluation of token economies as a classroom management tool for st](https://doi.org/10.1016/j.jsp.2011.05.001); type primary; retrieved 2026-12-08.
+
+## Brain Hooks
+
+- Folded concept: [[A systematic evaluation of token economies as a classroom management tool for st]]
+- Source ledger: `references/source-ledger.json`
+- Verification path: [[Claim Verification Flow]]

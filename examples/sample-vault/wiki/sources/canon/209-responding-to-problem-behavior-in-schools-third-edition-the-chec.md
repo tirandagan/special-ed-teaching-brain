@@ -1,0 +1,39 @@
+---
+generated_by: "brainstein"
+type: "canon"
+title: "209. Responding to Problem Behavior in Schools, Third Edition The Check-In, Check-Out"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/canon"
+  - "confidence/practitioner"
+confidence: "practitioner"
+related:
+  - "[[Responding to Problem Behavior in Schools, Third Edition The Check-In, Check-Out]]"
+source_urls:
+  - "https://www.guilford.com/books/Responding-to-Problem-Behavior-in-Schools/Hawken-Crone-Bundock-Horner/9781462539512"
+---
+
+# 209. Responding to Problem Behavior in Schools, Third Edition The Check-In, Check-Out
+
+Ledger: 209 | source: Responding to Problem Behavior in Schools, Third Edition The Check-In, Check-Out | confidence: practitioner | fold: [[Responding to Problem Behavior in Schools, Third Edition The Check-In, Check-Out]] | status: captured.
+
+## What It Says
+
+- The publisher describes Check-In, Check-Out (CICO) as "the most widely implemented Tier 2 behavior intervention."
+- "CICO is designed for the approximately 10–15% of students who fail to meet schoolwide behavioral expectations but who do not require intensive, individualized supports."
+- Paraphrase: the third edition adds chapters on CICO in alternative education settings and for students with internalizing behavior problems, plus uses for attendance, academic and organizational skills, and recess behavior, and advice on layering other targeted interventions.
+- Paraphrase: the companion website offers reproducible tools, sample daily progress reports, and an Excel database for managing daily data.
+
+## Source
+
+Source: [Responding to Problem Behavior in Schools, Third Edition The Check-In, Check-Out](https://www.guilford.com/books/Responding-to-Problem-Behavior-in-Schools/Hawken-Crone-Bundock-Horner/9781462539512); type primary; retrieved 2026-12-08.
+
+## Brain Hooks
+
+- Folded concept: [[Responding to Problem Behavior in Schools, Third Edition The Check-In, Check-Out]]
+- Source ledger: `references/source-ledger.json`
+- Verification path: [[Claim Verification Flow]]

@@ -1,0 +1,337 @@
+[
+  {
+    "id": "t06-x-01",
+    "team": "t06",
+    "title": "Community-Delivered Collaborative and Proactive Solutions and Parent Management Training for Oppositional Youth: A Randomized Trial, Murrihy et al. (incl. Greene & Ollendick), Behavior Therapy 54(2), 400-417, 2023",
+    "url": "https://doi.org/10.1016/j.beth.2022.10.005",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "One hundred sixty youth aged 7-14 diagnosed with oppositional defiant disorder were randomized to Collaborative and Proactive Solutions (n = 81) or Parent Management Training (n = 79) for up to 16 weekly sessions at a community clinic in Australia.",
+      "Abstract: \"Both treatments demonstrated similar outcomes, with 45-50% of youth in the nonclinical range after treatment, and 67% considered much improved. No differences were found between groups, and group equivalency was shown on the independent clinician and parent-rated measures.\"",
+      "Gains were maintained at the 6-month follow-up.",
+      "A companion paper from the same trial (Murrihy et al., Behavior Therapy 57(3), 2026, PubMed PMID 42097793) found CPS highly acceptable to parents, with parent management training holding a small but statistically significant advantage in satisfaction and adherence."
+    ],
+    "notes": "Randomized equivalence trial (abstract read via PubMed PMID 36858768; full text not opened). Setting and population limit what it shows: parent-involved therapy for children with a diagnosed oppositional defiant disorder, delivered in a clinic by therapists, not teachers in a classroom; ethnicity representative of the Australian population; co-authors include the model's developer (Greene) and Ollendick, so the study is not fully independent of the developer. It supports 'CPS is about as effective as parent management training for ODD in a clinic' and says nothing about school discipline, autistic students, or students with ADHD. Equivalence also means CPS did not beat the comparison.",
+    "verified": true
+  },
+  {
+    "id": "t06-x-02",
+    "team": "t06",
+    "title": "Evaluating Collaborative & Proactive Solutions Across Settings: Mini Meta-Analysis of Behavioral Outcomes and Relational Implications, Norman, Fortune, Hehir & Sachsenmaier, Child & Family Behavior Therapy 48(4), 682-706, 2026",
+    "url": "https://doi.org/10.1080/07317107.2026.2681594",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A systematic review and mini meta-analysis of 12 studies evaluating CPS in youth aged 0-18 used random-effects models.",
+      "Abstract: CPS showed outcomes equivalent to comparator interventions (for example Parent Management Training) at post-treatment (g = -0.04) and at follow-up (g = 0.04), alongside large within-group improvements (g = 0.98-1.03).",
+      "Abstract: \"Despite risks of bias typical in psychosocial trials, findings support CPS as an evidence-based, skill-building alternative warranting further large-scale evaluation.\""
+    ],
+    "notes": "Systematic review and mini meta-analysis described in its own abstract (abstract read through OpenAlex and matched to the quoted text; Crossref confirms Child & Family Behavior Therapy 48(4), 682-706, online 2026-06-03). The publisher page returned HTTP 403 to scripted fetch, so I did not see the setting breakdown, how many of the 12 studies took place in schools, or the risk-of-bias details. Large within-group gains are pre-post changes and cannot be credited to CPS alone; equivalence to a comparator is the stronger inference. Tagged evidence-based on design (a meta-analysis that includes comparator trials), but the authors themselves say the findings warrant \"further large-scale evaluation.\" Population: children and adolescents with oppositional or externalizing behavior; the abstract does not mention autism or ADHD.",
+    "verified": true
+  },
+  {
+    "id": "t06-x-03",
+    "team": "t06",
+    "title": "Evaluation of the Collaborative and Proactive Solutions Model in an Alternative Educational Setting, Bostrom, Karlberg, Schell & Klang, Education Sciences 14(3), 245, 2024",
+    "url": "https://www.mdpi.com/2227-7102/14/3/245",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "A single-subject experimental design with two boys (aged 8 and 10) in a Swedish alternative educational placement (a special teaching group of eight students in years one to five) tested CPS problem-solving conversations run by a teacher assistant.",
+      "Abstract: \"The results revealed no significant effects of the CPS intervention on students' off-task behaviour.\"",
+      "One of the two boys (aged 8, second year) had an ADHD diagnosis; the other (aged 10, fourth year) had been evaluated at a psychiatric outpatient clinic and described as showing cognitive and social functioning consistent with neurodevelopmental disorders, but no diagnosis could be established; neither is described as autistic. The students and teacher assistant rated CPS acceptable, but the teacher assistant's feasibility ratings were lower.",
+      "The authors report that the agreed-upon solutions for the boy with ADHD were not implemented with integrity, and say implementation fidelity may have contributed to the null result."
+    ],
+    "notes": "Very small study (planned for four students; only two were recruited because the participating teacher took sick leave), run as an AB design so no functional relation can be shown. Verifier 2026-12-08: abstract confirmed through Crossref/OpenAlex; curl got HTTP 403 from mdpi.com (the standard fetch tool did load the MDPI page), so the details above were checked in the open-access full text held in Uppsala University's DiVA repository (diva2:1859955), where the teacher assistant is described as responsible for the problem-solving conversations, the two agreed solutions for the first boy were not implemented with integrity (\"none of the two solutions for Bill were implemented with integrity\"), and the second boy's intervention ended early because of staff shortages, with no solution discussed for his unsolved problem. The first author is a certified CPS provider who led the training and supervision, so the study is not fully independent of the model, although the developer is not an author. It is a school-setting CPS test with an ADHD participant that found no effect, but a null result from two children with incomplete implementation is weak evidence in either direction. Not a general education setting: it is a restricted alternative placement in Sweden. Autism not studied. Use to show that the school evidence for CPS is thin, not that CPS fails.",
+    "verified": true
+  },
+  {
+    "id": "t06-x-04",
+    "team": "t06",
+    "title": "Lagging skills contribute to challenging behaviors in children with autism spectrum disorder without intellectual disability, Maddox et al., Autism 22(8), 898-906, 2018",
+    "url": "https://doi.org/10.1177/1362361317712651",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Parents of 182 autistic youth aged 6-15 without intellectual disability completed measures of challenging behavior, executive function, language, emotion regulation, and social skills.",
+      "Abstract: \"The Collaborative and Proactive Solutions lagging skills explained significant variance in participants' challenging behaviors.\" Emotion-regulation (Depression scale) and executive-function (Inhibit and Sameness scales) measures emerged as significant predictors.",
+      "The authors suggest that treatment for challenging behaviors in this group may consider targeting the mismatch between environmental demands and a child's lagging skills."
+    ],
+    "notes": "Cross-sectional, parent-report regression study (abstract read via PubMed PMID 28844152; full text not opened). It tests the idea behind CPS (skills lag, not will) in the exact population this brain targets, autistic children without intellectual disability, but it is a correlation, not a test of CPS as an intervention; the author list (Maddox, Kenworthy, Schultz, Yerys and colleagues) does not include Greene, so this is independent of the model's developer. Does not cover ADHD. Not a basis for claiming CPS works for autistic students.",
+    "verified": true
+  },
+  {
+    "id": "t06-x-05",
+    "team": "t06",
+    "title": "K-12 Education: Discipline Disparities for Black Students, Boys, and Students with Disabilities (GAO-18-258), U.S. Government Accountability Office, March 2018",
+    "url": "https://www.gao.gov/products/gao-18-258",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "evidence-based",
+    "claims": [
+      "Using Department of Education Civil Rights Data Collection figures for school year 2013-14, GAO found that Black students, boys, and students with disabilities were disproportionately disciplined (for example by suspension and expulsion).",
+      "Students with disabilities served under IDEA were about 12 percent of all public school students but \"nearly 25 percent or more\" of students referred to law enforcement, arrested for a school-related incident, or suspended from school (about 13 percentage points above their enrollment share for out-of-school suspensions) (p. 16).",
+      "The disparities persisted regardless of the level of school poverty and the type of disciplinary action (highlights page).",
+      "GAO cautions: \"Disparities in student discipline such as those presented in this figure may support a finding of discrimination, but taken alone, do not establish whether unlawful discrimination has occurred.\" (p. 16, note to Figure 5)"
+    ],
+    "notes": "Federal watchdog analysis of national civil rights data; read the GAO landing page and the full report PDF text (page numbers are the report's own). Data are from 2013-14 and cover IDEA-served students only (students served only under Section 504 are excluded because the CRDC did not report them by race at the time); newer figures are in t06-x-06. Descriptive, not causal: it shows who is disciplined, not why. Not specific to autism or ADHD. The report also notes that all five districts GAO visited were using alternatives to removal such as programs that promote positive behavioral expectations.",
+    "verified": true
+  },
+  {
+    "id": "t06-x-06",
+    "team": "t06",
+    "title": "2023-24 Civil Rights Data Collection: A First Look, U.S. Department of Education Office for Civil Rights, September 2026",
+    "url": "https://web.archive.org/web/20261206063914/https://www.ed.gov/media/document/2023-24-first-look-civil-rights-data-collection-september-30-2026-114593.pdf",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "evidence-based",
+    "claims": [
+      "Students with disabilities served under IDEA were 15% of K-12 enrollment but 27% of students who received one or more out-of-school suspensions, 24% of those with one or more in-school suspensions, and 23% of those expelled (pp. 14-15).",
+      "On restraint and seclusion (p. 9), IDEA-served students made up 73% of students physically restrained, 68% of students secluded, and 23% of students mechanically restrained.",
+      "About 129,700 K-12 students were physically restrained, mechanically restrained, and/or placed in seclusion in 2023-24: about 84,300 physically restrained, 13,100 mechanically restrained, and 32,300 secluded (p. 9)."
+    ],
+    "notes": "Latest national federal data I could find (data released August 2026, first-look report September 2026). I could not open ed.gov directly (HTTP 403 to automated fetches), so I read the full text from the Internet Archive capture dated 2026-12-06 of the ed.gov PDF; the original path is https://www.ed.gov/media/document/2023-24-first-look-civil-rights-data-collection-september-30-2026-114593.pdf. These are district self-reports and GAO has documented serious data-quality problems with the restraint and seclusion counts (t06-x-07), so treat counts as approximate and likely undercounts. The report gives no autism- or ADHD-specific breakdown and does not distinguish state law differences. It is descriptive: it shows disproportion, not cause.",
+    "verified": true
+  },
+  {
+    "id": "t06-x-07",
+    "team": "t06",
+    "title": "K-12 Education: Education Needs to Address Significant Quality Issues with its Restraint and Seclusion Data (GAO-20-345), U.S. Government Accountability Office, April 2020",
+    "url": "https://www.gao.gov/products/gao-20-345",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "evidence-based",
+    "claims": [
+      "GAO found Education's quality-control processes for restraint and seclusion data in the Civil Rights Data Collection were \"largely ineffective or do not exist,\" based on school year 2015-16 data (highlights page).",
+      "Seventy percent of school districts nationwide reported zero incidents of restraint or seclusion in 2015-16; the one business rule meant to check zero-reporting applied to only 30 of more than 17,000 districts (those with over 100,000 students), while OCR's own review found erroneous zeros in districts of all sizes.",
+      "GAO's introduction says \"the true nationwide extent of these practices cannot be determined because the data do not reflect all incidents of restraint and seclusion\" and that students with disabilities are disproportionately affected (p. 1).",
+      "Officials in the nine districts GAO visited lacked a common understanding of the data collection's definitions of restraint and seclusion; a report section heading says all nine used data to reduce incidents of restraint and seclusion."
+    ],
+    "notes": "Federal audit; I read the GAO landing page and the full report text (via an Internet Archive capture of the GAO PDF dated 2024-12-04, because gao.gov blocks automated downloads). The landing page lists all six recommendations as closed, implemented; I did not verify how much data quality has improved since 2015-16 and the 2023-24 collection (t06-x-06) postdates this report. The earlier companion product GAO-19-551R (June 2019) reached the same data-accuracy conclusion; I saw it only cited inside this report. This entry supports a caution about numbers, not a claim about how common restraint is. Not specific to autism or ADHD.",
+    "verified": true
+  },
+  {
+    "id": "t06-x-08",
+    "team": "t06",
+    "title": "H.R. 6617, Keeping All Students Safe Act (119th Congress, introduced December 11, 2025), U.S. House of Representatives (GovInfo introduced text)",
+    "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr6617ih/pdf/BILLS-119hr6617ih.pdf",
+    "source_type": "official",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-01-07",
+    "confidence": "practitioner",
+    "claims": [
+      "The bill, introduced December 11, 2025 (Beyer for himself and others, including Hamadeh of Arizona and Scott of Virginia), was referred to the House Committees on Education and Workforce and Armed Services; the title says it would \"prohibit and prevent seclusion, mechanical restraint, chemical restraint, and dangerous restraints that restrict breathing, and to prevent and reduce the use of physical restraint in schools.\"",
+      "Section 101(a) would provide that no student shall be subjected to unlawful seclusion or restraint while attending any program that receives federal financial assistance; Section 101(b) defines unlawful seclusion or restraint to include seclusion, mechanical restraint, chemical restraint, physical restraint or escort that is life threatening or restricts breathing or blood flow to the brain (including prone and supine restraint), physical restraint contraindicated by a documented health or disability plan, and physical restraint that does not comply with subsection (e)(1); a time out is excluded from the definition.",
+      "The introduced text would also create a private right of action (Sec. 101(c)), require state plans and annual reporting (Title II), and authorize $40,000,000 for each of fiscal years 2026 through 2030 (Sec. 307)."
+    ],
+    "notes": "A bill is a proposal, not law: the introduced text shows what Congress is considering, not what binds a teacher today. I confirmed from the GovInfo introduced text only that it was referred to committee; I did not verify any later action through Congress.gov (blocked), so current status after December 2025 is unverified. The 2012 Education Department document remains guidance (t06-canon-013), and I did not find a general federal statute regulating school restraint and seclusion in the sources I opened; state laws vary widely and sources I saw disagree on several states, so do not treat any state's rules as universal. Tagged practitioner only because no other tag fits a legislative text. Not a behavior strategy and not legal advice. Prior versions were introduced in earlier Congresses; I did not open those. Verifier 2026-12-08: the GovInfo introduced text was opened; the sponsors, committee referrals, Sec. 101(a)-(c), Title II (State plan \"each year thereafter\" and reporting), and Sec. 307 ($40,000,000 for each of fiscal years 2026 through 2030) were confirmed. Congress.gov returned a Cloudflare 403, so later status remains unverified.",
+    "verified": true
+  },
+  {
+    "id": "t06-x-09",
+    "team": "t06",
+    "title": "Function-Based Intervention in Inclusive School Settings: A Meta-Analysis, Walker, Chung & Bonnet, Journal of Positive Behavior Interventions 20(4), 203-216, 2018",
+    "url": "https://doi.org/10.1177/1098300717718350",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A meta-analysis of 27 single-case studies in which students with disabilities received function-based intervention (FBI) in inclusive school settings found that FBI improved behavior in a variety of inclusive settings.",
+      "Abstract: \"Interventions delivered after a teacher-administered functional behavior assessment and within the context of a whole group instructional arrangement resulted in significant reductions in challenging behavior and improvements in appropriate behavior, respectively.\"",
+      "The review also summarized participant characteristics, intervention characteristics, and study quality, and discussed limitations."
+    ],
+    "notes": "Meta-analysis of single-case research (abstract read via Crossref; full text not opened, so I do not know how many participants were autistic or had ADHD or what the quality ratings were). Setting is the right one for this brain (inclusive/general education classrooms) but population is students with disabilities broadly, and single-case effect sizes are not comparable to randomized-trial effects. 'Teacher-administered FBA' is a finding about the studies, not a recommendation that teachers work alone; see t06-canon-017 for team-based FBA.",
+    "verified": true
+  },
+  {
+    "id": "t06-x-10",
+    "team": "t06",
+    "title": "Good Behavior Game: Effects on Disruptive Behaviors of Students with and Without Special Educational Needs in Inclusive Setting, Gulboy, Denizli-Gulboy & Rakap, Behavioral Sciences 15(2), 177, 2025",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11851981/",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "An ABAB reversal study with six students in grades 5-8 in an inclusive school in Turkey: three students with special educational needs (including one 12-year-old with autism spectrum disorder) and three without, all showing disruptive behavior during independent work in science classes.",
+      "Abstract: \"The results indicate that the GBG is highly effective in reducing disruptive behaviors, with similar levels of improvement observed in both groups.\" For the autistic student, the baseline-to-intervention Tau-U was 1 but the withdrawal-to-reimplementation contrast showed a weak effect (0.62).",
+      "No participant was diagnosed with ADHD, and the authors state in the Introduction that \"few studies have examined the effectiveness of the GBG in reducing disruptive behaviors among students with neurodevelopmental disorders such as attention deficit hyperactivity disorder and autism spectrum disorder (ASD).\""
+    ],
+    "notes": "Open-access study, read in full through the Europe PMC copy of PMC11851981 (pmc.ncbi.nlm.nih.gov showed a reCAPTCHA check to scripted fetch). Six students, one school, one cultural context, 1-minute momentary time-sampling intervals, social validity mostly self-report (authors' limitations). The three students with special educational needs were a 12-year-old in fifth grade with autism, an 11-year-old in sixth grade with a specific learning disability, and a 14-year-old in eighth grade with an intellectual disability; so only one participant is autistic and none has ADHD, and the study is a proof of concept, not evidence about either group. The game gave prizes to the winning team(s) (extra break time, snacks, or extra quiz points; both teams were rewarded if they met the criteria), so its fit with intrinsic-motivation goals is untested here. The text in the article contains an apparent typographical error in one Tau-U value; I rely only on the figures confirmed above (Tau-U 1 baseline-to-intervention and 0.62 withdrawal-to-reimplementation for the autistic student).",
+    "verified": true
+  },
+  {
+    "id": "t06-x-11",
+    "team": "t06",
+    "title": "An evaluation of and preference for variations of the Good Behavior Game with students with autism, Vargo & Brown, Behavioral Interventions 35(4), 560-570, 2020",
+    "url": "https://doi.org/10.1002/bin.1740",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Six male high school students diagnosed with autism took part in a multielement design embedded in a reversal design that compared the traditional Good Behavior Game with two technology-enhanced versions (ClassDojo and ClassBadges).",
+      "Abstract: \"all three GBG variations were similarly effective in decreasing disruptive behaviors.\"",
+      "In a follow-up preference assessment every student showed repeated preference for one version of the game."
+    ],
+    "notes": "Abstract read via Crossref and OpenAlex (publisher page returned HTTP 403; full text not opened). Special education classrooms, high school age (outside K-8), six males, so it says little about high-ability autistic students in general education or about girls. The finding that the game format did not matter but each student had a preferred format is a student-choice signal, worth noting for owner question 4 but not tested for motivation effects. No ADHD participants.",
+    "verified": true
+  },
+  {
+    "id": "t06-x-12",
+    "team": "t06",
+    "title": "Effects of check-in/check-out on the behavior of students with autism spectrum disorder who have extensive support needs, Carpenter, Lo, Walker, Masud & Tapp, Psychology in the Schools 60(9), 3504-3519, 2023",
+    "url": "https://doi.org/10.1002/pits.22934",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "A multiple-baseline-across-participants study of traditional and adapted check-in/check-out with four elementary students with autism who have extensive support needs.",
+      "Abstract: \"However, the literature on the efficacy of CICO does not include students with ASD who have ESN.\"",
+      "Abstract: \"Results of this multiple baseline across participants design study were inconclusive regarding challenging behavior and adherence to school-wide expectations across participants.\"",
+      "Social validity data from all participants indicated the intervention was feasible and an overall positive experience."
+    ],
+    "notes": "Abstract read via Crossref (full text not opened). Population is mismatched to this brain: autistic students with extensive support needs, not lower support needs, and a four-student study with inconclusive effects. I found no CICO or Behavior Education Program study of students with ADHD or of high-ability autistic students; the only broader signal is Paananen et al. 2025 (t06-canon-116), where behavioral diagnosis did not moderate outcomes but autism and ADHD were not reported separately. Treat the CICO evidence for autistic and ADHD students as a gap, not a finding.",
+    "verified": true
+  },
+  {
+    "id": "t06-v-01",
+    "team": "t06",
+    "title": "Effects of teachers' praise-to-reprimand ratios on elementary students' on-task behaviour, Caldarella, Larsen, Williams, Downs, Wills & Wehby, Educational Psychology 40(10), 1306-1322, 2020",
+    "url": "https://doi.org/10.1080/01443410.2020.1711872",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Abstract: \"Although many educators are familiar with a suggested 3:1 or 4:1 praise-to-reprimand ratio (PRR), relatively little research has been conducted on this subject.\"",
+      "Abstract: \"Although no PRR threshold (e.g. 3:1, 4:1) was found where behaviour dramatically improved, a positive linear relationship was evident, showing that the higher the teachers' PRR, the higher the students' on-task behaviour percentage.\"",
+      "Paraphrase: the data came from three years of a multi-site efficacy trial in three US states (19 elementary schools, 151 classrooms), so a ratio such as the PBIS guide's 5:1 (t06-canon-106) is a rule of thumb, not a validated cutoff; more praise was associated with more on-task behavior across the range studied."
+    ],
+    "notes": "Added by the t06 verifier from a t05 board post and checked directly: abstract read through OpenAlex (Crossref has no abstract; the Taylor & Francis page was not opened), bibliographic details confirmed in Crossref. Because only the abstract was seen, grade levels, outcome measures, and whether students with disabilities were analysed are unknown. Population: general elementary classrooms in three US states; not autism- or ADHD-specific. Design: regression analysis of data collected during a multi-site efficacy trial, so correlational. A praise-to-reprimand ratio is not identical to the PBIS guide's praise-to-correction ratio (the guide defines corrections as brief, private, instructional). Tagged practitioner as a single non-experimental study. Companion: t06-v-02.",
+    "verified": true
+  },
+  {
+    "id": "t06-v-02",
+    "team": "t06",
+    "title": "Teacher Praise-to-Reprimand Ratios: Behavioral Response of Students at Risk for EBD Compared with Typically Developing Peers, Caldarella, Larsen, Williams, Wills & Wehby, Education and Treatment of Children 42(4), 447-468, 2019",
+    "url": "https://doi.org/10.1353/etc.2019.0021",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Abstract: \"Commonly 3:1 or 4:1 is recommended as a desirable PRR, but students with EBD may need higher ratios to improve their classroom behavior.\"",
+      "Abstract: \"In our study of 540 students and 149 teachers, we found that as teacher PRR increased the engagement of at-risk students increased, though engagement for typically developing peers did not.\"",
+      "Abstract: \"A PRR of approximately 9:1 was needed for students at risk for EBD to approximate the engagement levels of their typically developing peers. No effect of PRR on disruption rates was found for either student category.\""
+    ],
+    "notes": "Added by the t06 verifier from a t05 board post and checked directly: abstract read through OpenAlex (Crossref has no abstract; Project MUSE not opened); bibliographic details confirmed in Crossref. Students were identified as at risk for emotional and behavioral disorders, not as autistic or having ADHD, and the abstract does not give grade levels or setting beyond classrooms. Single observational study, tagged practitioner. It sits beside the PBIS guide's statement that the ratio should rise for students with social-emotional-behavioral risk (e.g., 9:1, t06-canon-106) but does not test that guide.",
+    "verified": true
+  },
+  {
+    "id": "t06-v-03",
+    "team": "t06",
+    "title": "Diagnosis and treatment of children and adolescents with autism and ADHD, Hatch, Kadlaskar & Miller, Psychology in the Schools 60(2), 295-311, 2023 (online 2022-10-07)",
+    "url": "https://doi.org/10.1002/pits.22808",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Section 3.4.2 (School-based behavioral interventions): \"To our knowledge, no study has specifically evaluated the effectiveness of behavioral interventions on school functioning for children with co-occurring ADHD and ASD.\" The authors say clinicians \"must rely on extrapolating from evidence for children with each individual diagnosis.\"",
+      "Paraphrase (Section 3.4.2): most school-based behavioral research for ADHD concerns classroom contingency management for elementary students, with consistent positive effects on behavior and academic functioning reported for elementary- and middle-school-age children; the authors know of no published trials of classroom contingency management for high school students with ADHD.",
+      "Section 3.4.1 (Home-based behavioral management): the review says some elements of behavioral parent training, for example time-out, \"may reduce disruptive behavior for those with ADHD but reinforce disruptive behavior for those with autism\" (citing Tarver et al., 2019). This is about parent-delivered training at home, not classroom time-out."
+    ],
+    "notes": "Added by the t06 verifier from a t09 board post and checked directly: abstract confirmed in Crossref, and the full text was read through the open-access PMC copy (PMC10092654) via Europe PMC; the Wiley page was not opened. Narrative clinical review (not a systematic review), so tagged practitioner. The t09 post is accurate on both points but the time-out statement sits in the home-based parent-training section and cites one study; do not present it as a finding about classroom discipline. Population: children and adolescents with autism, ADHD, or both, mostly clinic and home research; the review names no age-specific or high-ability autistic subgroup. Useful for the owner's co-occurring-students question: it supports the statement that classroom behavior strategies for students with both conditions are extrapolated, not tested.",
+    "verified": true
+  },
+  {
+    "id": "t06-v-04",
+    "team": "t06",
+    "title": "A Systematic Review of Precorrection in PK-12 Settings, Ennis, Royer, Lane & Griffith, Education and Treatment of Children 40(4), 465-495, 2017",
+    "url": "https://doi.org/10.1353/etc.2017.0021",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "Abstract: \"Precorrection is a proactive strategy designed to prevent problem behavior from occurring by identifying contexts likely to occasion problem behavior and facilitating the occurrence of appropriate behavior.\"",
+      "Abstract: the authors applied the Council for Exceptional Children (CEC) quality standards to 10 single-case design articles set in PK-12 traditional school settings; five met an 80% weighted criterion and \"contained over 20 participants with positive effects\" based on CEC standards.",
+      "Abstract: based on those five articles, \"we concluded precorrection to be an evidence-based practice\" using a weighted coding criterion."
+    ],
+    "notes": "Added by the t06 verifier from a t07 board post and checked directly: abstract read through OpenAlex (Crossref has no abstract; Project MUSE not opened), bibliographic details confirmed in Crossref. The evidence-based conclusion rests on five small single-case studies with a little over 20 participants, so it is a thin base and single-case effects are not comparable with randomized-trial effects. The abstract does not state ages, disabilities, or which of the PK-12 settings were general education, so it is not specific to autistic or ADHD students. Tagged evidence-based because it is a systematic review against a named standard, per the brief. A proactive, antecedent-based support that fits the Tier 1 and FBA notes (t06-canon-014, t06-canon-017).",
+    "verified": true
+  },
+  {
+    "id": "t06-v-05",
+    "team": "t06",
+    "title": "Evidence-Based Practices for Children, Youth, and Young Adults with Autism, Steinbrenner, Hume, Odom, Morin, Nowell, Tomaszewski, Szendrey, McIntyre, Yücesoy-Özkan & Savage, National Clearinghouse on Autism Evidence and Practice (NCAEP), UNC Frank Porter Graham Child Development Institute, 2020",
+    "url": "https://ncaep.fpg.unc.edu/wp-content/uploads/EBP-Report-2020.pdf",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "Report p. 43 on punishment: \"Although it may technically be classified as an emerging practice, its appropriateness is sometimes questioned, and its use should be limited or at least carefully monitored.\" The report adds that punishment has four supportive single-case design studies but that its use falls under the ethical guidelines of state regulatory agencies and professional codes of ethics.",
+      "Table 3.2 (PDF p. 31) lists Punishment, defined as a \"Consequence that is applied to a behavior that has the effect of reducing the future occurrence of that behavior (e.g. verbal reprimand, response cost),\" among focused practices with some evidence that did not meet the criteria for an evidence-based practice, with the exclusion reason \"Insufficient evidence.\"",
+      "Paraphrase (Table 3.1, PDF p. 28): the review of 972 articles (1990-2017, participants from birth to 22 years) identified 28 evidence-based practices, including Reinforcement (R) and Differential Reinforcement of Alternative, Incompatible, or Other Behavior (DR)."
+    ],
+    "notes": "Added by the t06 verifier from a t01 board post and checked directly in the full 2020 PDF (page numbers are PDF pages; the quoted sentence is on printed p. 43). The t01 post says punishment is among practices with insufficient evidence; the report's own wording is more careful: punishment has four supportive studies and is treated as an emerging practice whose use should be limited or monitored, so do not read it as proof of harm. \"Punishment\" here includes reprimands and response cost, not restraint or seclusion, which are not covered. Population: autistic participants aged 0-22 at all ability levels (diagnosis of ASD required), not specifically students without intellectual disability; the board post from t01 adds that few studies were delivered by general education teachers (not checked by me). Clearinghouse content can change.",
+    "verified": true
+  },
+  {
+    "id": "t06-v-06",
+    "team": "t06",
+    "title": "Strategies for Setting Data-Driven Behavioral Individualized Education Program Goals, Marx & Miller, National Center on Intensive Intervention at the American Institutes for Research, February 2020",
+    "url": "https://intensiveintervention.org/sites/default/files/Behavior_IEP_Guide-508.pdf",
+    "source_type": "authority",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Printed p. 5: \"Unless there is an ethical reason to begin immediate intervention, we should collect at least five data points to establish baseline performance.\"",
+      "Printed p. 4 (\"Important Reminders!\"): \"IEP goals should focus on the replacement behaviors.\" The guide's example goal is that a student \"will increase the frequency of raising her hand in class,\" and its nonexample is a goal to decrease loud outbursts.",
+      "Printed p. 5: \"The goal should be measured using an objective, valid, and reliable measure (e.g., DBR, systematic direct observation) rather than a more subjective measure (e.g., teacher anecdotal notes).\"",
+      "Printed p. 3: when a student shows several behaviors of concern, teams should prioritize which to address \"(e.g., high intensity, increased frequency, dangerous, or self-injurious),\" and \"Replacement behaviors address the same function as a student's behavior of concern but in a more socially acceptable way.\""
+    ],
+    "notes": "Added by the t06 verifier from t11 and t02 board posts and checked directly in the full PDF (printed page numbers are PDF page minus 3). A practice guide from a federally funded center, not a study, so tagged practitioner. Population: students with disabilities who have IEP behavior goals, K-12; the guide never mentions autism, ADHD, stimming, or eye contact (searched), so it does not tell a team to protect harmless traits: the replacement-behavior wording (\"more socially acceptable\") and its allowance for goals \"commensurate with typical peers' performance\" should be read with the neurodiversity-affirming check that t02 suggested (a target should harm the student or others, or block learning, before it becomes a goal). For FBA/BIP data work it is a realistic gen-ed reference: baseline of five or more points, replacement-behavior goals, and direct behavior rating or systematic direct observation. IRIS Measuring Behavior (also relayed by t11) was not opened.",
+    "verified": true
+  },
+  {
+    "id": "t06-v-07",
+    "team": "t06",
+    "title": "How to Improve Behavioral Parent and Teacher Training for Children with ADHD: Integrating Empirical Research on Learning and Motivation into Treatment, van der Oord & Tripp, Clinical Child and Family Psychology Review 23(4), 577-604, 2020",
+    "url": "https://doi.org/10.1007/s10567-020-00327-z",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "contested",
+    "claims": [
+      "Abstract: \"BPT is moderately effective in reducing oppositional behavior and improving parenting practices; however, it does not reduce blinded ratings of ADHD symptoms.\" (BPT is the review's abbreviation for behavioral parent and teacher training.)",
+      "Abstract: the recommendations include \"remediation strategies for proposed deficits in learning not commonly used in BPT programs and cautions regarding the use of punishment.\"",
+      "Table 2 (recommended practices): for mild punishment by response cost the table says it \"improves on-task behavior and performance,\" rates the evidence \"Strong/mixed (11/3),\" says it \"Reduces undesirable behavior in the short-term, long-term effects unclear,\" and advises \"Use cautiously\" and \"Avoid extended use\"; for positive punishment (an aversive consequence) it rates the evidence \"Limited (3)\" and advises \"Avoid use wherever possible.\""
+    ],
+    "notes": "Added by the t06 verifier from a t03 board post and checked directly: abstract and Table 2 read in the open-access full text (PMC7585566 via Europe PMC); bibliographic details from the PMC record. The authors call it a practitioner review that selectively reviews motivation theories of ADHD, much of it from laboratory and clinic studies, so it is neither a systematic review nor a classroom trial; tagged contested because the review itself reports mixed evidence on response cost and an unclear long-term picture. Population: children with ADHD (preschool to school age); not autism. Relevance: the Good Behavior Game and many token systems include response cost (t06-canon-015), and this review is the ADHD-specific caution about it; whether losing an expected reward feels punishing to a child who doubts they can earn it was relayed by t03 but I did not locate a sentence that states it, so it is not claimed here.",
+    "verified": true
+  }
+]

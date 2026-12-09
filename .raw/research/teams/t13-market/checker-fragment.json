@@ -1,0 +1,266 @@
+[
+  {
+    "id": "t13-x-01",
+    "title": "Students With Disabilities, Condition of Education indicator, NCES / IES (page last updated May 2024; data school year 2022-23 and fall 2022)",
+    "url": "https://nces.ed.gov/programs/coe/indicator/cgg/students-with-disabilities",
+    "source_type": "government",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "In school year 2022-23, 7.5 million students ages 3-21 received special education and/or related services under IDEA, equal to 15 percent of all public school students; the count was 6.4 million (13 percent) in 2012-13.",
+      "Among all school-age students served under IDEA, the share who were in regular schools and spent 80 percent or more of the school day in general classes rose from 61 percent (fall 2012) to 67 percent (fall 2022); the 40-to-79-percent share fell from 20 to 16 percent and the under-40-percent share from 14 to 13 percent.",
+      "In fall 2022, 76 percent of students served under specific learning disabilities and 71 percent of those served under other health impairments spent 80 percent or more of the day in general classes, versus 21 percent for intellectual disabilities. The indicator text does not give an autism figure (see t13-x-02).",
+      "In 2022-23, autism accounted for 13 percent and other health impairments for 15 percent of students served under IDEA (specific learning disabilities 32 percent, speech or language impairments 19 percent).",
+      "Among school-age students served under IDEA in 2022-23, 16 percent of those who were male and 7 percent of those who were female were served under the autism category (shares of each sex's IDEA students, not of all boys or girls)."
+    ],
+    "notes": "NCES, Condition of Education, indicator 'Students With Disabilities' (page text 'Last Updated: May 2024'). Federal administrative count data (IDEA Section 618 child count and educational environments), not a sample survey. Population: all IDEA-eligible students ages 3-21, all disability categories, 50 states and DC, with imputations for states lacking data; the time-in-general-class percentages use all school-age students served under IDEA as the base and count only those who attended regular schools (95 percent in fall 2022), so the three bands sum to about 96 percent. IDEA has no ADHD category: students with ADHD who qualify are counted under other health impairment (OHI) or another category (34 CFR 300.8(c)(9)(i) names ADHD within OHI; text verified at https://www.ecfr.gov/current/title-34/section-300.8, t10 owns the law), and students with ADHD served only under Section 504 are not in these counts, so OHI is a rough proxy, not an ADHD count. Each student is counted in one category; a student served for more than one IDEA-defined disability is counted under multiple disabilities. Fetched directly with curl (HTTP 200) and parsed; the page still showed 'Last Updated: May 2024' when re-opened in verification (HTTP 200).",
+    "team": "t13",
+    "retrieved": "2026-12-08",
+    "verified": true
+  },
+  {
+    "id": "t13-x-02",
+    "title": "Digest of Education Statistics 2023, Table 204.60: Percentage distribution of school-age students served under IDEA, Part B, by educational environment and type of disability, selected years fall 1989 through fall 2022, NCES",
+    "url": "https://nces.ed.gov/programs/digest/d23/tables/dt23_204.60.asp",
+    "source_type": "government",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "In fall 2022, 40.6 percent of school-age students served under IDEA for autism spent 80 percent or more of the day inside the general class, 17.2 percent spent 40 to 79 percent, 34.7 percent spent less than 40 percent, and 5.8 percent attended a separate school.",
+      "In fall 2022, 70.7 percent of students served under other health impairment and 76.3 percent of those served under specific learning disability spent 80 percent or more of the day inside the general class, compared with 67.0 percent of all students with disabilities.",
+      "The autism share at 80 percent or more of the day was essentially flat across fall 2020 (40.7), fall 2021 (40.8) and fall 2022 (40.6), while the OHI share rose from 69.3 to 70.0 to 70.7 percent over the same years."
+    ],
+    "notes": "NCES Digest 2023, Table 204.60, source IDEA Section 618 data. Column order confirmed from the table header: less than 40 percent, 40-79 percent, 80 percent or more of the day in the general class; row sums checked. Counts companion: Table 204.65 (https://nces.ed.gov/programs/digest/d23/tables/dt23_204.65.asp, opened) gives fall 2022 school-age counts in thousands: autism 901 total with 366 at 80 percent or more; OHI 1,138 total with 804 at 80 percent or more. Population caveat: the autism row pools autistic students with and without intellectual disability and is by primary IDEA category, so it is NOT a figure for autistic students without intellectual disability; those students are probably placed in general classes more often, but this table does not show that (inference, not data). Iowa 2019-2022 data are imputed (table footnote 4). A Digest 2024 version of this table returned HTTP 404 when tried, so fall 2022 is the latest national percentage by disability I could open; GAO (t13-x-03) has newer counts.",
+    "team": "t13",
+    "retrieved": "2026-12-08",
+    "verified": true
+  },
+  {
+    "id": "t13-x-03",
+    "title": "Special Education: More Students with Disabilities Were Educated in General Education Settings, but State Trends Varied Widely, GAO-26-107814, U.S. Government Accountability Office, July 2026",
+    "url": "https://files.gao.gov/assets/gao-26-107814.pdf",
+    "source_type": "government",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "Nationally, the number of students with disabilities in general education for at least 40 percent of the day rose 25 percent (1.1 million students), from 4.6 million in school year 2012-13 to 5.7 million in 2023-24, while the total number of students with disabilities rose 21 percent; the largest increase came from students in general education at least 80 percent of the day.",
+      "In Table 2, the number of students with autism in general education at least 40 percent of the day rose from 253,750 (5.5 percent of that group) in 2012-13 to 543,868 (9.5 percent) in 2023-24, and other health impairment rose from 652,812 (14 percent) to 1,030,020 (18 percent).",
+      "The share of students with disabilities in general education for much of the day increased in 42 of 50 states and the District of Columbia (no 2023-24 data for New Mexico).",
+      "In 12 districts visited in three states, officials at 10 districts and educators at six of eight schools said staffing was a key factor that influenced students' placement; educators from four schools said they needed more paraeducators to help students with disabilities participate in general education."
+    ],
+    "notes": "GAO report to congressional requesters, analysis of Education's IDEA Section 618 data products for school years 2012-13 and 2023-24 (read from the PDF text; the files.gao.gov HTML version and the PDF both opened; gao.gov product page returned HTTP 403). Population: all IDEA school-age students (about 7 million in 2023-24 per GAO), all categories; 'at least 40 percent' combines the 40-79 and 80-plus bands, so these counts are not the same threshold as NCES's 80 percent figure. Autism and OHI counts are by primary category and 'some students may have multiple disabilities' (GAO table note); Iowa did not report disability type for 2023-24. Staffing and paraeducator statements come from non-generalizable site visits (12 districts, 8 schools, 3 states: Connecticut, Illinois, Washington). The report does not cover general education teacher preparation or training.",
+    "team": "t13",
+    "retrieved": "2026-12-08",
+    "verified": true
+  },
+  {
+    "id": "t13-x-04",
+    "title": "Digest of Education Statistics 2022, Table 209.42: Percentage of public and private school teachers who teach English learner students and students with disabilities and percentage with selected qualifications or coursework, by selected teacher and school characteristics: 2020-21 (National Teacher and Principal Survey), NCES",
+    "url": "https://nces.ed.gov/programs/digest/d22/tables/dt22_209.42.asp",
+    "source_type": "government",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "In 2020-21, 89.8 percent of public school teachers (85.4 percent of elementary teachers) had at least one student with an IEP in their class.",
+      "Among public school teachers with at least one student with an IEP, 72.3 percent (75.6 percent of elementary teachers) had taken any course on how to serve students with special needs before their first year of teaching, and 23.9 percent (27.9 percent of elementary teachers) had a major, minor, or certification in special education.",
+      "Only 14.4 percent of public school teachers (15.8 percent of elementary teachers) had special education as their main teaching assignment."
+    ],
+    "notes": "NCES Digest 2022, Table 209.42, source NCES National Teacher and Principal Survey (NTPS) 2020-21 public school teacher file; 'Public schools, Total' and 'Elementary' rows read from the table (private-school rows differ). Footnote 1: for public school teachers this counts those who reported at least one student with an Individualized Education Program (IEP) because they have a disability or special needs (the column header says 'student with a disability'); students on 504 plans only are presumably not counted (inference from the IEP wording). Footnote 3: 'courses' includes undergraduate and graduate courses, only those taken before the teacher's first year of teaching. 'Any course' is a low bar: the table does not measure hours, content, or whether the course covered autism or ADHD, so it should not be read as preparedness. Elementary is defined by grades taught (prekindergarten through grade 6 and multi-grade with a K-6 majority; footnote 5), so grades 7-8 fall under 'secondary' and the elementary rows do not describe a K-8 band. Data collected 2020-21 (pandemic year). A Digest 2023 version of this table returned HTTP 404 when tried.",
+    "team": "t13",
+    "retrieved": "2026-12-08",
+    "verified": true
+  },
+  {
+    "id": "t13-x-05",
+    "title": "Forward Together: Helping Educators Unlock the Power of Students Who Learn Differently, National Center for Learning Disabilities and Understood, 2019 (survey fielded Jan 25 - Feb 23, 2018)",
+    "url": "https://cdn-assets.understood.org/p0qf7j048i0q/3IP9LHtxv92uIZF3EfI0oU/89f7ab5aeefab3c906acadacc223889f/Forward-Together_NCLD-report.pdf",
+    "source_type": "practitioner",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "In a 2018 national online survey of 1,350 K-12 general education teachers of core subjects, only 17 percent said they felt very well prepared to teach students with mild to moderate learning disabilities (survey definition includes dyslexia, dysgraphia, dyscalculia, ADD, ADHD, processing disorders, and unidentified students with the same struggles); report p. 11.",
+      "Surveyed teachers found students with behavior challenges the most difficult to teach and believed they need to improve their own classroom management (p. 13); focus-group teachers said managing behaviors takes more time and has a greater impact than learning issues, and that they felt prepared to teach three to four students with learning and attention issues at one time but not more (pp. 11-12).",
+      "Only 30 percent felt strongly that when they try their best they can be successful with these students, only 50 percent felt strongly that these students can achieve grade-level standards, and at least one-third reported no professional development on learning and attention issues (pp. 13-14).",
+      "Only 56 percent believed IEPs provide value to students and just 38 percent believed IEPs help them be better teachers; focus groups pointed to the challenge of remembering accommodations for each child (p. 14).",
+      "NCLD's 50-state licensure review concluded that \"virtually all states set a low bar for preparing general educators to teach students with disabilities\" (p. 12); 7 states have specific coursework requirements, 2 have comprehensive standards, 2 require specific clinical experiences, and 1 has standards, coursework, and clinical requirements."
+    ],
+    "notes": "Authors Galiatsos, Kruse, Whittaker (NCLD, Understood); survey designed and run by Lake Research Partners, focus groups in Los Angeles, Columbus, and Johnston County NC. Online survey of 1,350 public school teachers who do not teach special education, lead teacher at least 50 percent of the time, teach core subjects; sample drawn from purchased lists (MDR Education, Lucid), weighted slightly, margin of error +/-2.7 percent. POPULATION BOUNDARY: the report states it did not include students with autism spectrum disorders (footnote 1, p. 10); ADHD is pooled with learning disabilities, so nothing here is autism-specific or ADHD-only. Self-report, advocacy-organization authors, data are about 9 years old by 2026; compare t13-x-06 (2024 data). The report also gives 1-in-3 'laziness' and 1-in-4 'bad parenting' misbeliefs (p. 13); not used as claims because the wording of the survey items was not reviewed.",
+    "team": "t13",
+    "retrieved": "2026-12-08",
+    "verified": true
+  },
+  {
+    "id": "t13-x-06",
+    "title": "The State of Learning Disabilities: Strengthening Educator Confidence to Support Every Learner (NCLD educator survey report; the file name says 'Snapshot'), Rodrigo, Stelitano, Harris, Malone & Wong, National Center for Learning Disabilities with WestEd, 2026 (survey fielded Jan-Dec 2024)",
+    "url": "https://ncld.org/wp-content/uploads/2026/02/SoLD_EducatorSurvey_Snapshot.pdf",
+    "source_type": "practitioner",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "In a 2024 online survey of 1,654 general (75 percent) and special (25 percent) educators of students with learning disabilities (weighted by role, gender, race/ethnicity, and degree to approximate a national sample, but 65.5 percent of respondents were in Florida per the technical report), less than half of general educators (42 percent) felt completely confident adapting instruction for students with learning disabilities; among veterans (10+ years) 41 percent of general educators versus 63 percent of special educators, and among novices (0-3 years, about 3 percent of the sample) 17 percent versus 60 percent (snapshot p. 10).",
+      "Only 44 percent of educators agreed they had sufficient time to use their knowledge and resources to meet the needs of students with learning disabilities and others who struggled academically, while 71 percent agreed they had adequate resources and 65 percent adequate support (p. 12).",
+      "Only 30 percent believed their school leadership had the training and knowledge to meet the academic needs of students with learning disabilities, and 56 percent of general educators said colleagues consistently met students' behavioral needs (pp. 11-12).",
+      "25 percent of general educators (13 percent of special educators) felt unsure or did not talk with special education colleagues when a student's IEP was not being implemented correctly, and less than a quarter of general educators used a co-teaching model (pp. 9, 14).",
+      "One general educator wrote: \"I feel like I’m handed an IEP and am told “good luck!” instead of specific information about how to help this specific student.\" (p. 13)."
+    ],
+    "notes": "NCLD with WestEd, 1,654 general (75 percent) and special (25 percent) educators surveyed online January 8 to December 17, 2024 (technical report: https://ncld.org/wp-content/uploads/2026/03/Final-w-alt-text-Educator-Survey-Technical-Report_2.11.26-1.pdf, opened). Weighted by role, gender, race/ethnicity, and degree 'to approximate a nationally representative sample'. LIMITS FROM THE TECHNICAL REPORT: recruitment by social media and public teacher email lists; 65.54 percent (n=1,084) of respondents were from Florida and the authors dropped geographic weighting because of large design effects; 16.99 percent (n=281) were flagged 'suspicious' but retained; novice educators (0-3 years of licensed teaching) are 3 percent of the sample in the snapshot and 2.50 percent weighted in the technical report (Table 22), so the 17 percent novice figure rests on a very small subsample. POPULATION: students with learning disabilities (dyslexia, dysgraphia, dyscalculia); not autism or ADHD; grades 59 percent elementary, 27 percent middle, 27 percent high (multi-select). Advocacy-organization report; treat as directional, not a national estimate. EdWeek covered it on 2026-08-27.",
+    "team": "t13",
+    "retrieved": "2026-12-08",
+    "verified": true
+  },
+  {
+    "id": "t13-x-07",
+    "title": "Supporting Students with High-Incidence Disabilities in U.S. Schools: National Findings from the American Educator Panels, Stelitano, Perera & Johnston, RAND Corporation RR-2992, June 2019 (survey spring 2018)",
+    "url": "https://www.rand.org/pubs/research_reports/RR2992.html",
+    "source_type": "primary",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "In spring 2018, only 41 percent of general educators (versus 61 percent of special educators) reported sufficient access ('somewhat sufficient' or 'completely sufficient') to training and information such as professional development for serving students with high-incidence disabilities; the report says reports of support diverged the most in training and resources, with general educators approximately 20 percentage points lower.",
+      "Only 40 percent of general educators and 54 percent of special educators said their planning and release time was sufficient; the report says planning and release time were among the supports least often received by both groups.",
+      "48 percent of general educators (about two-thirds of special educators) reported sufficient access to materials and tools, and 56 percent of general educators versus 63 percent of special educators reported sufficient leadership support; special educators reported significantly more sufficient access than general educators in every area examined.",
+      "The most commonly endorsed support among general educators was a school culture of collective responsibility (68 percent)."
+    ],
+    "notes": "RAND American Teacher Panel / American Educator Panels Measurement, Learning, and Improvement survey, spring 2018, online, nationally representative weighted sample of general and special educators (panel of 28,954 teachers, 15,258 completed). 'Sufficient' means 'somewhat sufficient' or 'completely sufficient', a lenient threshold. POPULATION: 'high-incidence disabilities' generally means specific learning disabilities, emotional or behavioral disorders, intellectual disabilities, and sometimes high-functioning autism, speech or language impairments, and ADHD; the abridged survey instrument in Appendix A does not define the term for respondents, so autism and ADHD are not separable. Numbers read from the RAND PDF (https://www.rand.org/content/dam/rand/pubs/research_reports/RR2900/RR2992/RAND_RR2992.pdf, saved by the fetch tool); rand.org returns HTTP 403 to curl but opened through the fetch tool. Data are about 8 years old; a RAND follow-up on spring 2021 secondary teachers (RR-A827-7) is cited by NCLD but was not opened. Report number RR-2992-BMGF (RAND landing page, published Jun 27, 2019; DOI 10.7249/RR2992; funded by the Bill & Melinda Gates Foundation). The sample covers all grade levels; high school teachers reported significantly less sufficient support than elementary and middle school teachers.",
+    "team": "t13",
+    "retrieved": "2026-12-08",
+    "verified": true
+  },
+  {
+    "id": "t13-x-08",
+    "title": "Teaching Students With Learning Differences: Results of a National Survey, Kurtz, Lloyd, Harwin & Guo, EdWeek Research Center (Editorial Projects in Education), July 2022 (survey fielded June 22, 2021 - January 3, 2022)",
+    "url": "https://www.edweek.org/research-center/reports/teaching-students-with-learning-differences-results-of-a-national-survey",
+    "source_type": "market",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Of 1,063 K-12 teachers surveyed, 51 percent rated their pre-service preparation-program training on teaching students with learning differences as sufficient, 42 percent as insufficient, and 7 percent said they received none (Executive Summary p. 3; detail p. 50).",
+      "49 percent of general education teachers versus 76 percent of special education teachers rated their pre-service training as sufficient (p. 51); 62 percent of all teachers rated school or district professional development as sufficient (p. 51).",
+      "Only 53 percent of teachers thought general education teachers have quite a lot or a great deal of knowledge about teaching students with learning differences, versus more than 9 in 10 for special education teachers (Executive Summary, p. 3; detail p. 39).",
+      "54 percent of all teachers, and 56 percent of general education teachers, had never co-taught a class with a special education teacher; 74 percent of teachers in the West had not (Executive Summary p. 4; detail p. 44)."
+    ],
+    "notes": "EdWeek Research Center with support from the Oak Foundation (which underwrites Education Week coverage of learning differences); online survey by email invitation, 1,063 K-12 teachers (478 elementary, 185 middle, 387 high, 13 other grade levels; 101 of the respondents were special education teachers), every state except Delaware, mostly veteran teachers; the report does not describe probability sampling or weighting. DEFINITION: 'students with learning differences' = specific learning disabilities (such as dyslexia) plus other processing challenges 'such as attention deficits', identified or not; autism is not included. PDF read: https://epe.brightspotcdn.com/82/c0/dd6eec394ad48173e26bc6464d7c/learning-differences-survey-report-final-7.28.22.pdf. Tension with t13-x-05: 51 percent 'sufficient' training here versus 17 percent 'very well prepared' there are different questions (training sufficiency versus feeling very well prepared), not a contradiction. Media/market source; use for direction, not for national estimates.",
+    "team": "t13",
+    "retrieved": "2026-12-08",
+    "verified": true
+  },
+  {
+    "id": "t13-x-09",
+    "title": "Teacher Well-Being, Pay, and Intentions to Leave in 2026: Selected Findings from the 2026 State of the American Teacher Survey, Steiner, Levine & Doan, RAND RR-A4404-2, June 8, 2026",
+    "url": "https://www.rand.org/t/RRA4404-2",
+    "source_type": "primary",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "In the 2026 State of the American Teacher survey (829 K-12 public school teachers, late January to late February 2026, weighted to represent U.S. public K-12 teachers), 55 percent of teachers reported frequent job-related stress, down from 62 percent in 2025.",
+      "Managing student behavior was ranked among the top three sources of job-related stress by about half of teachers per the report text (Figure 5); RAND's June 8, 2026 press release gives the figure as 52 percent and calls it the most cited source, and the report ranks low salary second at 33 percent.",
+      "61 percent of teachers with 0-5 years of experience ranked managing student behavior a top stressor versus about 50 percent of more experienced teachers, but the report says the difference was not statistically significant, possibly because of the small sample of early-career teachers.",
+      "18 percent of teachers said they were somewhat or very likely to leave their job at their school by the end of the 2025-26 school year (not necessarily leaving teaching); RAND cautions that intentions are an imperfect predictor of actual attrition."
+    ],
+    "notes": "RAND American Teacher Panel; teacher n=829 (2026), comparison sample of 498 similar working adults from the American Life Panel. PDF read via the fetch tool's saved copy (curl returns HTTP 403 from rand.org); the press release https://www.rand.org/news/press/2026/06/teachers-stress-burnout-continue-to-outpace-those-of.html (opened) gives the 52 percent figure and the January-February 2026 fieldwork window. Population: all K-12 public school teachers, not special-education specific; the item asks teachers to rank their top three stressors, so 52 percent means 'in the top three', not 'the reason for attrition'. Does not isolate autism or ADHD. Verification: the report text says managing student behavior 'was a top source of stress for about half of teachers' (Figure 5 bar values are not in the text layer), so 52 percent rests on the press release read through the fetch tool. The intent item asked how likely teachers were to leave their job at their school by the end of the school year. Funded by the National Education Association and the American Federation of Teachers (copyright NEA); an AEP Data Note, a brief-analysis series.",
+    "team": "t13",
+    "retrieved": "2026-12-08",
+    "verified": true
+  },
+  {
+    "id": "t13-x-10",
+    "title": "What's It Like To Be a Teacher in America Today? (including 'Challenges in the classroom'), Pew Research Center, April 4, 2024 (survey Oct 17 - Nov 14, 2023)",
+    "url": "https://www.pewresearch.org/social-trends/2024/04/04/whats-it-like-to-be-a-teacher-in-america-today/",
+    "source_type": "primary",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "In a fall 2023 online survey of 2,531 U.S. public K-12 teachers, 58 percent said they have to address behavioral issues in their classroom every day, and 8 in 10 said at least a few times a week.",
+      "68 percent each of elementary and middle school teachers said they deal with behavior issues daily, versus 39 percent of high school teachers (sub-page 'Challenges in the classroom': https://www.pewresearch.org/social-trends/2024/04/04/challenges-in-the-classroom/).",
+      "84 percent said there is not enough time during regular work hours for tasks like grading, lesson planning, paperwork and answering work emails; 77 percent said their job is frequently stressful.",
+      "67 percent said teachers themselves do not have enough influence in determining discipline practices at their school."
+    ],
+    "notes": "Pew Research Center, sample drawn from RAND's American Teacher Panel (nationally representative panel recruited through MDR Education), weighted to state and national teacher characteristics. Both pages were fetched directly with curl (HTTP 200) and the numbers matched the page text. Population: all public K-12 teachers; the report does not address special education, IEPs, autism, or ADHD, so it supports the behavior-load and time-pressure context only, not disability-specific preparedness. Data are from fall 2023.",
+    "team": "t13",
+    "retrieved": "2026-12-08",
+    "verified": true
+  },
+  {
+    "id": "t13-x-11",
+    "title": "The Association Between Teaching Students with Disabilities and Teacher Turnover (conference abstract), Gilmour & Wehby, SREE; published as Journal of Educational Psychology 112(5), 2020, DOI 10.1037/edu0000394",
+    "url": "https://sree.memberclicks.net/assets/conferences/2020s/abstract/paper/140_identified.pdf",
+    "source_type": "primary",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Using North Carolina administrative data on 116,827 K-12 classroom teachers (217,285 teacher-by-year records, 2009/10, 2010/11, 2012/13) who taught at least one student with a disability, a higher percentage of students with disabilities in a teacher's classes was associated with higher odds of end-of-year turnover (moving schools or leaving), after controls; a class with 25 percent students with disabilities carried a conditional turnover probability of 0.04.",
+      "The association was completely moderated by special education certification and partially moderated by dual certification; the authors write that special education certification, \"indicating training or commitment to SWDs, changes this association in meaningful ways\" (abstract, Results and Conclusions).",
+      "The strongest associations were for the percentage of students with behavior disorders (BD) or autism; a class with 25 percent BD students was associated with a conditional turnover probability of 0.05.",
+      "The authors write that \"The results here may not generalize to other states, are not causal, and more research is needed to examine the mechanisms underlying these results.\""
+    ],
+    "notes": "I opened the 2020 SREE conference abstract (PDF text extracted); the journal version (J Educ Psychol 112(5), 1042-1060, DOI 10.1037/edu0000394) is named in search results but I could not open the article, so numbers are the conference abstract's and may differ in the published paper. Design: observational multilevel logistic models with teacher and school random effects and a school fixed-effects check; correlational, one state, data 2009-2013, K-12 all grades. Turnover = changing schools or leaving teaching, not stated intent. Population: students identified with disabilities by category (BD, autism among them), not teacher-rated behavior; autism here is not limited to autistic students without intellectual disability. Journal citation confirmed in Crossref during verification (J Educ Psychol 112(5), 1042-1060, published July 2020, authors Allison F. Gilmour and Joseph H. Wehby); the article text was not opened (the doi.org redirect to APA returns HTTP 403 to curl). A secondary Education Next summary cited in the first draft could not be re-verified and is omitted.",
+    "team": "t13",
+    "retrieved": "2026-12-08",
+    "verified": true
+  },
+  {
+    "id": "t13-x-12",
+    "title": "A Systematic Research Review on Teachers' Self-Efficacy in Educating Autistic Students, Petersson-Bloom & Hansson, Autism & Developmental Language Impairments, published online Oct 29, 2025, DOI 10.1177/23969415251392318",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12576102/",
+    "source_type": "primary",
+    "evergreen": true,
+    "confidence": "evidence-based",
+    "claims": [
+      "A PRISMA-guided mixed-methods systematic review (1,602 records identified, 57 studies included; PsycInfo, ERIC, Education Source, Scopus; 2005-2025) found that although many teachers are willing to support autistic students, \"their self-efficacy is often undermined by limited professional development, structural barriers, and insufficient support\" (Abstract, Main Contribution).",
+      "In the 19 of 57 studies that focused on professional development or training, \"All studies indicated an increase or positive change in teachers’ self-efficacy following participation in training sessions or development initiatives\" (Results); the abstract names sustained, practice-oriented professional development and supportive leadership as key facilitators.",
+      "Reported barriers include limited planning time, inadequate staffing, and insufficient access to specialist support (Discussion, citing studies such as Cook & Ogden 2021 and Wittwer et al. 2024); the review summarizes one study (Cook & Ogden, 2021) as finding that general educators in inclusive settings often reported reduced self-efficacy due to systemic constraints rather than student characteristics, and it also notes that some studies described teachers attributing challenges to student characteristics.",
+      "The authors note that \"the predominance of self-report methods limits understanding of how self-efficacy translates into classroom practice\" (Abstract), so the review does not show effects on autistic students' outcomes."
+    ],
+    "notes": "Quotes checked against the PMC full text (HTTP 200 by curl). Review type: convergent mixed-methods systematic review, MMAT quality appraisal, no protocol registration reported in the paper, narrative synthesis; the abstract says self-report methods predominate; the US contributed 16 of the 57 studies (k = 16), with the rest mainly from the UK (7), Ireland (6), other European countries, and Asia (6); the paper says most studies were in Western countries and at the primary level; samples cover teachers of autistic students broadly, not only autistic students without intellectual disability. Three included studies targeted self-efficacy in managing behavior. Supports 'training and support raise teacher confidence' (self-efficacy), not 'training improves student outcomes'. ADHD is not covered.",
+    "team": "t13",
+    "retrieved": "2026-12-08",
+    "verified": true
+  },
+  {
+    "id": "t13-x-13",
+    "title": "Prevalence and Early Identification of Autism Spectrum Disorder Among Children Aged 4 and 8 Years: Autism and Developmental Disabilities Monitoring Network, 16 Sites, United States, 2022, Shaw et al., MMWR Surveillance Summaries 74(2), April 17, 2025, CDC",
+    "url": "https://www.cdc.gov/mmwr/volumes/74/ss/ss7402a1.htm",
+    "source_type": "government",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "Among 8-year-olds in 2022, autism prevalence was 32.2 per 1,000 children (one in 31) across 16 ADDM sites; site estimates ranged from 9.7 in Laredo, Texas to 53.1 in California.",
+      "Autism was 3.4 times as prevalent among boys (49.2 per 1,000) as girls (14.3 per 1,000).",
+      "Among 5,292 eight-year-olds with autism who had cognitive-ability information (61.4 percent of 8,613 abstracted), 39.6 percent had intellectual disability (IQ 70 or below); the report text gives 36.1 percent with IQ above 85 and 24.2 percent in the borderline range (IQ 71-85).",
+      "The report states prevalence was higher in 2022 than in previous years."
+    ],
+    "notes": "CDC ADDM Network, 16 sites in 14 states and Puerto Rico (two sites in Texas); the report says sites are not nationally representative and do not produce national estimates. Data source is review of health and education (mainly special education eligibility) records, not school screening. Cognitive-ability percentages apply only to the 61.4 percent of children with data; the 36.1 and 24.2 percent figures are in the Results text, confirmed on a full read of the page during verification. Intellectual disability here means IQ 70 or below at the child's most recent test, and the share varied by site from 24.8 percent (Puerto Rico) to 80.0 percent (Laredo, Texas). The CDC autism data page (https://www.cdc.gov/autism/data-research/index.html, opened via the fetch tool; shows 'last reviewed December 3, 2026') still lists the 2022 estimate as 1 in 31 (3.2 percent). Fetch note: the first read used the fetch tool because cdc.gov returned HTTP 403 to curl; during verification the MMWR page and the CDC autism data page returned HTTP 200 to a plain curl and were read in full. Brain relevance: 39.6 percent with intellectual disability means the brain's focus group (autistic students without intellectual disability) is a majority, but not all, of the identified autistic 8-year-olds who had cognitive data (38.6 percent of children had none); 'without intellectual disability' includes the IQ 71-85 borderline group (24.2 percent), so it is broader than 'high-ability'; the report does not give counts of students in general classrooms.",
+    "team": "t13",
+    "retrieved": "2026-12-08",
+    "verified": true
+  },
+  {
+    "id": "t13-x-14",
+    "title": "Data on ADHD in Children, CDC (page dated July 8, 2026; National Survey of Children's Health 2024 data)",
+    "url": "https://www.cdc.gov/adhd/data/index.html",
+    "source_type": "government",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "evidence-based",
+    "claims": [
+      "\"An estimated 7 million (11.7%) U.S. children aged 3–17 years have a current ADHD diagnosis\" according to data collected in 2024 from a national survey of parents (National Survey of Children's Health).",
+      "Boys (13 percent) were more likely to be diagnosed with ADHD than girls (7 percent) in the page's 2022-2023 data.",
+      "\"nearly 78% of children with ADHD had at least one other co-occurring condition\" (2022 parent survey data); about 4 in 10 children with ADHD had anxiety and almost half had a behavior or conduct problem."
+    ],
+    "notes": "CDC page 'At a glance / ADHD diagnosis' (dated July 8, 2026, no separate last-reviewed label); source NSCH (HRSA) parent report, so figures are parent-reported diagnosis, not clinical assessment and not school-identified. Ages 3-17, not limited to K-8. The 2022 co-occurring-condition figures cite Danielson et al. 2024, J Clin Child Adolesc Psychol (DOI 10.1080/15374416.2024.2335625; I could confirm the title and headline numbers from a fetch-tool read of the CDC Stacks record but did not open the article text). The CDC trends page warns that data from different versions of a survey should not be directly compared, so do not read the 2022 versus 2024 estimates as a trend. ADHD is not an IDEA category, so school counts (t13-x-01) understate it; no IEP or 504 counts for ADHD were found. the first read used the fetch tool because cdc.gov returned HTTP 403 to curl; during verification the page returned HTTP 200 to a plain curl and the quoted sentences matched. The trends-page warning is on https://www.cdc.gov/adhd/data/trends-in-adhd-US-children.html (opened). The Danielson et al. citation (J Clin Child Adolesc Psychol 53(3), 343-360) appears in the page's reference list and in Crossref.",
+    "team": "t13",
+    "retrieved": "2026-12-08",
+    "verified": true
+  }
+]

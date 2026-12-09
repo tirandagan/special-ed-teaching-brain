@@ -1,0 +1,38 @@
+---
+generated_by: "brainstein"
+type: "canon"
+title: "317. The effectiveness of the Zones of Regulation curriculum in improving self-regula"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/canon"
+  - "confidence/contested"
+confidence: "contested"
+related:
+  - "[[The effectiveness of the Zones of Regulation curriculum in improving self-regula]]"
+source_urls:
+  - "https://ojs.adelaide.edu.au/index.php/tahs/article/view/1595"
+---
+
+# 317. The effectiveness of the Zones of Regulation curriculum in improving self-regula
+
+Ledger: 317 | source: The effectiveness of the Zones of Regulation curriculum in improving self-regula | confidence: contested | fold: [[The effectiveness of the Zones of Regulation curriculum in improving self-regula]] | status: captured.
+
+## What It Says
+
+- Paraphrase: The authors report that their peer-reviewed database search found no studies meeting inclusion criteria, so the review used six theses (four from a theses database search, two from reference lists).
+- The authors report that four of the six theses found Zones improved primary school students' self-regulation, the others were inconclusive, and "Aside from one thesis, all had a moderate to high risk of bias." (Abstract.)
+- The authors conclude: "the current best evidence is inconclusive related to the use of the Zones of Regulation." (Abstract, Conclusions.)
+
+## Source
+
+Source: [The effectiveness of the Zones of Regulation curriculum in improving self-regula](https://ojs.adelaide.edu.au/index.php/tahs/article/view/1595); type supporting; retrieved 2026-12-08.
+
+## Brain Hooks
+
+- Folded concept: [[The effectiveness of the Zones of Regulation curriculum in improving self-regula]]
+- Source ledger: `references/source-ledger.json`
+- Verification path: [[Claim Verification Flow]]

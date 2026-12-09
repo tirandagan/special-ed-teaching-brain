@@ -1,0 +1,38 @@
+---
+generated_by: "brainstein"
+type: "canon"
+title: "131. All About ADHD The Complete Practical Guide for Classroom Teachers (2nd ed., rev"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/canon"
+  - "confidence/practitioner"
+confidence: "practitioner"
+related:
+  - "[[All About ADHD The Complete Practical Guide for Classroom Teachers (2nd ed., rev]]"
+source_urls:
+  - "https://books.google.com/books?vid=ISBN9780545109208"
+---
+
+# 131. All About ADHD The Complete Practical Guide for Classroom Teachers (2nd ed., rev
+
+Ledger: 131 | source: All About ADHD The Complete Practical Guide for Classroom Teachers (2nd ed., rev | confidence: practitioner | fold: [[All About ADHD The Complete Practical Guide for Classroom Teachers (2nd ed., rev]] | status: captured.
+
+## What It Says
+
+- The publisher describes the 2011 second edition as Pfiffner's revised and updated guide to teaching students with ADHD in the mainstream classroom, written for grades K-8 (Google Books publisher description).
+- The description lists topics including an ADHD-friendly classroom, routines, lessons designed to maximize attention, peer acceptance, social and organizational skills, rules, individualized behavior programs, working with parents, and documenting progress (Google Books publisher description).
+- The description says the book shares "research-based, classroom-tested strategies" (Google Books publisher description); this entry makes no claim about specific token-economy or response-cost procedures because the book text was not accessible.
+
+## Source
+
+Source: [All About ADHD The Complete Practical Guide for Classroom Teachers (2nd ed., rev](https://books.google.com/books?vid=ISBN9780545109208); type primary; retrieved 2026-12-08.
+
+## Brain Hooks
+
+- Folded concept: [[All About ADHD The Complete Practical Guide for Classroom Teachers (2nd ed., rev]]
+- Source ledger: `references/source-ledger.json`
+- Verification path: [[Claim Verification Flow]]

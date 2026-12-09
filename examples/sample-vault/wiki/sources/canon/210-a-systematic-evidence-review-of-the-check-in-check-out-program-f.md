@@ -1,0 +1,40 @@
+---
+generated_by: "brainstein"
+type: "canon"
+title: "210. A Systematic Evidence Review of the Check-In Check-Out Program for Reducing Stud"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/canon"
+  - "confidence/contested"
+confidence: "contested"
+related:
+  - "[[A Systematic Evidence Review of the Check-In Check-Out Program for Reducing Stud]]"
+source_urls:
+  - "https://doi.org/10.1177/1098300715573630"
+---
+
+# 210. A Systematic Evidence Review of the Check-In Check-Out Program for Reducing Stud
+
+Ledger: 210 | source: A Systematic Evidence Review of the Check-In Check-Out Program for Reducing Stud | confidence: contested | fold: [[A Systematic Evidence Review of the Check-In Check-Out Program for Reducing Stud]] | status: captured.
+
+## What It Says
+
+- The review applied What Works Clearinghouse single-case and group-design standards to the CICO research and concluded the evidence shows "mixed support for the program."
+- Abstract: "there were a sufficient number of single-case research studies to deem the CICO program as evidence-based, while the group-based research had no demonstrated effects."
+- CICO is framed as a secondary (Tier 2) intervention for students who need support but are not candidates for individualized interventions.
+- The review applied What Works Clearinghouse procedures for single-case and group-based research to Check-In/Check-Out (CICO), a widely used secondary (Tier 2) behavior intervention, and reported mixed support for the program.
+- There were enough single-case studies for the authors to deem CICO evidence-based, while the group-based research had no demonstrated effects.
+
+## Source
+
+Source: [A Systematic Evidence Review of the Check-In Check-Out Program for Reducing Stud](https://doi.org/10.1177/1098300715573630); type primary; retrieved 2026-12-08.
+
+## Brain Hooks
+
+- Folded concept: [[A Systematic Evidence Review of the Check-In Check-Out Program for Reducing Stud]]
+- Source ledger: `references/source-ledger.json`
+- Verification path: [[Claim Verification Flow]]

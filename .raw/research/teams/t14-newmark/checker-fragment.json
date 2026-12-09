@@ -1,0 +1,311 @@
+[
+  {
+    "id": "t14-x-01",
+    "team": "t14",
+    "title": "Our History, Newmark Education (The Newmark School Inc), school website, retrieved 2026-12-08",
+    "url": "https://www.newmarkeducation.com/we-are-newmark/our-history",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: the school's own history page says Newmark K-8 was founded in 2001 by Dr. Regina M. Peter and Ms. Cynthia Allman, who met in 1997 at a school in northern New Jersey; it opened with 32 students in a leased building in Plainfield, NJ. The timeline table lists the high school opening in 2003, a Teacher Training Institute in 2009, and the move to a purpose-built campus in Scotch Plains, NJ in 2013 (History page, opening paragraphs and timeline table).",
+      "Quote (History page, second paragraph): the school \"was founded on a single premise - if students who struggled to learn were given a highly structured, organized, and nurturing environment, they would thrive.\"",
+      "Quote (History page, near the end): the school's success \"continues to be based on a unique teaching model which incorporates a proven method of behavior modification that focuses on structure and relationship connections.\" The page gives no citation or outcome data for the word \"proven\".",
+      "Paraphrase: the page says Newmark enrolls about 175 students from more than 65 New Jersey districts as a state-approved private school serving public school students; the Our Team page gives 180 students, so the headcount varies by page and date.",
+      "Quote (History page, timeline table, 2020 row): \"Newmark featured in Mindfulness Study funded by Kessler Foundation\"."
+    ],
+    "notes": "Source is the school's own marketing/history page, no author byline. Founders named: Dr. Regina M. Peter and Cynthia Allman (co-founders and co-executive directors). POPULATION: students described as autistic, mood/anxiety disorders, attention issues, other developmental disabilities (see t14-x-02). AGE BAND: K-8 school plus a separate high school. SETTING: New Jersey state-approved private special education school, not a general education classroom. DESIGN: institutional self-description; no study. The page names no framework by title; the closest wording is 'unique teaching model ... behavior modification ... structure and relationship connections'. The confidence tag 'practitioner' describes the school's self-description, not an evaluation of outcomes: no outcome data, citation, or peer-reviewed evaluation of the Newmark model appears on this page. The Rutgers release (t14-x-12) says the 2020 mindfulness study was funded by Children's Specialized Hospital and Kessler Foundation. The page's 'page-published' meta tag reads 2026-12-08, which looks like a site-rendering stamp rather than a content date, so no content date is known. Founders' names, the 1997 meeting, and the 2001 K-8 opening are repeated on the school's 25-year timeline page (newmarkeducation.com/25-year/timeline-2025), and the NextMark course page (t14-x-09) calls both 'Co-Founder'; ProPublica shows tax exemption issued July 2001 (t14-x-16).",
+    "verified": true
+  },
+  {
+    "id": "t14-x-02",
+    "team": "t14",
+    "title": "Frequently Asked Questions (Admissions), Newmark Education, school website, retrieved 2026-12-08",
+    "url": "https://www.newmarkeducation.com/admissions/frequently-asked-questions",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Quote (FAQ, answer to 'Who does Newmark serve?'): \"We serve students ages 5-21 who are strong academically, but live with autism spectrum disorders, mood disorders, anxiety disorders, attention issues and other developmental disabilities.\"",
+      "Quote (FAQ, answer on class size): \"There are 10-12 students in each class along with a certified teacher and instructional paraprofessional.\"",
+      "Quote (FAQ, answer to 'How can I get my child into Newmark?'): \"All Newmark students are placed directly through their local school districts.\" The FAQ gives no further detail on the process; the K-8 page (t14-x-05) ties the program to the district-written IEP.",
+      "Quote (FAQ, answer on support services): \"In addition to a full academic program, Newmark provides Counseling, Occupational Therapy and Speech Language Therapy.\""
+    ],
+    "notes": "School's own admissions FAQ. POPULATION: autistic students and students with mood, anxiety, and attention conditions who are 'strong academically'; the page does not say how many are autistic, how many have ADHD, or how many are twice-exceptional, and it does not define 'strong academically'. AGE BAND: 5-21 across K-8 and high school. SETTING: separate private special education school (10-12 students per class), so findings do not transfer directly to a gen ed inclusion classroom. DESIGN: none (FAQ). The page also carries a parent testimonial, which I did not use. The confidence tag 'practitioner' describes the school's self-description, not an evaluation of outcomes: no outcome data, citation, or peer-reviewed evaluation of the Newmark model appears on this page. ",
+    "verified": true
+  },
+  {
+    "id": "t14-x-03",
+    "team": "t14",
+    "title": "Our Mission, Newmark Education, school website, retrieved 2026-12-08",
+    "url": "https://www.newmarkeducation.com/we-are-newmark/mission",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Quote (Mission page, first paragraph): \"By immersing students in a highly structured atmosphere, learning becomes their responsibility.\"",
+      "Quote (Mission page): \"The foundation of every student’s achievement is an individually tailored curriculum that infuses coursework with technology and social skills.\"",
+      "Quote (Mission page): \"Academics are enhanced by developing pro-social student behaviors and teaching responsible decision-making in a sensitive, compassionate, and nurturing environment.\""
+    ],
+    "notes": "School mission statement: an opening sentence ('Newmark is committed to the academic and personal success for students.') plus the three quoted sentences, then parent testimonials (not used). POPULATION/AGE/SETTING as in t14-x-02: separate private special education school, ages 5-21. DESIGN: none. The statement pairs two ideas that other brain sources treat separately: heavy external structure and student responsibility for learning. It does not say how responsibility is taught or how external structure is faded. The confidence tag 'practitioner' describes the school's self-description, not an evaluation of outcomes: no outcome data, citation, or peer-reviewed evaluation of the Newmark model appears on this page. ",
+    "verified": true
+  },
+  {
+    "id": "t14-x-04",
+    "team": "t14",
+    "title": "Instructional Design, Newmark Education, school website, retrieved 2026-12-08",
+    "url": "https://www.newmarkeducation.com/our-services/academics",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Quote (Instructional Design page, first sentence): \"We believe in a highly structured environment that both encourages and allows students to take an active role in their own learning.\"",
+      "Quote (Instructional Design page, first paragraph, second sentence): \"Classrooms are student-centered, learner-active environments\" with technology in all content areas.",
+      "Paraphrase: the page lists the lifelong-learner skills the school aims to teach: academic and emotional self-assessment, goal setting, developing and implementing action plans, and using resource materials. It also says it encourages academic risk-taking, collaboration, and reflection."
+    ],
+    "notes": "School's own instructional-design summary; the page links to separate K-8 and high school 'instructional areas' pages that I did not open. POPULATION/AGE/SETTING as in t14-x-02. DESIGN: none. The page names no curriculum program, no named framework, and no instructional method beyond the quoted wording, so there is nothing here that could be tested as a 'framework'. The confidence tag 'practitioner' describes the school's self-description, not an evaluation of outcomes: no outcome data, citation, or peer-reviewed evaluation of the Newmark model appears on this page. ",
+    "verified": true
+  },
+  {
+    "id": "t14-x-05",
+    "team": "t14",
+    "title": "K-8 School, Newmark Education, school website, retrieved 2026-12-08",
+    "url": "https://www.newmarkeducation.com/our-schools/k-8-school",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: the K-8 school says each student's education is based on an Individualized Education Program developed by the student's school district under New Jersey Administrative Code 6A:14, with the NJ Learning Standards applied as the IEP allows.",
+      "Quote (K-8 page): \"The student is at the center of the learning process.\"",
+      "Quote (K-8 page): \"We look to empower students to take greater responsibility for their own learning in a resource rich environment.\""
+    ],
+    "notes": "School's own K-8 program page. AGE BAND: K-8. SETTING: private special education school; the IEP is written by the sending district, not by Newmark. DESIGN: none. Useful only as evidence that the school frames its program around district IEPs and student responsibility; it contains no method details. The confidence tag 'practitioner' describes the school's self-description, not an evaluation of outcomes: no outcome data, citation, or peer-reviewed evaluation of the Newmark model appears on this page. ",
+    "verified": true
+  },
+  {
+    "id": "t14-x-06",
+    "team": "t14",
+    "title": "Counseling, Newmark Education, school website, retrieved 2026-12-08",
+    "url": "https://www.newmarkeducation.com/our-services/counseling",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Quote (Counseling page, intro): \"point-based feedback system and behavior management protocols are observed during all counseling sessions and appropriate social skills are reinforced at all times.\"",
+      "Quote (Counseling page, K-8 curriculum bullets): \"Use of school-wide behavior modification program.\" The page does not describe the program's target behaviors, point values, backup reinforcers, schedules, or fading plan.",
+      "Quote (Counseling page, K-8 curriculum bullets): \"Teach K-8 students how to think socially and perspective taking.\" The page does not say whether this uses a commercial 'Social Thinking' curriculum or an in-house one.",
+      "Paraphrase: the K-8 counseling curriculum also lists weekly counseling on coping skills for managing emotions, social skills, conflict resolution, and self-esteem, plus parent education. Under the heading \"Guided Mindful Moment links that you can use at home\", the page posts breathing-practice links by grade band (grades 1-4 \"Rainbow Breath\", 5-8 \"Guided Mindfulness Breath\", 9-12 \"Mindful Breath for Teens\"); these are home resources, not a described classroom routine."
+    ],
+    "notes": "School's own counseling page. POPULATION/AGE/SETTING as in t14-x-02. DESIGN: none. Supervisor of counseling named on the Our Team page (t14-x-07) is a licensed clinical social worker. Boundary: because the point system is not described, it cannot be compared component by component with the token-economy review in t05-canon-418 or the K-5 meta-analysis in t04-x-07. The confidence tag 'practitioner' describes the school's self-description, not an evaluation of outcomes: no outcome data, citation, or peer-reviewed evaluation of the Newmark model appears on this page. ",
+    "verified": true
+  },
+  {
+    "id": "t14-x-07",
+    "team": "t14",
+    "title": "Our Team, Newmark Education, school website (leadership biographies), retrieved 2026-12-08",
+    "url": "https://www.newmarkeducation.com/we-are-newmark/our-team",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: the page lists Dr. Regina M. Peter as Founder/Executive Director with a B.S. from the College of New Jersey, an M.A. from New Jersey City University, and an Ed.D. from Seton Hall University, and lists Cynthia Allman as Executive Director/Founder with a B.A. from Seton Hall University.",
+      "Quote (Our Team page, Dr. Peter): \"She supervises a staff of 75 educators, develops curriculum, monitors academic and social/emotional achievement of each student, and oversees all fiscal and facility management of the schools.\"",
+      "Quote (Our Team page, Ms. Allman): \"She provides critical teacher training and professional development for public school teachers in the areas of children’s mental health issues and effective behavioral modification in the classroom.\"",
+      "Quote (Our Team page, Coordinator of Related Services, an occupational therapist): \"she develops and implements programs to promote improvement in executive functioning skills of all students.\""
+    ],
+    "notes": "School's own staff page. It lists degrees and duties but no publications, no CV, and no research output for either founder. Dr. Peter's title is shown as Founder/Executive Director in the heading and Co-Executive Director in the text. POPULATION/AGE/SETTING: not applicable (staff biographies). DESIGN: none. The confidence tag 'practitioner' describes the school's self-description, not an evaluation of outcomes: no outcome data, citation, or peer-reviewed evaluation of the Newmark model appears on this page. ",
+    "verified": true
+  },
+  {
+    "id": "t14-x-08",
+    "team": "t14",
+    "title": "Teacher Training, Newmark Education, school website, retrieved 2026-12-08",
+    "url": "https://www.newmarkeducation.com/our-services/teacher-training",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Quote (Teacher Training page, first paragraph): \"Strategies are taught on how to manage the needs of behaviorally-challenged students in traditional school settings.\" The wording is deficit-framed.",
+      "Quote (Teacher Training page, 'What We Offer'): the school's \"Living Laboratory\" is where its staff \"develop strategies and shape student behaviors in the classroom\".",
+      "Paraphrase: the page lists three offerings, an online educator training (run through the NextMark Foundation), onsite seminars combined with online support, and in-house consulting for partner school districts; Cynthia Allman is listed as NextMark Foundation President and Newmark Executive Director."
+    ],
+    "notes": "School's own training page. The training is a paid professional-development product for district staff; the page gives no participant outcomes. POPULATION: students with 'behavior disorders' as the school describes them. SETTING: partner districts' traditional schools. DESIGN: none. Language note for brain writers: 'behaviorally-challenged' and 'shape student behaviors' are the school's words, not neurodiversity-affirming phrasing. The confidence tag 'practitioner' describes the school's self-description, not an evaluation of outcomes: no outcome data, citation, or peer-reviewed evaluation of the Newmark model appears on this page. ",
+    "verified": true
+  },
+  {
+    "id": "t14-x-09",
+    "team": "t14",
+    "title": "NextMark Foundation: Mental Health In The Classroom Teacher Training (online course sales page), training.nextmarkfoundation.org, retrieved 2026-12-08",
+    "url": "https://training.nextmarkfoundation.org/",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: the course is self-paced and organized into five modules (anxiety disorders, ADHD, mood disorders, autism spectrum disorder, oppositional defiant disorder); it lists ten online videos (about 3 hours), case studies, educator check-ins, a Toolbox Strategies Cheat Sheet, and quizzes, with recorded videos by Cynthia Allman and Cathleen George, LCSW (Supervisor of Counseling).",
+      "Quote (course page, list of what educators will do): \"Recognizing Anxiety Disorders, Attention Deficit/Hyperactivity Disorder (ADHD), Mood Disorders, Autism Spectrum Disorders (ASD) and Oppositional Defiant Disorders (ODD) in the classroom.\"",
+      "Quote (course page, same list): \"Shaping students’ behavior with effective strategies that work.\"",
+      "Quote (course page, 'Newmark K-8 and Newmark High School' section): \"Newmark has made a significant difference in the lives of students and teaching professionals with our strategies and methodologies that clearly work.\" The page shows one participant testimonial and no outcome data."
+    ],
+    "notes": "This is a commercial sales page for a paid course, so treat it as vendor self-description. It states the school's strategies 'clearly work' without citing any study. The course content (strategies cheat sheet, case studies) sits behind a purchase and I did not see it, so I cannot describe the strategies themselves. POPULATION: educators of K-12 students with five named conditions; the course page says Newmark serves students ages 5-21. DESIGN: none. The page's short first-person bios for Dr. Peter (over 20 years as teacher, principal, and director in state-approved schools; says she has helped 'create and implement successful behavior modification programs in public schools') and Ms. Allman (over 18 years training educators) give no degrees and list no publications; the behavior-modification claim is uncited. The page also says 'We have schools that prove it' with no data, and 'For the past 18 years' dates the copy to about 2019. The confidence tag 'practitioner' describes the school's self-description, not an evaluation of outcomes: no outcome data, citation, or peer-reviewed evaluation of the Newmark model appears on this page. ",
+    "verified": true
+  },
+  {
+    "id": "t14-x-10",
+    "team": "t14",
+    "title": "Teaching the Teachers: Creating New Opportunities and Outcomes in Educating Students with Special Needs, Cathleen M. George, LCSW (Newmark Schools Clinical Director), Autism Spectrum News, January 1, 2013",
+    "url": "https://autismspectrumnews.org/teaching-the-teachers-creating-new-opportunities-and-outcomes-in-educating-students-with-special-needs/",
+    "source_type": "practitioner",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Quote (article, second paragraph): \"The Newmark model incorporates school-wide behavior modification systems, which includes extensive data collection, and social skills curriculums, combined with a strong use of technology to deliver differentiated academic instruction by highly trained educators\".",
+      "Quote (article, third paragraph): \"The goal of this training is to help teachers understand the underlying issues that are driving behavioral acting out in the classroom, how to systematically assess what they are experiencing, and to develop individualized interventions to support, challenge and foster success in our academically capable students.\"",
+      "Quote (article, 'Life Skills' paragraph): \"The Newmark Schools’ model also sees Life Skills Training as a crucial component to teaching our students to be successful, independent adults.\"",
+      "Quote (article, last paragraph): \"once teachers truly understand what is driving the behavior they tend to feel more empowered and in control of the interventions available to them\". This is reported teacher feedback, not a measured outcome.",
+      "Quote (article, ADHD example): \"these negative behaviors are also maladaptive strategies that the student has developed to cope with their deficits\". The framing is deficit-based."
+    ],
+    "notes": "This is the closest thing I found to a written statement of 'the Newmark model', and it was written by a staff clinician (Cathleen M. George, LCSW, then Clinical Director), not by a founder. It appeared in a trade magazine for the autism community (Autism Spectrum News), is an opinion/advocacy piece, and is not peer reviewed. POPULATION: students with ADHD, anxiety, Asperger's/autism, mood disorders, OCD, ODD, sensory integration disorder, described as 'academically capable'. AGE BAND: not stated. SETTING: Newmark private special education schools plus a planned teacher-training institute. DESIGN: none; no data reported although the article says the model includes 'extensive data collection'. The 2013 article uses the older label Asperger's; current terminology is autism (lower support needs). The confidence tag 'practitioner' describes the school's self-description, not an evaluation of outcomes: no outcome data, citation, or peer-reviewed evaluation of the Newmark model appears on this page. ",
+    "verified": true
+  },
+  {
+    "id": "t14-x-11",
+    "team": "t14",
+    "title": "Newmark School Celebrates Grand Opening in Scotch Plains, Jessica Remo, Scotch Plains-Fanwood Patch, September 13, 2013",
+    "url": "https://patch.com/new-jersey/scotchplains/newmark-school-celebrates-grand-opening-in-scotch-plains",
+    "source_type": "market",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Quote (Dr. Peter, quoted by Patch): \"We work with public school district teachers to help them understand how mental health issues affect students in class and affect student learning\".",
+      "Quote (Patch, school description paragraph): \"The curriculum at Newmark is based on integrating academic achievement with effective social learning in a highly structured educational environment.\" This paragraph reads like school-supplied boilerplate rather than reporter findings.",
+      "Paraphrase: the article reports the 2013 opening of a new 60,000 square foot facility at 1000 Cellar Avenue, Scotch Plains, housing Newmark K-8, Newmark High School, and the Teacher Training Institute."
+    ],
+    "notes": "Local news article from 2013, so facts about the building and quotes are dated. Dr. Peter is quoted as 'Director'. POPULATION/AGE/SETTING as in t14-x-02. DESIGN: news report; no study. Its main use here is to date the Scotch Plains campus and to show how the school described its curriculum in 2013. The confidence tag 'practitioner' describes the school's self-description, not an evaluation of outcomes: no outcome data, citation, or peer-reviewed evaluation of the Newmark model appears on this page. ",
+    "verified": true
+  },
+  {
+    "id": "t14-x-12",
+    "team": "t14",
+    "title": "Mindfulness Improves Decision-Making, Attention in Children with Autism, Patti Verbanas, Rutgers Today (Rutgers University news release), June 2, 2020",
+    "url": "https://www.rutgers.edu/news/mindfulness-improves-decision-making-attention-children-autism",
+    "source_type": "supporting",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: Rutgers describes an eight-week mindfulness program given to 27 \"high-functioning students with autism ages 10 to 17 at Newmark\", who were tested on impulse control, attention, and decision-making before and after; the study was funded by Children's Specialized Hospital and Kessler Foundation. The phrase 'high-functioning' is the release's wording and is outdated.",
+      "Quote (Rutgers release): the study \"is the first to examine the effectiveness of a school-based mindfulness program that emphasizes self-awareness and controlled breathing in children on the autism spectrum.\"",
+      "Quote (Regina Peter, co-executive director, in the release): \"Practicing mindfulness teaches our students the important skill of treating the moment as something that needs to be attended to and to let everything else go\".",
+      "Paraphrase: the release reports that Peter said the school promotes mindfulness every morning and before tests and competitions (\"the school promotes mindfulness every morning and before tests and competitions\" is the release's wording)."
+    ],
+    "notes": "University press release; secondary to the journal article (t14-x-13). It shows that Peter has spoken publicly about mindfulness practice at the school; she is not listed among the study's authors (Juliano, Alexander, DeLuca, Genova). POPULATION: autistic students at a private special education school; the release does not report ADHD or co-occurring status. AGE BAND: 10-17 per the release. SETTING: Newmark. DESIGN: described as before-and-after testing. Press releases can overstate findings: the release's headline says mindfulness 'improves' decision-making, while the journal abstract says 'holds promise' (t14-x-13).",
+    "verified": true
+  },
+  {
+    "id": "t14-x-13",
+    "team": "t14",
+    "title": "Feasibility of a school-based mindfulness program for improving inhibitory skills in children with autism spectrum disorder, Juliano, Alexander, DeLuca & Genova, Research in Developmental Disabilities 101, 103641, June 2020",
+    "url": "https://doi.org/10.1016/j.ridd.2020.103641",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase (abstract, Method): a quasi-experimental pre-post design gave an eight-week school-based Mindful Schools program to 27 students with ASD at a private, not-for-profit school for children with special needs; outcomes were the Walk/Don't Walk test (prepotent response inhibition), the Color-Word Interference test (interference control), and a cancellation test (selective attention).",
+      "Quote (abstract, Results): \"Significant improvements followed the intervention for prepotent response inhibition and interference control (medium effect sizes), as well as for overall selective attention (large effect size).\"",
+      "Quote (abstract, Conclusions): \"school-based mindfulness holds promise for increasing specific executive functioning abilities in children with ASD.\"",
+      "Paraphrase: the outcomes are computer or paper task performance, not teacher-rated or observed classroom behavior, and the abstract does not report follow-up, so it cannot show that gains carry into a general education classroom."
+    ],
+    "notes": "I read the PubMed abstract (PMID 32315929) and the Rutgers news release (t14-x-12); the full text is behind a publisher paywall, so I could not confirm whether a comparison group existed, the exact ages and grades, or whether any participants also had ADHD. The abstract does not name the school; the Rutgers release names Newmark. POPULATION: autistic students (n = 27), ages 10-17 per the release, so it spans upper-elementary through high school. SETTING: Newmark, a private special education school. DESIGN: quasi-experimental pre-post, single group as far as the abstract shows. The intervention tested is Mindful Schools, a third-party curriculum, not the Newmark teaching model; the study therefore says nothing about Newmark's behavior-modification system or structure. Authors are Kessler Foundation and Children's Specialized Hospital researchers, not Newmark's founders. Tagged practitioner because it is one small uncontrolled-as-far-as-seen study. Verifier 2026-12-08: title, four authors, venue, volume 101, article 103641 and June 2020 date confirmed in Crossref and PubMed; Europe PMC lists Kessler Foundation and Children's Specialized Hospital of New Jersey as grant agencies and shows no free full text; ScienceDirect returned a CAPTCHA to the browser and was not bypassed, so the full text was not read. PubMed's indexing terms include ADHD and comorbidity, but the abstract gives no counts.",
+    "verified": true
+  },
+  {
+    "id": "t14-x-14",
+    "team": "t14",
+    "title": "A pilot RCT of virtual reality job interview training in transition-age youth on the autism spectrum, Genova, Lancaster, Morecraft, Haas, Edwards, DiBenedetto, Krch, DeLuca & Smith, Research in Autism Spectrum Disorders 89, 101878, November 2021",
+    "url": "https://doi.org/10.1016/j.rasd.2021.101878",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Quote (abstract, Method): \"The study was implemented in a high school setting.\" and \"Fourteen adolescents on the autism spectrum were randomly divided into two groups: an experimental group (n = 7) and a services as usual (SAU) control group (n = 7).\"",
+      "Quote (abstract, Results): \"perceptions of anxiety and self-efficacy did not improve following the intervention\". The same abstract reports that one blinded-rated job-interview performance metric improved in the experimental group compared with the control group, with \"medium to large effect sizes\".",
+      "Quote (Acknowledgements): \"We would like to thank Newmark High School (especially Dr. Regina Peter and Dr. Brian Kraminitz) for their involvement in this study\".",
+      "Quote (Methods 2.1, Participants): participants \"were ages 16–19 and enrolled in a state-approved private high school for children with special needs located in the state of New Jersey\". The body text never names Newmark."
+    ],
+    "notes": "Opened the open-access author manuscript on PubMed Central (PMC12435450; PMID 40958891) through NCBI's E-utilities XML API, because the PMC web page served a reCAPTCHA to scripted access, which was not bypassed. Read the abstract, Methods 2.1, and acknowledgements; Crossref confirms the title, nine authors, volume 89, article 101878, and November 2021. POPULATION: 14 autistic adolescents; eligibility required an autism diagnosis (from educational records) and at least a fourth-grade reading level. AGE BAND: ages 16-19 (Methods 2.1), transition-age, outside the brain's K-8 scope. SETTING: a state-approved private high school for children with special needs in New Jersey; Newmark is named only in the acknowledgements ('thank Newmark High School ... for their involvement in this study'), so the link to Newmark rests on that sentence plus the Methods description. DESIGN: pilot randomized controlled trial, n = 14 (7 vs 7), 10 hours of a virtual-reality job-interview tool versus services as usual. It tests the VR tool, not Newmark's teaching model. Authors are at Kessler Foundation and Rutgers New Jersey Medical School, plus one author (Smith) at the University of Michigan School of Social Work; no founder is an author. Tagged practitioner because it is a very small pilot reporting preliminary results.",
+    "verified": true
+  },
+  {
+    "id": "t14-x-15",
+    "team": "t14",
+    "title": "An analysis of emotionally disturbed students' perceptions of teacher effectiveness and implications for administrative evaluation, Peter, Regina Marie, Seton Hall University College of Education and Human Services, dissertation, ProQuest Dissertations & Theses 9839554, 1998",
+    "url": "https://www.proquest.com/openview/c2d8ace7de74ec8b701035e264be0768/1?pq-origsite=gscholar&cbl=18750&diss=y",
+    "source_type": "primary",
+    "retrieved": "2026-12-08",
+    "evergreen": true,
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: ProQuest lists a 1998 dissertation by \"Peter, Regina Marie\", Seton Hall University, College of Education and Human Services, titled \"An analysis of emotionally disturbed students' perceptions of teacher effectiveness and implications for administrative evaluation\" (ProQuest 9839554).",
+      "Quote (Google Scholar result snippet for this record, truncated): \"The purpose of this study was to analyze emotionally disturbed students' perceptions of teacher effectiveness in The Windsor Schools which are New Jersey state-approved private\".",
+      "Paraphrase: the topic is how students labeled emotionally disturbed rate teacher effectiveness; it is not a framework, curriculum, or intervention for educating neurodiverse students, and it predates the 2001 founding of Newmark. The ProQuest preview shows no abstract, so design, sample size, and findings are not known."
+    ],
+    "notes": "DOUBLE-CHECKED 2026-12-08: the ProQuest openview page loaded in a regular browser session and showed the title, 'Peter, Regina Marie', Seton Hall University College of Education and Human Services, 1998, and number 9839554, with a notice that the full text is outside the library's subscription (no abstract shown). Google Scholar lists the same title as 'RM Peter - 1998' (cited by 3) with the snippet quoted above. IDENTITY: no source I opened states that this Regina Marie Peter is the Newmark co-founder. Circumstantial matches only: (a) the Our Team page lists Dr. Regina M. Peter with an Ed.D. from Seton Hall University (t14-x-07); (b) the NextMark bio says she served as teacher, principal, and director in state-approved schools for children with learning disabilities and behavioral disorders for over 20 years (t14-x-09), and this study took place in New Jersey state-approved private schools; (c) the school history page says the founders met in 1997 at a school in Northern New Jersey (t14-x-01), a year before the dissertation date. Aggregator profiles seen only in search-result summaries (a LinkedIn profile and an org-chart site behind a bot check) reportedly mention research on student perspectives of teacher effectiveness; I could not open either and did not use them. Treat the match as probable, not confirmed. The ProQuest preview does not state the degree; 'Ed.D.' comes only from the Our Team page. POPULATION: students labeled emotionally disturbed (the 1998 federal category), not autistic or ADHD students specifically. DESIGN: dissertation, not a peer-reviewed article; design unknown. Verifier searches (ERIC, Crossref, OpenAlex, PubMed, Google Scholar, web) found no other item authored by either founder; see verification-report.md.",
+    "verified": true
+  },
+  {
+    "id": "t14-x-16",
+    "team": "t14",
+    "title": "The Newmark School Inc, Scotch Plains, NJ, Nonprofit Explorer (IRS Form 990 data), ProPublica, retrieved 2026-12-08",
+    "url": "https://projects.propublica.org/nonprofits/organizations/223785561",
+    "source_type": "supporting",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: ProPublica's Nonprofit Explorer lists The Newmark School Inc in Scotch Plains, NJ, EIN 22-3785561, tax exemption issued July 2001, designated a 501(c)(3), NTEE category Educational Institutions and Related Activities / Elementary, Secondary Education, K-12.",
+      "Paraphrase: the page says the organization's June 2025 tax filing reports that it operated a school, and that Form 990 data are available for filings from 2012 to 2025; this matches the school's stated 2001 founding year."
+    ],
+    "notes": "Secondary compilation of IRS Form 990 data, used as an independent official-record check on existence, founding year, and nonprofit status. A separate organization, Newmark High School Inc (ProPublica lists a 2003 ruling date), also appears in ProPublica's search results for the high school; I did not open that page. Financial figures on the page are not used. The 'practitioner' tag is a placeholder for the schema: this record says nothing about whether the program works. Verifier 2026-12-08: ProPublica's API shows ruling date 2001-07-01 and tax period 2025-06 for EIN 22-3785561, and Newmark High School Inc (EIN 04-3735532, Scotch Plains) with ruling date 2003-05-01.",
+    "verified": true
+  },
+  {
+    "id": "t14-x-17",
+    "team": "t14",
+    "title": "Approved Private Schools for Students with Disabilities: Tentative Tuition Rate 2026-2027 (PDF file ExhibitA_26-27.pdf), New Jersey Department of Education, published 12/2025",
+    "url": "https://www.nj.gov/education/apssd/tuition/docs/ExhibitA_26-27.pdf",
+    "source_type": "government",
+    "retrieved": "2026-12-08",
+    "evergreen": false,
+    "refresh_due": "2027-03-08",
+    "confidence": "practitioner",
+    "claims": [
+      "Paraphrase: the New Jersey Department of Education's 2026-2027 tuition-rate table of Approved Private Schools for Students with Disabilities lists, under Union County (county code 40), \"Newmark School, Inc., The\" (school code 8282) and \"Newmark High School, Inc., The\" (school code 8378).",
+      "Paraphrase: the document is a tuition-rate sheet (its columns are the 2026-2027 tentative tuition per diem rate, 2024-2025 enrolled days, and a 2026-2027 projected school-year amount), so it documents that the schools are on the state's approved private school list for 2026-27 but says nothing about program quality or student outcomes."
+    ],
+    "notes": "Official state record used to confirm that Newmark K-8 and Newmark High School appear in New Jersey's table of approved private schools for students with disabilities for 2026-27 (the header reads 'Published 12/2025'; the PDF text does not contain the words 'Exhibit A', which come from the file name). I read the PDF text with pdftotext. This is a rate table, not a directory page, and I did not find a separate NJDOE directory page. A different NJDOE page, the Receiving Schools Special Education Monitoring Reports index (nj.gov/education/specialed/monitor/receive/), lists 'Newmark High School' and 'The Newmark School (formally The Landmark School)'; no source I opened explains the 'Landmark' label, so it is not used. State approval concerns compliance with state rules, not effectiveness of the teaching model. The 'practitioner' tag is a placeholder for the schema: this record says nothing about whether the program works.",
+    "verified": true
+  }
+]
