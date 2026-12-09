@@ -59,7 +59,7 @@ The roadmap lists what keeps this brain true after release 0.2.0 (2026-12-08). E
 
 ## Next 30 Days (through 2027-01-07)
 
-1. **Confirm the fill pass and re-run the gates.** The question, gap, experiment, flow, policy, and status notes replace scaffold text with findings from the verified research. Then run `python3 scripts/lint_vault.py --vault assets/template-brain --template` and `brainstein eval . --json` (expect 19 of 19). Then rebuild the sample vault and its recorded hash together and run `python3 scripts/audit_brain.py --json` (expect 100). On 2026-12-08 the audit read 84 with status `domain-adapted` because the sample vault no longer matched `tests/fixtures/sample-vault.sha256`. Done when all three pass and [[Log]] records what landed.
+1. **Done on 2026-12-08: fill pass confirmed and gates re-run.** The question, gap, experiment, flow, policy, and status notes now carry findings from the verified research. `python3 scripts/lint_vault.py --vault assets/template-brain --template` passes, `brainstein eval . --json` passes 19 of 19, and after the sample vault and its recorded hash were rebuilt together the audit reads 100 with status `market-ready`. [[Log]] records what landed.
 2. **Repackage with approval.** The 0.2.0 archives came from commit `4bd75c6`; later edits are not in them. Once the audit passes with `--require market-ready`, run the verification commands in `AGENTS.md` and package. The package command in `AGENTS.md` still reads `--version 0.1.0` and should match the release being cut.
 3. **Federal refresh on 2027-01-07 (54 entries).** Watch for:
    - further rescission notices after the 2026-12-04 notice, and whether they reach the 2016 and 2022 behavior and discipline guidance [t10-x-05];

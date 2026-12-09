@@ -52,7 +52,7 @@ A row without a rollback stays proposed. A row that would send student-identifyi
 
 | Action | Source | Confidence | Owner | Status | Rollback |
 |---|---|---|---|---|---|
-| Rebuild the sample vault and its recorded hash so the audit passes again (it read 84 on 2026-12-08 with sample-vault drift), re-run lint, evals, and audit, then repackage (version chosen by the owner) | [[Action Roadmap]]; `dist/RELEASE_MANIFEST.json` | practitioner | {{owner}} | proposed | Discard the new archives and checksums; release 0.2.0 stays restorable from commit `4bd75c6` |
+| Repackage the post-release changes (version chosen by the owner). The sample vault and its recorded hash were already rebuilt and lint, evals, and audit re-run on 2026-12-08 (audit 100) | [[Action Roadmap]]; `dist/RELEASE_MANIFEST.json` | practitioner | {{owner}} | proposed | Discard the new archives and checksums; release 0.2.0 stays restorable from commit `4bd75c6` |
 | Align the package command's version in `AGENTS.md` (it reads 0.1.0) with the release being cut | [[Action Roadmap]] | practitioner | {{owner}} | proposed | Revert the file |
 | Federal refresh on 2027-01-07 for 54 entries: rescission notices, S.5046, H.R. 6617, and amendments to 34 CFR Parts 300, 104, 99 | [[Research Refresh Workflow]]; [t10-x-05] | evidence-based | {{owner}} | proposed | Revert the ledger commit; entries keep their 2026-12-08 retrieval dates and status wording |
 | Re-open the CDC "Autism and Vaccines" page and three other myth and international entries due 2027-01-07 | [t12-x-04] | contested | {{owner}} | proposed | Revert the ledger edit; keep the prior wording with a stale callout |

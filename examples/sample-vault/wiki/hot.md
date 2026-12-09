@@ -66,7 +66,7 @@ Special Ed Teaching Brain is a market-ready, advisory, read-only brain for gener
 | Measure | Value as of 2026-12-08 |
 |---|---|
 | Maturity | `market-ready` at release 0.2.0: audit score 100 across all 12 categories, 0 critical failures, 0 warnings, freshness `fresh` |
-| Audit after the fill pass | Re-run it before calling the brain market-ready again. On 2026-12-08 it reported sample-vault hash drift (`demo_determinism`: the sample vault no longer matches `tests/fixtures/sample-vault.sha256`), which lowered the score to 84 and the status to `domain-adapted`. No critical failure; freshness `fresh` |
+| Audit after the fill pass | Re-run on 2026-12-08 after the fill pass and the sample-vault rebuild: 100 in every category, status `market-ready`, 0 critical failures, freshness `fresh`. The sample-vault hash check passes. A brief drift (score 84) during the fill pass cleared once the sample vault and its hash were regenerated together |
 | Release | 0.2.0, packaged from commit `4bd75c6`: template, sample-vault, and source archives with SHA-256 checksums and a release manifest |
 | Sources | 459 verified entries from 14 research teams, all retrieved 2026-12-08, all 78 canon targets covered |
 | Confidence mix | 136 evidence-based, 219 practitioner, 92 contested, 12 folklore |
