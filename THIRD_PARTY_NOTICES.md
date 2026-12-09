@@ -23,6 +23,7 @@ Statutes, regulations, court opinions, and pages published by US federal agencie
 ## Vendored and bundled files
 
 - None. The repository contains no vendored libraries, fonts, images, or datasets from other parties. The two SVG files (`assets/svg/hero-frontispiece.svg`, `assets/template-brain/_attachments/brain-relationship-map.svg`) and the Obsidian settings and CSS snippet under `assets/template-brain/.obsidian/` were generated for this brain. The SVGs name system font stacks in their `font-family` lists but embed no font files.
+- `assets/video/special-ed-teaching-brain-launch.mp4`, the 25-second launch video, was made for this brain with HyperFrames. Its narration (the premade ElevenLabs voice "Sarah") and music bed were generated with ElevenLabs, and their use follows the terms of the account that generated them. Its on-screen text is rendered from Cabin Sketch, Kalam, and IBM Plex Mono, all under the SIL Open Font License 1.1; no font files are included. Its research figures come from `references/source-ledger.json`.
 - Obsidian is the intended viewer for the vault. It is a separate application under its own terms and is not distributed here.
 
 ## Build-time and CI references (not bundled)
