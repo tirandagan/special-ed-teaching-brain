@@ -48,10 +48,7 @@ twice-exceptional learners, from early elementary through middle school.
 
 ## Quick start
 
-You need Python 3.11 or newer. There are no runtime dependencies. Obsidian is
-optional, for browsing the knowledge vault.
-
-### Option A: Claude Code plugin (recommended)
+### Claude Code (recommended)
 
 Run these inside Claude Code:
 
@@ -64,16 +61,12 @@ Then run `/reload-plugins` or restart Claude Code. The plugin adds the
 `special-ed-teaching-brain` skill and its subagents: `special-ed-teaching-secretary`,
 a grounded question-answerer, and twelve topic curators.
 
-### Option B: the install script (Claude Code, Codex, Gemini CLI, and others)
+### Codex, Gemini CLI, and other agents
 
 ```bash
 git clone https://github.com/tirandagan/special-ed-teaching-brain.git
 cd special-ed-teaching-brain
-./install.sh                     # Claude Code: ~/.claude/skills/special-ed-teaching-brain
-./install.sh --target codex      # Codex and .agents runtimes
-./install.sh --target gemini     # Gemini CLI
-./install.sh --target all        # every supported runtime
-./install.sh --target custom --path <your-agent-skill-root>
+./install.sh --target codex      # or: gemini, claude, all
 ```
 
 To remove it, run `./uninstall.sh` with the same `--target`.
@@ -156,7 +149,7 @@ What changes when a student is both autistic and has ADHD?
 ### What you get back
 
 Here is part of a real note from the vault,
-`Rewards and Intrinsic Motivation The Overjustification Debate`:
+[`Rewards and Intrinsic Motivation The Overjustification Debate`](assets/template-brain/wiki/concepts/Rewards%20and%20Intrinsic%20Motivation%20The%20Overjustification%20Debate.md):
 
 > **For the Teacher.** Rewards do not automatically destroy a student's
 > motivation, and they are not automatically harmless either. The two
@@ -180,54 +173,83 @@ Who It Was Studied On, Classroom Moves (by grade band), Motivation Balance,
 What It Does Not Prove, Tensions and Contested Points, Role Boundaries,
 Related Notes, and Sources.
 
-## Run the tools directly
+## What's inside
 
-The agent runs these for you, but they also work on their own. Run them from
-the repo or the installed skill folder:
+| Component | Count | What it holds |
+|---|---:|---|
+| [Topic notes](assets/template-brain/wiki/concepts/_index.md) | 78 | The teacher-facing guidance, about 204,000 words, grouped by 12 themes |
+| [Canon](examples/sample-vault/wiki/sources/canon/) | 459 | One readable note per verified source: what it says, its link, and its confidence tag |
+| [Source ledger](references/source-ledger.json) | 459 | The master record of every source and every verified claim |
+| [Legal floor](references/current-requirements.md) | 1 | IDEA, Section 504, and FERPA duties for general education teachers, dated |
+| [Flows](assets/template-brain/wiki/flows/_index.md) | 11 | Step-by-step guides: new-student support, behavior problem-solving, motivation-system design and fading, IEP and 504 meeting prep, progress monitoring review |
+| [Open questions](assets/template-brain/wiki/questions/_index.md) | 9 | The research questions the brain was built to answer |
+| [Evidence gaps](assets/template-brain/wiki/gaps/_index.md) | 8 | Where the research runs out, stated plainly |
+| [Agents](agents/) | 13 | The grounded secretary plus twelve topic curators |
+| [Evals](tests/eval_suite.json) | 19 | Test cases the brain must pass, 16 written for this domain |
+| [Research pack](assets/template-brain/wiki/sources/research-pack-2026-12-08.md) | 1 | How every source was found and checked |
+| [Confidence tags](references/CONFIDENCE_TAGS.md) | 4 | What `evidence-based`, `practitioner`, `contested`, and `folklore` mean |
+| [Safety gates](references/safety-gates.md) | 1 | What the brain refuses to do, and why |
 
-```bash
-# Run the offline evals (19 cases, 16 written for this domain)
-python3 scripts/eval_brain.py --json
+To browse it all in Obsidian, open the `examples/sample-vault/` folder as a
+vault and start at [`wiki/index.md`](examples/sample-vault/wiki/index.md). Its
+1,050 notes are joined by about 9,700 links, so the graph view shows how topics
+and sources connect.
 
-# Check the vault's notes, links, and frontmatter
-python3 scripts/lint_vault.py --vault assets/template-brain --template
+### Where the facts live
 
-# Audit the brain and require market-ready maturity
-python3 scripts/audit_brain.py --require market-ready
-```
+Every fact traces back to one file, the
+[source ledger](references/source-ledger.json). Each of its 459 entries is one
+source, with:
 
-## Browse the knowledge in Obsidian
+- a title naming the authors, year, and journal or publisher;
+- a link and the date it was retrieved;
+- the source type (primary research, government, standards body, practitioner);
+- a confidence tag;
+- the specific claims verified against it, each with the section it came from;
+- notes on who was studied and what the source does not prove.
 
-Open `examples/sample-vault/` in Obsidian and start at `wiki/index.md`. The
-vault holds:
+Topic notes cite ledger entries by id, such as `[t05-canon-008]`, and the
+[canon](examples/sample-vault/wiki/sources/canon/) turns each entry into a
+note you can read.
 
-- the 78 topic notes, plus a source note generated for each captured ledger
-  entry;
-- 11 flows, including new-student support, behavior problem-solving,
-  motivation-system design and fading, IEP and 504 meeting prep, and progress
-  monitoring review;
-- the open questions, evidence gaps, and experiments;
-- the dated research pack that records how every source was checked.
+## By the numbers
 
-The clean, distributable vault is `assets/template-brain/`. Every topic note
-carries a confidence tag: `evidence-based`, `practitioner`, `contested`, or
-`folklore`.
+The brain was built on 2026-12-08 in about four hours, from the first spec to
+the v0.2.0 release package.
 
-To start your own vault for a school or a team:
+**Sources and citations**
 
-```bash
-python3 -m pip install -e .
-special-ed-teaching-brain new acme --client-name "Acme Elementary" --owner "Your Name" --out-dir ~/special-ed-teaching-brain-vaults
-special-ed-teaching-brain ingest --vault ~/special-ed-teaching-brain-vaults/acme --file tests/fixtures/sample-source.md
-special-ed-teaching-brain synthesize --vault ~/special-ed-teaching-brain-vaults/acme
-special-ed-teaching-brain report --vault ~/special-ed-teaching-brain-vaults/acme --html-only
-```
+- **459 verified sources**: 301 primary research, 40 government, 35 authority,
+  34 practitioner, 19 standards-body, 19 official, 7 market, 4 supporting.
+- **1,864 verified claims** recorded against those sources.
+- **5,495 citations** inside the 78 topic notes, drawing on 438 of the 459
+  sources (6,033 citations across the whole brain).
+- **Confidence mix:** 136 evidence-based, 219 practitioner, 92 contested, and
+  12 folklore sources.
+- **14 research teams**: 12 topic teams, a market team, and a case-example
+  team.
+
+**Tokens used to build it**
+
+| Who did the work | Model calls | Tokens |
+|---|---:|---:|
+| Claude Code lead agent (Claude Opus 5.5) | 328 | 109.4 million |
+| Claude Code research and writing agents (Claude Sonnet 5.5) | 3,982 | 916.2 million |
+| Antigravity research agents (Claude Sonnet 5.5) | 634 | 36.0 million |
+| **Total** | **4,944** | **about 1.06 billion** |
+
+About 97.6% of those tokens (1.04 billion) were cache reads: agents re-reading
+context they had already loaded, which costs far less than new input. New
+input came to about 20.9 million tokens and output to about 4.1 million. The
+counts come from the local Claude Code and Antigravity session logs for the
+build; later maintenance is not included.
 
 ## How it stays honest
 
-- **Dated sources:** 459 sources sit in `references/source-ledger.json`. Each
-  has a URL, a retrieved date, a confidence level, notes on who was studied,
-  and a refresh date for living documents.
+- **Dated sources:** 459 sources sit in the
+  [source ledger](references/source-ledger.json). Each has a URL, a retrieved
+  date, a confidence level, notes on who was studied, and a refresh date for
+  living documents.
 - **Independent fact-check:** 14 research teams gathered the sources, and a
   fresh-context verifier then re-opened every link and checked every claim
   against the source. Nothing was dropped, and 244 of the 446 original entries
@@ -284,7 +306,8 @@ taking away recess, meals, bathroom access, or movement breaks as punishment.
 It stores no student-identifying data and no credentials. If a situation
 suggests abuse, neglect, self-harm, or danger, it points to mandated-reporting
 and crisis procedures. It does not re-host books or paywalled papers; it gives
-summaries, links, and short verified quotes only.
+summaries, links, and short verified quotes only. The full list is in
+[Product Boundaries](docs/PRODUCT_BOUNDARIES.md).
 
 ### Maturity gates
 
@@ -295,28 +318,16 @@ summaries, links, and short verified quotes only.
 5. Market-ready: the audit score is at least 90, with no critical failures.
 
 Scores are capped by maturity, so a scaffold cannot become market-ready by
-editing markdown alone. Check the current state with
-`python3 scripts/audit_brain.py --require market-ready`.
+editing markdown alone.
 
 ### Research policy
 
 Use official, primary, or publisher sources first. Use practitioner or market
-sources only as supporting evidence. Record evidence in
-`references/source-ledger.json`; prose-only research notes do not count.
-Federal law and guidance are re-checked monthly (next: 2027-01-07);
+sources only as supporting evidence. Every source goes in the
+[source ledger](references/source-ledger.json); prose-only research notes do
+not count. Federal law and guidance are re-checked monthly (next: 2027-01-07);
 clearinghouses and practice guidelines quarterly (next: 2027-03-08). State law
 varies and is never encoded as universal.
-
-### Release
-
-```bash
-python3 scripts/package_release.py --version 0.2.0
-python3 scripts/package_release.py --version 1.0.0 --release-type market-ready
-```
-
-Release packaging scans for secrets, local paths, symlinks, untracked drift,
-and unsafe ZIP entries before it writes `dist/RELEASE_MANIFEST.json` and
-`dist/SHA256SUMS`. A market-ready release also runs `scripts/audit_brain.py`.
 
 ## Contributing and support
 
