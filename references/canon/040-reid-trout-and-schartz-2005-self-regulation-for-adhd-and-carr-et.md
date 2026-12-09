@@ -4,30 +4,40 @@ type: "canon"
 title: "040. Reid, Trout, and Schartz (2005) Self-Regulation for ADHD and Carr et al. (2014)"
 created: "2026-12-08"
 updated: "2026-12-08"
-status: "seed"
+status: "captured"
 ---
 
 # 040. Reid, Trout, and Schartz (2005) Self-Regulation for ADHD and Carr et al. (2014)
 
-Ledger: 040 | target: Reid, Trout, and Schartz (2005) Self-Regulation for ADHD and Carr et al. (2014) | confidence: practitioner | fold: [[Self-Monitoring and Self-Management]] | status: seed.
+Ledger: 040 | target: Reid, Trout, and Schartz (2005) Self-Regulation for ADHD and Carr et al. (2014) | confidence: evidence-based | fold: [[Self-Monitoring and Self-Management]] | status: captured (3 verified ledger entries).
 
-## Source Capture Contract
+## Captured Sources
 
-Operator: add the official, primary, vendor, regulator, standards-body, or API source that makes this canon target usable for Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives.
+| Ledger id | Source | Type | Confidence | Verified |
+|---|---|---|---|---|
+| [t08-canon-017] | [Self-Regulation Interventions for Children with Attention Deficit/Hyperactivity Disorder, Robert Reid, Alexandra L. Trout & Michalla Schartz, Exceptio](https://eric.ed.gov/?id=EJ697216) | primary | evidence-based | yes |
+| [t08-canon-018] | [Self-Management Interventions on Students With Autism: A Meta-Analysis of Single-Subject Research, Monica E. Carr, Dennis W. Moore & Angelika Anderson](https://eric.ed.gov/?id=EJ1049287) | primary | evidence-based | yes |
+| [t08-canon-019] | [Self-Monitoring Interventions for Students with ASD: A Meta-Analysis of School-Based Research, John L. Davis, Benjamin A. Mason, Heather S. Davis, Ros](https://eric.ed.gov/?id=EJ1421471) | primary | evidence-based | yes |
 
-## What It Should Prove
+## What These Sources Show
 
-- What the source actually says.
-- What the source does not prove.
-- Which claims in `references/claim-ledger.md` it supports or challenges.
-- Which deliverables can cite it.
+The first verified claim of each entry, as recorded in `references/source-ledger.json` (see the ledger for every claim and the population, design, and boundary notes):
 
-## Evidence Caveat
+- This meta-analysis reviewed research on four self-regulation interventions for children with ADHD: self-monitoring, self-monitoring plus reinforcement, self-management, and self-reinforcement (abstract). [t08-canon-017] #confidence/evidence-based
+- The meta-analysis included 23 single-subject studies of self-management for students with autism, rated for quality with What Works Clearinghouse guidelines and analyzed with the percentage of nonoverlapping data (abstract). [t08-canon-018] #confidence/evidence-based
+- The meta-analysis identified 16 single-subject studies with 28 unique participants who had ASD, in school settings (abstract). [t08-canon-019] #confidence/evidence-based
 
-This seed entry is not domain evidence. Keep claims tagged practitioner until dated source evidence is captured and reviewed.
+## What They Do Not Prove
+
+Population, setting, and design limits are recorded in each entry's `notes` field and synthesized in the "Who It Was Studied On" and "What It Does Not Prove" sections of [[Self-Monitoring and Self-Management]]. Where the sources were not studied on autistic students without intellectual disability, students with ADHD, or general education K-8 classrooms, that note says so.
+
+## Verification
+
+Captured by team t08 and re-opened and checked by a fresh-context verifier on 2026-12-08: `.raw/research/teams/t08-autism-classroom-supports/verification-report.md`. Freshness: evergreen.
 
 ## Brain Hooks
 
 - Folded concept: [[Self-Monitoring and Self-Management]]
-- Source intake path: [[Source Intake Workflow]]
+- Team dossier: `.raw/research/teams/t08-autism-classroom-supports/dossier.md`
 - Verification path: [[Claim Verification Flow]]
+- Refresh path: [[Research Refresh Flow]]

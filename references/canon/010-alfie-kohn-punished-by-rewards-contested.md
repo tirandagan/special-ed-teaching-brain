@@ -4,30 +4,40 @@ type: "canon"
 title: "010. Alfie Kohn - Punished by Rewards (contested)"
 created: "2026-12-08"
 updated: "2026-12-08"
-status: "seed"
+status: "captured"
 ---
 
 # 010. Alfie Kohn - Punished by Rewards (contested)
 
-Ledger: 010 | target: Alfie Kohn - Punished by Rewards (contested) | confidence: practitioner | fold: [[The Critique of Rewards and Its Limits]] | status: seed.
+Ledger: 010 | target: Alfie Kohn - Punished by Rewards (contested) | confidence: contested | fold: [[The Critique of Rewards and Its Limits]] | status: captured (3 verified ledger entries).
 
-## Source Capture Contract
+## Captured Sources
 
-Operator: add the official, primary, vendor, regulator, standards-body, or API source that makes this canon target usable for Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives.
+| Ledger id | Source | Type | Confidence | Verified |
+|---|---|---|---|---|
+| [t05-canon-010] | [Punished by Rewards: The Trouble with Gold Stars, Incentive Plans, A's, Praise, and Other Bribes, Alfie Kohn, Houghton Mifflin, 1993 (rev. 1999, 2018)](https://alfiekohn.org/punished-rewards/) | primary | contested | yes |
+| [t05-canon-110] | [Rewards Are Still Bad News (25 Years Later), Alfie Kohn, essay first published in The New York Times, October 28, 2018 (expanded version on alfiekohn.](https://alfiekohn.org/?p=4173) | practitioner | contested | yes |
+| [t05-canon-210] | [The real and imagined harmful effects of rewards: Implications for clinical practice, Reitman, Journal of Behavior Therapy and Experimental Psychiatry](https://doi.org/10.1016/S0005-7916(98)00011-1) | primary | contested | yes |
 
-## What It Should Prove
+## What These Sources Show
 
-- What the source actually says.
-- What the source does not prove.
-- Which claims in `references/claim-ledger.md` it supports or challenges.
-- Which deliverables can cite it.
+The first verified claim of each entry, as recorded in `references/source-ledger.json` (see the ledger for every claim and the population, design, and boundary notes):
 
-## Evidence Caveat
+- Kohn's thesis, as stated on his page: "manipulating people with incentives seems to work in the short run, it is a strategy that ultimately fails and even does lasting harm", and "Promising goodies to children for good behavior can never produce anything more than temporary obedience." (book description on author's page) [t05-canon-010] #confidence/contested
+- Paraphrase: Kohn argues that being rewarded for an activity tends to reduce interest in it, and that this holds across tasks, cultures, ages and genders. [t05-canon-110] #confidence/contested
+- Paraphrase: Reitman examines the claim, made by researchers and social critics, that behavioral interventions are fundamentally manipulative and damage creative, intrinsically motivated behavior, with concerns centered on the harmful effects of "extrinsic" rewards. [t05-canon-210] #confidence/contested
 
-This seed entry is not domain evidence. Keep claims tagged practitioner until dated source evidence is captured and reviewed.
+## What They Do Not Prove
+
+Population, setting, and design limits are recorded in each entry's `notes` field and synthesized in the "Who It Was Studied On" and "What It Does Not Prove" sections of [[The Critique of Rewards and Its Limits]]. Where the sources were not studied on autistic students without intellectual disability, students with ADHD, or general education K-8 classrooms, that note says so.
+
+## Verification
+
+Captured by team t05 and re-opened and checked by a fresh-context verifier on 2026-12-08: `.raw/research/teams/t05-motivation-reinforcement/verification-report.md`. Freshness: evergreen.
 
 ## Brain Hooks
 
 - Folded concept: [[The Critique of Rewards and Its Limits]]
-- Source intake path: [[Source Intake Workflow]]
+- Team dossier: `.raw/research/teams/t05-motivation-reinforcement/dossier.md`
 - Verification path: [[Claim Verification Flow]]
+- Refresh path: [[Research Refresh Flow]]

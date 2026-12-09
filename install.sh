@@ -92,3 +92,15 @@ if [ "${target}" = "all" ]; then
 else
   install_one "$(target_dir "${target}")"
 fi
+
+# Welcome banner after install; set SPECIAL_ED_TEACHING_BRAIN_QUIET=1 to skip it.
+if [ "${SPECIAL_ED_TEACHING_BRAIN_QUIET:-0}" != 1 ] && [ -f "${source_dir}/references/banner.txt" ]; then
+  printf '\n'
+  if [ -t 1 ]; then
+    printf '\033[1;32m'
+    cat "${source_dir}/references/banner.txt"
+    printf '\033[0m'
+  else
+    cat "${source_dir}/references/banner.txt"
+  fi
+fi

@@ -4,30 +4,42 @@ type: "canon"
 title: "076. CHADD and the National Resource Center on ADHD - Educator Resources"
 created: "2026-12-08"
 updated: "2026-12-08"
-status: "seed"
+status: "captured"
 ---
 
 # 076. CHADD and the National Resource Center on ADHD - Educator Resources
 
-Ledger: 076 | target: CHADD and the National Resource Center on ADHD - Educator Resources | confidence: practitioner | fold: [[ADHD Family and Educator Resources]] | status: seed.
+Ledger: 076 | target: CHADD and the National Resource Center on ADHD - Educator Resources | confidence: practitioner | fold: [[ADHD Family and Educator Resources]] | status: captured (4 verified ledger entries).
 
-## Source Capture Contract
+## Captured Sources
 
-Operator: add the official, primary, vendor, regulator, standards-body, or API source that makes this canon target usable for Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives.
+| Ledger id | Source | Type | Confidence | Verified |
+|---|---|---|---|---|
+| [t03-canon-020] | [For Educators (overview), CHADD National Resource Center on ADHD, chadd.org](https://chadd.org/for-educators/overview/) | practitioner | practitioner | yes |
+| [t03-canon-021] | [How Rewards and Punishment Work for Children with ADHD, CHADD National Resource Center on ADHD (For Educators), chadd.org](https://chadd.org/for-educators/how-rewards-and-punishment-work-for-children-with-adhd/) | practitioner | practitioner | yes |
+| [t03-canon-022] | [About the National Resource Center on ADHD, CHADD, chadd.org](https://chadd.org/about/about-nrc/) | practitioner | practitioner | yes |
+| [t03-canon-023] | [ADHD in the Classroom, Centers for Disease Control and Prevention (CDC), cdc.gov](https://www.cdc.gov/adhd/treatment/classroom.html) | government | evidence-based | yes |
 
-## What It Should Prove
+## What These Sources Show
 
-- What the source actually says.
-- What the source does not prove.
-- Which claims in `references/claim-ledger.md` it supports or challenges.
-- Which deliverables can cite it.
+The first verified claim of each entry, as recorded in `references/source-ledger.json` (see the ledger for every claim and the population, design, and boundary notes):
 
-## Evidence Caveat
+- CHADD's National Resource Center on ADHD hosts a free For Educators section with fact sheets on classroom accommodations, instructional process, assignment accommodations, reading, written and math assignments, an attention-strategies infographic, a teacher card, and a Tips for Teachers video series. [t03-canon-020] #confidence/practitioner
+- CHADD says rewards can work well for children with ADHD when given quickly and often, especially while a child is learning a new behavior or skill, and that reinforcement can be gradually reduced once the behavior is learned. [t03-canon-021] #confidence/practitioner
+- The National Resource Center on ADHD (NRC) is a program of CHADD that describes itself as a national clearinghouse for evidence-based ADHD information and is primarily funded through a cooperative agreement with the CDC's National Center on Birth Defects and Developmental Disabilities. [t03-canon-022] #confidence/practitioner
+- CDC describes behavioral classroom management, a teacher-led approach using a reward system or a daily report card, as shown to influence student behavior effectively and increase academic engagement; it notes that most studies were done in elementary schools but says the approach "has been shown to work for students of all ages" (Behavioral classroom management section). [t03-canon-023] #confidence/evidence-based
 
-This seed entry is not domain evidence. Keep claims tagged practitioner until dated source evidence is captured and reviewed.
+## What They Do Not Prove
+
+Population, setting, and design limits are recorded in each entry's `notes` field and synthesized in the "Who It Was Studied On" and "What It Does Not Prove" sections of [[ADHD Family and Educator Resources]]. Where the sources were not studied on autistic students without intellectual disability, students with ADHD, or general education K-8 classrooms, that note says so.
+
+## Verification
+
+Captured by team t03 and re-opened and checked by a fresh-context verifier on 2026-12-08: `.raw/research/teams/t03-adhd-foundations/verification-report.md`. Freshness: refresh due 2027-03-08.
 
 ## Brain Hooks
 
 - Folded concept: [[ADHD Family and Educator Resources]]
-- Source intake path: [[Source Intake Workflow]]
+- Team dossier: `.raw/research/teams/t03-adhd-foundations/dossier.md`
 - Verification path: [[Claim Verification Flow]]
+- Refresh path: [[Research Refresh Flow]]

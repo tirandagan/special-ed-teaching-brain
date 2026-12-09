@@ -4,30 +4,40 @@ type: "canon"
 title: "067. Langberg et al. - Homework, Organization, and Planning Skills (HOPS) Interventio"
 created: "2026-12-08"
 updated: "2026-12-08"
-status: "seed"
+status: "captured"
 ---
 
 # 067. Langberg et al. - Homework, Organization, and Planning Skills (HOPS) Interventio
 
-Ledger: 067 | target: Langberg et al. - Homework, Organization, and Planning Skills (HOPS) Interventio | confidence: practitioner | fold: [[Homework, Organization, and Middle School Demands]] | status: seed.
+Ledger: 067 | target: Langberg et al. - Homework, Organization, and Planning Skills (HOPS) Interventio | confidence: evidence-based | fold: [[Homework, Organization, and Middle School Demands]] | status: captured (3 verified ledger entries).
 
-## Source Capture Contract
+## Captured Sources
 
-Operator: add the official, primary, vendor, regulator, standards-body, or API source that makes this canon target usable for Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives.
+| Ledger id | Source | Type | Confidence | Verified |
+|---|---|---|---|---|
+| [t04-canon-012] | [Evaluation of the Homework, Organization, and Planning Skills (HOPS) intervention for middle school students with ADHD as implemented by school mental](https://doi.org/10.1080/02796015.2012.12087514) | primary | practitioner | yes |
+| [t04-canon-013] | [Overcoming the research-to-practice gap: A randomized trial with two brief homework and organization interventions for students with ADHD as implement](https://doi.org/10.1037/ccp0000265) | primary | evidence-based | yes |
+| [t04-canon-014] | [Remediating organizational functioning in children with ADHD: Immediate and long-term effects from a randomized controlled trial, Abikoff et al., Jour](https://doi.org/10.1037/a0029648) | primary | evidence-based | yes |
 
-## What It Should Prove
+## What These Sources Show
 
-- What the source actually says.
-- What the source does not prove.
-- Which claims in `references/claim-ledger.md` it supports or challenges.
-- Which deliverables can cite it.
+The first verified claim of each entry, as recorded in `references/source-ledger.json` (see the ledger for every claim and the population, design, and boundary notes):
 
-## Evidence Caveat
+- In a randomized trial, 47 middle school students with ADHD (grades 6-8) received HOPS from 17 school mental health providers across five districts or were placed on a waitlist (abstract). [t04-canon-012] #confidence/practitioner
+- In a randomized trial, 280 middle school students with ADHD were assigned to the HOPS intervention, the CHIEF (Completing Homework by Improving Efficiency and Focus) intervention, or a waitlist, with parent and teacher ratings collected before, after and at six months (abstract). [t04-canon-013] #confidence/evidence-based
+- In a dual-site randomized trial, 158 third- to fifth-grade children with ADHD were assigned to organizational skills training (OST, 64), PATHKO (61), or a wait-list (33), each delivered as 20 individual clinic-based sessions over 10-12 weeks (abstract). [t04-canon-014] #confidence/evidence-based
 
-This seed entry is not domain evidence. Keep claims tagged practitioner until dated source evidence is captured and reviewed.
+## What They Do Not Prove
+
+Population, setting, and design limits are recorded in each entry's `notes` field and synthesized in the "Who It Was Studied On" and "What It Does Not Prove" sections of [[Homework, Organization, and Middle School Demands]]. Where the sources were not studied on autistic students without intellectual disability, students with ADHD, or general education K-8 classrooms, that note says so.
+
+## Verification
+
+Captured by team t04 and re-opened and checked by a fresh-context verifier on 2026-12-08: `.raw/research/teams/t04-adhd-classroom/verification-report.md`. Freshness: evergreen.
 
 ## Brain Hooks
 
 - Folded concept: [[Homework, Organization, and Middle School Demands]]
-- Source intake path: [[Source Intake Workflow]]
+- Team dossier: `.raw/research/teams/t04-adhd-classroom/dossier.md`
 - Verification path: [[Claim Verification Flow]]
+- Refresh path: [[Research Refresh Flow]]

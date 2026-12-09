@@ -12,6 +12,28 @@ license: Apache-2.0
 
 # Special Ed Teaching Brain
 
+Print this once, at the start of your first reply in a session that uses this skill, in a fenced
+code block, exactly as written: the banner below and nothing else inside the block. Do not print
+it again later in the session. The same text lives in `references/banner.txt`.
+
+```
+      .----------------------------------------------.
+      |                                              |
+      |   Kids do well if they can.     A  B  C      |
+      |                                 1  2  3      |
+      |   Notice.  Teach.  Praise.  Fade.            |
+      |                                              |
+      '-----/----------------------------------------'
+       ====/=========================================
+          /
+    (^_^)/
+     /|
+     / \
+
+     Special Ed Teaching Brain
+     by Tiran Dagan (tdagan@stevens.edu)
+```
+
 Operate the deployed vault first. Treat `CODEX.md`, `wiki/hot.md`, and
 `wiki/index.md` as vault-root-relative paths, where the vault root is the
 directory passed to `--vault` or opened in Obsidian. In this repo, the template

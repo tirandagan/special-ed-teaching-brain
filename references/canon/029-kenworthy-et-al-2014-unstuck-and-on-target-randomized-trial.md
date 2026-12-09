@@ -4,30 +4,36 @@ type: "canon"
 title: "029. Kenworthy et al. (2014) - Unstuck and On Target Randomized Trial"
 created: "2026-12-08"
 updated: "2026-12-08"
-status: "seed"
+status: "captured"
 ---
 
 # 029. Kenworthy et al. (2014) - Unstuck and On Target Randomized Trial
 
-Ledger: 029 | target: Kenworthy et al. (2014) - Unstuck and On Target Randomized Trial | confidence: practitioner | fold: [[Cognitive Flexibility Supports for Autistic Students]] | status: seed.
+Ledger: 029 | target: Kenworthy et al. (2014) - Unstuck and On Target Randomized Trial | confidence: practitioner | fold: [[Cognitive Flexibility Supports for Autistic Students]] | status: captured (1 verified ledger entry).
 
-## Source Capture Contract
+## Captured Sources
 
-Operator: add the official, primary, vendor, regulator, standards-body, or API source that makes this canon target usable for Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives.
+| Ledger id | Source | Type | Confidence | Verified |
+|---|---|---|---|---|
+| [t08-canon-004] | [Randomized controlled effectiveness trial of executive function intervention for children on the autism spectrum, Kenworthy, Anthony, Naiman, Cannon, ](https://pmc.ncbi.nlm.nih.gov/articles/PMC4532389) | primary | practitioner | yes |
 
-## What It Should Prove
+## What These Sources Show
 
-- What the source actually says.
-- What the source does not prove.
-- Which claims in `references/claim-ledger.md` it supports or challenges.
-- Which deliverables can cite it.
+The first verified claim of each entry, as recorded in `references/source-ledger.json` (see the ledger for every claim and the population, design, and boundary notes):
 
-## Evidence Caveat
+- Unstuck and On Target (UOT) is a cognitive-behavioral program that targets insistence on sameness, flexibility, goal-setting and planning, using self-regulatory scripts, guided and faded practice, and visual and verbal cueing, used at school and home (abstract). [t08-canon-004] #confidence/practitioner
 
-This seed entry is not domain evidence. Keep claims tagged practitioner until dated source evidence is captured and reviewed.
+## What They Do Not Prove
+
+Population, setting, and design limits are recorded in each entry's `notes` field and synthesized in the "Who It Was Studied On" and "What It Does Not Prove" sections of [[Cognitive Flexibility Supports for Autistic Students]]. Where the sources were not studied on autistic students without intellectual disability, students with ADHD, or general education K-8 classrooms, that note says so.
+
+## Verification
+
+Captured by team t08 and re-opened and checked by a fresh-context verifier on 2026-12-08: `.raw/research/teams/t08-autism-classroom-supports/verification-report.md`. Freshness: evergreen.
 
 ## Brain Hooks
 
 - Folded concept: [[Cognitive Flexibility Supports for Autistic Students]]
-- Source intake path: [[Source Intake Workflow]]
+- Team dossier: `.raw/research/teams/t08-autism-classroom-supports/dossier.md`
 - Verification path: [[Claim Verification Flow]]
+- Refresh path: [[Research Refresh Flow]]

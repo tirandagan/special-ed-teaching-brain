@@ -4,30 +4,42 @@ type: "canon"
 title: "011. Luman, Oosterlaan, and Sergeant (2005) Reinforcement Sensitivity Review and Sonu"
 created: "2026-12-08"
 updated: "2026-12-08"
-status: "seed"
+status: "captured"
 ---
 
 # 011. Luman, Oosterlaan, and Sergeant (2005) Reinforcement Sensitivity Review and Sonu
 
-Ledger: 011 | target: Luman, Oosterlaan, and Sergeant (2005) Reinforcement Sensitivity Review and Sonu | confidence: practitioner | fold: [[Reinforcement Sensitivity and Delay Aversion in ADHD]] | status: seed.
+Ledger: 011 | target: Luman, Oosterlaan, and Sergeant (2005) Reinforcement Sensitivity Review and Sonu | confidence: evidence-based | fold: [[Reinforcement Sensitivity and Delay Aversion in ADHD]] | status: captured (4 verified ledger entries).
 
-## Source Capture Contract
+## Captured Sources
 
-Operator: add the official, primary, vendor, regulator, standards-body, or API source that makes this canon target usable for Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives.
+| Ledger id | Source | Type | Confidence | Verified |
+|---|---|---|---|---|
+| [t03-canon-008] | [The impact of reinforcement contingencies on AD/HD: A review and theoretical appraisal, Luman, Oosterlaan & Sergeant, Clinical Psychology Review 25(2)](https://doi.org/10.1016/j.cpr.2004.11.001) | primary | evidence-based | yes |
+| [t03-canon-009] | [Hyperactivity and delay aversion--I. The effect of delay on choice, Sonuga-Barke, Taylor, Sembi & Smith, Journal of Child Psychology and Psychiatry 33](https://doi.org/10.1111/j.1469-7610.1992.tb00874.x) | primary | practitioner | yes |
+| [t03-canon-010] | [The dual pathway model of AD/HD: an elaboration of neuro-developmental characteristics, Sonuga-Barke, Neuroscience and Biobehavioral Reviews 27(7), 20](https://doi.org/10.1016/j.neubiorev.2003.08.005) | primary | contested | yes |
+| [t03-canon-011] | [Executive dysfunction and delay aversion in attention deficit hyperactivity disorder: nosologic and diagnostic implications, Sonuga-Barke, Sergeant, N](https://doi.org/10.1016/j.chc.2007.11.008) | primary | contested | yes |
 
-## What It Should Prove
+## What These Sources Show
 
-- What the source actually says.
-- What the source does not prove.
-- Which claims in `references/claim-ledger.md` it supports or challenges.
-- Which deliverables can cite it.
+The first verified claim of each entry, as recorded in `references/source-ledger.json` (see the ledger for every claim and the population, design, and boundary notes):
 
-## Evidence Caveat
+- The review covered 22 studies (N = 1,181 children) that used AD/HD samples and reinforcement contingencies, looking at task performance, motivation, and psychophysiology (abstract). [t03-canon-008] #confidence/evidence-based
+- In two experiments, hyperactive and control children repeatedly chose between small immediate rewards and large delayed rewards (abstract). [t03-canon-009] #confidence/practitioner
+- The paper contrasts the executive-dysfunction account of AD/HD (frontal-dorsal striatal circuit) with a motivational account, delay aversion, which presents AD/HD as a motivational style marked by "attempts to escape or avoid delay" linked to reward circuits (abstract). [t03-canon-010] #confidence/contested
+- The authors' empirical review concludes executive-function deficits and delay aversion are implicated in ADHD, "although neither is necessary for ADHD nor specific to it" (abstract). [t03-canon-011] #confidence/contested
 
-This seed entry is not domain evidence. Keep claims tagged practitioner until dated source evidence is captured and reviewed.
+## What They Do Not Prove
+
+Population, setting, and design limits are recorded in each entry's `notes` field and synthesized in the "Who It Was Studied On" and "What It Does Not Prove" sections of [[Reinforcement Sensitivity and Delay Aversion in ADHD]]. Where the sources were not studied on autistic students without intellectual disability, students with ADHD, or general education K-8 classrooms, that note says so.
+
+## Verification
+
+Captured by team t03 and re-opened and checked by a fresh-context verifier on 2026-12-08: `.raw/research/teams/t03-adhd-foundations/verification-report.md`. Freshness: evergreen.
 
 ## Brain Hooks
 
 - Folded concept: [[Reinforcement Sensitivity and Delay Aversion in ADHD]]
-- Source intake path: [[Source Intake Workflow]]
+- Team dossier: `.raw/research/teams/t03-adhd-foundations/dossier.md`
 - Verification path: [[Claim Verification Flow]]
+- Refresh path: [[Research Refresh Flow]]

@@ -4,30 +4,36 @@ type: "canon"
 title: "025. IRIS Center - Accommodations Instructional and Testing Supports for Students wit"
 created: "2026-12-08"
 updated: "2026-12-08"
-status: "seed"
+status: "captured"
 ---
 
 # 025. IRIS Center - Accommodations Instructional and Testing Supports for Students wit
 
-Ledger: 025 | target: IRIS Center - Accommodations Instructional and Testing Supports for Students wit | confidence: practitioner | fold: [[Accommodations Versus Modifications]] | status: seed.
+Ledger: 025 | target: IRIS Center - Accommodations Instructional and Testing Supports for Students wit | confidence: practitioner | fold: [[Accommodations Versus Modifications]] | status: captured (1 verified ledger entry).
 
-## Source Capture Contract
+## Captured Sources
 
-Operator: add the official, primary, vendor, regulator, standards-body, or API source that makes this canon target usable for Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives.
+| Ledger id | Source | Type | Confidence | Verified |
+|---|---|---|---|---|
+| [t10-canon-025] | [Accommodations: Instructional and Testing Supports for Students with Disabilities, IRIS Center (Vanderbilt University), online module](https://iris.peabody.vanderbilt.edu/module/acc/) | authority | practitioner | yes |
 
-## What It Should Prove
+## What These Sources Show
 
-- What the source actually says.
-- What the source does not prove.
-- Which claims in `references/claim-ledger.md` it supports or challenges.
-- Which deliverables can cite it.
+The first verified claim of each entry, as recorded in `references/source-ledger.json` (see the ledger for every claim and the population, design, and boundary notes):
 
-## Evidence Caveat
+- Paraphrase: The module defines accommodations as adaptations or changes to educational environments and practices that help students overcome barriers caused by their disabilities, and says students with the same disability can need different accommodations: "Not all students with the same disability or even those who experience the same barrier will benefit from the same accommodation" (module Page 1). [t10-canon-025] #confidence/practitioner
 
-This seed entry is not domain evidence. Keep claims tagged practitioner until dated source evidence is captured and reviewed.
+## What They Do Not Prove
+
+Population, setting, and design limits are recorded in each entry's `notes` field and synthesized in the "Who It Was Studied On" and "What It Does Not Prove" sections of [[Accommodations Versus Modifications]]. Where the sources were not studied on autistic students without intellectual disability, students with ADHD, or general education K-8 classrooms, that note says so.
+
+## Verification
+
+Captured by team t10 and re-opened and checked by a fresh-context verifier on 2026-12-08: `.raw/research/teams/t10-law-iep-504/verification-report.md`. Freshness: refresh due 2027-03-08.
 
 ## Brain Hooks
 
 - Folded concept: [[Accommodations Versus Modifications]]
-- Source intake path: [[Source Intake Workflow]]
+- Team dossier: `.raw/research/teams/t10-law-iep-504/dossier.md`
 - Verification path: [[Claim Verification Flow]]
+- Refresh path: [[Research Refresh Flow]]

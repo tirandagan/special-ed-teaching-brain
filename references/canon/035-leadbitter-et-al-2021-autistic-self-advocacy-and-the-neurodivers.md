@@ -4,30 +4,40 @@ type: "canon"
 title: "035. Leadbitter et al. (2021) - Autistic Self-Advocacy and the Neurodiversity Movemen"
 created: "2026-12-08"
 updated: "2026-12-08"
-status: "seed"
+status: "captured"
 ---
 
 # 035. Leadbitter et al. (2021) - Autistic Self-Advocacy and the Neurodiversity Movemen
 
-Ledger: 035 | target: Leadbitter et al. (2021) - Autistic Self-Advocacy and the Neurodiversity Movemen | confidence: practitioner | fold: [[Neurodiversity-Affirming Practice and the ABA Debate]] | status: seed.
+Ledger: 035 | target: Leadbitter et al. (2021) - Autistic Self-Advocacy and the Neurodiversity Movemen | confidence: contested | fold: [[Neurodiversity-Affirming Practice and the ABA Debate]] | status: captured (3 verified ledger entries).
 
-## Source Capture Contract
+## Captured Sources
 
-Operator: add the official, primary, vendor, regulator, standards-body, or API source that makes this canon target usable for Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives.
+| Ledger id | Source | Type | Confidence | Verified |
+|---|---|---|---|---|
+| [t02-v-01] | [National guideline for supporting the learning, participation, and wellbeing of autistic children and their families in Australia, Trembath, Varcin, W](https://www.autismcrc.com.au/access/sites/default/files/resources/Supporting_Autistic_Children_Guideline.pdf) | authority | practitioner | yes |
+| [t02-canon-010] | [Autistic Self-Advocacy and the Neurodiversity Movement: Implications for Autism Early Intervention Research and Practice, Leadbitter, Buckle, Ellis & ](https://doi.org/10.3389/fpsyg.2021.635690) | primary | contested | yes |
+| [t02-canon-011] | [Annual Research Review: Shifting from 'normal science' to neurodiversity in autism science, Pellicano & den Houting, Journal of Child Psychology and P](https://doi.org/10.1111/jcpp.13534) | primary | contested | yes |
 
-## What It Should Prove
+## What These Sources Show
 
-- What the source actually says.
-- What the source does not prove.
-- Which claims in `references/claim-ledger.md` it supports or challenges.
-- Which deliverables can cite it.
+The first verified claim of each entry, as recorded in `references/source-ledger.json` (see the ledger for every claim and the population, design, and boundary notes):
 
-## Evidence Caveat
+- Recommendation 14: "Supports should be neurodiversity-affirming, embracing each child’s unique understanding of other people and the world around them, without seeking to ‘cure’ autism." Recommendation 21: "Goals should be neurodiversity-affirming." [t02-v-01] #confidence/practitioner
+- Paraphrase: The perspective article argues that intervention researchers and practitioners need to "move away from a normative agenda" and attend to environmental goodness-of-fit, autistic developmental trajectories, internal drivers and experiences, and autistic-prioritised targets (abstract). [t02-canon-010] #confidence/contested
+- Paraphrase: The review concentrates on three challenges to the conventional medical paradigm in autism science: an overfocus on deficits, an emphasis on the individual rather than their broader context, and a narrowness of perspective (abstract). [t02-canon-011] #confidence/contested
 
-This seed entry is not domain evidence. Keep claims tagged practitioner until dated source evidence is captured and reviewed.
+## What They Do Not Prove
+
+Population, setting, and design limits are recorded in each entry's `notes` field and synthesized in the "Who It Was Studied On" and "What It Does Not Prove" sections of [[Neurodiversity-Affirming Practice and the ABA Debate]]. Where the sources were not studied on autistic students without intellectual disability, students with ADHD, or general education K-8 classrooms, that note says so.
+
+## Verification
+
+Captured by team t02 and re-opened and checked by a fresh-context verifier on 2026-12-08: `.raw/research/teams/t02-neurodiversity-lived-experience/verification-report.md`. Freshness: evergreen, refresh due 2027-03-08.
 
 ## Brain Hooks
 
 - Folded concept: [[Neurodiversity-Affirming Practice and the ABA Debate]]
-- Source intake path: [[Source Intake Workflow]]
+- Team dossier: `.raw/research/teams/t02-neurodiversity-lived-experience/dossier.md`
 - Verification path: [[Claim Verification Flow]]
+- Refresh path: [[Research Refresh Flow]]

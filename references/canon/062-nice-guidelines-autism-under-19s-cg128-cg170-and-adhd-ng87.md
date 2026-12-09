@@ -4,30 +4,40 @@ type: "canon"
 title: "062. NICE Guidelines - Autism Under 19s (CG128, CG170) and ADHD (NG87)"
 created: "2026-12-08"
 updated: "2026-12-08"
-status: "seed"
+status: "captured"
 ---
 
 # 062. NICE Guidelines - Autism Under 19s (CG128, CG170) and ADHD (NG87)
 
-Ledger: 062 | target: NICE Guidelines - Autism Under 19s (CG128, CG170) and ADHD (NG87) | confidence: practitioner | fold: [[International Guidelines on Autism and ADHD Support]] | status: seed.
+Ledger: 062 | target: NICE Guidelines - Autism Under 19s (CG128, CG170) and ADHD (NG87) | confidence: practitioner | fold: [[International Guidelines on Autism and ADHD Support]] | status: captured (3 verified ledger entries).
 
-## Source Capture Contract
+## Captured Sources
 
-Operator: add the official, primary, vendor, regulator, standards-body, or API source that makes this canon target usable for Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives.
+| Ledger id | Source | Type | Confidence | Verified |
+|---|---|---|---|---|
+| [t12-canon-001] | [Autism spectrum disorder in under 19s: support and management (NICE clinical guideline CG170), National Institute for Health and Care Excellence, publ](https://www.nice.org.uk/guidance/cg170) | standards-body | evidence-based | yes |
+| [t12-canon-002] | [Autism spectrum disorder in under 19s: recognition, referral and diagnosis (NICE clinical guideline CG128), National Institute for Health and Care Exc](https://www.nice.org.uk/guidance/cg128) | standards-body | evidence-based | yes |
+| [t12-canon-003] | [Attention deficit hyperactivity disorder: diagnosis and management (NICE guideline NG87), National Institute for Health and Care Excellence, published](https://www.nice.org.uk/guidance/ng87) | standards-body | evidence-based | yes |
 
-## What It Should Prove
+## What These Sources Show
 
-- What the source actually says.
-- What the source does not prove.
-- Which claims in `references/claim-ledger.md` it supports or challenges.
-- Which deliverables can cite it.
+The first verified claim of each entry, as recorded in `references/source-ledger.json` (see the ledger for every claim and the population, design, and boundary notes):
 
-## Evidence Caveat
+- Recommendation 1.6.4 says not to use secretin, chelation or hyperbaric oxygen therapy to manage autism in any context in children and young people; recs 1.6.1 to 1.6.3 also advise against neurofeedback and auditory integration training for speech and language problems, and against omega-3 fatty acids for sleep problems. [t12-canon-001] #confidence/evidence-based
+- Recommendation 1.2.5 tells professionals to be aware that autism may be under-recognised in girls, leading to underdiagnosis, and that autism may be missed in children and young people who are verbally able. [t12-canon-002] #confidence/evidence-based
+- Recommendation 1.2.3 says universal screening for ADHD should not be undertaken in nursery, primary and secondary schools. [t12-canon-003] #confidence/evidence-based
 
-This seed entry is not domain evidence. Keep claims tagged practitioner until dated source evidence is captured and reviewed.
+## What They Do Not Prove
+
+Population, setting, and design limits are recorded in each entry's `notes` field and synthesized in the "Who It Was Studied On" and "What It Does Not Prove" sections of [[International Guidelines on Autism and ADHD Support]]. Where the sources were not studied on autistic students without intellectual disability, students with ADHD, or general education K-8 classrooms, that note says so.
+
+## Verification
+
+Captured by team t12 and re-opened and checked by a fresh-context verifier on 2026-12-08: `.raw/research/teams/t12-myths-international/verification-report.md`. Freshness: refresh due 2027-03-08.
 
 ## Brain Hooks
 
 - Folded concept: [[International Guidelines on Autism and ADHD Support]]
-- Source intake path: [[Source Intake Workflow]]
+- Team dossier: `.raw/research/teams/t12-myths-international/dossier.md`
 - Verification path: [[Claim Verification Flow]]
+- Refresh path: [[Research Refresh Flow]]

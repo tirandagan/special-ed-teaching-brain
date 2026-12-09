@@ -35,6 +35,7 @@ def main() -> int:
     run(["-m", "compileall", "scripts", "special_ed_teaching_brain", "tests"])
     run(["scripts/lint_vault.py", "--vault", "assets/template-brain", "--template"])
     run(["scripts/eval_brain.py", "--json"])
+    run(["tests/test_banner.py"])
     with tempfile.TemporaryDirectory(prefix="special-ed-teaching-brain-test-") as tmp:
         out_dir = Path(tmp) / "vaults"
         run(["scripts/scaffold_vault.py", "--client", "acme", "--client-name", "Acme Co", "--owner", "Test Owner", "--out-dir", str(out_dir)])

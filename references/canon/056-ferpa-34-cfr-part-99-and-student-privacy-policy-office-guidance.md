@@ -4,30 +4,40 @@ type: "canon"
 title: "056. FERPA 34 CFR Part 99 and Student Privacy Policy Office Guidance"
 created: "2026-12-08"
 updated: "2026-12-08"
-status: "seed"
+status: "captured"
 ---
 
 # 056. FERPA 34 CFR Part 99 and Student Privacy Policy Office Guidance
 
-Ledger: 056 | target: FERPA 34 CFR Part 99 and Student Privacy Policy Office Guidance | confidence: practitioner | fold: [[Student Privacy and Talking About Students]] | status: seed.
+Ledger: 056 | target: FERPA 34 CFR Part 99 and Student Privacy Policy Office Guidance | confidence: evidence-based | fold: [[Student Privacy and Talking About Students]] | status: captured (3 verified ledger entries).
 
-## Source Capture Contract
+## Captured Sources
 
-Operator: add the official, primary, vendor, regulator, standards-body, or API source that makes this canon target usable for Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives.
+| Ledger id | Source | Type | Confidence | Verified |
+|---|---|---|---|---|
+| [t10-canon-056] | [34 CFR Part 99 Family Educational Rights and Privacy (FERPA regulations), eCFR: sections 99.3, 99.7, 99.30, 99.31, 99.33](https://www.ecfr.gov/current/title-34/part-99) | official | evidence-based | yes |
+| [t10-canon-107] | [What is an education record? (FERPA FAQ) and FERPA regulation page, Student Privacy Policy Office, studentprivacy.ed.gov](https://studentprivacy.ed.gov/faq/what-education-record) | government | practitioner | yes |
+| [t10-canon-108] | [34 CFR 300.622 Consent and 300.623 Safeguards (IDEA Part B confidentiality of personally identifiable information), eCFR](https://www.ecfr.gov/current/title-34/section-300.623) | official | evidence-based | yes |
 
-## What It Should Prove
+## What These Sources Show
 
-- What the source actually says.
-- What the source does not prove.
-- Which claims in `references/claim-ledger.md` it supports or challenges.
-- Which deliverables can cite it.
+The first verified claim of each entry, as recorded in `references/source-ledger.json` (see the ledger for every claim and the population, design, and boundary notes):
 
-## Evidence Caveat
+- A school may disclose personally identifiable information from an education record without consent "to other school officials, including teachers, within the agency or institution whom the agency or institution has determined to have legitimate educational interests" (34 CFR 99.31(a)(1)(i)(A)); the agency must use reasonable methods so officials access only records they have a legitimate educational interest in (99.31(a)(1)(ii)). [t10-canon-056] #confidence/evidence-based
+- SPPO describes education records as records directly related to a student and maintained by an agency or institution or a party acting for it, which "include but are not limited to grades, transcripts, class lists, student course schedules, health records (at the K-12 level), student financial information (at the postsecondary level), and student discipline files". [t10-canon-107] #confidence/practitioner
+- "Each participating agency must protect the confidentiality of personally identifiable information at collection, storage, disclosure, and destruction stages" (34 CFR 300.623(a)). [t10-canon-108] #confidence/evidence-based
 
-This seed entry is not domain evidence. Keep claims tagged practitioner until dated source evidence is captured and reviewed.
+## What They Do Not Prove
+
+Population, setting, and design limits are recorded in each entry's `notes` field and synthesized in the "Who It Was Studied On" and "What It Does Not Prove" sections of [[Student Privacy and Talking About Students]]. Where the sources were not studied on autistic students without intellectual disability, students with ADHD, or general education K-8 classrooms, that note says so.
+
+## Verification
+
+Captured by team t10 and re-opened and checked by a fresh-context verifier on 2026-12-08: `.raw/research/teams/t10-law-iep-504/verification-report.md`. Freshness: refresh due 2027-01-07.
 
 ## Brain Hooks
 
 - Folded concept: [[Student Privacy and Talking About Students]]
-- Source intake path: [[Source Intake Workflow]]
+- Team dossier: `.raw/research/teams/t10-law-iep-504/dossier.md`
 - Verification path: [[Claim Verification Flow]]
+- Refresh path: [[Research Refresh Flow]]

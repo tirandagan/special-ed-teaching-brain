@@ -4,30 +4,40 @@ type: "canon"
 title: "002. Steinbrenner et al. - Evidence-Based Practices for Children, Youth, and Young Ad"
 created: "2026-12-08"
 updated: "2026-12-08"
-status: "seed"
+status: "captured"
 ---
 
 # 002. Steinbrenner et al. - Evidence-Based Practices for Children, Youth, and Young Ad
 
-Ledger: 002 | target: Steinbrenner et al. - Evidence-Based Practices for Children, Youth, and Young Ad | confidence: practitioner | fold: [[Evidence-Based Practices for Autistic Students]] | status: seed.
+Ledger: 002 | target: Steinbrenner et al. - Evidence-Based Practices for Children, Youth, and Young Ad | confidence: evidence-based | fold: [[Evidence-Based Practices for Autistic Students]] | status: captured (3 verified ledger entries).
 
-## Source Capture Contract
+## Captured Sources
 
-Operator: add the official, primary, vendor, regulator, standards-body, or API source that makes this canon target usable for Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives.
+| Ledger id | Source | Type | Confidence | Verified |
+|---|---|---|---|---|
+| [t01-canon-001] | [Evidence-Based Practices for Children, Youth, and Young Adults with Autism, Steinbrenner, Hume, Odom, Morin, Nowell, Tomaszewski, Szendrey, McIntyre, ](https://ncaep.fpg.unc.edu/wp-content/uploads/EBP-Report-2020.pdf) | authority | evidence-based | yes |
+| [t01-canon-002] | [Evidence-Based Practices for Children, Youth, and Young Adults with Autism: Third Generation Review, Hume, Steinbrenner, Odom, Morin, Nowell, Tomaszew](https://doi.org/10.1007/s10803-020-04844-2) | primary | evidence-based | yes |
+| [t01-canon-003] | [Frequently Asked Questions About the NCAEP Report, National Clearinghouse on Autism Evidence and Practice, UNC Frank Porter Graham Child Development I](https://ncaep.fpg.unc.edu/frequently-asked-questions-about-the-ncaep-report/) | authority | evidence-based | yes |
 
-## What It Should Prove
+## What These Sources Show
 
-- What the source actually says.
-- What the source does not prove.
-- Which claims in `references/claim-ledger.md` it supports or challenges.
-- Which deliverables can cite it.
+The first verified claim of each entry, as recorded in `references/source-ledger.json` (see the ledger for every claim and the population, design, and boundary notes):
 
-## Evidence Caveat
+- The NCAEP team synthesized 972 acceptable intervention articles published 1990-2017 (427 from the earlier review period and 545 from 2012-2017) and concluded that 28 focused intervention practices met its criteria for evidence-based practice; the list includes antecedent-based interventions, visual supports, self-management, peer-based instruction and intervention, video modeling, social narratives, prompting, reinforcement, modeling, social skills training, technology-aided instruction, exercise and movement, direct instruction, and cognitive behavioral/instructional strategies (Chapter 4 Discussion, p. 41; Table 3.1). [t01-canon-001] #confidence/evidence-based
+- A search that first yielded 31,779 articles ended with 567 included studies (545 primary studies); combined with the previous review this gave 972 articles and 28 focused intervention practices meeting evidence-based criteria (Abstract; Methods). [t01-canon-002] #confidence/evidence-based
+- NCAEP states that it did not include null findings in its evidence base: "In our report, we did not include studies that reported the absence of an effect, which are called null findings." (FAQ, answer on null findings). It says it tracked such studies and plans a companion summary for 1990-2017. [t01-canon-003] #confidence/evidence-based
 
-This seed entry is not domain evidence. Keep claims tagged practitioner until dated source evidence is captured and reviewed.
+## What They Do Not Prove
+
+Population, setting, and design limits are recorded in each entry's `notes` field and synthesized in the "Who It Was Studied On" and "What It Does Not Prove" sections of [[Evidence-Based Practices for Autistic Students]]. Where the sources were not studied on autistic students without intellectual disability, students with ADHD, or general education K-8 classrooms, that note says so.
+
+## Verification
+
+Captured by team t01 and re-opened and checked by a fresh-context verifier on 2026-12-08: `.raw/research/teams/t01-autism-foundations/verification-report.md`. Freshness: evergreen, refresh due 2027-03-08.
 
 ## Brain Hooks
 
 - Folded concept: [[Evidence-Based Practices for Autistic Students]]
-- Source intake path: [[Source Intake Workflow]]
+- Team dossier: `.raw/research/teams/t01-autism-foundations/dossier.md`
 - Verification path: [[Claim Verification Flow]]
+- Refresh path: [[Research Refresh Flow]]

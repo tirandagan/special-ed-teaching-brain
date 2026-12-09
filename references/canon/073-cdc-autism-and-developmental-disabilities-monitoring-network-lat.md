@@ -4,30 +4,38 @@ type: "canon"
 title: "073. CDC Autism and Developmental Disabilities Monitoring Network - Latest Prevalence"
 created: "2026-12-08"
 updated: "2026-12-08"
-status: "seed"
+status: "captured"
 ---
 
 # 073. CDC Autism and Developmental Disabilities Monitoring Network - Latest Prevalence
 
-Ledger: 073 | target: CDC Autism and Developmental Disabilities Monitoring Network - Latest Prevalence | confidence: practitioner | fold: [[Prevalence and Who Gets Identified]] | status: seed.
+Ledger: 073 | target: CDC Autism and Developmental Disabilities Monitoring Network - Latest Prevalence | confidence: evidence-based | fold: [[Prevalence and Who Gets Identified]] | status: captured (2 verified ledger entries).
 
-## Source Capture Contract
+## Captured Sources
 
-Operator: add the official, primary, vendor, regulator, standards-body, or API source that makes this canon target usable for Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives.
+| Ledger id | Source | Type | Confidence | Verified |
+|---|---|---|---|---|
+| [t01-canon-024] | [Prevalence and Early Identification of Autism Spectrum Disorder Among Children Aged 4 and 8 Years: Autism and Developmental Disabilities Monitoring Ne](https://www.cdc.gov/mmwr/volumes/74/ss/ss7402a1.htm) | government | evidence-based | yes |
+| [t01-canon-025] | [Data and Statistics on Autism Spectrum Disorder, Centers for Disease Control and Prevention (web page, updated 2025-04-15, last reviewed 2026-12-03)](https://www.cdc.gov/autism/data-research/index.html) | government | evidence-based | yes |
 
-## What It Should Prove
+## What These Sources Show
 
-- What the source actually says.
-- What the source does not prove.
-- Which claims in `references/claim-ledger.md` it supports or challenges.
-- Which deliverables can cite it.
+The first verified claim of each entry, as recorded in `references/source-ledger.json` (see the ledger for every claim and the population, design, and boundary notes):
 
-## Evidence Caveat
+- Among children aged 8 years in 2022, ASD prevalence was 32.2 per 1,000 (one in 31) across 16 ADDM sites, ranging from 9.7 in Laredo, Texas to 53.1 in California; prevalence was 49.2 per 1,000 in boys and 14.3 in girls (male-to-female ratio 3.4) (Abstract; Table 2). [t01-canon-024] #confidence/evidence-based
+- CDC states that about 1 in 31 (3.2%) children aged 8 years has been identified with ASD according to the ADDM Network estimates for the 2022 surveillance year (16 sites, 32.2 per 1,000, range 9.7-53.1). [t01-canon-025] #confidence/evidence-based
 
-This seed entry is not domain evidence. Keep claims tagged practitioner until dated source evidence is captured and reviewed.
+## What They Do Not Prove
+
+Population, setting, and design limits are recorded in each entry's `notes` field and synthesized in the "Who It Was Studied On" and "What It Does Not Prove" sections of [[Prevalence and Who Gets Identified]]. Where the sources were not studied on autistic students without intellectual disability, students with ADHD, or general education K-8 classrooms, that note says so.
+
+## Verification
+
+Captured by team t01 and re-opened and checked by a fresh-context verifier on 2026-12-08: `.raw/research/teams/t01-autism-foundations/verification-report.md`. Freshness: refresh due 2027-03-08.
 
 ## Brain Hooks
 
 - Folded concept: [[Prevalence and Who Gets Identified]]
-- Source intake path: [[Source Intake Workflow]]
+- Team dossier: `.raw/research/teams/t01-autism-foundations/dossier.md`
 - Verification path: [[Claim Verification Flow]]
+- Refresh path: [[Research Refresh Flow]]

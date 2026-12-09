@@ -4,30 +4,42 @@ type: "canon"
 title: "042. Rapport, Kofler et al. (2009) and Sarver et al. (2015) - Hyperactivity, Movement"
 created: "2026-12-08"
 updated: "2026-12-08"
-status: "seed"
+status: "captured"
 ---
 
 # 042. Rapport, Kofler et al. (2009) and Sarver et al. (2015) - Hyperactivity, Movement
 
-Ledger: 042 | target: Rapport, Kofler et al. (2009) and Sarver et al. (2015) - Hyperactivity, Movement | confidence: practitioner | fold: [[Movement and Fidgeting as Function in ADHD]] | status: seed.
+Ledger: 042 | target: Rapport, Kofler et al. (2009) and Sarver et al. (2015) - Hyperactivity, Movement | confidence: contested | fold: [[Movement and Fidgeting as Function in ADHD]] | status: captured (4 verified ledger entries).
 
-## Source Capture Contract
+## Captured Sources
 
-Operator: add the official, primary, vendor, regulator, standards-body, or API source that makes this canon target usable for Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives.
+| Ledger id | Source | Type | Confidence | Verified |
+|---|---|---|---|---|
+| [t03-canon-012] | [Hyperactivity in boys with attention-deficit/hyperactivity disorder (ADHD): a ubiquitous core symptom or manifestation of working memory deficits?, Ra](https://doi.org/10.1007/s10802-008-9287-8) | primary | contested | yes |
+| [t03-canon-013] | [Hyperactivity in Attention-Deficit/Hyperactivity Disorder (ADHD): Impairing deficit or compensatory behavior?, Sarver, Rapport, Kofler, Raiker & Fried](https://doi.org/10.1007/s10802-015-0011-1) | primary | contested | yes |
+| [t03-canon-014] | [Is hyperactivity ubiquitous in ADHD or dependent on environmental demands? Evidence from meta-analysis, Kofler, Raiker, Sarver, Wells & Soto, Clinical](https://doi.org/10.1016/j.cpr.2016.04.004) | primary | evidence-based | yes |
+| [t03-canon-024] | [Attention-Deficit/Hyperactivity Disorder Accommodations, Behavior Therapy, and Stimulant Medication: A Randomized Clinical Trial, Fabiano et al., JAMA](https://doi.org/10.1001/jamapediatrics.2026.5973) | primary | contested | yes |
 
-## What It Should Prove
+## What These Sources Show
 
-- What the source actually says.
-- What the source does not prove.
-- Which claims in `references/claim-ledger.md` it supports or challenges.
-- Which deliverables can cite it.
+The first verified claim of each entry, as recorded in `references/source-ledger.json` (see the ledger for every claim and the population, design, and boundary notes):
 
-## Evidence Caveat
+- Twenty-three boys aged 8-12 (12 with ADHD, 11 typically developing) wore wrist and ankle actigraphs sampling 16 times per second while doing control tasks and working-memory tasks of increasing demand (abstract). [t03-canon-012] #confidence/contested
+- Boys aged 8-12 with ADHD (n = 29) and typically developing boys (n = 23) did four counterbalanced phonological working-memory tasks across four sessions, with gross motor activity coded from behavioral observation and sequenced from lowest to highest activity (abstract). [t03-canon-013] #confidence/contested
+- A meta-analysis of 63 studies of mechanically measured activity found elevated gross motor activity in ADHD overall (d = 0.86) (abstract). [t03-canon-014] #confidence/evidence-based
+- This crossover randomized trial was run in summer treatment program classrooms with children with ADHD enrolled in kindergarten through sixth grade (255 started, 235 completed); accommodations were changed daily in randomized order (abstract). [t03-canon-024] #confidence/contested
 
-This seed entry is not domain evidence. Keep claims tagged practitioner until dated source evidence is captured and reviewed.
+## What They Do Not Prove
+
+Population, setting, and design limits are recorded in each entry's `notes` field and synthesized in the "Who It Was Studied On" and "What It Does Not Prove" sections of [[Movement and Fidgeting as Function in ADHD]]. Where the sources were not studied on autistic students without intellectual disability, students with ADHD, or general education K-8 classrooms, that note says so.
+
+## Verification
+
+Captured by team t03 and re-opened and checked by a fresh-context verifier on 2026-12-08: `.raw/research/teams/t03-adhd-foundations/verification-report.md`. Freshness: evergreen, refresh due 2027-03-08.
 
 ## Brain Hooks
 
 - Folded concept: [[Movement and Fidgeting as Function in ADHD]]
-- Source intake path: [[Source Intake Workflow]]
+- Team dossier: `.raw/research/teams/t03-adhd-foundations/dossier.md`
 - Verification path: [[Claim Verification Flow]]
+- Refresh path: [[Research Refresh Flow]]

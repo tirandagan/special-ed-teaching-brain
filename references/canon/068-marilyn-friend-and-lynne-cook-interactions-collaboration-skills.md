@@ -4,30 +4,40 @@ type: "canon"
 title: "068. Marilyn Friend and Lynne Cook - Interactions Collaboration Skills for School Pro"
 created: "2026-12-08"
 updated: "2026-12-08"
-status: "seed"
+status: "captured"
 ---
 
 # 068. Marilyn Friend and Lynne Cook - Interactions Collaboration Skills for School Pro
 
-Ledger: 068 | target: Marilyn Friend and Lynne Cook - Interactions Collaboration Skills for School Pro | confidence: practitioner | fold: [[Co-Teaching and Collaboration with Special Educators]] | status: seed.
+Ledger: 068 | target: Marilyn Friend and Lynne Cook - Interactions Collaboration Skills for School Pro | confidence: contested | fold: [[Co-Teaching and Collaboration with Special Educators]] | status: captured (3 verified ledger entries).
 
-## Source Capture Contract
+## Captured Sources
 
-Operator: add the official, primary, vendor, regulator, standards-body, or API source that makes this canon target usable for Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives.
+| Ledger id | Source | Type | Confidence | Verified |
+|---|---|---|---|---|
+| [t11-canon-021] | [Interactions: Collaboration Skills for School Professionals, Marilyn Friend & Lynne Cook (Pearson; 9th edition by Marilyn Friend, published 18 Septemb](https://www.pearson.com/en-us/subject-catalog/p/interactions-collaboration-skills-for-school-professionals/P200000001064/9780135752418) | primary | practitioner | yes |
+| [t11-canon-022] | [Co-Teaching: An Illustration of the Complexity of Collaboration in Special Education, Friend, Cook, Hurley-Chamberlain & Shamberger, Journal of Educat](https://doi.org/10.1080/10474410903535380) | primary | contested | yes |
+| [t11-canon-023] | [6 Models of Co-Teaching, Amanda Morin (reviewed by Kristen L. Hodnett, MS), Understood.org, March 9, 2020](https://www.understood.org/en/articles/6-models-of-co-teaching) | practitioner | practitioner | yes |
 
-## What It Should Prove
+## What These Sources Show
 
-- What the source actually says.
-- What the source does not prove.
-- Which claims in `references/claim-ledger.md` it supports or challenges.
-- Which deliverables can cite it.
+The first verified claim of each entry, as recorded in `references/source-ledger.json` (see the ledger for every claim and the population, design, and boundary notes):
 
-## Evidence Caveat
+- The publisher describes the book as blending theory with practical applications to support quality education for all students through cooperation and collaboration. [t11-canon-021] #confidence/practitioner
+- The abstract defines co-teaching as the sharing of instruction by a general education teacher and a special education teacher or another specialist in a general education class that includes students with disabilities. [t11-canon-022] #confidence/contested
+- The article lists six co-teaching models: team teaching, parallel teaching, station teaching, alternative teaching, one teach one assist, and one teach one observe. [t11-canon-023] #confidence/practitioner
 
-This seed entry is not domain evidence. Keep claims tagged practitioner until dated source evidence is captured and reviewed.
+## What They Do Not Prove
+
+Population, setting, and design limits are recorded in each entry's `notes` field and synthesized in the "Who It Was Studied On" and "What It Does Not Prove" sections of [[Co-Teaching and Collaboration with Special Educators]]. Where the sources were not studied on autistic students without intellectual disability, students with ADHD, or general education K-8 classrooms, that note says so.
+
+## Verification
+
+Captured by team t11 and re-opened and checked by a fresh-context verifier on 2026-12-08: `.raw/research/teams/t11-data-progress-collab/verification-report.md`. Freshness: evergreen, refresh due 2027-03-08.
 
 ## Brain Hooks
 
 - Folded concept: [[Co-Teaching and Collaboration with Special Educators]]
-- Source intake path: [[Source Intake Workflow]]
+- Team dossier: `.raw/research/teams/t11-data-progress-collab/dossier.md`
 - Verification path: [[Claim Verification Flow]]
+- Refresh path: [[Research Refresh Flow]]

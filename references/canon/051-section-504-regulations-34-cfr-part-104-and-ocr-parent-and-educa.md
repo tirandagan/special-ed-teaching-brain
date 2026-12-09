@@ -4,30 +4,38 @@ type: "canon"
 title: "051. Section 504 Regulations 34 CFR Part 104 and OCR Parent and Educator Resource Gui"
 created: "2026-12-08"
 updated: "2026-12-08"
-status: "seed"
+status: "captured"
 ---
 
 # 051. Section 504 Regulations 34 CFR Part 104 and OCR Parent and Educator Resource Gui
 
-Ledger: 051 | target: Section 504 Regulations 34 CFR Part 104 and OCR Parent and Educator Resource Gui | confidence: practitioner | fold: [[Section 504 Plans in the General Education Classroom]] | status: seed.
+Ledger: 051 | target: Section 504 Regulations 34 CFR Part 104 and OCR Parent and Educator Resource Gui | confidence: practitioner | fold: [[Section 504 Plans in the General Education Classroom]] | status: captured (2 verified ledger entries).
 
-## Source Capture Contract
+## Captured Sources
 
-Operator: add the official, primary, vendor, regulator, standards-body, or API source that makes this canon target usable for Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives.
+| Ledger id | Source | Type | Confidence | Verified |
+|---|---|---|---|---|
+| [t10-canon-051] | [34 CFR Part 104 Nondiscrimination on the Basis of Handicap in Programs or Activities Receiving Federal Financial Assistance (Section 504 regulations; ](https://www.ecfr.gov/current/title-34/part-104) | official | evidence-based | yes |
+| [t10-canon-105] | [Parent and Educator Resource Guide to Section 504 in Public Elementary and Secondary Schools, U.S. Department of Education, Office for Civil Rights, D](https://www.ed.gov/sites/ed/files/about/offices/list/ocr/docs/504-resource-guide-201612.pdf) | government | practitioner | yes |
 
-## What It Should Prove
+## What These Sources Show
 
-- What the source actually says.
-- What the source does not prove.
-- Which claims in `references/claim-ledger.md` it supports or challenges.
-- Which deliverables can cite it.
+The first verified claim of each entry, as recorded in `references/source-ledger.json` (see the ledger for every claim and the population, design, and boundary notes):
 
-## Evidence Caveat
+- A recipient operating a public elementary or secondary program "shall provide a free appropriate public education to each qualified handicapped person who is in the recipient's jurisdiction, regardless of the nature or severity of the person's handicap" (34 CFR 104.33(a)). [t10-canon-051] #confidence/evidence-based
+- Paraphrase (p. 24): to the extent a student's aids, services, or policy changes (for example extended time on tests) can be implemented by the student's regular education teacher, the guide says "the regular education teacher is responsible for implementing them" (its footnote 83 cites 34 CFR 104.34(a)); examples given are providing an outline of the lecture, letting the student sit in the front of the classroom, and allowing homework to be turned in late. The district remains "ultimately responsible for ensuring there are sufficient qualified personnel available to provide the supplemental and related aids and services." [t10-canon-105] #confidence/practitioner
 
-This seed entry is not domain evidence. Keep claims tagged practitioner until dated source evidence is captured and reviewed.
+## What They Do Not Prove
+
+Population, setting, and design limits are recorded in each entry's `notes` field and synthesized in the "Who It Was Studied On" and "What It Does Not Prove" sections of [[Section 504 Plans in the General Education Classroom]]. Where the sources were not studied on autistic students without intellectual disability, students with ADHD, or general education K-8 classrooms, that note says so.
+
+## Verification
+
+Captured by team t10 and re-opened and checked by a fresh-context verifier on 2026-12-08: `.raw/research/teams/t10-law-iep-504/verification-report.md`. Freshness: refresh due 2027-01-07.
 
 ## Brain Hooks
 
 - Folded concept: [[Section 504 Plans in the General Education Classroom]]
-- Source intake path: [[Source Intake Workflow]]
+- Team dossier: `.raw/research/teams/t10-law-iep-504/dossier.md`
 - Verification path: [[Claim Verification Flow]]
+- Refresh path: [[Research Refresh Flow]]

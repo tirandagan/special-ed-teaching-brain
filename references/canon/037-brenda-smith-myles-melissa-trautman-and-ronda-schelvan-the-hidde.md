@@ -4,30 +4,38 @@ type: "canon"
 title: "037. Brenda Smith Myles, Melissa Trautman, and Ronda Schelvan - The Hidden Curriculum"
 created: "2026-12-08"
 updated: "2026-12-08"
-status: "seed"
+status: "captured"
 ---
 
 # 037. Brenda Smith Myles, Melissa Trautman, and Ronda Schelvan - The Hidden Curriculum
 
-Ledger: 037 | target: Brenda Smith Myles, Melissa Trautman, and Ronda Schelvan - The Hidden Curriculum | confidence: practitioner | fold: [[The Hidden Curriculum and Teaching Unwritten Rules]] | status: seed.
+Ledger: 037 | target: Brenda Smith Myles, Melissa Trautman, and Ronda Schelvan - The Hidden Curriculum | confidence: practitioner | fold: [[The Hidden Curriculum and Teaching Unwritten Rules]] | status: captured (2 verified ledger entries).
 
-## Source Capture Contract
+## Captured Sources
 
-Operator: add the official, primary, vendor, regulator, standards-body, or API source that makes this canon target usable for Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives.
+| Ledger id | Source | Type | Confidence | Verified |
+|---|---|---|---|---|
+| [t08-canon-008] | [The Hidden Curriculum: Practical Solutions for Understanding Unstated Rules in Social Situations, Brenda Smith Myles, Melissa L. Trautman & Ronda L. S](https://openlibrary.org/books/OL8802661M) | primary | practitioner | yes |
+| [t08-canon-009] | [The hidden curriculum (video interview), Brenda Smith Myles, Reading Rockets 'Meet the Experts' series](https://www.readingrockets.org/videos/meet-experts/hidden-curriculum) | practitioner | practitioner | yes |
 
-## What It Should Prove
+## What These Sources Show
 
-- What the source actually says.
-- What the source does not prove.
-- Which claims in `references/claim-ledger.md` it supports or challenges.
-- Which deliverables can cite it.
+The first verified claim of each entry, as recorded in `references/source-ledger.json` (see the ledger for every claim and the population, design, and boundary notes):
 
-## Evidence Caveat
+- The original edition is a 96-page book published July 1, 2004 by Autism Asperger Publishing Company with the subtitle 'Practical Solutions for Understanding Unstated Rules in Social Situations' (Open Library edition record). [t08-canon-008] #confidence/practitioner
+- The Reading Rockets page describes Myles as explaining the hidden curriculum as the set of unwritten rules, assumptions, and expectations that almost everyone knows without being taught (page text, which is the site's summary of the video). [t08-canon-009] #confidence/practitioner
 
-This seed entry is not domain evidence. Keep claims tagged practitioner until dated source evidence is captured and reviewed.
+## What They Do Not Prove
+
+Population, setting, and design limits are recorded in each entry's `notes` field and synthesized in the "Who It Was Studied On" and "What It Does Not Prove" sections of [[The Hidden Curriculum and Teaching Unwritten Rules]]. Where the sources were not studied on autistic students without intellectual disability, students with ADHD, or general education K-8 classrooms, that note says so.
+
+## Verification
+
+Captured by team t08 and re-opened and checked by a fresh-context verifier on 2026-12-08: `.raw/research/teams/t08-autism-classroom-supports/verification-report.md`. Freshness: evergreen, refresh due 2027-03-08.
 
 ## Brain Hooks
 
 - Folded concept: [[The Hidden Curriculum and Teaching Unwritten Rules]]
-- Source intake path: [[Source Intake Workflow]]
+- Team dossier: `.raw/research/teams/t08-autism-classroom-supports/dossier.md`
 - Verification path: [[Claim Verification Flow]]
+- Refresh path: [[Research Refresh Flow]]
