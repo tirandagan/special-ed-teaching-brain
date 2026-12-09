@@ -52,6 +52,7 @@ source_urls:
   - "https://doi.org/10.1007/s10567-020-00327-z"
   - "https://www.newmarkeducation.com/our-services/counseling"
   - "https://www.proquest.com/openview/c2d8ace7de74ec8b701035e264be0768/1?pq-origsite=gscholar&cbl=18750&diss=y"
+  - "https://doi.org/10.1901/jaba.1974.7-567"
 ---
 # Long-term effects of token economies and point systems on intrinsic motivation i
 
@@ -98,7 +99,7 @@ Teachers are asked to use points and tokens, and are also warned that rewards ca
 
 - Whether a token or point system used for months or years changes interest in the work it targets, for any group of students. Every direct test measured motivation within minutes of the contingency. [t05-canon-008] [t03-v-01]
 - Whether expected tangible rewards undermine interest in autistic students without intellectual disability, in students with ADHD in class, in students with both, or in twice-exceptional students. No source tests it. See [[Few studies test classroom interventions for students with co-occurring autism a]].
-- Whether response cost or reward is better for long-term interest in general education. The reward-versus-cost comparison rests on a small 1974 special-education study, a laboratory study, and a cross-study comparison. [t03-v-01] [t04-v-02]
+- Whether response cost or reward is better for long-term interest in general education. The reward-versus-cost comparison rests on a small 1974 special-education study, a laboratory study, and a cross-study comparison. [t04-x-08] [t03-v-01] [t04-v-02]
 - How to fade a point system in a K-8 class: the schedule, the sequence, and the point at which to stop. The maintenance review has no direct comparisons and no stated setting. [t04-v-03]
 - Whether point systems encourage masking or compliance that hides distress in autistic students. No source addresses it. See [[Masking and autistic burnout research is mostly retrospective and adult-reported]].
 - What the full texts show. Cameron and Pierce 1994 was read at abstract level only, and a study of token rewards and intrinsic motivation for math in two middle school boys was named as a lead but could not be read (t05 verification report). [t05-canon-108]
@@ -116,7 +117,7 @@ Teachers are asked to use points and tokens, and are also warned that rewards ca
 ## What Teachers Should Do Meanwhile
 
 - Do not use expected, tangible, pay-per-engagement rewards for activities students already find interesting. Use simple, reachable incentives with a written fade plan for behaviors and tasks students do not find interesting. [t05-canon-008] [t05-x-01]
-- Do not withhold immediate, frequent feedback from a student with ADHD on overjustification grounds. The one direct ADHD test found no undermining on its short measures, and immediate feedback is what the ADHD classroom evidence supports. [t03-v-01] [t03-canon-008]
+- Do not withhold immediate, frequent feedback from a student with ADHD on overjustification grounds. The one direct ADHD test found no undermining on its short measures, and the ADHD reviews found that reinforcement contingencies improved task performance and motivation. [t03-v-01] [t03-canon-008]
 - Give praise as information about what the student did, not as pressure, and let the student help choose the incentive. [t05-canon-008]
 - Write the fade into the plan from the start: thin the schedule, add social reinforcement and self-monitoring, and move toward natural reinforcers. See [[Motivation System Design and Fading Flow]] and [[Self-Monitoring and Self-Management]]. [t04-v-03] [t06-canon-019]
 - Build interests into the task instead of only rationing them as a prize. See [[Special Interests as Motivation and Learning Hooks]].
@@ -164,3 +165,4 @@ Teachers are asked to use points and tokens, and are also warned that rewards ca
 - [t03-x-11] How to improve behavioral parent and teacher training for children with ADHD: integrating empirical research on learning and motivation into treatment, van der Oord & Tripp, Clinical Child and Family Psychology Review 23(4), 2020, https://doi.org/10.1007/s10567-020-00327-z
 - [t14-x-06] Counseling, Newmark Education, school website, retrieved 2026-12-08, https://www.newmarkeducation.com/our-services/counseling
 - [t14-x-15] An analysis of emotionally disturbed students' perceptions of teacher effectiveness and implications for administrative evaluation, Peter, Regina Marie, Seton Hall University College of Education and Human Services, dissertation, ProQuest Dissertations & Theses 9839554, 1998, https://www.proquest.com/openview/c2d8ace7de74ec8b701035e264be0768/1?pq-origsite=gscholar&cbl=18750&diss=y
+- [t04-x-08] Reward versus cost token systems: An analysis of the effects on students and teacher, Iwata & Bailey, Journal of Applied Behavior Analysis 7(4), 1974, https://doi.org/10.1901/jaba.1974.7-567
