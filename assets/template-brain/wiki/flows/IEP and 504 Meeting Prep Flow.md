@@ -57,7 +57,7 @@ Confidence tag: practitioner.
 
 Use this flow to get ready for an IEP or Section 504 meeting as the general education teacher: know your seat and your rights, bring dated observations instead of impressions, say honestly which supports you can deliver, and ask the questions that make the plan workable in a real classroom. The legal floor is regulation text, so much of it is evidence-based as law, but the preparation steps are practitioner synthesis. This is general information about US federal law, not legal advice: state law and district policy add duties and vary, and binding decisions belong to the IEP or 504 team and district counsel. Your agent drafts the one-page brief from de-identified notes; the team decides eligibility, goals, services, and placement.
 
-## When to Use It
+## Trigger: When to Use It
 
 - You are invited to an initial, annual, or review IEP meeting, or to a 504 meeting, for a student you teach.
 - You were asked for written input because you cannot attend.
@@ -101,7 +101,7 @@ Each output maps to a deliverable in `specs/special-ed-teaching-brain.yaml`:
 
 All are advisory drafts. The brain does not interpret the law for a specific child, edit a plan, or speak for the team.
 
-## Decision Points and Hand-offs
+## Gates: Decision Points and Hand-offs
 
 - **IEP or 504 team.** Eligibility, goals, services, placement, behavior supports, and any change to the plan. You contribute observations and carry out what the plan assigns. Families are team members, and excusing you needs their written agreement. [t10-canon-101] #confidence/evidence-based
 - **District, special education coordinator, or counsel.** Legal questions, consent for evaluations or an FBA, restraint or seclusion policy, and who counts as having a legitimate educational interest in a student's records. [t10-v-07] [t10-canon-056] #confidence/practitioner

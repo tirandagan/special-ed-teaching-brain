@@ -55,7 +55,7 @@ Confidence tag: practitioner.
 
 Use this flow on a schedule, usually every few weeks or at each progress-report date, to look at the data you keep for one student, decide whether the current plan is working, and send the IEP or 504 team a short, plain report. The flow is deliberately small: one or two measures per goal, one consistent rater, one graph, a decision rule written before you look, and a request to the team when the line is flat. IDEA names no tool and no frequency for classroom data, and the regulation does not assign progress data to a general education teacher; the IEP's own measurement section does. [t10-canon-050] #confidence/evidence-based Most of what follows is therefore practitioner synthesis from IRIS and NCII materials, with the decision rules themselves resting mostly on expert opinion. [t11-x-02] #confidence/evidence-based The brain drafts and reviews your numbers; the team decides what they mean for the plan.
 
-## When to Use It
+## Trigger: When to Use It
 
 - A progress-report date or a team review is coming and you want to know where the student stands.
 - You have been running a support for several weeks (a daily report card, a replacement-behavior plan, a reading probe) and need to decide whether to continue, adjust, or ask for help.
@@ -107,7 +107,7 @@ Feasible data types, with what the sources say about each (ask the team which ar
 | Anecdotal notes | Context only; not the sole basis for IEP monitoring | t11-canon-019 |
 | Probes tied to the curriculum (CBM) | Chosen by the team; ask who trains you | t11-x-03 |
 
-## Decision Points and Hand-offs
+## Gates: Decision Points and Hand-offs
 
 - **IEP or 504 team.** Any change to goals, measures, services, or supports; a flat line; a goal that has been met; a measure that does not fit. You report and recommend; the team decides, and the case manager sends the formal report.
 - **Family.** Share the graph in plain words and ask what they see at home. A daily report card sends teacher ratings home daily with home-based rewards based on those ratings. [t04-canon-008] #confidence/practitioner

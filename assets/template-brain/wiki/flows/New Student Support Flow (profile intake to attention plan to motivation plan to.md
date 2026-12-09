@@ -57,7 +57,7 @@ Confidence tag: practitioner.
 
 Use this flow in the first weeks with an autistic student, a student with ADHD, a student with both, or a twice-exceptional student. It moves through five stages: a strengths-first profile, an attention and engagement plan, a motivation plan with a written fade, a map of the supports the IEP or 504 plan already requires, and one or two measures you can keep up. Your agent drafts each piece from de-identified notes; you decide what happens in your room, and the IEP or 504 team decides anything that changes the plan. The flow is a synthesis of the linked concept notes, so it carries a practitioner tag and its outputs are starting points to test against your own counts, not proven programs. No source in this brain tests a teaching method with high-ability autistic K-8 students in general education, so each step says who the evidence was studied on (see [[Most autism intervention evidence comes from single-case designs, clinic setting]]).
 
-## When to Use It
+## Trigger: When to Use It
 
 - A student joins your class, at the start of the year or mid-year, and has an IEP or 504 plan with supports you are expected to deliver.
 - A student has been in your room for weeks and you are managing day to day without a written plan of your own.
@@ -100,7 +100,7 @@ Each output maps to a deliverable in `specs/special-ed-teaching-brain.yaml`:
 
 All of them are advisory drafts. The brain is read-only in this version: it changes nothing in a school system, an IEP, or a 504 plan.
 
-## Decision Points and Hand-offs
+## Gates: Decision Points and Hand-offs
 
 - **IEP or 504 team.** Anything that changes a listed support, a support you cannot deliver, behavior that keeps blocking learning, or progress that is flat or far ahead of the goal. Bring dated observations; the team must consider revising the IEP for "any lack of expected progress toward the annual goals". [t10-canon-103] #confidence/evidence-based
 - **Family.** Share what you see in plain words and ask what they see at home. Whether a reward system, a daily report card, or a profile goes home is agreed with the family and, for students with plans, the team.

@@ -53,7 +53,7 @@ Confidence tag: practitioner.
 
 Use this flow when the same behavior keeps happening and your usual moves have not changed it. It runs in a fixed order: make sure nobody is in danger, define the behavior in words anyone could count, take baseline and ABC data, ask which skills are lagging, write a function hypothesis, change what comes before, teach a replacement behavior that earns the same payoff, and hand a short brief to the IEP or 504 team. The order is the point: function and skills come before consequences. A formal functional behavioral assessment (FBA) and behavior intervention plan (BIP) belong to the team; your best contribution is clear, objective observations and careful implementation. The flow is a synthesis of single-case and practice-guide evidence that does not separate autism from ADHD and does not test high-ability autistic K-8 students in general education, so treat every hypothesis as something to check with data. [t06-canon-118] [t06-x-09] #confidence/evidence-based
 
-## When to Use It
+## Trigger: When to Use It
 
 - A behavior that blocks learning, safety, or wellbeing has repeated across days and your first changes have not helped.
 - A student with an IEP or 504 plan shows behavior the plan does not address, and you want to bring the team usable information (see [[Positive Behavioral Supports in the IEP]]).
@@ -95,7 +95,7 @@ Each output maps to a deliverable in `specs/special-ed-teaching-brain.yaml`:
 
 All outputs are advisory drafts. The brain does not write, sign, or change a BIP.
 
-## Decision Points and Hand-offs
+## Gates: Decision Points and Hand-offs
 
 - **IEP or 504 team.** Any plan for a student with an IEP, any FBA or BIP, repeated disruption, any use of restraint or seclusion, and any removal. If a student has been restrained or secluded, tell the team and ask that the plan be reviewed. [t06-canon-013] #confidence/practitioner For a 504-only student the process differs (see [[Section 504 Plans in the General Education Classroom]]); the discipline provisions apply to students with IDEA IEPs, not automatically to 504-only students. [t06-canon-120] #confidence/practitioner
 - **Family.** Share the pattern, what helped, and the plan in plain, strengths-based language, and ask what they see at home.

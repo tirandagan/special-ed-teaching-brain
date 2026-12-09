@@ -84,7 +84,7 @@ Confidence tag: practitioner.
 
 Use this flow whenever a tracked source passes its `refresh_due` date or something upstream changes, such as a new rescission notice, a bill moving, or a clearinghouse page being revised. As of 2026-12-08 the brain has two dated refreshes and one annual check on the calendar: 2027-01-07 for the 54 federal-law and government entries, 2027-03-08 for the 98 clearinghouse and guideline entries, and an annual check by 2027-12-08 for the 307 evergreen entries. The counts come from `refresh_due` in `references/source-ledger.json`; take counts from the ledger at the start of every refresh, because prose pages can drift. A refresh is a re-verification, not a date change: each due entry is reopened, its claims are compared again with the source, and the notes that cite it are updated. Teachers do not run this flow, but they depend on it: it is why an answer can say how fresh a legal or guideline statement is. The brain stays advisory and read-only; a refresh changes the vault, never a school system.
 
-## When to Use It
+## Trigger: When to Use It
 
 - A ledger entry's `refresh_due` has arrived or passed (the spec's next-action signals include a stale `refresh_due` on IDEA, Section 504, OSEP, OCR, or FERPA sources).
 - An upstream policy changes: a rescission notice, a new guidance letter, an amended regulation, a court ruling, a bill advancing, or a page being removed.
@@ -150,7 +150,7 @@ Each output maps to the vault's maintenance deliverables:
 - A [[Health Scorecard]] and [[Action Roadmap]] update, and a line in [[Weekly Report]], listing what changed and what stayed open.
 - A teacher-facing note for any change that affects a teacher's duties, an Approval Queue entry for anything that would mutate an external system (none in this version; see [[Approval Queue]]), and an updated Myth-Check Report where a myth page changed.
 
-## Decision Points and Hand-offs
+## Gates: Decision Points and Hand-offs
 
 - **Owner or maintainer.** Release decisions, and anything public: public publishing follows `PUBLISHING_NOTICE.md`, and no release goes out without a refresh of the federal class and a passing market-ready audit.
 - **Counsel and the district.** What a regulation or a changed guidance document means for a specific student or for district practice. The brain reports what the text says and its status; it does not interpret.

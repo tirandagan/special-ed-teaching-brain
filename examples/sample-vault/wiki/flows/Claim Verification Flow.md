@@ -44,7 +44,7 @@ Confidence tag: practitioner.
 
 Use this flow before a claim about what works for autistic students, students with ADHD, or both reaches a plan, a note, a family message, or an answer. It is the same check the research phase ran on the brain's own sources on 2026-12-08: open the source, compare each quote and number with the text, say who the evidence was studied on, tag the confidence, apply the second-source rule, check how current it is, and record a verdict. A claim that cannot pass is not deleted or softened into confidence; it becomes a gap, a question, or an experiment, and the answer says "not established by the sources in this brain". The ledger, not any prose page, is the record: `references/source-ledger.json` holds 459 entries and 1,864 claims, every entry carries `verified: true`, all 459 URLs are distinct, and all were retrieved on 2026-12-08. A verified flag means someone opened the source and checked the entry; it does not mean the claim holds for your classroom.
 
-## When to Use It
+## Trigger: When to Use It
 
 - A teacher or agent is about to put a strategy, a number, or a legal statement into a plan, a Strategy Evidence Card, a family message, or a report.
 - A colleague, a vendor, a training slide, or a social media post makes a claim about a practice (a weighted vest, a learning style, a reward chart) and you want to know what the sources say.
@@ -109,7 +109,7 @@ Each output maps to a deliverable in `specs/special-ed-teaching-brain.yaml` or t
 - A gap, question, or experiment note for anything that failed (see [[wiki/gaps/_index|Gaps Hub]] and [[wiki/questions/_index|Questions Hub]]).
 - A [[Log]] entry when the check changes the vault.
 
-## Decision Points and Hand-offs
+## Gates: Decision Points and Hand-offs
 
 - **Not established.** If no ledger entry covers the claim, answer "not established by the sources in this brain", point to the closest gap note, and do not invent a source, number, quote, or result.
 - **Contested.** If the sources disagree, show both sides with their tags; examples are the overjustification debate and the sensory-tool evidence (see [[Rewards and Intrinsic Motivation The Overjustification Debate]] and [[Sensory Tools Fidgets, Weighted Vests, and Sensory Diets]]).

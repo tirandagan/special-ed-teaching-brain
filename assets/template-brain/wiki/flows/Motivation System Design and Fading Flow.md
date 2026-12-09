@@ -57,7 +57,7 @@ Confidence tag: contested.
 
 Use this flow to design a way of encouraging effort and behavior that is neither carrot-and-stick control nor wishful thinking. It starts with the cheapest, least controlling supports (choice, specific feedback, interests built into the task), adds immediate and frequent feedback or a points system only where the student needs it, and writes the fade plan before launch so the system hands control to the student. The flow is tagged contested because its central rule rests on a debated body of research: two meta-analytic camps disagree about how much rewards wear down interest, and they agree only on one risky combination, an expected, tangible reward for doing a task the student already finds interesting. [t05-canon-008] [t05-canon-108] [t05-x-01] #confidence/contested Nothing in this brain tests overjustification in autistic students without intellectual disability, or in students with ADHD in general education, so treat the rules below as a cautious reading, not a verdict (see [[Long-term effects of token economies and point systems on intrinsic motivation i]]).
 
-## When to Use It
+## Trigger: When to Use It
 
 - You want a points, token, sticker, or prize system for a student or a class, and you want to know whether it needs a fade plan and when overjustification actually applies (eval case `sped-01-motivation-balance-fading-overjustification`).
 - A student with ADHD needs more immediate and frequent feedback than your current routine gives (eval case `sped-02-adhd-immediate-frequent-reinforcement-and-drc`).
@@ -98,7 +98,7 @@ Each output maps to a deliverable in `specs/special-ed-teaching-brain.yaml`:
 
 All are advisory drafts for you and, where applicable, the IEP or 504 team.
 
-## Decision Points and Hand-offs
+## Gates: Decision Points and Hand-offs
 
 - **IEP or 504 team.** Whether a reward system, a daily report card, or response cost belongs in a student's plan, and how it is faded, is a team decision; the regular education teacher takes part in determining positive behavioral interventions and supports. [t10-canon-103] #confidence/evidence-based Plan-listed supports are not rewards and are never withheld.
 - **Family.** Families should know how points work and what the backup rewards are; the daily report card sends teacher ratings home daily with home-based rewards based on those ratings. [t04-canon-008] #confidence/practitioner
