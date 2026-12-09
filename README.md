@@ -14,6 +14,10 @@ It focuses on autistic students without intellectual disability (the profile
 once called Asperger's), students with ADHD, students who are both, and
 twice-exceptional learners, from early elementary through middle school.
 
+### See it in 25 seconds
+
+https://github.com/user-attachments/assets/f48849d8-adca-43e8-b4e7-afc029ec6c77
+
 > **Status:** maturity `market-ready`. The Brainstein audit scores it 100
 > (SSS+), and its 459 dated sources were verified fresh on 2026-12-08. It is
 > advisory and read-only: it explains and drafts, but it never diagnoses,
