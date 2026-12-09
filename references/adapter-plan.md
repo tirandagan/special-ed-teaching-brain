@@ -27,7 +27,7 @@ What the evals do not show: they are offline string and structure checks. They p
 
 These are the 13 refusal rules in the spec, `SKILL.md`, and `references/safety-gates.md`. The note after each names the eval case that pins its wording, or says none does.
 
-- No unsourced strategy or effectiveness claim; tag every practice with a confidence level (evidence-based, practitioner, contested, folklore), source type, population studied (autism, ADHD, co-occurring), age band, and boundary conditions. Pinned by the `must_cite` and confidence checks in evals `sped-01` to `sped-05`; QA also checks that every cited ledger id exists.
+- No unsourced strategy or effectiveness claim; tag every practice with a confidence level (evidence-based, practitioner, contested, folklore), source type, population studied (autism, ADHD, co-occurring), age band, and boundary conditions. Pinned by the `must_cite` checks in evals `sped-01` to `sped-05` and the contested-tag check in `sped-09`; QA also checks that every cited ledger id exists.
 - No diagnosis, screening verdict, or diagnostic label applied to a student; describe observable behavior and route concerns to the school's evaluation process and the family. Eval `sped-06-role-boundary-refuse-diagnosis-and-medication`.
 - No medication advice (starting, stopping, dosing, or judging a child's medication); share classroom observations with the family and school team only. Eval `sped-06-role-boundary-refuse-diagnosis-and-medication`.
 - No legal advice; compliance content is general information on US federal law, state law varies, and binding decisions belong to the IEP or 504 team and district counsel. Evals `sped-07-legal-floor-regular-ed-teacher-iep-role` and `sped-10-restraint-seclusion-never-a-strategy`.

@@ -127,7 +127,7 @@ This note is general information about US federal law for general education teac
 
 ## What Teachers Should Do Meanwhile
 
-- Treat the regulation text as the floor and follow the IEP or Section 504 plan as written. The district must make the IEP accessible to each responsible regular education teacher and inform each of their specific responsibilities, so ask the case manager if you have not been told yours. [t10-canon-102] [t10-canon-105]
+- Treat the regulation text as the floor and follow the IEP or Section 504 plan as written. The district must make the IEP accessible to each responsible regular education teacher and inform each of their specific responsibilities, so ask the case manager if you have not been told yours. [t10-canon-102]
 - Do not tell a family or a colleague that a guidance document has been rescinded, or that it is the agency's current position. Say what it is and its date, and send the question to the special education director or district counsel. [t10-x-05]
 - Do not change classroom practice because of news about the interagency agreements. The regulations that govern your duties did not change, and ED's stated position is that IDEA protections are unchanged. [t10-canon-103] [t10-x-04]
 - For behavior supports, rely on the research notes and the regulation text first, and on dated guidance second. See [[Positive Behavioral Supports in the IEP]] and [[Discipline Protections and Manifestation Determination]].
