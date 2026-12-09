@@ -1,5 +1,7 @@
 # QA and Eval Brief (worker: sped-qa)
 
+> **Status: completed 2026-12-08.** This is the assignment given to the QA worker. Results are in `qa-report.md`: 16 domain eval cases added (all passing), 78 of 78 notes passing QA, and the concepts hub rebuilt.
+
 Date: 2026-12-08. Repo: this repository (all paths below are relative to its root). Twelve writers have rewritten the 78 concept notes in `assets/template-brain/wiki/concepts/` from the verified ledger `references/source-ledger.json`. Read `.raw/research/WRITER-BRIEF.md` to know the note contract. Your two jobs: (A) write the brain's domain eval suite, (B) QA the vault.
 
 ## A. Domain eval suite (rubric C3.1, C8.1, C8.2: needs >= 3 passing non-scaffold cases; write 12-16)

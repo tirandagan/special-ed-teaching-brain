@@ -1,5 +1,7 @@
 # Release Hygiene Brief (worker: sped-hygiene)
 
+> **Status: completed 2026-12-08.** This is the assignment given to the release-hygiene worker. All five audit items it lists now pass; see `CHANGELOG.md`, `THIRD_PARTY_NOTICES.md`, the curator agents, and `assets/template-brain/wiki/sources/research-pack-2026-12-08.md`.
+
 Date: 2026-12-08. Repo: this repository (all paths below are relative to its root). The 51-item Brainstein audit (`brainstein audit-brain . --json`) is short on these items. Fix them so each passes. The check implementations are in
 `brainstein/audit.py` in the installed Brainstein plugin (search for the function names below); read them before editing.
 

@@ -1,5 +1,7 @@
 # Note Writer Brief (every writer reads this first)
 
+> **Status: completed 2026-12-08.** This is the assignment given to the 12 note writers. All 78 concept notes in `assets/template-brain/wiki/concepts/` were rewritten to this contract and passed QA (see `qa-report.md`).
+
 Date: 2026-12-08. You turn verified research into teacher-facing Obsidian notes for the Special Ed Teaching Brain at
 this repository (all paths below are relative to its root). Twelve writers work in parallel, one per research team. Each writer owns only the notes listed for its team in `.raw/research/note-map.json`.
 

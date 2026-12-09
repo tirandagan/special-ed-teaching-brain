@@ -1,5 +1,7 @@
 # Research Brief: Special Ed Teaching Brain (all teams read this first)
 
+> **Status: completed 2026-12-08.** This is the shared assignment given to the 12 topic research teams and the market team; its questions are the task, not open items. The findings are in `teams/<team>/dossier.md`, each team's sources were re-checked in `teams/<team>/verification-report.md`, and the verified entries are in `references/source-ledger.json` (459 entries). The teacher-facing answers to the owner's questions are the 78 concept notes in `assets/template-brain/wiki/concepts/`.
+
 Date: 2026-12-08. You are one of 24 research agents in 12 two-agent teams. Each team has a SCOUT and a CHECKER.
 The orchestrator (Claude) coordinates, relays between teams, and merges your output into the brain.
 
