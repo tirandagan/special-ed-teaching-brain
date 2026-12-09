@@ -135,7 +135,7 @@ This is the register of what the research phase did not verify, read in full, or
 
 ## What Teachers Should Do Meanwhile
 
-- Read the confidence tag and the "What It Does Not Prove" section of a concept note before acting on it. A practitioner or contested tag means a reasoned starting point to test with your own data, not a settled result.
+- Read the confidence tag and the What It Does Not Prove section of a concept note before acting on it. A practitioner or contested tag means a reasoned starting point to test with your own data, not a settled result.
 - When a note says no source tests your student's profile, treat the practice as a trial: name one target behavior, count it, and review on a set date. See [[Data-Based Individualization]].
 - Do not quote an effect size, prevalence, or threshold from this brain to a family or team without opening the ledger entry and reading what was and was not read.
 - If a question needs a current legal or administrative answer, ask the special education director or district counsel. This brain gives general information, not legal advice, diagnosis, or medication advice.

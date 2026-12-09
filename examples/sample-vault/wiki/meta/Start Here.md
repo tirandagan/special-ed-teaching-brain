@@ -24,6 +24,24 @@ source_urls: []
 
 # Start Here
 
+```
+      .----------------------------------------------.
+      |                                              |
+      |   Kids do well if they can.     A  B  C      |
+      |                                 1  2  3      |
+      |   Notice.  Teach.  Praise.  Fade.            |
+      |                                              |
+      '-----/----------------------------------------'
+       ====/=========================================
+          /
+    (^_^)/
+     /|
+     / \
+
+     Special Ed Teaching Brain
+     by Tiran Dagan (tdagan@stevens.edu)
+```
+
 ![[brain-relationship-map.svg]]
 
 1. Read [[Hot]].
