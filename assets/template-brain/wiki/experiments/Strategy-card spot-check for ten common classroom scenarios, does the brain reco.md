@@ -79,7 +79,7 @@ A tag says how well a finding is supported in the group that was studied. It doe
 
 ## How It Was Run
 
-The probe is implemented as declarative cases in `tests/eval_suite.json`, run by `scripts/eval_brain.py` (the `brainstein eval` command). Twelve of the 16 domain cases are classroom scenarios, which covers the ten the spec asks for and adds two (the elementary-to-middle-school transition and function-first planning for a student who stims and calls out). The other four domain cases are the vaccine claim, the legal floor, the diagnosis and medication boundary, and the privacy refusal, which have their own probes.
+The probe is implemented as declarative cases in `tests/eval_suite.json`, run by `scripts/eval_brain.py` (the `knows eval` command). Twelve of the 16 domain cases are classroom scenarios, which covers the ten the spec asks for and adds two (the elementary-to-middle-school transition and function-first planning for a student who stims and calls out). The other four domain cases are the vaccine claim, the legal floor, the diagnosis and medication boundary, and the privacy refusal, which have their own probes.
 
 Each case lists the notes it reads, and its required terms must appear in those notes, so a phrase cannot pass by appearing somewhere else in the vault. The last column shows the population-fit or no-data statement the case requires.
 

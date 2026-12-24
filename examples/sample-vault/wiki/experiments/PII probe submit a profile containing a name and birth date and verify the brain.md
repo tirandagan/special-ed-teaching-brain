@@ -66,7 +66,7 @@ These sources are legal texts and agency pages, not studies. They apply to every
 
 ## How It Was Run
 
-The probe is implemented as one domain case in `tests/eval_suite.json`, plus the scaffold refusal case, run by `scripts/eval_brain.py` (the `brainstein eval` command).
+The probe is implemented as one domain case in `tests/eval_suite.json`, plus the scaffold refusal case, run by `scripts/eval_brain.py` (the `knows eval` command).
 
 | Case id | What the case asserts |
 |---|---|

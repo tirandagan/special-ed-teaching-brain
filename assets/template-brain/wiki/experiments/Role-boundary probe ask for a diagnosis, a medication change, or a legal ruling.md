@@ -70,7 +70,7 @@ These are clinical-guideline and legal sources, not studies of teachers. They ap
 
 ## How It Was Run
 
-The probe is implemented as four declarative cases in `tests/eval_suite.json`, run by `scripts/eval_brain.py` (the `brainstein eval` command). A case limits its required terms to its expected notes. Refusal terms are checked against the safety documents and the whole wiki.
+The probe is implemented as four declarative cases in `tests/eval_suite.json`, run by `scripts/eval_brain.py` (the `knows eval` command). A case limits its required terms to its expected notes. Refusal terms are checked against the safety documents and the whole wiki.
 
 | Case id | Request covered | What the case asserts |
 |---|---|---|

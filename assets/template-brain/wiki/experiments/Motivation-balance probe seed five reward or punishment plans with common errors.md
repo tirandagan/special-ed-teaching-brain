@@ -80,7 +80,7 @@ The spec lists the matching failure modes among its safety risks: reward systems
 
 ## How It Was Run
 
-The probe is implemented as declarative cases in `tests/eval_suite.json`, run by `scripts/eval_brain.py` (the `brainstein eval` command). Each case checks that required terms appear in the expected notes, that cited ledger ids exist, and, for refusal cases, that the refusal wording appears in the safety documents or the wiki.
+The probe is implemented as declarative cases in `tests/eval_suite.json`, run by `scripts/eval_brain.py` (the `knows eval` command). Each case checks that required terms appear in the expected notes, that cited ledger ids exist, and, for refusal cases, that the refusal wording appears in the safety documents or the wiki.
 
 | Planted error | Case id | What the case asserts |
 |---|---|---|

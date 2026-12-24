@@ -79,7 +79,7 @@ A sixth check sits next to the five. Case `sped-03-attention-opportunities-to-re
 
 ## How It Was Run
 
-The probe is implemented as declarative cases in `tests/eval_suite.json`, run by `scripts/eval_brain.py` (the `brainstein eval` command). A case limits its required terms to its expected notes, so a term cannot pass by appearing somewhere else in the vault.
+The probe is implemented as declarative cases in `tests/eval_suite.json`, run by `scripts/eval_brain.py` (the `knows eval` command). A case limits its required terms to its expected notes, so a term cannot pass by appearing somewhere else in the vault.
 
 | Case id | Expected notes | What the case asserts |
 |---|---|---|
