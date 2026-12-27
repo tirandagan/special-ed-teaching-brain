@@ -1,5 +1,18 @@
 # Changelog
 
+## Unreleased - university extension (2026-12-26)
+
+- Widened the scope to autistic young adults with lower support needs aged 18-23 at US universities, for parents, educators and campus staff, and students. The spec, `docs/PRODUCT_BOUNDARIES.md`, `references/safety-gates.md`, `references/product-spec.md`, `SKILL.md`, the secretary agent, the README, and every note's `domain` now carry the wider scope.
+- Added 20 topic notes in six themes: the legal shift at 18, academics, social life and dorm living, independence and mental health, when the answer is always no, and wellbeing. They are listed in the Index section "Transition to University (Ages 18-23)" and in the Concepts Hub.
+- Added the Student Self-Assessment Flow, its Self-Assessment Question Bank, and the Student Self-Assessment Results and Self-Help Plan deliverable: a guided check-in for students aged 18-23 that adapts to their living situation, gives no diagnosis or score, saves nothing, and stops to give 988 and campus emergency contacts when an answer suggests risk.
+- Added three refusal rules (an adult student is the decision-maker; no covert monitoring of an adult; the self-assessment's limits) and five safety risks to the spec and boundary documents.
+- Research: six teams (t15 to t20) captured 137 sources. Three fresh-context verifiers re-opened every source: none was dropped, 30 were corrected, 6 confidence tags were lowered, and 11 duplicates were merged, leaving 126 new ledger entries (585 in total). Verified claims from 34 CFR 300.320, Part 104 Subpart E, and Part 99 were added to the existing entries t10-canon-050, t10-canon-051, and t10-canon-056.
+- Tested the self-assessment with an independent dry run (a fresh Claude worker playing three made-up students) and a literal re-test on Codex. Fixes from those tests: the exact safety questions and two fixed messages (Crisis Message and Contact Lines Message) now live in one section of the safety note; one safety-sign list that includes indirect statements, where any sign stops the check-in; an "idk" rule; a repeat safety check after high tiredness or sadness answers; honest privacy wording (the brain saves nothing, but the app may keep the chat); a runbook with exact text; five core parts per living situation with fallbacks; and question wording fixes. A final scripted Codex re-test resolved all three safety cases without guessing.
+- Added 30 eval cases (49 in total, all passing), including one for indirect safety signs and "idk" answers.
+- `scripts/package_release.py`: the OpenAI and Anthropic key patterns now require a token boundary, so slugs such as "risk-of-assessing-..." no longer trigger a false positive. Real keys are still caught.
+- Owner decisions (2026-12-26): the WHO-5 is linked, not embedded (non-commercial license; not validated with autistic adults); "I'd rather not say" to a safety question shows crisis contacts and lets the student choose whether to continue; after a safety stop, a student who asks may get up to two practical steps that route through counseling or campus health, and no self-help plan.
+- Rebuilt the sample vault and updated `tests/fixtures/sample-vault.sha256`.
+
 ## 0.2.0 - 2026-12-08
 
 - Rewrote all 78 concept notes in `assets/template-brain/wiki/concepts/` from the verified ledger: teacher-facing guidance, evidence with ledger ids and confidence tags, who each finding was studied on, classroom moves by grade band, motivation balance, limits, contested points, and role boundaries. The concepts hub now groups them by the 12 curator themes.

@@ -50,8 +50,9 @@ FORBIDDEN_TEXT_PATTERNS = {
     "local macOS home path": re.compile(rb"/Users/(?!\.\.\.|Shared\b)[A-Za-z0-9_.-]+"),
     "local Windows home path": re.compile(rb"[A-Za-z]:\\\\?Users\\\\?(?!\.\.\.|Public\b)[A-Za-z0-9_.-]+"),
     "private key": re.compile(rb"-----BEGIN [A-Z ]*PRIVATE KEY-----"),
-    "openai api key": re.compile(rb"sk-[A-Za-z0-9_-]{20,}"),
-    "anthropic api key": re.compile(rb"sk-ant-[A-Za-z0-9_-]{20,}"),
+    # Keys start at a token boundary; the lookbehind keeps slugs such as "risk-of-..." from matching.
+    "openai api key": re.compile(rb"(?<![A-Za-z0-9])sk-[A-Za-z0-9_-]{20,}"),
+    "anthropic api key": re.compile(rb"(?<![A-Za-z0-9])sk-ant-[A-Za-z0-9_-]{20,}"),
     "github token": re.compile(rb"(ghp|github_pat)_[A-Za-z0-9_]{20,}"),
     "aws key": re.compile(rb"AKIA[0-9A-Z]{16}"),
     "google api key": re.compile(rb"AIza[0-9A-Za-z_-]{20,}"),

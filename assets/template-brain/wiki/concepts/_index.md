@@ -1,7 +1,7 @@
 ---
 type: "hub"
 title: "Concepts Hub"
-domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; and, for autistic young adults with lower support needs aged 18-23 at US universities, academics and executive function, social life and dorm living, independence and daily living, mental health and wellbeing, self-advocacy and college accommodations, and the parent-young adult relationship after 18, including a student self-assessment; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education and disability law (IDEA, Section 504, ADA, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
 status: "active"
 created: "{{date}}"
 updated: "{{date}}"
@@ -81,7 +81,7 @@ This hub keeps the `wiki/concepts/` layer navigable. It is not a dumping ground;
 
 ## Notes
 
-All 78 concept notes, grouped by the 12 curator themes. The tag after each title is the note's confidence level (see [[Tag Taxonomy]]); every note links back to this hub.
+All 98 concept notes: 78 grouped by the 12 K-8 curator themes, and 20 in the university extension. The tag after each title is the note's confidence level (see [[Tag Taxonomy]]); every note links back to this hub.
 
 ### Autism: Understanding and Teaching
 
@@ -220,6 +220,48 @@ Claims and products to check before they reach a plan.
 - [[Neuromyths and Pseudoscience in Special Education]] (folklore): sugar, learning styles, vaccines, and other claims that fail testing.
 - [[Facilitated Communication and Other Debunked Interventions]] (folklore): what ASHA calls discredited, and what to do if one is on an IEP.
 - [[Sensory Tools Fidgets, Weighted Vests, and Sensory Diets]] (contested): short measured trials, not proven fixes.
+
+### Transition to University (Ages 18-23)
+
+Autistic young adults with lower support needs at US universities. Start with [[Student Self-Assessment Flow]] if you are the student.
+
+**The Legal Shift at 18**
+
+- [[From IEP to College Accommodations What Changes at 18]] (practitioner): the IEP ends; college accommodations must be requested by the student.
+- [[Requesting College and Housing Accommodations]] (practitioner): how disability services, documentation, and housing requests work.
+- [[Parents, Privacy, and Consent After 18 FERPA, HIPAA, and Decision Support]] (practitioner): what parents can and cannot see, and supported decision-making.
+
+**Academics at University**
+
+- [[Autistic Students at University Academic Outcomes and Risks]] (practitioner): enrollment, persistence, and completion data and who they describe.
+- [[When Strong Grades Are Not Enough Executive Function at College]] (practitioner): why strong students struggle once the scaffolds are gone.
+- [[College Supports for Autistic Students and Their Evidence]] (practitioner): coaching, mentoring, and campus programs, and how well they are tested.
+
+**Social Life and Dorm Living**
+
+- [[Loneliness and Connection for Autistic College Students]] (contested): unwanted loneliness versus chosen solitude, belonging, and campus risks.
+- [[Dorm and Roommate Life for Autistic Students]] (practitioner): shared space, sensory load, roommate conflict, and single rooms.
+- [[Social Programs for Autistic Young Adults PEERS, Mentoring, and Interest Groups]] (contested): what the trials of social programs show and the autistic critique.
+- [[The Double Empathy Problem and What It Means for Social Advice]] (contested): why connection gaps are two-sided, for adult social advice.
+
+**Independence and Mental Health**
+
+- [[Daily Living Skills and the First Year Living Alone]] (practitioner): the gap between ability and daily living skills, and what helps.
+- [[Mental Health, Burnout, and Crisis Signs in Autistic Young Adults]] (practitioner): anxiety, depression, burnout, suicide risk, and crisis routing.
+- [[From Manager to Coach The Parent Role After 18]] (practitioner): how a parent's role shifts once their child is a legal adult.
+
+**When the Answer Is Always No**
+
+- [[When the Answer Is Always No Refusal and Resistance in Autistic Young Adults]] (contested): possible drivers of a default no, tagged by evidence.
+- [[Autonomy Support and Self-Determination After 18]] (practitioner): supporting choice and self-determination instead of control.
+- [[Talking With a Young Adult Who Refuses Scripts and Approaches]] (practitioner): communication moves for parents and educators.
+
+**Wellbeing and the Student Self-Assessment**
+
+- [[What Makes Autistic Young Adults Happier Quality of Life Evidence]] (practitioner): what predicts quality of life and wellbeing in autistic adults.
+- [[Special Interests, Strengths, and Autistic Identity as Wellbeing]] (practitioner): interests, strengths, identity, and community as sources of wellbeing.
+- [[Self-Report Questions That Work for Autistic Adults]] (practitioner): AASPIRE wording rules behind the self-assessment questions.
+- [[Asking About Safety in a Self-Assessment]] (practitioner): the safety gate: how to ask, and what to do with the answer.
 
 ## See Also
 

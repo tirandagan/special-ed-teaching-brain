@@ -1,0 +1,45 @@
+---
+generated_by: "brainstein"
+type: "concept"
+title: "Postsecondary Education and Employment Among Youth With an Autism Spectrum Disor"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; and, for autistic young adults with lower support needs aged 18-23 at US universities, academics and executive function, social life and dorm living, independence and daily living, mental health and wellbeing, self-advocacy and college accommodations, and the parent-young adult relationship after 18, including a student self-assessment; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education and disability law (IDEA, Section 504, ADA, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+status: "active"
+created: "2026-05-16"
+updated: "2026-05-16"
+tags:
+  - "domain/evidence-based-teaching-of-autistic-students-without-intellectua"
+  - "type/concept"
+  - "confidence/evidence-based"
+confidence: "evidence-based"
+related:
+  - "[[wiki/concepts/_index|Concepts Hub]]"
+  - "[[Claim Verification Flow]]"
+source_urls:
+  - "https://doi.org/10.1542/peds.2011-2864"
+---
+
+# Postsecondary Education and Employment Among Youth With an Autism Spectrum Disor
+
+## What It Says
+
+- Using a nationally representative survey (NLTS2), 'For youth with an ASD, 34.7% had attended college and 55.1% had held paid employment during the first 6 years after high school' (Abstract, Results).
+- 'More than 50% of youth who had left high school in the past 2 years had no participation in employment or education' (Abstract, Results).
+- Youth with an ASD had the lowest employment rates and the highest rates of no participation compared with youth in three other categories (speech/language impairment, learning disability, and mental retardation); higher income and higher functional ability were associated with higher adjusted odds of participation (Abstract, Results).
+- The authors conclude that youth from lower-income families and those with greater functional impairments are at heightened risk for poor outcomes (Abstract, Conclusions).
+
+## Source
+
+Source: [Postsecondary Education and Employment Among Youth With an Autism Spectrum Disor](https://doi.org/10.1542/peds.2011-2864); type primary; retrieved 2026-12-26.
+
+
+
+## Canon Backlink
+
+- Canon ledger entry: [[wiki/sources/canon/481-postsecondary-education-and-employment-among-youth-with-an-autis|481. Postsecondary Education and Employment Among Youth With an Autism Spectrum Disor]]
+- Source ledger: `references/source-ledger.json`
+
+## Related
+
+- [[Claim Verification Flow]]
+- [[Source Intake Workflow]]
+- [[Research Refresh Workflow]]

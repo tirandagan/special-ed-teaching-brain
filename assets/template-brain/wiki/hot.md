@@ -1,7 +1,7 @@
 ---
 type: "hot"
 title: "Hot"
-domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; and, for autistic young adults with lower support needs aged 18-23 at US universities, academics and executive function, social life and dorm living, independence and daily living, mental health and wellbeing, self-advocacy and college accommodations, and the parent-young adult relationship after 18, including a student self-assessment; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education and disability law (IDEA, Section 504, ADA, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
 status: "active"
 created: "{{date}}"
 updated: "{{date}}"
@@ -74,6 +74,7 @@ Special Ed Teaching Brain is a market-ready, advisory, read-only brain for gener
 | Evals | 19 of 19 pass: 3 scaffold cases and 16 domain cases |
 | Case example | Newmark School, a labeled practitioner case in 10 concept notes; no founder framework paper and no outcome study of its model were found |
 | Refresh due | 54 entries on 2027-01-07 (federal law and guidance), 98 on 2027-03-08 (clearinghouses and guidelines), 307 evergreen |
+| University extension (2026-12-26) | 126 more verified entries (585 in total) from teams t15 to t20; 20 topic notes for ages 18-23 at US universities; the [[Student Self-Assessment Flow]]; 49 of 49 evals pass; audit 100, `market-ready`. New refresh dates: 24 on 2027-01-26, 14 on 2027-03-26, 88 evergreen |
 
 ### What to open for a question
 
@@ -85,6 +86,8 @@ Special Ed Teaching Brain is a market-ready, advisory, read-only brain for gener
 | A behavior plan | [[Function First FBA and Behavior Intervention Plans]], [[Kids Do Well If They Can Lagging Skills and Collaborative Problem Solving]] |
 | Which methods fit high-ability autistic students | [[Evidence-Based Practices for Autistic Students]] |
 | A student with both autism and ADHD | [[When Autism and ADHD Co-occur]] |
+| An autistic 18-23-year-old at university (parent or educator) | [[From IEP to College Accommodations What Changes at 18]], [[Loneliness and Connection for Autistic College Students]], [[When the Answer Is Always No Refusal and Resistance in Autistic Young Adults]], [[From Manager to Coach The Parent Role After 18]] |
+| A student aged 18-23 who wants a check-in | [[Student Self-Assessment Flow]] |
 | My role under an IEP or 504 plan | [[The General Education Teacher's Role Under IDEA]], [[Section 504 Plans in the General Education Classroom]] |
 | Progress data I can collect | [[Direct Behavior Rating and Feasible Teacher Data]] |
 | A claim a colleague repeated | [[Neuromyths and Pseudoscience in Special Education]] |

@@ -1,7 +1,7 @@
 ---
 type: "index"
 title: "Index"
-domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education law (IDEA, Section 504, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
+domain: "Evidence-based teaching of autistic students without intellectual disability (the profile once called Asperger's syndrome, now DSM-5-TR autism spectrum disorder with lower support needs) and students with ADHD, including co-occurring autism plus ADHD and twice-exceptional learners, in elementary and middle school (K-8) general education and inclusion classrooms: which methods these students respond to, how to capture and hold their attention, how ADHD shows up in class and what helps, how to balance reinforcement, natural consequences, autonomy, and intrinsic motivation instead of carrot-and-stick control for both behavior and academics, how to implement IEP and Section 504 plans and collaborate on FBA and BIP, and how to collect feasible progress data; and, for autistic young adults with lower support needs aged 18-23 at US universities, academics and executive function, social life and dorm living, independence and daily living, mental health and wellbeing, self-advocacy and college accommodations, and the parent-young adult relationship after 18, including a student self-assessment; grounded in global peer-reviewed research, systematic reviews, clearinghouses and practice guidelines (NCAEP, WWC, NCII, IRIS, EEF, NICE, AAP, CEC), US federal special education and disability law (IDEA, Section 504, ADA, FERPA) as the default compliance layer, and autistic and ADHD lived-experience perspectives"
 status: "active"
 created: "{{date}}"
 updated: "{{date}}"
@@ -171,6 +171,34 @@ source_urls: []
 - [[ADHD Family and Educator Resources]]
 - [[Autistic Self-Advocacy Perspectives on School]]
 - [[The Elementary-to-Middle-School Transition]]
+
+## Transition to University (Ages 18-23)
+
+Autistic young adults with lower support needs at US universities: for parents, educators and campus staff, and students.
+
+- [[Student Self-Assessment Flow]]
+- [[Self-Assessment Question Bank]]
+- [[Student Self-Assessment Results and Self-Help Plan]]
+- [[From IEP to College Accommodations What Changes at 18]]
+- [[Requesting College and Housing Accommodations]]
+- [[Parents, Privacy, and Consent After 18 FERPA, HIPAA, and Decision Support]]
+- [[Autistic Students at University Academic Outcomes and Risks]]
+- [[When Strong Grades Are Not Enough Executive Function at College]]
+- [[College Supports for Autistic Students and Their Evidence]]
+- [[Loneliness and Connection for Autistic College Students]]
+- [[Dorm and Roommate Life for Autistic Students]]
+- [[Social Programs for Autistic Young Adults PEERS, Mentoring, and Interest Groups]]
+- [[The Double Empathy Problem and What It Means for Social Advice]]
+- [[Daily Living Skills and the First Year Living Alone]]
+- [[Mental Health, Burnout, and Crisis Signs in Autistic Young Adults]]
+- [[From Manager to Coach The Parent Role After 18]]
+- [[When the Answer Is Always No Refusal and Resistance in Autistic Young Adults]]
+- [[Autonomy Support and Self-Determination After 18]]
+- [[Talking With a Young Adult Who Refuses Scripts and Approaches]]
+- [[What Makes Autistic Young Adults Happier Quality of Life Evidence]]
+- [[Special Interests, Strengths, and Autistic Identity as Wellbeing]]
+- [[Self-Report Questions That Work for Autistic Adults]]
+- [[Asking About Safety in a Self-Assessment]]
 
 ## Hubs
 
